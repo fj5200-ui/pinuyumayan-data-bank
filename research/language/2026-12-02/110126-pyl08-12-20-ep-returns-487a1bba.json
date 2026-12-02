@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-02T11:01:26+08:00",
+  "batch_id": "110126-pyl08-12-20-ep-returns-487a1bba",
+  "pyl": [
+    "PYL08",
+    "PYL12",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-S3-S6",
+      "category": "language",
+      "title": "生活會話篇：返家時間對照（南王）",
+      "institution": "原住民族語言研究發展基金會；FormosanBank 整理",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S3,S6",
+      "record_type": "sentence_pair_source_index",
+      "tribes": [],
+      "dialect": "南王",
+      "period": "來源引用2020；固定版本487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "一般生活會話；回答返家時間",
+      "summary": "明日返家與今晨返家的對照；andaman 與2026詞表 an daman 的分寫差異，semaluwan 與新版詞表相符。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（XML與README標示；僅索引及原創摘要）",
+      "media_license": "個別錄音授權待核",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "notes": "詞表文字交叉核對，PDF原頁擷取失敗。",
+      "source_blob_sha": "eb7b1af281e1238612942fc313e5ffca18d2941c",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_sentence_ids": [
+        "3",
+        "6"
+      ],
+      "audio_source_urls": [
+        "https://klokah.tw/extension/con_data/sound/38/sentence/38c1s4.mp3",
+        "https://klokah.tw/extension/con_data/sound/38/sentence/38c1s7.mp3"
+      ],
+      "audio_listened": false,
+      "cross_reference": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=33"
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-S3-S6",
+      "category": "language",
+      "title": "生活會話篇：返家時間對照（知本）",
+      "institution": "原住民族語言研究發展基金會；FormosanBank 整理",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S3,S6",
+      "record_type": "sentence_pair_source_index",
+      "tribes": [],
+      "dialect": "知本",
+      "period": "來源引用2020；固定版本487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "一般生活會話；回答返家時間",
+      "summary": "明日返家與今晨返家語境；未來句中見 uri，早上 semavalr；第34頁早期詞表確認時間詞組。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（XML與README標示；僅索引及原創摘要）",
+      "media_license": "個別錄音授權待核",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "notes": "詞表原頁影像交叉核對；uri的完整語法功能仍待查證。",
+      "source_blob_sha": "d7dda23abf518cea62ef7ea3033da2ab126cbc59",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_sentence_ids": [
+        "3",
+        "6"
+      ],
+      "audio_source_urls": [
+        "https://klokah.tw/extension/con_data/sound/39/sentence/39c1s4.mp3",
+        "https://klokah.tw/extension/con_data/sound/39/sentence/39c1s7.mp3"
+      ],
+      "audio_listened": false,
+      "cross_reference": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_2.pdf#page=34"
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-S3-S6",
+      "category": "language",
+      "title": "生活會話篇：返家時間對照（建和）",
+      "institution": "原住民族語言研究發展基金會；FormosanBank 整理",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S3,S6",
+      "record_type": "sentence_pair_source_index",
+      "tribes": [],
+      "dialect": "建和",
+      "period": "來源引用2020；固定版本487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "一般生活會話；回答返家時間",
+      "summary": "明日返家與今晨返家語境；與知本比較，未來例句未出現 uri；2026詞表確認明天 nu ʼemanan、早上 semavalr。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（XML與README標示；僅索引及原創摘要）",
+      "media_license": "個別錄音授權待核",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "notes": "詞表文字交叉核對；不由單句推定語氣規則。",
+      "source_blob_sha": "3504dbcbb7d637368e3b41e51634e3b52e9e92fb",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_sentence_ids": [
+        "3",
+        "6"
+      ],
+      "audio_source_urls": [
+        "https://klokah.tw/extension/con_data/sound/41/sentence/41c1s4.mp3",
+        "https://klokah.tw/extension/con_data/sound/41/sentence/41c1s7.mp3"
+      ],
+      "audio_listened": false,
+      "cross_reference": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=32"
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-S3-S6",
+      "category": "language",
+      "title": "生活會話篇：返家時間對照（西群）",
+      "institution": "原住民族語言研究發展基金會；FormosanBank 整理",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S3,S6",
+      "record_type": "sentence_pair_source_index",
+      "tribes": [],
+      "dialect": "西群",
+      "period": "來源引用2020；固定版本487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "一般生活會話；回答返家時間",
+      "summary": "明日返家與今晨返家語境；相同時間詞幹在不同詞組出現，兩例分別有 nu 與 a；尚未獨立確認詞組的完整語法。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（XML與README標示；僅索引及原創摘要）",
+      "media_license": "個別錄音授權待核",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "notes": "僅原始XML核對，不概括各西群部落。",
+      "source_blob_sha": "1f9e2be56602d295130d40a68ce240c89ae42c94",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_sentence_ids": [
+        "3",
+        "6"
+      ],
+      "audio_source_urls": [
+        "https://klokah.tw/extension/con_data/sound/40/sentence/40c1s4.mp3",
+        "https://klokah.tw/extension/con_data/sound/40/sentence/40c1s7.mp3"
+      ],
+      "audio_listened": false,
+      "cross_reference": null
+    }
+  ],
+  "corrections": [
+    {
+      "scope": "Nanwang",
+      "summary": "2026詞表明天寫 an daman，舊會話XML連寫 andaman；保留兩版，不將FORM standard等同最新核定書寫。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁、靜態meta與languages API未能讀取；GitHub API規格與ePark README已讀。",
+    "西群時間詞組獨立詞表、uri與lra的逐語別分析、錄音實聽待補。",
+    "研究目錄列舉工具回傳解析錯誤；以既有根索引、main提交檔名、schema_version與ePark搜尋無結果及本批精確路徑404進行有限查重，不能證明全庫無重複。"
+  ],
+  "source_documentation": [
+    "https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/ePark/README.md",
+    "https://github.com/FormosanBank/kakarayan/blob/main/docs/api.md",
+    "https://doi.org/10.1353/OL.2018.0014"
+  ],
+  "root_sqlite_sync": "not_applicable_language_category_not_supported"
+}
