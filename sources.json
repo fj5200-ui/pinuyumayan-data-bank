@@ -1,0 +1,74 @@
+[
+  {
+    "id": "35292",
+    "title": "史前館典藏目錄",
+    "source_url": "https://data.gov.tw/dataset/35292",
+    "download_url": "https://collections.culture.tw/getMetadataList.aspx?DN=nmp&FORMAT=OpenData",
+    "metadata_license": "政府資料開放授權條款第1版",
+    "notes": "官方下載網址已確認；本次網路取檔逾時，未完整取得。",
+    "checked_on": "2026-12-02"
+  },
+  {
+    "id": "35294",
+    "title": "臺史博典藏目錄",
+    "source_url": "https://data.gov.tw/dataset/35294",
+    "download_url": "https://collections.culture.tw/getMetadataList.aspx?DN=nmth&format=OpenData",
+    "metadata_license": "政府資料開放授權條款第1版",
+    "notes": "官方下載網址已確認；本次網路取檔逾時。",
+    "checked_on": "2026-12-02"
+  },
+  {
+    "id": "35291",
+    "title": "臺博館典藏目錄",
+    "source_url": "https://data.gov.tw/dataset/35291",
+    "download_url": null,
+    "metadata_license": "政府資料開放授權條款第1版",
+    "notes": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "id": "8706",
+    "title": "典藏目錄-原住民類",
+    "source_url": "https://data.gov.tw/dataset/8706",
+    "download_url": "https://collections.culture.tw/getMetadataList.aspx?TYPEID=A01&format=OpenData",
+    "metadata_license": "政府資料開放授權條款第1版",
+    "notes": "遠端回應超過網頁檢索工具大小上限；未下載。",
+    "checked_on": "2026-12-02"
+  },
+  {
+    "id": "178718",
+    "title": "族語新聞：文化小辭典",
+    "source_url": "https://data.gov.tw/dataset/178718",
+    "download_url": "https://data.cip.gov.tw/API/v1/dump/datastore/A53000000A-115082-001",
+    "metadata_license": "政府資料開放授權條款第1版",
+    "notes": "已核讀JSON索引，分檔9–11包含卑南族；跨族分檔不可整份當作卑南族資料。",
+    "checked_on": "2026-12-02"
+  },
+  {
+    "id": "139285",
+    "title": "國家文化記憶庫-藝術與人文類",
+    "source_url": "https://data.gov.tw/dataset/139285",
+    "download_url": null,
+    "metadata_license": "政府資料開放授權條款第1版",
+    "notes": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "id": "139289",
+    "title": "國家文化記憶庫-族群與語言類",
+    "source_url": "https://data.gov.tw/dataset/139289",
+    "download_url": null,
+    "metadata_license": "政府資料開放授權條款第1版",
+    "notes": null,
+    "checked_on": "2026-12-02"
+  },
+  {
+    "id": "tcmb-api",
+    "title": "國家文化記憶庫 OpenAPI",
+    "source_url": "https://tcmb.culture.tw/zh-tw/OpenApi",
+    "download_url": null,
+    "metadata_license": "依個別素材與API規範",
+    "notes": "需申請API Key與固定IP；未申請或呼叫。",
+    "checked_on": "2026-12-02"
+  }
+]

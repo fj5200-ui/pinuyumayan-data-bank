@@ -1,0 +1,18 @@
+# Derived local databases, downloads and review-only materials
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite3-*
+*.db-*
+__pycache__/
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+downloads/
+raw/
+private/
+review/
+media/
+credentials/
