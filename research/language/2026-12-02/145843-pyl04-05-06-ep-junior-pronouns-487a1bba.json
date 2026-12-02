@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-02",
+  "batch_id": "145843-pyl04-05-06-ep-junior-pronouns-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL20",
+    "PYL21",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "category": "language",
+      "tribes": [],
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "media_license": null,
+      "id": "PYL-EP-JH-NANWANG-PRON-17_12604",
+      "title": "國中句型篇：人稱代詞及複數問答（南王）",
+      "institution": "原住民族語言研究發展基金會（原始教材）；FormosanBank（語料整理）",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/ju_xing_pian_guo_zhong_sentence_patterns_junior_high/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "ju_xing_pian_guo_zhong_sentence_patterns_junior_high_Nanwang_Puyuma:S2_31031,S17_12604,S19_12554",
+      "record_type": "corpus_sentence_group_index",
+      "dialect": "南王",
+      "period": "來源引用2020；固定Git版本",
+      "context": "人稱代詞、昨日行程問答與教材詞組",
+      "summary": "第一人稱複數回答使用排除式；班級共同敬禮語境提供包含式候選，與南王語法文獻互證。",
+      "evidence_status": "source_text_verified; cross_validation_partial",
+      "text_license": "CC BY-NC-SA 4.0（來源標示；商業AI另須書面授權）",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_blob_sha": "d60ea98ef3ae9fad4067d4b03b12d827c7d589c9",
+      "source_sentence_ids": [
+        "2_31031",
+        "17_12604",
+        "19_12554"
+      ],
+      "duplicate_source_sentence_ids": [
+        "36_397_4"
+      ],
+      "xml_s_count": 599,
+      "audio_tag_count": 599,
+      "audio_reference_file": "12554.wav",
+      "audio_listened": false,
+      "notes": "只存來源索引、原創短摘要及識別碼；原始AUDIO有file及時間但本批焦點紀錄無url。未取得個別錄音播放連結或驗證音文；語別不直接推定部落。"
+    },
+    {
+      "category": "language",
+      "tribes": [],
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "media_license": null,
+      "id": "PYL-EP-JH-ZHIBEN-PRON-17_12682",
+      "title": "國中句型篇：人稱代詞及複數問答（知本）",
+      "institution": "原住民族語言研究發展基金會（原始教材）；FormosanBank（語料整理）",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/ju_xing_pian_guo_zhong_sentence_patterns_junior_high/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "ju_xing_pian_guo_zhong_sentence_patterns_junior_high_Zhiben_Puyuma:S2_31248,S17_12682,S12_31149",
+      "record_type": "corpus_sentence_group_index",
+      "dialect": "知本",
+      "period": "來源引用2020；固定Git版本",
+      "context": "人稱代詞、昨日行程問答與教材詞組",
+      "summary": "第二人稱複數提問及第一人稱複數回答可對照；時間詞組內的ta不可只按單詞形式認定其功能。",
+      "evidence_status": "source_text_verified; cross_validation_partial",
+      "text_license": "CC BY-NC-SA 4.0（來源標示；商業AI另須書面授權）",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_blob_sha": "ae23f58eb0092ba2524dc4fb1e22ab02cc8e0ade",
+      "source_sentence_ids": [
+        "2_31248",
+        "17_12682",
+        "12_31149"
+      ],
+      "duplicate_source_sentence_ids": [
+        "36_407_4"
+      ],
+      "xml_s_count": 601,
+      "audio_tag_count": 601,
+      "audio_reference_file": "31149.wav",
+      "audio_listened": false,
+      "notes": "只存來源索引、原創短摘要及識別碼；原始AUDIO有file及時間但本批焦點紀錄無url。未取得個別錄音播放連結或驗證音文；語別不直接推定部落。"
+    },
+    {
+      "category": "language",
+      "tribes": [],
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "media_license": null,
+      "id": "PYL-EP-JH-JIANHE-PRON-17_12838",
+      "title": "國中句型篇：人稱代詞及複數問答（建和）",
+      "institution": "原住民族語言研究發展基金會（原始教材）；FormosanBank（語料整理）",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/ju_xing_pian_guo_zhong_sentence_patterns_junior_high/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "ju_xing_pian_guo_zhong_sentence_patterns_junior_high_Jianhe_Puyuma:S2_31682,S17_12838,S16_12864",
+      "record_type": "corpus_sentence_group_index",
+      "dialect": "建和",
+      "period": "來源引用2020；固定Git版本",
+      "context": "人稱代詞、昨日行程問答與教材詞組",
+      "summary": "第一人稱複數詞條合列異形，問候語中第二人稱形式與回答的第一人稱形式有對照；其完整格位待獨立文獻核對。",
+      "evidence_status": "source_text_verified; cross_validation_partial",
+      "text_license": "CC BY-NC-SA 4.0（來源標示；商業AI另須書面授權）",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_blob_sha": "a6601695f58fa102e45878e8d19cb47013d072b2",
+      "source_sentence_ids": [
+        "2_31682",
+        "17_12838",
+        "16_12864"
+      ],
+      "duplicate_source_sentence_ids": [
+        "36_427_4"
+      ],
+      "xml_s_count": 602,
+      "audio_tag_count": 601,
+      "audio_reference_file": "12864.wav",
+      "audio_listened": false,
+      "notes": "只存來源索引、原創短摘要及識別碼；原始AUDIO有file及時間但本批焦點紀錄無url。未取得個別錄音播放連結或驗證音文；語別不直接推定部落。"
+    },
+    {
+      "category": "language",
+      "tribes": [],
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "media_license": null,
+      "id": "PYL-EP-JH-XIQUN-PRON-17_12760",
+      "title": "國中句型篇：人稱代詞及複數問答（西群）",
+      "institution": "原住民族語言研究發展基金會（原始教材）；FormosanBank（語料整理）",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/ju_xing_pian_guo_zhong_sentence_patterns_junior_high/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "ju_xing_pian_guo_zhong_sentence_patterns_junior_high_Xiqun_Puyuma:S2_31465,S17_12760,S14_31326",
+      "record_type": "corpus_sentence_group_index",
+      "dialect": "西群",
+      "period": "來源引用2020；固定Git版本",
+      "context": "人稱代詞、昨日行程問答與教材詞組",
+      "summary": "詞表將包含與排除的候選詞形合列；觀看相關詞組中的ta須按詞組功能分析，不可一律直譯成我們。",
+      "evidence_status": "source_text_verified; cross_validation_partial",
+      "text_license": "CC BY-NC-SA 4.0（來源標示；商業AI另須書面授權）",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_blob_sha": "258e9ac68249c7c872bd28300353e01b15371303",
+      "source_sentence_ids": [
+        "2_31465",
+        "17_12760",
+        "14_31326"
+      ],
+      "duplicate_source_sentence_ids": [
+        "36_417_4"
+      ],
+      "xml_s_count": 602,
+      "audio_tag_count": 602,
+      "audio_reference_file": "31326.wav",
+      "audio_listened": false,
+      "notes": "只存來源索引、原創短摘要及識別碼；原始AUDIO有file及時間但本批焦點紀錄無url。未取得個別錄音播放連結或驗證音文；語別不直接推定部落。"
+    },
+    {
+      "category": "language",
+      "tribes": [],
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "media_license": null,
+      "id": "PYL-BIB-ROSS-2015-PRONOUNS-6-7",
+      "title": "Revising the reconstruction of early Austronesian personal pronouns",
+      "institution": "Australian National University / Asia-Pacific Linguistics",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstream/1885/229994/1/01_Ross_Revising_the_reconstruction_of_2015.pdf#page=114",
+      "source_identifier": "Ross 2015, p.113, examples (6)–(7)",
+      "record_type": "bibliographic_record",
+      "dialect": "知本（Katripul）",
+      "period": "2015",
+      "context": "人稱代詞附著位置與非施事語態比較",
+      "summary": "引用鄧芳青2013年知本資料，描述特定非施事語態句中主格代詞可以在動詞前或後，前置形式與屬格形式同形；不能把南王的代詞位置規則直接套用。",
+      "evidence_status": "source_text_verified",
+      "text_license": null,
+      "notes": "原文文字可讀，PDF截圖403；未核對2013原始研究全文，不將此文獻例句推廣為全部語別的完整規則。"
+    }
+  ],
+  "corrections": [
+    {
+      "scope": "四語別",
+      "summary": "國中句型詞表同一中文人稱下可能列出不同句法及包含排除式形式，不可視為完全可互換。南王包含式=ta與排除式=mi依Ross與Teng 2005附錄表2；同文獻前批已索引，本輪補充查閱部位，不新增重複書目。",
+      "source_url": "https://www.academia.edu/27026170/Clause_Constructions_in_Nanwang_Puyuma"
+    },
+    {
+      "scope": "四語別",
+      "summary": "各語別昨日行程問答在同一教材內另有重複句型記錄，保留來源識別碼，不另計為獨立句型。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁、meta.json、languages.json存取失敗；API規格及ePark README由GitHub回讀成功。",
+    "新版E樂園、2026詞表、認證教材、2024書寫公告及語法概論索引已查閱，未完成新版逐詞逐句核對。",
+    "四方言遮蔽中文自我複核：南王班級問候部分辨識；知本時間詞組未能確定；建和問候主要語義辨識；西群觀看詞組部分辨識。不是獨立能力驗收。",
+    "國中句型2404筆S紀錄中2403筆有AUDIO標記；焦點紀錄只有file/start/end無url，README及音訊下載腳本已讀，未取得個別可播放鏡像或實聽。",
+    "GitHub回讀四批24筆族語索引及21筆文化根索引、8筆來源；搜尋新子語料未見舊索引，僅有限查重；未改根SQLite。",
+    "知本、建和、西群包含排除式完整格位表及南王新版拼寫、semangalan不同語境仍待逐條核對。"
+  ]
+}
