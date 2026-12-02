@@ -287,6 +287,27 @@
       "source_url": "https://doi.org/10.1007/s10831-022-09249-z",
       "source_identifier": "DOI 10.1007/s10831-022-09249-z; §§1–2; examples 1–2",
       "record_type": "academic_evidence_index"
+    },
+    {
+      "id": "PYL-OFFICIAL-XIQUN-2022-32-BODY-STATE",
+      "category": "language",
+      "title": "西群2022公告版學習詞表：身體特徵",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=45",
+      "source_identifier": "2022公告版 pp.45–47 32-01,32-04,32-06,32-27",
+      "record_type": "official_vocabulary_evidence",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "2022-04-01",
+      "context": "胖瘦與身高；舊版官方教材核對",
+      "summary": "四項詞形與固定版本XML一致；瘦詞條備註限定不健康的瘦，不能無條件擴大到所有身材描述。2026版未核讀。",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "PDF文字層級，原頁截圖失敗；未聽辨。"
     }
   ],
   "corrections": [
@@ -301,6 +322,10 @@
     {
       "topic": "語態及論元",
       "note": "Chen的新研究將u-去及物構式與四向語態分層分析；僅限文獻所及南王，不從字面類推其他語別。"
+    },
+    {
+      "topic": "西群瘦詞義限制",
+      "note": "2022年公告版32-01附不健康的瘦之備註；保留獨立語境，不把所有瘦義合併。"
     }
   ],
   "open_questions": [
