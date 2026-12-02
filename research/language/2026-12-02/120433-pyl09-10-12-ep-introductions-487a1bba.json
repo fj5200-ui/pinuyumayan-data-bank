@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-02T12:04:33+08:00",
+  "batch_id": "120433-pyl09-10-12-ep-introductions-487a1bba",
+  "pyl": [
+    "PYL09",
+    "PYL10",
+    "PYL12",
+    "PYL19",
+    "PYL20",
+    "PYL22",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-S12-S17-S18",
+      "category": "language",
+      "title": "生活會話篇：姓名與語言能力問答（南王）",
+      "institution": "原住民族語言研究發展基金會；FormosanBank 整理",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S12,S17,S18",
+      "record_type": "sentence_group_source_index",
+      "tribes": [],
+      "dialect": "南王",
+      "period": "來源引用2020；固定版本487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "一般生活會話，自我介紹、詢問是否會說族語",
+      "summary": "自介疑問、語言能力詢問及否定應答；與官方常用招呼語對照一致。疑問詞 manay 在學術文獻亦有非人疑問用途，不能固定譯成「誰」。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（來源標示；僅存索引及原創摘要）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "notes": "非最新教材拼寫驗收；完整詞綴及語法待文獻核對；錄音未實聽。",
+      "source_blob_sha": "eb7b1af281e1238612942fc313e5ffca18d2941c",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_sentence_ids": [
+        "12",
+        "17",
+        "18"
+      ],
+      "audio_source_urls": [
+        "https://klokah.tw/extension/con_data/sound/38/sentence/38c2s1.mp3",
+        "https://klokah.tw/extension/con_data/sound/38/sentence/38c2s6.mp3",
+        "https://klokah.tw/extension/con_data/sound/38/sentence/38c2s7.mp3"
+      ],
+      "audio_listened": false,
+      "cross_reference": "https://web.klokah.tw/lifesentences/"
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-S12-S17-S18",
+      "category": "language",
+      "title": "生活會話篇：姓名與語言能力問答（知本）",
+      "institution": "原住民族語言研究發展基金會；FormosanBank 整理",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S12,S17,S18",
+      "record_type": "sentence_group_source_index",
+      "tribes": [],
+      "dialect": "知本",
+      "period": "來源引用2020；固定版本487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "一般生活會話，自我介紹、詢問是否會說族語",
+      "summary": "自介與語言能力問答；本例否定應答末尾 z 與其他語別不同。疑問詞另見學術轉寫 əman。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（來源標示；僅存索引及原創摘要）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "notes": "非最新教材拼寫驗收；完整詞綴及語法待文獻核對；錄音未實聽。",
+      "source_blob_sha": "d7dda23abf518cea62ef7ea3033da2ab126cbc59",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_sentence_ids": [
+        "12",
+        "17",
+        "18"
+      ],
+      "audio_source_urls": [
+        "https://klokah.tw/extension/con_data/sound/39/sentence/39c2s1.mp3",
+        "https://klokah.tw/extension/con_data/sound/39/sentence/39c2s6.mp3",
+        "https://klokah.tw/extension/con_data/sound/39/sentence/39c2s7.mp3"
+      ],
+      "audio_listened": false,
+      "cross_reference": "https://web.klokah.tw/lifesentences/"
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-S10-S15-S16",
+      "category": "language",
+      "title": "生活會話篇：姓名與語言能力問答（建和）",
+      "institution": "原住民族語言研究發展基金會；FormosanBank 整理",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S10,S15,S16",
+      "record_type": "sentence_group_source_index",
+      "tribes": [],
+      "dialect": "建和",
+      "period": "來源引用2020；固定版本487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "一般生活會話，自我介紹、詢問是否會說族語",
+      "summary": "自介、能力問答；文化概念在此教材使用不同詞形，尚待辭典與使用者驗證。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（來源標示；僅存索引及原創摘要）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "notes": "非最新教材拼寫驗收；完整詞綴及語法待文獻核對；錄音未實聽。",
+      "source_blob_sha": "3504dbcbb7d637368e3b41e51634e3b52e9e92fb",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_sentence_ids": [
+        "10",
+        "15",
+        "16"
+      ],
+      "audio_source_urls": [
+        "https://klokah.tw/extension/con_data/sound/41/sentence/41c2s1.mp3",
+        "https://klokah.tw/extension/con_data/sound/41/sentence/41c2s6.mp3",
+        "https://klokah.tw/extension/con_data/sound/41/sentence/41c2s7.mp3"
+      ],
+      "audio_listened": false,
+      "cross_reference": "https://web.klokah.tw/lifesentences/"
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-S12-S17-S18",
+      "category": "language",
+      "title": "生活會話篇：姓名與語言能力問答（西群）",
+      "institution": "原住民族語言研究發展基金會；FormosanBank 整理",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S12,S17,S18",
+      "record_type": "sentence_group_source_index",
+      "tribes": [],
+      "dialect": "西群",
+      "period": "來源引用2020；固定版本487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "一般生活會話，自我介紹、詢問是否會說族語",
+      "summary": "自介及能力問答；本例能力詞與南王、知本、建和不同，不概括所有西群部落。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（來源標示；僅存索引及原創摘要）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "notes": "非最新教材拼寫驗收；完整詞綴及語法待文獻核對；錄音未實聽。",
+      "source_blob_sha": "1f9e2be56602d295130d40a68ce240c89ae42c94",
+      "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+      "source_sentence_ids": [
+        "12",
+        "17",
+        "18"
+      ],
+      "audio_source_urls": [
+        "https://klokah.tw/extension/con_data/sound/40/sentence/40c2s1.mp3",
+        "https://klokah.tw/extension/con_data/sound/40/sentence/40c2s6.mp3",
+        "https://klokah.tw/extension/con_data/sound/40/sentence/40c2s7.mp3"
+      ],
+      "audio_listened": false,
+      "cross_reference": "https://web.klokah.tw/lifesentences/"
+    },
+    {
+      "id": "PYL-BIB-ALDRIDGE-2024-WH-38",
+      "category": "language",
+      "title": "Proto-Austronesian Interrogative Pronouns and Their Development",
+      "institution": "Edith Aldridge；Springer Nature；中央研究院語言學研究所公開稿",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/e380390a4b914e394fedc0346b5c696d.pdf#page=12",
+      "source_identifier": "Aldridge 2024, examples 38a–b; Teng 2008:224–225",
+      "record_type": "bibliographic_evidence_index",
+      "tribes": [],
+      "dialect": "南王",
+      "period": "2024；引2008資料",
+      "context": "疑問代詞及格位",
+      "summary": "同一疑問詞基可依格位標記區分詢問人物或性質；研究稿第12頁例38提供對照。歷史重建假說不等同現代規範。",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-02",
+      "notes": "PDF第12頁影像核對；僅原創摘要，不提交論文全文或例句。"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "Kakarayan 首頁與 static meta/languages 讀取失敗；GitHub API 規格及 ePark README 成功。",
+    "官方常用語確認四語別招呼語；2026詞表僅取得索引，未逐詞驗證。",
+    "疑問及能力詞語義範圍、建和文化詞彙、音文配對與獨立翻譯仍待確認。",
+    "GitHub搜尋 schema_version、PYL-EP-DC、research/language 均無結果，與可回讀上一輪檔案不符，僅能有限查重。根索引21筆、來源8筆；上一輪族語4筆。"
+  ],
+  "source_documentation": [
+    "https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/ePark/README.md",
+    "https://github.com/FormosanBank/kakarayan/blob/main/docs/api.md",
+    "https://glossary.ilrdf.org.tw/resources",
+    "https://web.klokah.tw/lifesentences/"
+  ],
+  "root_sqlite_sync": "not_applicable_language_category_not_supported"
+}
