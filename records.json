@@ -658,5 +658,159 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0000063",
+    "category": "songs",
+    "title": "年祭之歌",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/173de96c47d051cbcf2c42f9bf28b7a8",
+    "record_type": "audio_catalog_record",
+    "summary": "典藏記載初鹿成年男子的年祭歌，具有輪唱與和腔。",
+    "tribes": [
+      "初鹿"
+    ],
+    "source_identifier": "M0000063",
+    "year": "1993（館方出版欄）；1994（CD發行）",
+    "indigenous_term": "parairau",
+    "text_license": null,
+    "media_license": null,
+    "notes": "新查證；館方文字與出版曲序核對，兩來源可能共享採錄材料，不視為獨立田野互證。未直接聆聽；無時間碼、歌詞、採譜或現代演唱資格結論。祭儀文化權利另審。",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0000064",
+    "category": "songs",
+    "title": "年祭短歌",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/6dadcd68f7be789ffebcfbc2ab4c38e5",
+    "record_type": "audio_catalog_record",
+    "summary": "館方列為與年祭之歌相銜接的獨立曲目，領答唱結構有別。",
+    "tribes": [
+      "初鹿"
+    ],
+    "source_identifier": "M0000064",
+    "year": "1993（館方出版欄）；1994（CD發行）",
+    "indigenous_term": "muyawuya",
+    "text_license": null,
+    "media_license": null,
+    "notes": "新查證；館方文字與出版曲序核對，兩來源可能共享採錄材料，不視為獨立田野互證。未直接聆聽；無時間碼、歌詞、採譜或現代演唱資格結論。祭儀文化權利另審。",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0000072",
+    "category": "songs",
+    "title": "年祭中青少年諷刺老人歌",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/1cf9dbf2e942e6fd261cfca8d4ea2529",
+    "record_type": "audio_catalog_record",
+    "summary": "館方記錄青少年與長者因用餐安排產生的戲謔歌謠，呈現世代互動。",
+    "tribes": [
+      "知本"
+    ],
+    "source_identifier": "M0000072",
+    "year": "1993（館方出版欄）；1994（CD發行）",
+    "indigenous_term": "takobakoban na snay mualak",
+    "text_license": null,
+    "media_license": null,
+    "notes": "新查證；館方文字與出版曲序核對，兩來源可能共享採錄材料，不視為獨立田野互證。未直接聆聽；無時間碼、歌詞、採譜或現代演唱資格結論。祭儀文化權利另審。",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0000070",
+    "category": "songs",
+    "title": "報佳音之歌",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/b2f0133cf9a1d5b5341e014194ddcedf",
+    "record_type": "audio_catalog_record",
+    "summary": "館方敘述新成年群的家戶訪問情境，但該採錄版本演出欄列南王婦女。情境與錄音演出者應分列。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "M0000070",
+    "year": "1993（館方出版欄）；1994（CD發行）",
+    "indigenous_term": "budagni kana vansalan",
+    "text_license": null,
+    "media_license": null,
+    "notes": "新細節查證；館方文字與出版曲序核對，兩來源可能共享採錄材料，不視為獨立田野互證。未直接聆聽；無時間碼、歌詞、採譜或現代演唱資格結論。祭儀文化權利另審。",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0000067",
+    "category": "songs",
+    "title": "英雄獵首凱旋歌",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/ba40e1ac717ba2933e18a4f7e60886a1",
+    "record_type": "audio_catalog_record",
+    "summary": "館方描述歷史勇士歌謠，歌詞段落採獨唱、複唱及新詞的結構；當代使用未核。",
+    "tribes": [
+      "知本"
+    ],
+    "source_identifier": "M0000067",
+    "year": "1993（館方出版欄）；1994（CD發行）",
+    "indigenous_term": "maukuna mainai mulakuna alak",
+    "text_license": null,
+    "media_license": null,
+    "notes": "前輪補登；館方文字與出版曲序核對，兩來源可能共享採錄材料，不視為獨立田野互證。未直接聆聽；無時間碼、歌詞、採譜或現代演唱資格結論。祭儀文化權利另審。",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0000068",
+    "category": "songs",
+    "title": "獵隊凱旋歡迎歌",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/61a484aba76a5a5d4d8aa1cdfd14396b",
+    "record_type": "audio_catalog_record",
+    "summary": "館方記載婦女歡迎獵隊的歌唱，該版本包含實詞及襯詞，不以牽手舞蹈為必要。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "M0000068",
+    "year": "1993（館方出版欄）；1994（CD發行）",
+    "indigenous_term": "malikasau",
+    "text_license": null,
+    "media_license": null,
+    "notes": "前輪補登；館方文字與出版曲序核對，兩來源可能共享採錄材料，不視為獨立田野互證。未直接聆聽；無時間碼、歌詞、採譜或現代演唱資格結論。祭儀文化權利另審。",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0000069",
+    "category": "songs",
+    "title": "卑南族懷念獵人歌",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/0646001af67b80b4ec2fdbd2235b2ea0",
+    "record_type": "audio_catalog_record",
+    "summary": "館方說明歌曲反映獵人家屬對未歸獵人的牽掛；當代演唱時點未核。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "M0000069",
+    "year": "1993（館方出版欄）；1994（CD發行）",
+    "indigenous_term": "apui apui kalunanan",
+    "text_license": null,
+    "media_license": null,
+    "notes": "前輪補登；館方文字與出版曲序核對，兩來源可能共享採錄材料，不視為獨立田野互證。未直接聆聽；無時間碼、歌詞、採譜或現代演唱資格結論。祭儀文化權利另審。",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
