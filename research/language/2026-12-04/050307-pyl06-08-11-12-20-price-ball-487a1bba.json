@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "task": "language",
+  "research_date": "2026-12-04",
+  "batch_id": "050307-pyl06-08-11-12-20-price-ball-487a1bba",
+  "pyl": [
+    "PYL06",
+    "PYL08",
+    "PYL10",
+    "PYL11",
+    "PYL12",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-PRICE-BALL-20261204",
+      "category": "language",
+      "title": "南王卑南語：球類邀約、報價及數詞研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S544,S704,S705,S716,S765",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "日常球類活動、時間邀約、市場報價及需求疑問",
+      "summary": "球類邀請有獨立會話，星期三及次日下午的邀約另有時間短語；市場報價的二十元可與早期千詞表及2010年數詞研究相互核對。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要。球類短句 S544 錄音 https://web.klokah.tw/text/sound/37018/585854.mp3 本輪開啟失敗，未聽辨；個別部落歸屬未確認。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S308,S309,S476,S577"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=2",
+          "source_identifier": "早期千詞表01數字計量序號20；原頁影像核對"
+        },
+        {
+          "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/3a41365d2674723b9e2db80a0f10eadc.pdf#page=16",
+          "source_identifier": "Zeitoun, Teng & Ferrell 2010, p.868 ex.23; 原頁核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-PRICE-BALL-20261204",
+      "category": "language",
+      "title": "知本卑南語：球類邀約、報價及數詞研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S546,S708,S709,S769",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "日常球類活動、時間邀約、市場報價及需求疑問",
+      "summary": "球類邀約及市場報價有獨立會話；下午的詞表形式與邀約例句不完全相同；二十元與早期千詞表相符。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要。球類短句 S546 錄音 https://web.klokah.tw/text/sound/37050/586631.mp3 本輪開啟失敗，未聽辨；個別部落歸屬未確認。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S309,S310,S476"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_2.pdf#page=2",
+          "source_identifier": "早期千詞表01數字計量序號20；原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-PRICE-BALL-20261204",
+      "category": "language",
+      "title": "建和卑南語：球類邀約、報價及數詞研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S546,S706,S707,S718,S767",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "日常球類活動、時間邀約、市場報價及需求疑問",
+      "summary": "短句與星期三邀約使用不同的球類活動形式；邀約的族語原文未明顯標出下午，中文和英文均有下午，待音文核對。報價二十的詞形與早期千詞表有元音差異，不自行統一。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要。球類短句 S546 錄音 https://web.klokah.tw/text/sound/37114/588185.mp3 本輪開啟失敗，未聽辨；個別部落歸屬未確認。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S309,S310,S477"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_4.pdf#page=2",
+          "source_identifier": "早期千詞表01數字計量序號20；原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-PRICE-BALL-20261204",
+      "category": "language",
+      "title": "西群卑南語：球類邀約、報價及數詞研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S602,S783,S784,S795",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "日常球類活動、時間邀約、市場報價及需求疑問",
+      "summary": "獨立球類邀約及前輪星期三邀約有不同活動詞形；市場報價原文未顯現錢的名詞，但中英皆為每把二十元；初鹿早期千詞表有相應數詞，僅作部落層級交叉參照。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要。球類短句 S602 錄音 https://web.klokah.tw/text/sound/37082/587408.mp3 本輪開啟失敗，未聽辨；個別部落歸屬未確認。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S307,S308,S475"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_3.pdf#page=2",
+          "source_identifier": "早期千詞表01數字計量序號20；原頁影像核對；初鹿，不等同全西群"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Xiqun",
+      "source_identifier": "S844",
+      "summary": "前輪已收錄；另以獨立球類短句與下午詞表補證活動及時間，不重複列主要索引。"
+    },
+    {
+      "dialect": "Zhiben",
+      "source_identifier": "S720",
+      "summary": "前輪測試已收錄；確認為詢問是否尚有需求，不列主要新增。"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "S767",
+      "summary": "與前輪S764相似，原文及雙語翻譯的時間細節可能不對齊，待真人及錄音核證；不是已證實誤植。"
+    },
+    {
+      "dialect": null,
+      "source_identifier": "Nanwang:S700; Zhiben:S704; Jianhe:S702; Xiqun:S778",
+      "summary": "回查既有祖輩／買賣索引，四語別中譯均為幫奶奶賣菜、英譯均為替奶奶買菜；交易方向不能由共同譯文確定。已由前輪買賣專題處理部分差異，不重建紀錄。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁與meta/languages/corpora API未取得；固定XML及API規格可讀。",
+    "四筆球類錄音網址未取得；未聽辨。",
+    "早期千詞表與建和報價詞形元音差異及語音待核；球類詞形未取得直接構詞分析。",
+    "遮蔽複核四筆同主題報價：均辨識為一把菜的價格，初步將二十的詞形誤判為十，四筆金額不合；回查早期詞表及南王2010文獻修正。非獨立測驗且平行語料相關，不代表四次獨立試驗。",
+    "新版2026個別詞條未核讀；語法概論閱讀入口取得，正文未讀。",
+    "主要source_identifier按教材與語別查重；全部交叉參照、自由文字及語義去重未完成。"
+  ],
+  "research_checks": {
+    "formosanbank_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+    "contextual_sentence_count": 3701,
+    "vocabulary_s_count": 4364,
+    "prior_language_records": 356,
+    "prior_language_files": 43,
+    "prior_other_research_files": 3,
+    "new_primary_ids": 18,
+    "root_records": 42,
+    "source_services": 8,
+    "root_sqlite_changed": false
+  }
+}
