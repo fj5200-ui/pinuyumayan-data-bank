@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04T00:04:10+08:00",
+  "batch_id": "000410-hospitality-cooking-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL10",
+    "PYL12",
+    "PYL14",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-HOSPITALITY-20261204",
+      "category": "language",
+      "title": "南王卑南語：招待、坐下、烹調與勸食研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S3,S177,S330,S331,S580,S586,S590",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "招待、坐下、烹調、勸食及購物",
+      "summary": "早期千詞表26-03並列katengadraw與matengadraw，2026詞表列matengadraw；S3及177為請坐語境，既有S576據此修正。S330/331與580顯示餅乾語境有不同形式。S586為勸食與備菜，S590遮蔽理解主要吻合。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0 (ePark README聲明；商業AI使用須事先書面許可)",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅索引及短摘要；未聽辨錄音。語別非單一部落；完整形態、語義界線及權利待核。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S261,S576,S680,S857,S861"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=60",
+          "source_identifier": "26-03 原頁"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-HOSPITALITY-20261204",
+      "category": "language",
+      "title": "知本卑南語：招待、坐下、烹調與勸食研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S3,S179,S578,S582,S588,S591",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "招待、坐下、烹調、勸食及購物",
+      "summary": "坐下與招待用語有獨立詞表及會話證據；2026詞表21-04為siyaw，21-08列walru為蜜，而S582用於餅乾語境，不將二者等義。S588為備菜勸食，S591遮蔽理解只辨識否定。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0 (ePark README聲明；商業AI使用須事先書面許可)",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅索引及短摘要；未聽辨錄音。語別非單一部落；完整形態、語義界線及權利待核。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S262,S576,S680,S861"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=41",
+          "source_identifier": "21-04、21-08 搜尋索引文字，PDF原頁未取得"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-HOSPITALITY-20261204",
+      "category": "language",
+      "title": "建和卑南語：招待、坐下、烹調與勸食研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S3,S179,S333,S578,S582,S596",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "招待、坐下、烹調、勸食及購物",
+      "summary": "2022詞表26-03列kemayan，S3用kayan diya；S179中文含茶，族語danum須回查，不能直接定為茶。S333與S582餅乾語境使用不同詞形；既有S588以獨立詞表demeru、siyaw補證，不對dineru與tinusiyaw自行切詞。S596遮蔽理解未通過。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0 (ePark README聲明；商業AI使用須事先書面許可)",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅索引及短摘要；未聽辨錄音。語別非單一部落；完整形態、語義界線及權利待核。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S262,S578,S682,S863"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=34",
+          "source_identifier": "26-03 搜尋索引文字"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-HOSPITALITY-20261204",
+      "category": "language",
+      "title": "西群卑南語：招待、坐下、烹調與勸食研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S3,S200,S364,S365,S639,S640,S653,S657",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "招待、坐下、烹調、勸食及購物",
+      "summary": "2022詞表26-03 kayan（坐下），25-43 kemayan（坐著）；21-19 walru為糖，S364/365及既有S645為餅乾語境，保留多義待查。S639/640玉米詞形不同，語別相同但錄音ID分開。S653備菜，S657遮蔽理解主要吻合。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0 (ePark README聲明；商業AI使用須事先書面許可)",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅索引及短摘要；未聽辨錄音。語別非單一部落；完整形態、語義界線及權利待核。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S260,S575,S679,S860"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=29",
+          "source_identifier": "21-19 文字，截圖失敗"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第45輪理解缺口補證",
+      "source_identifiers": [
+        "Nanwang:S576",
+        "Jianhe:S588",
+        "Xiqun:S645"
+      ],
+      "summary": "三筆原已收錄，不另新增同一來源ID；坐下、烹調、菜餚及餅乾語境有其他例句與詞表補證。walru不能固定為餅乾，西群2022詞表列糖，知本2026詞表列蜜。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及三靜態API無法存取；規格可讀，未確認發布ID。",
+    "四筆S3錄音網址存取失敗，未聽辨。",
+    "建和S179中文茶與族語danum的關係；有機栽培詞形與完整使動構詞未核實。",
+    "Aldridge 2021 PDF第46頁例50及Watty等2025第64頁原頁已核對；祈使及語態分析不得套用未分析的四語別招待句。",
+    "遮蔽自我複核：南王S590與西群S657主要吻合，知本S591部分，建和S596未通過；非獨立能力測驗。",
+    "2026建和、西群個別詞表未核讀；知本新版PDF索引文字取得、原頁未取得；語法概論僅出版頁。",
+    "完整語義及所有交叉參照查重未完成。"
+  ],
+  "deduplication": {
+    "baseline": "3164a6cf85520ca36ae43f270cb6f5f81f414223",
+    "reviewed_language_files": 38,
+    "reviewed_other_research_files": 3,
+    "existing_language_records": 336,
+    "excluded_known_context_records": 3,
+    "method": "已讀全部研究JSON並檢查主要來源識別碼及主題；本批27個主識別碼，未宣稱全庫交叉參照或自由文字完全去重。"
+  },
+  "source_checks": {
+    "contextual_S": 3701,
+    "vocabulary_S": 4364,
+    "source_license": "ePark README；索引與摘要，不附第三方完整語料。"
+  }
+}
