@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族語學習",
+  "research_date": "2026-12-03T22:55:07+08:00",
+  "batch_id": "225507-fruit-taste-487a1bba",
+  "pyl": [
+    "PYL06",
+    "PYL07",
+    "PYL12",
+    "PYL14",
+    "PYL20",
+    "PYL21",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-FRUIT-TASTE-20261203",
+      "category": "language",
+      "title": "南王卑南語：水果、味覺及進食會話研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S181,S183,S576,S577,S578,S579,S582,S583",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "水果、味覺、飲食邀請、進食意願",
+      "summary": "舊千詞表08-24列inimayan/inilaban；固定XML及2026公告詞表列kalimudan。甜味相關S575的dallau與S577的dalleu保留異形；官方高級指南印刷45頁確認dalleu甜、dradru過度及mi-imar有油的解說。S576試讀錯判請坐，未辨識有機。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0 (ePark README聲明；依上游及AI使用條款)",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "僅公開索引和短摘要。原始XML有音訊參照；未聽辨。語別不等於單一部落。完整構詞及異形地域未驗。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S257,S273,S766,S783,S797,S966,S968,S974"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=24",
+          "source_identifier": "08-24，原頁影像核對"
+        },
+        {
+          "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=47",
+          "source_identifier": "印刷45頁，第二、三句，原頁影像核對"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=20",
+          "source_identifier": "2026公告版08-24，文字證據"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-FRUIT-TASTE-20261203",
+      "category": "language",
+      "title": "知本卑南語：水果、味覺及進食會話研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S183,S185,S577,S580,S581,S583,S584,S585",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "水果、味覺、飲食邀請、進食意願",
+      "summary": "水果詞表及舊千詞表08-24與S577用語一致，柑橘08-08與S580互證。S185美味與S577甜味語境不同；S583自我複核主要語義吻合。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0 (ePark README聲明；依上游及AI使用條款)",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "僅公開索引和短摘要。原始XML有音訊參照；未聽辨。語別不等於單一部落。完整構詞及異形地域未驗。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S258,S274,S766,S783,S797,S965,S967,S973"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_2.pdf#page=20",
+          "source_identifier": "08-08，原頁影像核對"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_2.pdf#page=21",
+          "source_identifier": "08-24，原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-FRUIT-TASTE-20261203",
+      "category": "language",
+      "title": "建和卑南語：水果、味覺及進食會話研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S183,S185,S577,S579,S581,S584,S585,S588",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "水果、味覺、飲食邀請、進食意願",
+      "summary": "舊千詞表08-24僅vuwa’；固定詞表S274為akanen a vuwa'，會話S577為inaakan na vuwa'。柑橘S258與既有S580互證，不從知本直接推及建和。S588辨識多吃但未辨識煮菜。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0 (ePark README聲明；依上游及AI使用條款)",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "僅公開索引和短摘要。原始XML有音訊參照；未聽辨。語別不等於單一部落。完整構詞及異形地域未驗。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S258,S274,S768,S785,S799,S968,S970,S976"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_4.pdf#page=23",
+          "source_identifier": "08-16及08-24，原頁影像核對"
+        },
+        {
+          "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=4",
+          "source_identifier": "印刷67頁，語料標註設計與限制，原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-FRUIT-TASTE-20261203",
+      "category": "language",
+      "title": "西群卑南語：水果、味覺及進食會話研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S206,S207,S637,S638,S643,S644,S645,S647,S648,S649",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "水果、味覺、飲食邀請、進食意願",
+      "summary": "同語別S206/207及637/638均以不同甜味形式對應相同中文，音檔ID獨立，地域未明。2022詞表08-24為inaekan na vuwa’，舊初鹿詞表08-24為akanan na vuwa’，只標初鹿版本不概括全西群。S645辨識進食疑問但未辨識餅乾；S590既有麵包語境回查。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0 (ePark README聲明；依上游及AI使用條款)",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "僅公開索引和短摘要。原始XML有音訊參照；未聽辨。語別不等於單一部落。完整構詞及異形地域未驗。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S256,S272,S765,S782,S796,S965,S967,S973"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_3.pdf#page=21",
+          "source_identifier": "初鹿08-24，原頁影像核對"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=14",
+          "source_identifier": "2022公告版08-24，文字證據"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第44輪三項飲食理解缺口",
+      "summary": "南王S575水果甜味，建和S580柑橘進食疑問，西群S590麵包進食意願；三筆均既有，只回查不另計。",
+      "source_identifiers": [
+        "Nanwang:S575",
+        "Jianhe:S580",
+        "Xiqun:S590"
+      ]
+    },
+    {
+      "topic": "水果詞彙教材版本差異",
+      "summary": "南王早期與2026版、建和早期與固定詞表、初鹿早期與西群2022版分別保存；不能視為簡單拼寫修訂。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁/meta/languages/corpora 網頁存取失敗，API規格與固定XML可讀；未確認發布ID。",
+    "四筆錄音連結存取失敗，未實際聽辨；不以程式PHON當真人發音。",
+    "2026知本、建和、西群個別詞條未核讀，改用舊千詞表及固定XML；語法概論只讀出版頁。",
+    "本輪遮蔽測試：南王S576部分（請坐、有機未辨識），知本S583主要吻合，建和S588部分（煮菜未辨識），西群S645部分（餅乾未辨識）。非獨立能力測試。",
+    "建和2025文獻印刷67頁確認標註分開語態、名詞分類、語義角色和接受度；未直接分析本批水果句。",
+    "完整語義去重、異形地域分布、商業AI使用授權與自由翻譯待核。"
+  ],
+  "deduplication": {
+    "baseline": "9c216d10161c5051ef926c9c5e5a5dc08d40cd9c",
+    "reviewed_language_files": 37,
+    "reviewed_other_research_files": 3,
+    "existing_language_records": 332,
+    "excluded_known_context_records": 3,
+    "method": "按既有主要來源ID、語別、教材及主題比對；部分自由文字及無S前綴範圍尚未完整驗證，不主張全庫唯一。"
+  },
+  "source_checks": {
+    "contextual_S": 3701,
+    "vocabulary_S": 4364,
+    "source_license": "ePark README明載CC BY-NC-SA 4.0；商業AI使用須事先書面許可。僅索引，不附完整第三方語料。"
+  }
+}
