@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "task": "language",
+  "research_date": "2026-12-04",
+  "batch_id": "060355-pyl07-10-11-12-20-bargaining-numerals-487a1bba",
+  "pyl": [
+    "PYL07",
+    "PYL10",
+    "PYL11",
+    "PYL12",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-BARGAINING-NUMERALS-20261204",
+      "category": "language",
+      "title": "南王卑南語：合計、議價與數詞版本研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S322,S328,S329",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "市場合計、折價、議價與拒絕降價",
+      "summary": "米價合計二十一、折價二十的句子與詞表的加數形式相符；議價及拒絕降價有獨立會話。固定語料五十為傳統複合形式，2026公告詞表則列五乘十的數數形式，不能推論舊形式已不用。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅公開來源索引及原創摘要。錄音 https://web.klokah.tw/text/sound/27452/456031.mp3 開啟失敗，未聽辨。官方詞表文字取得，原頁截圖失敗。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S20,S28,S33,S34,S35（既有或交叉參照，非全部新詞）"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-38南王卑南語.pdf#page=3",
+          "source_identifier": "01-20,01-21,01-29,01-34–01-36；公告版文字核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-BARGAINING-NUMERALS-20261204",
+      "category": "language",
+      "title": "知本卑南語：合計、議價與數詞版本研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S324,S330,S331",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "市場合計、折價、議價與拒絕降價",
+      "summary": "合計二十一的會話使用複合十位數與加數連接，2026詞表則列十進位數數形式；議價與拒絕降價的述語形式不同，尚未完成形態分析。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅公開來源索引及原創摘要。錄音 https://web.klokah.tw/text/sound/27464/456423.mp3 開啟失敗，未聽辨。官方詞表文字取得，原頁截圖失敗。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S20,S28,S33,S34,S35（既有或交叉參照，非全部新詞）"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-39知本卑南語(1).pdf#page=3",
+          "source_identifier": "01-20,01-21,01-29,01-34–01-36；公告版文字核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-BARGAINING-NUMERALS-20261204",
+      "category": "language",
+      "title": "建和卑南語：合計、議價與數詞版本研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S324,S330,S331",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "市場合計、折價、議價與拒絕降價",
+      "summary": "合計二十一、折價二十的會話與固定學習詞表相互補證，2026詞表保留部分兩套十位數形式；議價與拒絕降價的詞形與南王及知本不同。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅公開來源索引及原創摘要。錄音 https://web.klokah.tw/text/sound/27488/457207.mp3 開啟失敗，未聽辨。官方詞表文字取得，原頁截圖失敗。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S20,S28,S33,S34,S35（既有或交叉參照，非全部新詞）"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-41建和卑南語.pdf#page=3",
+          "source_identifier": "01-20,01-21,01-29,01-34–01-36；公告版文字核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-BARGAINING-NUMERALS-20261204",
+      "category": "language",
+      "title": "西群卑南語：合計、議價與數詞版本研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S356,S362,S363",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "市場合計、折價、議價與拒絕降價",
+      "summary": "合計二十一與折價二十的會話使用複合數詞；2022詞表五十收兩種形式，並記錄百位數；議價及拒絕降價有獨立句型。2026版未核對。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅公開來源索引及原創摘要。錄音 https://web.klokah.tw/text/sound/27476/456815.mp3 開啟失敗，未聽辨。官方詞表文字取得，原頁截圖失敗。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S20,S28,S33,S34,S35（既有或交叉參照，非全部新詞）"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=2",
+          "source_identifier": "01-20,01-21,01-29,01-34–01-36；公告版文字核對"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "summary": "第51輪二十元辨識失誤，補充二十一及百位數的不同教材形式，不將新詞表數數形式視為舊形式作廢。",
+      "source": "四語別固定 XML 及官方詞表"
+    },
+    {
+      "summary": "2026-12-02 新版族語E樂園公告舊站12月7日18時關閉，12月8日新站更新；舊錄音網址存取失敗不等於源音訊不存在。",
+      "source_url": "https://klokah.iformosa.com.tw/news/312"
+    }
+  ],
+  "open_questions": [
+    "四語別議價動詞詞綴及語態需專門文獻；西群2026詞表未核對。",
+    "Kakarayan 首頁與三個 metadata API 存取失敗，API 規格已讀；未取得 release_id。",
+    "真人錄音未聽辨；需以公開封存及新站對照，授權另核對。",
+    "本輪四筆遮蔽複核 Nanwang S323、Zhiben S327、Jianhe S326、Xiqun S359；兩筆主要語義吻合、一筆部分、一筆主要語義吻合但含推測，非獨立驗收，且兩筆平行。",
+    "全庫自由文字及範圍識別碼去重未完成；本批12筆主要識別碼按語別與子語料核對未見直接重複。"
+  ]
+}
