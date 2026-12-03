@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-03",
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-FOOD-PRICE-SWIM-20261203",
+      "category": "language",
+      "title": "南王：飲食購物、價格及游泳語境索引",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S821,S896,S898,S901,S902",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "飲食購物、衣物價格、游泳及時間語境",
+      "summary": "游泳池與即將比賽語境、衣帽販售及350／1000元價格組合；糯米飯售罄及下次購買的上下文補證。S900已索引，未重複新增。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（README標示；個別權利及AI條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2022官方學習詞表08-50支持山胡椒詞形；XML詞表S299,S588,S708,S28,S34,S36供交叉核對。；僅來源索引與原創摘要，未聽辨。"
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-FOOD-PRICE-SWIM-20261203",
+      "category": "language",
+      "title": "知本：飲食購物、價格及游泳語境索引",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S825,S902,S904",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "飲食購物、衣物價格、游泳及時間語境",
+      "summary": "游泳比賽、衣物組合價格及購買糯米飯與調味肉類語境。S900已索引。購物例句調味詞與詞表山胡椒名稱不同，不直接對齊。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（README標示；個別權利及AI條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2026官方學習詞表08-50支持山胡椒詞形；XML詞表S300,S588,S708,S28,S34,S36供核對。；僅來源索引與原創摘要，未聽辨。"
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-FOOD-PRICE-SWIM-20261203",
+      "category": "language",
+      "title": "建和：飲食購物、價格及游泳語境索引",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S823,S898,S902,S903",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "飲食購物、衣物價格、游泳及時間語境",
+      "summary": "游泳比賽、衣帽販售、糯米飯與圓葉山胡椒及滷肉、糯米飯售罄語境。S900價格句已索引。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（README標示；個別權利及AI條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2022官方詞表08-50列圓葉胡椒；XML詞表S300,S590,S710,S28,S34,S36供核對。不可將此語境與南王山胡椒直接合併為同一植物種。；僅來源索引與原創摘要，未聽辨。"
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-FOOD-PRICE-SWIM-20261203",
+      "category": "language",
+      "title": "西群：飲食購物、價格及游泳語境索引",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S975,S977,S979",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "飲食購物、衣物價格、游泳及時間語境",
+      "summary": "衣帽販售、350／1000元價格及糯米飯與調味肉類語境。S900游泳例句已索引。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（README標示；個別權利及AI條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2022官方詞表08-50列圓葉胡椒兩異形；01-29五十亦有兩種形式；XML詞表S298,S587,S707,S28,S34,S36供核對。；僅來源索引與原創摘要，未聽辨。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第35輪S900補證",
+      "summary": "四筆既有S900不重複新增；另以同中文語境定位各語別不同S識別碼。建和糯米飯購物句另列圓葉山胡椒與滷肉，非其他語別中文譯句的完全平行版本。"
+    }
+  ],
+  "open_questions": [
+    "知本購物句 lungan 與官方山胡椒詞條 lrivanger 的關係未核實。",
+    "山胡椒與圓葉胡椒的植物分類、部落分布及語義限制待驗證。",
+    "南王與西群游泳池相關形式、知本與建和游泳動詞之構詞待獨立文獻。",
+    "Kakarayan首頁及meta/languages/corpora靜態API未能存取；音檔未聽辨；2024核定附件及語法概論正文尚未取得。",
+    "同源遮蔽複核S895：南王未辨識八折；知本主要語義吻合；建和只辨識兩千元；西群辨識疑問但混淆所在與去向。未證明未見語料或獨立能力。"
+  ],
+  "cross_references": {
+    "official_vocabulary": [
+      "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-38南王卑南語.pdf#page=16",
+      "https://www.ilrdf.org.tw/archive/file/2026學習詞表-39知本卑南語(1).pdf#page=22",
+      "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-41建和卑南語.pdf#page=15",
+      "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=15"
+    ],
+    "verification": "文字核對；PDF截圖失敗。官方資料與ePark有共同機構來源，非獨立田野驗證。"
+  }
+}
