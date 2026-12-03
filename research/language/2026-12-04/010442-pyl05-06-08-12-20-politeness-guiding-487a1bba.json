@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04T01:04:42+08:00",
+  "batch_id": "010442-politeness-guiding-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL08",
+    "PYL09",
+    "PYL12",
+    "PYL14",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-POLITENESS-GUIDING-20261204",
+      "category": "language",
+      "title": "南王卑南語：禮貌回應、接受招待及帶領移動研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S296,S589,S592,S594,S608,S610",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "禮貌回應、接受招待、帶領及農地會話",
+      "summary": "adri kiyagela 為致謝回應；S589 用於接受招待。S592/594 比較帶往山與田的語境；S610 補充河邊游泳的理解缺口。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；未聽辨。詞表文字核對成功、原頁截圖失敗；不將平行翻譯視為逐詞對齊。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S211,S505,S1046"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-38南王卑南語.pdf#page=73",
+          "source_identifier": "2026 第73頁 34-36"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-POLITENESS-GUIDING-20261204",
+      "category": "language",
+      "title": "知本卑南語：禮貌回應、接受招待及帶領移動研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S298,S594,S596,S610,S742",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "禮貌回應、接受招待、帶領及農地會話",
+      "summary": "S298 為致謝回應，與詞表 kaeman lra 不同。S596 比較帶往田地的構式，S742 為農具會話。S591 已收錄，僅補充其接受招待的語用義。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；未聽辨。詞表文字核對成功、原頁截圖失敗；不將平行翻譯視為逐詞對齊。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S211,S505,S1044"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-39知本卑南語(1).pdf#page=73",
+          "source_identifier": "2026 第73頁 34-36"
+        },
+        {
+          "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/b9c3d8ea9c50f562418759cc78b0a6b5.pdf#page=31",
+          "source_identifier": "Zeitoun 2024, p.603, examples 58–59; 轉引 Teng 2018"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-POLITENESS-GUIDING-20261204",
+      "category": "language",
+      "title": "建和卑南語：禮貌回應、接受招待及帶領移動研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S298,S591,S594,S610,S613",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "禮貌回應、接受招待、帶領及農地會話",
+      "summary": "S298 為致謝回應，S591 為接受招待；S594 與既有 S596 比較帶領至不同處所。S613 補證蜻蜓詞形，並以獨立詞表核對。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；未聽辨。詞表文字核對成功、原頁截圖失敗；不將平行翻譯視為逐詞對齊。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S211,S506,S1048"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-41建和卑南語.pdf#page=73",
+          "source_identifier": "2026 第73頁 34-36"
+        },
+        {
+          "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=2",
+          "source_identifier": "Watty et al. 2025 p.65 ex.5"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-POLITENESS-GUIDING-20261204",
+      "category": "language",
+      "title": "西群卑南語：禮貌回應、接受招待及帶領移動研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S328,S656,S659,S661,S678,S681",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "禮貌回應、接受招待、帶領及農地會話",
+      "summary": "S328 為致謝回應，S656 為接受招待；S659/661 比較帶往山與田，S681 比較問句的前往及游泳語境；西群內部地域尚未確認。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；未聽辨。詞表文字核對成功、原頁截圖失敗；不將平行翻譯視為逐詞對齊。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S211,S504,S1045"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=51",
+          "source_identifier": "2022 第51頁 34-36"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第46輪知本 S591",
+      "source_identifiers": [
+        "Zhiben:S591",
+        "Zhiben:S298"
+      ],
+      "summary": "分開致謝回應與接受招待；英譯顯示接受招待並非拒絕或失禮。既有 S591 不重複新增。"
+    },
+    {
+      "topic": "第46輪建和 S596",
+      "source_identifiers": [
+        "Jianhe:S596",
+        "Jianhe:S594"
+      ],
+      "summary": "以山地／田地的平行語境補證帶領移動；不把中文教師稱謂推定為原文顯性名詞，未驗證詞尾功能。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁、meta、languages、corpora 讀取失敗；規格已讀，未取得即時 release。",
+    "四筆音訊網址存取失敗，未聽辨。",
+    "知本 S742 答案在語料檢索階段已見，排除遮蔽測試；其餘三句屬部分理解，不能宣稱獨立能力驗收。",
+    "Zeitoun 2024 p.603 原頁支持知本烹煮及時貌分析，不外推至建和、西群。2017 TAM會議摘要 p.1支持南王與知本區別。",
+    "正式語法概論已開啟線上閱讀入口，正文未取得。",
+    "主要及 cross_references 來源識別碼比對；未完整涵蓋自由文字、範圍識別碼、語義去重。"
+  ],
+  "research_checks": {
+    "base_commit": "db910464aa766782e404c4055852b697b28e7fa6",
+    "prior_language_files": 39,
+    "prior_language_records": 340,
+    "other_research_files": 3,
+    "primary_sentence_ids": 22,
+    "excluded_previously_indexed": [
+      "Zhiben:S591",
+      "Jianhe:S596"
+    ],
+    "review_required": 4,
+    "root_index_unchanged": true
+  }
+}
