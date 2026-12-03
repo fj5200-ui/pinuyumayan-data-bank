@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-03",
+  "batch_id": "195602-pyl04-05-06-10-12-20-school-ownership-487a1bba",
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-SCHOOL-OWNERSHIP-20261203",
+      "category": "language",
+      "title": "南王：文具、所有者疑問及借還",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S16,S17,S18,S19,S408,S410,S418,S419,S420,S421,S719",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "校園、物品所有者、遺失及借還",
+      "summary": "橡皮擦iyasaus；2022及2026官方09-70均另備註牙刷、刷子。鉛筆tratruri、課本tilin出現在所有者疑問句。S420為遺失語境，S421為出借，S719為尚未歸還。S412為前輪測試回查，不列新增。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "官方詞表文字已取得，截圖失敗。原始錄音網址 https://web.klokah.tw/text/sound/37006/585572.mp3 嘗試存取失敗，未聽辨。語義及部落適用性未經族人驗收。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=27",
+          "source_identifier": "09-70"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-SCHOOL-OWNERSHIP-20261203",
+      "category": "language",
+      "title": "知本：文具、所有者疑問及借還",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S16,S17,S18,S19,S410,S412,S414,S420,S421,S422,S423",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "校園、物品所有者、遺失及借還",
+      "summary": "橡皮擦aivas、鉛筆impic、課本valray；S414以ni eman詢問所有者，S422以malremes表遺失；S18/19借用與S423出借語境有kivulas、pavulasay、pavelasay異形，未確認互換。2014國中教材第3頁親屬及所有者代詞、第21頁例1-4-3支持橡皮擦。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "官方詞表文字已取得，截圖失敗。原始錄音網址 https://web.klokah.tw/text/sound/37038/586349.mp3 嘗試存取失敗，未聽辨。語義及部落適用性未經族人驗收。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=27",
+          "source_identifier": "09-70"
+        },
+        {
+          "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/39_junior_book.pdf",
+          "source_identifier": "2014國中版第3、21頁；原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-SCHOOL-OWNERSHIP-20261203",
+      "category": "language",
+      "title": "建和：文具、所有者疑問及借還",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S18,S19,S410,S412,S414,S420,S421,S422,S423,S721",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "校園、物品所有者、遺失及借還",
+      "summary": "橡皮擦aicur、鉛筆impic、課本valray；S414 nieman所有者疑問，S422遺失形式mulremes，S721尚未歸還。S18中文為借橡皮擦，族語出現lralrang，不能直接認定該詞為橡皮擦；S19以aicur出現。S423 pavelasay與S19 pavurasay形式不同，待釐清。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "官方詞表文字已取得，截圖失敗。原始錄音網址 https://web.klokah.tw/text/sound/37102/587903.mp3 嘗試存取失敗，未聽辨。語義及部落適用性未經族人驗收。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=26",
+          "source_identifier": "09-70"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-SCHOOL-OWNERSHIP-20261203",
+      "category": "language",
+      "title": "西群：文具、所有者疑問及借還",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S19,S20,S21,S22,S448,S450,S452,S460,S462,S463,S798",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "校園、物品所有者、遺失及借還",
+      "summary": "橡皮擦aitrul、鉛筆impis、課本valray；S452 ni eman所有者疑問，S462 uniyan遺失語境，S463出借，S798尚未歸還；S21借用、S22請求出借使用相關不同形式，未獨立確認語態。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "官方詞表文字已取得，截圖失敗。原始錄音網址 https://web.klokah.tw/text/sound/37070/587126.mp3 嘗試存取失敗，未聽辨。語義及部落適用性未經族人驗收。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=19",
+          "source_identifier": "09-70"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "南王前輪橡皮擦誤判",
+      "summary": "S412回查確認iyasaus為橡皮擦；2022及2026詞表另有刷具義，不可全域單義化。",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "S412; 09-70"
+    },
+    {
+      "topic": "知本姓名複核",
+      "summary": "S34測試未辨識哥哥；2014國中教材第3頁有i valri na ma'inay，補充親屬語境，不將valri一律視為男性。",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/39_junior_book.pdf#page=3"
+    },
+    {
+      "topic": "所有者與格位文獻",
+      "summary": "鄧芳青2005 Grammatical relations in Puyuma pp.143–146，例17–18說明所有者形式受被所有名詞的主格或斜格及定指性影響。例16a借出帽子使用LV。本文本輪僅文字核對，截圖失敗；未核得明確語別標記，故不推廣四語別。",
+      "source_url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/b93bb8bd-c38a-4173-a93a-9b90da134c80/content#page=151",
+      "dialect": null
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁與三個靜態API無法存取；已核讀API規格及ePark README。",
+    "四語別橡皮擦來源錄音不可由網頁工具取得；未聽辨。官方詞表PDF截圖失敗；知本2014國中教材第3及21頁截圖成功。",
+    "遮蔽翻譯本輪先擷取族語後回讀中文：南王S425將告別誤判為拜訪；知本S34辨識姓名但漏哥哥；建和S533主要語義吻合；西群S801辨識借予Asaw但疑問語氣及角色不完整。非獨立測驗，未保證此前未見。",
+    "待核對建和aicur/aicer及不同借還詞形、南王iyasaus多義實際分布、四語別所有者格位與語態、Kakarayan release及真人錄音。",
+    "去重比對涵蓋既有主要source_identifier與部分cross_references，並排除前輪南王S412測試紀錄；全庫自由文本、語義及文化權利審核未完成。"
+  ],
+  "source_notes": {
+    "corpus_read_s_records": {
+      "Nanwang": 904,
+      "Zhiben": 908,
+      "Jianhe": 906,
+      "Xiqun": 983
+    },
+    "source_checked_on": "2026-12-03",
+    "prior_root_records": 42,
+    "prior_language_records": 320,
+    "prior_language_files": 34,
+    "prior_other_research_files": 3
+  }
+}
