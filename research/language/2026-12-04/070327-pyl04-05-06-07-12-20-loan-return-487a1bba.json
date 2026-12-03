@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "070327-loan-return-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL10",
+    "PYL12",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-LOAN-RETURN-20261204",
+      "category": "language",
+      "title": "南王卑南語：借貸方向及歸還構式研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S343,S346,S351",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "借貸、歸還物品或還款、時間承諾及指令",
+      "summary": "借入、借出之方向已由Teng 2007 §9.6.2 pp.283–284直接說明；本批補明日歸還命令、還書、承諾歸還。舊詞表英譯lend與借入會話及文獻borrow不相符，需保留原義及修正標籤。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；原始錄音 https://web.klokah.tw/text/sound/27453/456046.mp3 存取失敗，未聽辨。既有借貸等情境 S332,S341,S350 只回查不新增。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S634（既有詞表；英文lend待按語境釐清）"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E(1).pdf",
+          "source_identifier": "2026公告版25-09；文字取得、截圖失敗"
+        },
+        {
+          "source_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma%2C%20A%20Reference%20Grammar%20of%20%28Teng%29.pdf#page=307",
+          "source_identifier": "Teng 2007 §9.6.2 pp.283–284；原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-LOAN-RETURN-20261204",
+      "category": "language",
+      "title": "知本卑南語：借貸方向及歸還構式研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S345,S352,S353",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "借貸、歸還物品或還款、時間承諾及指令",
+      "summary": "歸還明日命令、詢問還錢時間、明日歸還承諾均有來源；paveliyas與另一原文形式palauli'的語義關係尚待查證，不套南王構詞。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；原始錄音 https://web.klokah.tw/text/sound/27465/456438.mp3 存取失敗，未聽辨。既有借貸等情境 S334,S343 只回查不新增。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S634（既有詞表；英文lend待按語境釐清）"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E(1).pdf",
+          "source_identifier": "2026公告版25-09；文字取得、截圖失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-LOAN-RETURN-20261204",
+      "category": "language",
+      "title": "建和卑南語：借貸方向及歸還構式研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S346,S353,S354",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "借貸、歸還物品或還款、時間承諾及指令",
+      "summary": "2026公告詞表25-09仍為kivulas，與固定詞表一致；情境S335則為kiveras，不能以新版覆寫異形。歸還命令、還錢時間及承諾語境分開保存；語態與詞尾待建和獨立文獻。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；原始錄音 https://web.klokah.tw/text/sound/27489/457222.mp3 存取失敗，未聽辨。既有借貸等情境 S335,S344 只回查不新增。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S636（既有詞表；英文lend待按語境釐清）"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E(1).pdf",
+          "source_identifier": "2026公告版25-09；文字取得、截圖失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-LOAN-RETURN-20261204",
+      "category": "language",
+      "title": "西群卑南語：借貸方向及歸還構式研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S378,S385,S386",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "借貸、歸還物品或還款、時間承諾及指令",
+      "summary": "補歸還命令、還錢時間及明日承諾。S381及借入借出已於12月2日收錄，不再作新增。2022詞表25-09支持kivulas；西群2026個別詞未核對。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；原始錄音 https://web.klokah.tw/text/sound/27477/456830.mp3 存取失敗，未聽辨。既有借貸等情境 S366,S376,S381 只回查不新增。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S633（既有詞表；英文lend待按語境釐清）"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf",
+          "source_identifier": "2022公告版25-09；文字取得、截圖失敗"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "summary": "四語別舊詞表的借一詞英文皆為lend，情境借入例句英文為borrow。南王另有Teng 2007 §9.6.2直接證明借入與借出方向區分；不把英文詞表義當唯一標準。",
+      "source": "四語別固定XML、Teng 2007 pp.283–284"
+    },
+    {
+      "summary": "建和kivulas/kiveras異形已在2026-12-02 transfer-audio批次列待查，本輪以2026公告版25-09補證kivulas仍收錄；未確認口語分布。",
+      "source": "建和2026學習詞表及情境S335"
+    }
+  ],
+  "open_questions": [
+    "付款、找零尚未取得可靠完整四語別例句；下輪另查日常會話、認證教材。",
+    "歸還詞形的形態學、知本兩種形式關係、建和及西群語態尚需獨立文獻。",
+    "Kakarayan首頁及三個靜態API存取失敗，容器DNS失敗；API規格及固定XML成功。",
+    "四筆錄音未聽辨；卑南語語法概論只讀到電子書入口。",
+    "遮蔽複核 Nanwang S333近義、Zhiben S340部分（衣服義未辨）、Jianhe S357及Xiqun S389吻合，末兩題平行，非獨立驗收；未保證訓練前未見。",
+    "45份既有族語JSON及3份其他研究JSON回讀；本批12個主識別碼按語別、子語料比對無直接重複；排除9個既有情境ID和4個既有詞表ID，不宣告全庫語義去重。"
+  ]
+}
