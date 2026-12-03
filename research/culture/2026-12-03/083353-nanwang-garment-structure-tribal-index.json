@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究",
+  "research_date": "2026-12-03",
+  "batch_id": "083353-nanwang-garment-structure-tribal-index",
+  "records": [
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "H008",
+      "category": "history",
+      "title": "「反對『普悠瑪紀念公園』設置」及「空拍裁罰」事件：普悠瑪（南王）部落年齡級制度的當代運作",
+      "institution": "原住民族文獻會",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/619",
+      "source_identifier": "619",
+      "record_type": "journal_article",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2022-06",
+      "context": "歷史年齡制度與當代組織",
+      "summary": "陸浩宇區分少年低階maranakan、高階maradawan、成年會所服役期miyabetan、成人身分轉換kitubangesaran、成人青年bangesaran、組織家庭的男性alabalabat與女性mikataguwin，以及兩性長者maidrang。",
+      "evidence_status": "source_verified",
+      "notes": "原住民族文獻第50期；文字核對，非服裝圖證。詞形不強制取代其他來源；年齡長者與長老資格不能直接等同。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "H009",
+      "category": "history",
+      "title": "《聲與身的啟應：卑南族tremilratilraw展示的群體認同》",
+      "institution": "原住民族文獻會",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/799",
+      "source_identifier": "799",
+      "record_type": "journal_article",
+      "tribes": [
+        "知本",
+        "建和",
+        "利嘉",
+        "泰安",
+        "下賓朗",
+        "上賓朗",
+        "初鹿",
+        "龍過脈",
+        "南王",
+        "寶桑"
+      ],
+      "period": "2025（文獻）；2022-12-31（圖3）",
+      "context": "十部落名錄、寶桑年齡制度及部落差異",
+      "summary": "文章第二節列十部落，並指出相同祭儀名稱下的各部落樂舞實踐仍有差異；圖3題注標明寶桑miyabetan儀式日期。",
+      "evidence_status": "source_verified",
+      "notes": "十部落名錄與2021年協會意見書交叉支持；僅核對圖說，未看原始圖版。不收錄歌詞、祭文或影音。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "H010",
+      "category": "history",
+      "title": "卑南族法庭之友意見書",
+      "institution": "臺東縣卑南族民族自治事務促進發展協會；司法院公開資料",
+      "source_url": "https://cons.judicial.gov.tw/jcc/Uploads/files/yafen/20_%E8%87%BA%E6%9D%B1%E7%B8%A3%E5%8D%91%E5%8D%97%E6%97%8F%E6%B0%91%E6%97%8F%E8%87%AA%E6%B2%BB%E4%BA%8B%E5%8B%99%E4%BF%83%E9%80%B2%E7%99%BC%E5%B1%95%E5%8D%94%E6%9C%83%E6%B3%95%E5%BA%AD%E4%B9%8B%E5%8F%8B%E6%84%8F%E8%A6%8B%E6%9B%B8.pdf",
+      "source_identifier": "卑促字第1100110018號；2021-03-02；段4、註11",
+      "record_type": "community_public_statement",
+      "tribes": [
+        "知本",
+        "建和",
+        "利嘉",
+        "泰安",
+        "下賓朗",
+        "上賓朗",
+        "初鹿",
+        "龍過脈",
+        "南王",
+        "寶桑"
+      ],
+      "period": "2021-03-02",
+      "context": "部落自身公開立場及歷史部落名錄",
+      "summary": "協會提交的意見書將八社與寶桑、龍過脈兩個後來形成的部落區分，並列十部落名稱。",
+      "evidence_status": "source_verified",
+      "notes": "僅核對PDF文字層，截圖失敗。文內歷史人口數不是現況；不保存個人聯絡資料。部落名錄與799交叉支持。拼寫依各部落核定名稱再確認。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "H011",
+      "category": "history",
+      "title": "不甘「部落」變成只是一個「地名」：巴布麓的故事",
+      "institution": "原住民族文獻會",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/618",
+      "source_identifier": "618",
+      "record_type": "journal_article",
+      "tribes": [
+        "寶桑"
+      ],
+      "period": "2022-06",
+      "context": "寶桑部落當代傳承",
+      "summary": "陳俊斌討論寶桑巴布麓的部落認同、人口外移與薪傳少年營的社區文化傳承。寶桑與南王雖有共同舊社淵源，仍須獨立建檔。",
+      "evidence_status": "source_verified",
+      "notes": "第50期；文字核對，未分析附圖；不收錄私人身分資料及敏感祭儀細節。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": "PDM（館方圖片標章；文化權利另審）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "C005",
+      "category": "clothing",
+      "title": "卑南族男子短褲",
+      "institution": "國立臺灣歷史博物館",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0048.0002",
+      "source_identifier": "2003.012.0048.0002",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1895–1965（館方分期）",
+      "context": "歷史男性短褲及後敞褲的搭配",
+      "summary": "五片黑棉布及白棉內襯構成短褲，腰圍另以繩及腰帶固定；後中央和下緣有刺繡。館方說明後片裝飾可由後敞褲露出。",
+      "evidence_status": "source_verified",
+      "notes": "已核對館方文字與P005平鋪實物圖；非現代實穿照片。與史前館19920500105相互支持臀部與褲口裝飾。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "C006",
+      "category": "clothing",
+      "title": "男子短褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://plaza.openmuseum.tw/muse/digi_object/b9cdc16159c6bbfa12dd7d32e8b3ea62",
+      "source_identifier": "19920500105",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1992入藏；館方描述1970年代以前款式",
+      "context": "成年會所青年服飾",
+      "summary": "館方將paketu短褲與歷史bangesaran青年相連，尺寸67.5×43公分，重點裝飾在臀部及褲口。",
+      "evidence_status": "source_verified",
+      "notes": "文字核對；與臺史博C005交叉支持刺繡位置，但不能視作當代所有青年配件的唯一標準。",
+      "indigenous_term": "paketu"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "C007",
+      "category": "clothing",
+      "title": "女子外裙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://plaza.openmuseum.tw/muse/digi_object/8e22e27064f047ae0ceac6287ea65bcd",
+      "source_identifier": "19930200025",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1993入藏；編目所述早期與較近代",
+      "context": "女性外層圍裙及男女方布用途差異",
+      "summary": "lrabit方布男性作披肩、女性作外層圍裙；館藏82.5×54.6公分。館方分述早期單色底加裝飾，以及後來印花布與側邊布條的變化。",
+      "evidence_status": "source_verified",
+      "notes": "僅核對文字；館方以年輕及年長區分款式，不能據此推定每位女性婚姻、固定年齡門檻或今日穿法。授權須向館方確認。",
+      "indigenous_term": "lrabit dra babayan"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "C008",
+      "category": "clothing",
+      "title": "女用胸掛",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/92cc0342b7c66e0a8e264750f0a24709",
+      "source_identifier": "2805",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1957-03採集及入藏",
+      "context": "歷史女用胸掛結構",
+      "summary": "白棉布菱形胸掛，具頸帶與綁帶，下有兩個扇狀口袋，尺寸40×41.5公分。",
+      "evidence_status": "source_verified",
+      "notes": "文字核對；不同於後來黑色胸兜樣式。不以此單件判定當代背面繫結、衣層或全部部落胸兜。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": "CC BY-NC（館方圖片標章；文化權利另審）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "C009",
+      "category": "clothing",
+      "title": "男子無袖長上衣",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTE%3D&SYSUID=16",
+      "source_identifier": "20010200011",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2001委製",
+      "context": "男性長老服飾",
+      "summary": "lrungpaw為長老使用的長無袖上衣，館方記斜領、對襟、合身裁剪及白編繩；中央多色菱紋，下襬有鈴及流蘇。早期方衣與2001委製款裁剪有所變化。",
+      "evidence_status": "source_verified",
+      "notes": "原頁文字及5張影像索引已核對，但未成功逐張打開本件實物圖片；不可用其他編號背心照片替代。紋樣意涵有多種族人說法，不定為單一象徵。",
+      "indigenous_term": "lrungpaw"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "C-CAND-NMTH-2003.012.0052",
+      "category": "clothing",
+      "title": "卑南族女子胸兜",
+      "institution": "國立臺灣歷史博物館",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0052",
+      "source_identifier": "2003.012.0052",
+      "record_type": "museum_object_candidate",
+      "tribes": [],
+      "period": null,
+      "context": "胸兜平面結構與刺繡",
+      "summary": "館方圖片搜尋結果可見黑底菱形兜片、上方兩繩及兩側繩、下端弧形繡區；本件原始目錄頁無法開啟，來源地與年代尚未核對。",
+      "evidence_status": "image_only_candidate",
+      "notes": "已檢視原館方圖片及P005局部，原始目錄文字無法取得。不得根據平鋪形制斷定穿著者身分或實際背面繫法；暫不進SQLite根索引。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "部落名錄",
+      "status": "cross_supported",
+      "summary": "H009與H010支持八社十部落，南王Puyuma與全族Pinuyumayan需分開記錄；不同來源羅馬拼寫保留，不強制統一。",
+      "source_ids": [
+        "H009",
+        "H010"
+      ]
+    },
+    {
+      "topic": "歷史短褲",
+      "status": "cross_supported",
+      "summary": "C005、C006證實後片和褲口裝飾及短褲與後敞褲的關係；歷史款式不能直接等同現代。",
+      "source_ids": [
+        "C005",
+        "C006"
+      ]
+    },
+    {
+      "topic": "衣飾與身分",
+      "status": "partial",
+      "summary": "H008為社會身分與轉換的文獻證據，C006為歷史青年短褲實物編目，C009為長老服裝；不據此將全部身分、配件與場合一對一固定。",
+      "source_ids": [
+        "H008",
+        "C006",
+        "C009"
+      ]
+    }
+  ],
+  "open_questions": [
+    "史前館20010200029與20010200032的原頁無法取得；藍衣襟片及黑色過渡圍布待補證。",
+    "原視W2lqmHSO4RM及南王大獵祭FgYKlF1N7i8無法開啟，未驗證時間碼或實穿角度。",
+    "女性貼身裙、圍裙疊合與後背繫結須同部落正背實穿照片確認。",
+    "其他八部落服飾不得以南王與寶桑來源替代；十部落族語名稱、語別、行政核定與自稱尚須逐一核對。",
+    "長老無袖長衣原館五張影像及長老方帽、肩部流蘇尚待確認。"
+  ],
+  "deduplication": {
+    "root_records_before": 21,
+    "source_catalogs_before": 8,
+    "prior_culture_batch_files": 0,
+    "new_verified_source_indexes": 9,
+    "new_candidates": 1,
+    "duplicates_skipped": 0
+  },
+  "limitations": [
+    "使用者原始私人照片本輪未檢視亦未上傳。",
+    "僅公開短摘要、索引及審核狀態；沒有原始圖像或影音。",
+    "本批非正式文化內容或AI訓練授權。"
+  ]
+}
