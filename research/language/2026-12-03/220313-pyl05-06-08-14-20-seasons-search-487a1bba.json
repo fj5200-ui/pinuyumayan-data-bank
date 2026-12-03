@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族語學習 PYL05/06/08/09/12/14/20/22/23/25",
+  "research_date": "2026-12-03",
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-SEASONS-SEARCH-20261203",
+      "category": "language",
+      "title": "南王：季節、喜好、尋找及辨識複核",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S522,S523,S524,S525,S555,S575",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "季節氣候、日常尋找、非平行例句理解",
+      "summary": "春秋及喜好、暖和的語境；尋找詞表maaya與S555 mayaa分存。S575為水果甜味測試，未辨識。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README標示；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2026官方詞表文字核對；截圖失敗。https://web.klokah.tw/text/sound/37015/585794.mp3 原始錄音存取失敗、未聽辨。來源索引非族人審定；未核實部落分布。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S407,S408,S424,S426,S829,S979,S1028"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=30",
+          "source_identifier": "2026公告版 11-25,11-27"
+        },
+        {
+          "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=2",
+          "source_identifier": "pp.65–66; 語別格位差異文獻回查，非季節句的逐詞分析"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-SEASONS-SEARCH-20261203",
+      "category": "language",
+      "title": "知本：季節、喜好、尋找及辨識複核",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S524,S525,S526,S527,S164,S558",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "季節氣候、日常尋找、非平行例句理解",
+      "summary": "春秋、喜好與暖和；S526與S527秋天相關詞形有差異。S164與既有S557補證尋找maya'a，舊詞表maya'。S558測試辨識放學返家後的活動疑問，教材未明說返家。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README標示；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2026官方詞表文字核對；截圖失敗。https://web.klokah.tw/text/sound/37047/586571.mp3 原始錄音存取失敗、未聽辨。來源索引非族人審定；未核實部落分布。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S408,S409,S424,S426,S829,S978,S1027"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=30",
+          "source_identifier": "2026公告版 11-25,11-27"
+        },
+        {
+          "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=2",
+          "source_identifier": "pp.65–66; 語別格位差異文獻回查，非季節句的逐詞分析"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-SEASONS-SEARCH-20261203",
+      "category": "language",
+      "title": "建和：季節、喜好、尋找及辨識複核",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S524,S525,S526,S527,S557,S580",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "季節氣候、日常尋找、非平行例句理解",
+      "summary": "春秋、喜好與暖和；S557與知本同文但語別及音檔獨立。S580飲食疑問辨識吃，錯猜食物。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README標示；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2026官方詞表文字核對；截圖失敗。https://web.klokah.tw/text/sound/37111/588125.mp3 原始錄音存取失敗、未聽辨。來源索引非族人審定；未核實部落分布。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S408,S409,S425,S427,S831,S981,S1030"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=30",
+          "source_identifier": "2026公告版 11-25,11-27"
+        },
+        {
+          "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=2",
+          "source_identifier": "pp.65–66; 語別格位差異文獻回查，非季節句的逐詞分析"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-SEASONS-SEARCH-20261203",
+      "category": "language",
+      "title": "西群：季節、喜好、尋找及辨識複核",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S575,S577,S578,S579,S580,S581,S582,S613,S614,S590",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "季節氣候、日常尋找、非平行例句理解",
+      "summary": "秋天三詞形有獨立平行問答，不能假定各部落通用。尋找S613及S614分別miya'a、maya'a，詞表aya'/iya'。S576春天暖和為既有回查，非新索引。S590辨識麵包但未確定進食意願。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README標示；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2022官方詞表文字核對；截圖失敗。https://web.klokah.tw/text/sound/37079/587348.mp3 原始錄音存取失敗、未聽辨。來源索引非族人審定；未核實部落分布。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S406,S407,S423,S425,S828,S978,S1027"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=21",
+          "source_identifier": "2022公告版 11-25,11-27"
+        },
+        {
+          "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=2",
+          "source_identifier": "pp.65–66; 語別格位差異文獻回查，非季節句的逐詞分析"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "前輪知本尋找與西群春天理解缺口",
+      "summary": "知本S557、西群S576為既有紀錄，僅作修正回查。用詞表及平行語境補強；西群秋天三形式在詞表11-27及情境S577–582有佐證，地域未明。",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "S576; S577–582"
+    },
+    {
+      "topic": "格位不能跨語別套用",
+      "summary": "既有Watty等2025文獻本輪補讀印刷頁65–66原頁，南王屬斜格融合、知本定指普通名詞主屬格部分融合、Ulivelivek非主語施事與所有者標記部分分化；建和田野資料有說話者差異。不由此直接判定季節短語an/kana/nu的功能。",
+      "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=2"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁、meta/languages/corpora均不可由網頁工具存取；API規格與固定ePark README已讀。",
+    "四語別季節例句錄音連結存取失敗，未聽辨；音訊封存下載腳本可讀，未下載封存或驗證音檔。",
+    "遮蔽測試先讀族語後取中文：南王S575誤猜集會，教材水果很甜；知本S558辨識學校、返家及做什麼，教材放學做什麼；建和S580辨識吃的疑問但錯猜食物，教材吃橘子；西群S590辨識麵包及午餐相關語境，教材我要吃麵包。非獨立能力測驗，未保證過去未見。",
+    "原語會官方PDF文字取得，截圖失敗；語法概論正文未讀。",
+    "36份既有族語研究JSON主要source_identifier與cross_references按教材與語別查重，28個本批情境ID無命中；另既有2個ID僅回查，詞表交叉參照不另計新增。全庫自由文字、語義及權利審核未完成。",
+    "西群秋天異形及尋找詞形的部落分布、知本ventratreli/venetratreli、南王maaya/mayaa的構詞與語音待核。"
+  ]
+}
