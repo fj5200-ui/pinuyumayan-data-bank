@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-03",
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-LOCATION-DIRECTION-20261203",
+      "category": "language",
+      "title": "南王：位置、來處、去向及時間長度語境索引",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S86,S88,S253,S362,S260",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "位置、移動及交通會話；S260遮蔽答案複核",
+      "summary": "以來處、家所在地、捷運站位置及移動去向對照，地點疑問形式 isuwa。S260 的時間長度預測未確定，答案為約一小時。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（README標示；個別權利與AI條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2014國中句型教材第3頁原始影像核對地點疑問詞，https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/38_junior_book.pdf#page=3；僅索引及原創短摘要，錄音未聽辨。"
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-LOCATION-DIRECTION-20261203",
+      "category": "language",
+      "title": "知本：位置、來處、去向及時間長度語境索引",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S88,S90,S255,S364,S260",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "位置、移動及交通會話；S260遮蔽答案複核",
+      "summary": "來處、家所在地、捷運站及去向例句有 i iyan；S260 時間長度誤讀成時刻，須區分。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（README標示；個別權利與AI條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2014國中句型教材第3頁原始影像核對地點疑問詞，https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/39_junior_book.pdf#page=3；僅索引及原創短摘要，錄音未聽辨。"
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-LOCATION-DIRECTION-20261203",
+      "category": "language",
+      "title": "建和：位置、來處、去向及時間長度語境索引",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S88,S90,S255,S365,S260",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "位置、移動及交通會話；S260遮蔽答案複核",
+      "summary": "位置與移動語境可見 i iyan；S260 時間長度誤讀成時刻。家所在地的中文譯文為單數所有者，不與其他語別複數形式合併。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（README標示；個別權利與AI條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2014國中句型教材第3頁原始影像核對地點疑問詞，https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/41_junior_book.pdf#page=3；僅索引及原創短摘要，錄音未聽辨。"
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-LOCATION-DIRECTION-20261203",
+      "category": "language",
+      "title": "西群：位置、來處、去向及時間長度語境索引",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S92,S94,S282,S398,S260",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "位置、移動及交通會話；S260遮蔽答案複核",
+      "summary": "地點疑問例句使用 i iyan；S398詢問去向，S260詢問如何到此處，自我複核主旨相符。不推定西群各部落同音。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（README標示；個別權利與AI條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2014國中句型教材第3頁原始影像核對地點疑問詞，https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/40_junior_book.pdf#page=3；僅索引及原創短摘要，錄音未聽辨。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "2024核定書寫系統附件補證（既有公告索引不重複新增）",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/B2B42DBDE795CEE4F1902311059684DE-info.html",
+      "source_identifier": "原民教字第11300502531號；核定附件第46、47、77頁",
+      "summary": "原頁確認南王 ll 取代舊 lr 表示 [l]；其餘三語別 lr [ɮ] 與各語別 l [ɭ] 保持。建和保留 tr 與 c；d 代表音 [ð] 且有語別及地區差異。其他三語別撇號可表 [ʔ] 或 [ɦ]，南王使用 [ʔ]。歷史來源不覆寫，核定代表音不等於已聽辨。"
+    },
+    {
+      "topic": "位置與去向辨識",
+      "summary": "四語別疑問形式在不同述語中皆可出現；不能只由疑問詞判定移動方向。Aldridge 2021 p19 ex16c 引Teng 2008:224–225，提供南王存在述語、第二人稱單數主格與地點疑問的句法證據。",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/ada62235a7f6db7434e810b92600941c.pdf#page=19"
+    }
+  ],
+  "open_questions": [
+    "知本、建和、西群地點格位與移動述語完整形態分析仍缺專屬文獻。",
+    "四方言S260遮蔽複核：西群主旨吻合；南王不確定；知本及建和混淆時刻與時間長度。未完成自由翻譯或獨立能力測驗。",
+    "Kakarayan首頁及meta/languages/corpora靜態API均無法存取；未取得即時版本。",
+    "2026官方詞表本輪僅取得下載入口；卑南語語法概論出版頁取得但正文未讀；四筆原始錄音存取失敗。",
+    "折扣、手工製作與耐用程度仍待查證。"
+  ],
+  "cross_references": {
+    "orthography": "https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/B2B42DBDE795CEE4F1902311059684DE-info.html",
+    "grammar": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/ada62235a7f6db7434e810b92600941c.pdf#page=19",
+    "teacher_video": "https://mhi.moe.edu.tw/resource/TSMhiResource-000069/",
+    "epark_readme": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/README.md",
+    "verification": "四方言2014國中句型教材第3頁、核定書寫附件第46、47、77頁與Aldridge第19頁原始影像核對；原語會教材與ePark同源，不等同獨立田野查證。"
+  }
+}
