@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04T02:55:43+08:00",
+  "batch_id": "025543-movement-safety-487a1bba",
+  "pyl": [
+    "PYL01",
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL09",
+    "PYL10",
+    "PYL12",
+    "PYL19",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-MOVEMENT-SAFETY-20261204",
+      "category": "language",
+      "title": "南王卑南語：移動、速度、距離及交通研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S620,S621,S623,S629,S631",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "戶外安全提醒、距離、速度、交通",
+      "summary": "早期千詞表26-11列多種跌倒詞形，固定詞表與情境教材的拼寫差異須保留；距離、速度及交通例句補證。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "只保存來源索引與原創摘要。四筆安全提醒錄音網址未取得音訊，未聽辨。2026詞表下載入口可讀，未核對本輪個別詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S635,S638,S688,S948,S956,S960,S994"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=61",
+          "source_identifier": "早期千詞表26-11，原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-MOVEMENT-SAFETY-20261204",
+      "category": "language",
+      "title": "知本卑南語：移動、速度、距離及交通研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S622,S623,S624,S631,S633",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "戶外安全提醒、距離、速度、交通",
+      "summary": "早期千詞表與固定詞表的跌倒詞形相符，安全提醒另用不同形式；趕快相關詞形須按會話語境保存。澎湖地名的PHON含未映射字元。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "只保存來源索引與原創摘要。四筆安全提醒錄音網址未取得音訊，未聽辨。2026詞表下載入口可讀，未核對本輪個別詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S635,S638,S688,S947,S955,S959,S993"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_2.pdf#page=51",
+          "source_identifier": "早期千詞表26-11，原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-MOVEMENT-SAFETY-20261204",
+      "category": "language",
+      "title": "建和卑南語：移動、速度、距離及交通研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S622,S623,S624,S625,S631",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "戶外安全提醒、距離、速度、交通",
+      "summary": "早期千詞表與2022詞表的跌倒形式不同；原頁影像可核對。保留地名大小寫與未映射音標。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "只保存來源索引與原創摘要。四筆安全提醒錄音網址未取得音訊，未聽辨。2026詞表下載入口可讀，未核對本輪個別詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S637,S640,S690,S950,S958,S962,S996"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_4.pdf#page=59",
+          "source_identifier": "早期千詞表26-11，原頁影像核對"
+        },
+        {
+          "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=8",
+          "source_identifier": "Watty et al. 2025 p.71 ex.18–21, fig.8",
+          "notes": "主題化與格位消歧義；原頁核對。研究樣本限制。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-MOVEMENT-SAFETY-20261204",
+      "category": "language",
+      "title": "西群卑南語：移動、速度、距離及交通研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S693,S695,S696,S704,S706",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "戶外安全提醒、距離、速度、交通",
+      "summary": "西群距離及速度例句補強；早期初鹿詞表僅作部落限定比較，2022西群詞表26-11另有跌倒形式。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "只保存來源索引與原創摘要。四筆安全提醒錄音網址未取得音訊，未聽辨。2026詞表下載入口可讀，未核對本輪個別詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S634,S637,S687,S947,S955,S959,S993"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_3.pdf#page=52",
+          "source_identifier": "早期千詞表26-11，原頁影像核對（初鹿，非西群通用）"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第48輪安全提醒、速度、地名、距離理解補強",
+      "source_identifiers": [
+        "Nanwang:S622",
+        "Zhiben:S625",
+        "Jianhe:S630",
+        "Xiqun:S694"
+      ],
+      "summary": "依四語別平行會話及獨立詞表回查；不得將整句語義直接推為單詞定義；先前測試句不計新索引。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及三項靜態API未取得；API規格及固定版本ePark README已讀。",
+    "四筆錄音未取得，未聽辨。",
+    "早期與新教材跌倒詞形的語義差異、詞綴及地域待教師確認。",
+    "2026版個別詞條與語法概論正文未取得。",
+    "遮蔽複核：南王S700部分辨識幫忙，未辨識奶奶賣菜；知本S720主要語義接近，未辨識還需要；建和S755部分辨識船晃，未辨識釣竿及網子；西群S840未辨識星期。非獨立能力測試。",
+    "完整語義、範圍識別碼及自由文字去重未完成。"
+  ],
+  "research_checks": {
+    "prior_language_files": 41,
+    "prior_language_records": 348,
+    "other_research_files": 3,
+    "primary_sentence_ids": 20,
+    "structured_candidate_matches_excluded": [],
+    "prior_test_sentences_excluded": 4,
+    "review_required": 4,
+    "root_index_unchanged": true
+  }
+}
