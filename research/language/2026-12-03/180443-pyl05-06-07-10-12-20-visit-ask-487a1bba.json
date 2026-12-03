@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-03",
+  "batch_id": "180443-pyl05-06-07-10-12-20-visit-ask-487a1bba",
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-VISIT-ASK-20261203",
+      "category": "language",
+      "title": "南王：拜訪、詢問、訪問許可與回答",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S269,S273,S278,S656,S660,S666",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "日常拜訪及訪談；許可、回答、錄音請求",
+      "summary": "S269及S656以kirepanau相關形態表訪問或拜訪；S273含許可與拜訪語境；S660有kiyumalla的新版書寫例，S666有kiyumall及semangalan的訪問致謝語境。S278表示了解不多但盡量回答。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README標示；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2026詞表25-51 kirepanau，28-13 kiyumall；舊XML詞表S813為kiyumalr。 測試句音訊 https://web.klokah.tw/text/sound/27451/455981.mp3 網頁工具存取失敗，未聽辨。詞表僅交叉參照，不另重複建立索引。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S676,S813,S814,S818"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-VISIT-ASK-20261203",
+      "category": "language",
+      "title": "知本：拜訪、詢問、訪問許可與回答",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S273,S275,S280,S658,S662,S668",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "日常拜訪及訪談；許可、回答、錄音請求",
+      "summary": "S273有kiumumalr，S275有kiumaumalra；S658以muzazangiya表示拜訪。S662有詢問錄音語境，S668有訪問致謝語境；S280表示了解不多但盡量回答。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README標示；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2026詞表25-51 muzazangi、28-13 kiyumaumalr；XML詞表S813 kiumaumalr，異形保留，不能判定是錯字。 測試句音訊 https://web.klokah.tw/text/sound/27463/456373.mp3 網頁工具存取失敗，未聽辨。詞表僅交叉參照，不另重複建立索引。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S676,S813,S814,S818"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-VISIT-ASK-20261203",
+      "category": "language",
+      "title": "建和：拜訪、詢問、訪問許可與回答",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S273,S275,S280,S658,S662,S668",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "日常拜訪及訪談；許可、回答、錄音請求",
+      "summary": "S273有kiumalra，S275有kiwmaumalra；S658以mudadangiya表示拜訪。S662有kiyumalra的錄音請求語境，S668有訪問致謝語境；S280表示了解不多但盡量回答。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README標示；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2026詞表25-51 mudadangiya，28-13 kiumalr；2022詞表25-51亦列mudadangiya。 測試句音訊 https://web.klokah.tw/text/sound/27487/457157.mp3 網頁工具存取失敗，未聽辨。詞表僅交叉參照，不另重複建立索引。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S678,S815,S816,S820"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-VISIT-ASK-20261203",
+      "category": "language",
+      "title": "西群：拜訪、詢問、訪問許可與回答",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S300,S302,S304,S310,S731,S735,S741",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "日常拜訪及訪談；許可、回答、錄音請求",
+      "summary": "S300及S302均使用kiumaumalr表示訪問，兩筆原句相同但錄音識別碼不同；S304及S731以muzangiya表示拜訪。S735有錄音請求、S741有訪問致謝；S310表示了解不多但盡量回答。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README標示；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "2022詞表25-51 muzangi，28-13 kiumalr；2026西群未逐詞核讀。S300/302作同一文字語義證據、分別保留來源識別碼。 測試句音訊 https://web.klokah.tw/text/sound/27475/456765.mp3 網頁工具存取失敗，未聽辨。詞表僅交叉參照，不另重複建立索引。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S675,S812,S813,S817"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第39輪訪問誤判為借用",
+      "summary": "詞表及平行會話支持區分一般拜訪與詢問／訪談，不能依ki-形式推導借用。既有S271不重複建立。"
+    },
+    {
+      "topic": "知本詢問新舊異形",
+      "summary": "2026詞表28-13 kiyumaumalr與XML詞表kiumaumalr並存；S273 kiumumalr。語音、詞形限制未核。"
+    },
+    {
+      "topic": "南王新舊書寫",
+      "summary": "2026詞表kiyumall與舊XML kiyumalr，以及情境S660 kiyumalla、S666 kiyumall，支持保存原文與版本，非音值實測。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora網頁工具不可存取，API規格及ePark README已讀。",
+    "四語別官方詞表文字核對，原頁截圖失敗；《卑南語語法概論》僅出版頁。",
+    "鄧芳青2020知本ki-/m-u-/kur-研究摘要支持詞綴依詞基類型有不同功能；未讀正文，不對本輪單詞作形態切分。https://doi.org/10.1075/consl.00012.ten",
+    "四筆測試錄音無法取得，未聽辨。",
+    "兩階段測試N S278、Z S280、J S280、X S310：南王、建和、西群預測了解不多但盡量回答，知本預測知道不多、回答所知，教材共同譯義為了解不多但盡量回答；三筆主旨相符、一筆近義，非獨立能力測驗。",
+    "完整語義去重、自由翻譯、文化及授權審核未完成。"
+  ],
+  "cross_references": {
+    "previous": "research/language/2026-12-03/170326-pyl05-06-09-20-negative-possession-487a1bba.json",
+    "interview": "research/language/2026-12-02/180333-pyl05-06-18-ep-interviews-kasavakan-2025.json",
+    "readme": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/README.md"
+  }
+}
