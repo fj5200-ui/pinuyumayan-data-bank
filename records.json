@@ -812,5 +812,115 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-IHC-186",
+    "category": "rituals",
+    "title": "從卑南族南王部落兒歌談語言復育",
+    "institution": "原住民族委員會原住民族文獻會",
+    "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/186",
+    "record_type": "journal_article",
+    "summary": "林志興分述南王內部南、北兩套少年祭歌用法；北部落的kuDaw跨多個場合，南部落另有penikbik。亦記錄長者代唱現象。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "186",
+    "year": "2014",
+    "indigenous_term": "kuDaw i ami; kuDaw i timur; penikbik",
+    "text_license": null,
+    "media_license": null,
+    "notes": "不將南、北部落當成兩個其他行政部落；2014記載不保證2026現況。無歌詞、祭文、錄音或操作規程；文化及演唱資格待審。 Evidence: source_verified; general ritual-song association independently supported by IHC 799; sublocal detail single source; 詳見 research/rituals/2026-12-03/105216-mf06-09-nanwang-katipul-context.json",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-IHC-637",
+    "category": "rituals",
+    "title": "卑南族的生命教育：猴祭中的人猴關係",
+    "institution": "原住民族委員會原住民族文獻會",
+    "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/637",
+    "record_type": "journal_article",
+    "summary": "作者區分1948年停止真猴祭的訪談推測與1983年媒體拍攝出現真猴但未實際祭殺的說明；1990年代草猴相關影像題注支持儀式變遷。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "637",
+    "year": "2022",
+    "indigenous_term": "basibas; kudaw",
+    "text_license": null,
+    "media_license": null,
+    "notes": "未直接驗證原照片及1983紀錄片。1948非確定終止年；不保留個人訪談身分或傷害操作細節。 Evidence: source_verified; date and media account single-source oral testimony; substitution independently corroborated by IHC 799; 詳見 research/rituals/2026-12-03/105216-mf06-09-nanwang-katipul-context.json",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-IOE-CHEN-2011-KATIPUL",
+    "category": "rituals",
+    "title": "文化復振？文化創造？以卡地布（知本）卑南人為例",
+    "institution": "中央研究院民族學研究所（作者機構）；臺東文獻",
+    "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530400021410271013&Pname=Wen-Te-24_20120111_20121218104104.pdf&Siteid=530367205133077215&fd=ResearcherPublication",
+    "record_type": "journal_article",
+    "summary": "陳文德記錄1995年2月恢復少年年祭、1996年改於12月並銜接復辦大獵祭，及2002年建蓋少年會所。",
+    "tribes": [
+      "知本"
+    ],
+    "source_identifier": "臺東文獻復刊第17期，2011-12，頁9–11",
+    "year": "2011",
+    "indigenous_term": "mangayangayaw; mangayaw; Takuvan",
+    "text_license": null,
+    "media_license": null,
+    "notes": "PDF文字已核讀，頁面截圖工具失敗；未核原影像。舊拼寫按原文保留；當代活動須另核。 Evidence: source_verified_text; exact chronology single source; 詳見 research/rituals/2026-12-03/105216-mf06-09-nanwang-katipul-context.json",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-IOE-7201099",
+    "category": "rituals",
+    "title": "1986年南王卑南猴祭與大獵祭 041",
+    "institution": "中央研究院民族學研究所；數位典藏與數位學習聯合目錄",
+    "source_url": "https://catalog.digitalarchives.tw/item/00/6d/e1/4b.html",
+    "record_type": "photo_catalog_record",
+    "summary": "目錄描述穿傳統服飾的兒童在少年會所前集結；可作歷史服飾與場景的後續檢索入口。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "10-085-12-ioe-102-ipu0041",
+    "year": "1986",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": "著作權由中研院民族所與臺灣省政府民政廳共有；未獲重用許可",
+    "notes": "策劃胡台麗、採錄江宜展。僅核目錄，不聲稱檢視照片、年級或衣著細節。 Evidence: source_verified_metadata_only; 詳見 research/rituals/2026-12-03/105216-mf06-09-nanwang-katipul-context.json",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-FTV-7EcOfEw-gz8",
+    "category": "rituals",
+    "title": "卑南族青年 頂寒風舉行猴祭儀式－民視新聞",
+    "institution": "民視新聞網",
+    "source_url": "https://www.youtube.com/watch?v=7EcOfEw-gz8",
+    "record_type": "video_catalog_record",
+    "summary": "新聞描述南王猴祭的傳統教育意義及現代流程簡化，供與歷史記載比較。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "7EcOfEw-gz8",
+    "year": "2013",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "僅核公開影片標題與說明，未播放、無時間碼，拍攝確切日期與素材授權待查。 Evidence: source_verified_metadata_only; 詳見 research/rituals/2026-12-03/105216-mf06-09-nanwang-katipul-context.json",
+    "source_checked_on": "2026-12-03",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
