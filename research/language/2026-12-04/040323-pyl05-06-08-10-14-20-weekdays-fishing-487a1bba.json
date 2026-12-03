@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "task": "language",
+  "research_date": "2026-12-04",
+  "batch_id": "040323-pyl05-06-08-10-14-20-weekdays-fishing-487a1bba",
+  "pyl": [
+    "PYL01",
+    "PYL05",
+    "PYL06",
+    "PYL08",
+    "PYL10",
+    "PYL11",
+    "PYL12",
+    "PYL14",
+    "PYL20",
+    "PYL21",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-WEEKDAYS-FISHING-20261204",
+      "category": "language",
+      "title": "南王卑南語：星期、日期與捕魚工具研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S748,S753,S761,S762,S764,S767",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "星期與日期疑問、戶外捕魚及工具詞彙",
+      "summary": "星期疑問在情境教材使用與一般星期詞形相關的不同形式；星期日的詞表形式與早期及2026公告版13-27相符。釣具及網具可由高級指南第83頁交叉核對，網具另見會話新版拼寫。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；錄音來源 S761 https://web.klokah.tw/text/sound/63686/894398.mp3，本輪開啟失敗，未聽辨。未確認其他部落分布。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S340,S345,S478,S876"
+        },
+        {
+          "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=85",
+          "source_identifier": "印刷83頁，83、85項，影像已核對"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=42",
+          "source_identifier": "早期千詞表13-27，文字核對"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=34",
+          "source_identifier": "2026公告版13-27，搜尋索引"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-WEEKDAYS-FISHING-20261204",
+      "category": "language",
+      "title": "知本卑南語：星期、日期與捕魚工具研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S752,S757,S765,S767,S768,S771",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "星期與日期疑問、戶外捕魚及工具詞彙",
+      "summary": "日期疑問有星期及數量疑問成分；釣竿、網具、釣魚的形式分別由詞表與多分句捕魚會話佐證，尚未確認其衍生構詞。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；錄音來源 S765 https://web.klokah.tw/text/sound/63702/894744.mp3，本輪開啟失敗，未聽辨。未確認其他部落分布。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S341,S346,S478,S876"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf",
+          "source_identifier": "109年12月版第9頁09-25、09-34、09-39，搜尋索引取得，原PDF存取失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-WEEKDAYS-FISHING-20261204",
+      "category": "language",
+      "title": "建和卑南語：星期、日期與捕魚工具研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S750,S763,S764,S766,S769",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "星期與日期疑問、戶外捕魚及工具詞彙",
+      "summary": "2026公告版09-34、09-39及13-27可補證網具、釣具與星期日。S764原文較中文譯文短，不能把假日及遊玩語義強制逐詞對齊。S755前輪已測試，本輪補證但不重複計入主索引；其中網具相關形式與獨立詞表不同，待教師確認。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；錄音來源 S763 https://web.klokah.tw/text/sound/63734/895436.mp3，本輪開啟失敗，未聽辨。未確認其他部落分布。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S341,S346,S479,S878"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf",
+          "source_identifier": "2026公告版24及34頁，文字核對，截圖失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-WEEKDAYS-FISHING-20261204",
+      "category": "language",
+      "title": "西群卑南語：星期、日期與捕魚工具研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S827,S832,S843,S844,S846",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "星期與日期疑問、戶外捕魚及工具詞彙",
+      "summary": "以星期疑問、星期日及釣魚工具為主，保留教材的大小寫與語別。S840已出現在2026-12-03身體狀態研究索引，本輪僅修正主題歸屬，不重複新增。S844時間辨識正確但活動語義誤判，須補查球類及下午詞組。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；錄音來源 S840 https://web.klokah.tw/text/sound/63718/895090.mp3，本輪開啟失敗，未聽辨。未確認其他部落分布。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S339,S344,S477,S875"
+        },
+        {
+          "source_url": "https://github.com/fj5200-ui/pinuyumayan-data-bank/blob/main/research/language/2026-12-03/060224-pyl06-07-10-14-body-state-voice-487a1bba.json",
+          "source_identifier": "PYL-EP-CTX-XIQUN-BODY-STATE-20261203，S840回查"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Xiqun",
+      "source_identifier": "S840",
+      "summary": "星期疑問，非身體狀態；既有索引保留，另記修正證據。前輪測試未辨識星期語義。"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "S764,S755",
+      "summary": "S764中文譯文增加休假及遊玩內容，原文不可強制對齊；S755中網具相關形式與獨立詞表異，待核對。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API無法取得，API文件及ePark原始說明已查閱。",
+    "四筆錄音網址無法取得音訊，未聽辨。",
+    "知本、西群2026版個別星期詞條及語法概論正文未核實。",
+    "四語別星期構式、釣具與釣魚的詞根及詞綴未獲直接形態分析文獻。",
+    "遮蔽複核：南王S762主要語義吻合，知本S767吻合，建和S764部分吻合（原文與翻譯長度差異），西群S844部分辨識日期但誤判活動。選題與研究主題相近，非獨立測試。",
+    "完整跨來源語義去重、範圍識別碼及自由文字去重未完成。"
+  ],
+  "research_checks": {
+    "prior_language_files": 42,
+    "prior_language_records": 352,
+    "other_research_files": 3,
+    "root_records": 42,
+    "source_records": 8,
+    "source_xml_s_counts": {
+      "Nanwang": [
+        1089,
+        904
+      ],
+      "Zhiben": [
+        1090,
+        908
+      ],
+      "Jianhe": [
+        1094,
+        906
+      ],
+      "Xiqun": [
+        1091,
+        983
+      ]
+    },
+    "duplicate_primary_ids_excluded": [
+      "Xiqun S840",
+      "Jianhe S755 (previous test)"
+    ],
+    "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+    "grammar_reference": {
+      "url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=1",
+      "notes": "原頁64確認AV、PV、LV、CV；未直接分析本輪詞形。既有文獻不重複入庫。"
+    },
+    "root_sqlite": "unchanged",
+    "audio_listened": false
+  }
+}
