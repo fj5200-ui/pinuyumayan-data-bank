@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04T02:06:02+08:00",
+  "batch_id": "020602-river-insects-487a1bba",
+  "pyl": [
+    "PYL01",
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL10",
+    "PYL12",
+    "PYL14",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-RIVER-INSECTS-20261204",
+      "category": "language",
+      "title": "南王卑南語：河流、戶外活動及昆蟲研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S604,S605,S607,S614,S616,S619",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "河邊戶外活動、詢問觀察對象、昆蟲辨識",
+      "summary": "河流詞表與河邊會話可相互核對；蜻蜓及蝴蝶在舊詞表與情境教材有 lr/ll 等拼寫差異，不自行全面轉換。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅索引及原創摘要。四筆河邊疑問錄音開啟失敗，未聽辨；現行官方詞表文字核對成功，原頁截圖失敗。詞表交叉參照不計為新增獨立索引。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S211,S212,S220,S384,S385,S708"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-38南王卑南語.pdf#page=28",
+          "source_identifier": "2026 p.28 10-07"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-RIVER-INSECTS-20261204",
+      "category": "language",
+      "title": "知本卑南語：河流、戶外活動及昆蟲研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S606,S607,S609,S612,S616,S621",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "河邊戶外活動、詢問觀察對象、昆蟲辨識",
+      "summary": "河流與游泳為不同詞項；河邊詢問與看昆蟲例句提供處所、疑問及物品前標記比較。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅索引及原創摘要。四筆河邊疑問錄音開啟失敗，未聽辨；現行官方詞表文字核對成功，原頁截圖失敗。詞表交叉參照不計為新增獨立索引。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S211,S212,S220,S385,S386,S708"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-39知本卑南語.pdf#page=27",
+          "source_identifier": "2026 p.27 10-07"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-RIVER-INSECTS-20261204",
+      "category": "language",
+      "title": "建和卑南語：河流、戶外活動及昆蟲研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S606,S607,S609,S612,S616,S621",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "河邊戶外活動、詢問觀察對象、昆蟲辨識",
+      "summary": "S612 的 dinanumam 與詞表及其他句子的 dinanuman 不同，保留疑似異寫待查；早期千詞表區分小溪與河流，2026詞表兩項均列 dinanuman；湖泊早期 evuv，新版 danaw 並保留 evuv 備註。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅索引及原創摘要。四筆河邊疑問錄音開啟失敗，未聽辨；現行官方詞表文字核對成功，原頁截圖失敗。詞表交叉參照不計為新增獨立索引。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S211,S212,S220,S385,S386,S710"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-41建和卑南語.pdf#page=27",
+          "source_identifier": "2026 p.27 10-03,10-07,10-08"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_4.pdf#page=33",
+          "source_identifier": "早期千詞表 p.33 10-03,10-07,10-08，原頁影像核對"
+        },
+        {
+          "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=6",
+          "source_identifier": "Watty et al. 2025 p.69 ex.13–14，原頁影像核對；人名複數相關標記及樣本限制"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-RIVER-INSECTS-20261204",
+      "category": "language",
+      "title": "西群卑南語：河流、戶外活動及昆蟲研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S671,S672,S673,S674,S676,S677,S687,S692",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "河邊戶外活動、詢問觀察對象、昆蟲辨識",
+      "summary": "三種蜻蜓、兩種蝴蝶詞形各有完整會話與獨立音訊識別碼；S692 與詞表 S220 證明 walru 另有蜜蜂義，補充前輪糖、餅乾語境；地域、發音及詞源未確認。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業 AI 使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅索引及原創摘要。四筆河邊疑問錄音開啟失敗，未聽辨；現行官方詞表文字核對成功，原頁截圖失敗。詞表交叉參照不計為新增獨立索引。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S211,S212,S220,S383,S384,S707"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=19",
+          "source_identifier": "2022 p.19 10-07"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第47輪河邊與游泳辨識",
+      "source_identifiers": [
+        "Nanwang:S610",
+        "Xiqun:S681"
+      ],
+      "summary": "兩句原教材為河邊游泳，非游泳池；以四語別獨立詞表與其他河邊會話核對，不重複建立已收錄例句。"
+    },
+    {
+      "topic": "第46輪 walru 義項補充",
+      "source_identifiers": [
+        "Xiqun:S692",
+        "Xiqun:learning_vocabulary:S220"
+      ],
+      "summary": "西群另有蜜蜂義的詞表及會話證據；保留糖、餅乾、蜜蜂的來源區分，不判定詞源。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan 首頁及三項靜態 API 未取得，API 規格與固定版本 ePark README 已讀。",
+    "四語別河邊錄音未取得，未聽辨；音文對齊及西群部落分布仍需確認。",
+    "南王舊詞表與情境教材的拼寫不能只依 lr/ll 機械替換。",
+    "建和 dinanumam 是否誤植待確認；新版詞表截圖未成功，早期千詞表影像已核對。",
+    "鄧芳青《卑南語語法概論》入口可讀，正文未取得。",
+    "遮蔽答案複核：Nanwang S622 禁止語境辨識但動作錯誤；Zhiben S625 意願及觀看辨識，趕快未辨識；Jianhe S630 問路辨識但澎湖未辨識；Xiqun S694 否定前往辨識但距離未辨識。無完整吻合；非獨立測驗。",
+    "未查重所有自由文字、範圍識別碼與語義；測試例句不計主要新增索引。"
+  ],
+  "research_checks": {
+    "base_commit": "822920ab936f2d823eeb214a8cb0d0b7b1bb472f",
+    "prior_language_files": 40,
+    "prior_language_records": 344,
+    "other_research_files": 3,
+    "primary_sentence_ids": 26,
+    "structured_candidate_matches_excluded": [
+      "Nanwang:S821",
+      "Zhiben:S825",
+      "Jianhe:S823",
+      "Xiqun:S900"
+    ],
+    "review_required": 4,
+    "root_index_unchanged": true
+  }
+}
