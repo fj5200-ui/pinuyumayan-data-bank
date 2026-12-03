@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-03",
+  "batch_id": "185517-pyl04-05-06-07-09-20-cognition-teaching-487a1bba",
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-COGNITION-TEACHING-20261203",
+      "category": "language",
+      "title": "南王：認知、忘記及教導",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S137,S139,S413,S454,S293,S749",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "日常認知、忘記攜帶物品、請求教導",
+      "summary": "知道舊詞表malradram，2026詞表28-02與情境S454為malladram；S413使用獨立否定maulid。S137/139以abalu表忘記，S293與S749有教導語境。舊詞表S824 paladam已於前批索引，不另新增。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "詞表為交叉參照；官方PDF文字已取得、原頁截圖失敗。錄音存取失敗，未聽辨。https://web.klokah.tw/text/sound/37006/585573.mp3",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S802,S805,S815,S853,S898"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=57",
+          "source_identifier": "28-02"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-COGNITION-TEACHING-20261203",
+      "category": "language",
+      "title": "知本：認知、忘記及教導",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S139,S141,S415,S456,S295,S753",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "日常認知、忘記攜帶物品、請求教導",
+      "summary": "知道mazalram，S415為一般否定詞與認知述語組合。S139/141的malalup有忘記語境；S295與S753分別使用ipanadam及panadamaw表教導相關語境。2026詞表28-02支持mazalram。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "詞表為交叉參照；官方PDF文字已取得、原頁截圖失敗。錄音存取失敗，未聽辨。https://web.klokah.tw/text/sound/37038/586350.mp3",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S802,S805,S815,S853"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=56",
+          "source_identifier": "28-02"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-COGNITION-TEACHING-20261203",
+      "category": "language",
+      "title": "建和：認知、忘記及教導",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S139,S141,S415,S456,S295,S751",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "日常認知、忘記攜帶物品、請求教導",
+      "summary": "知道madalram，S415為adi否定認知述語。S139/141的malalup表忘記；S295有ipanadam與semangalan致謝語境，S751有panadamay教導請求。2026詞表28-02支持madalram。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "詞表為交叉參照；官方PDF文字已取得、原頁截圖失敗。錄音存取失敗，未聽辨。https://web.klokah.tw/text/sound/37102/587904.mp3",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S804,S807,S817,S855"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=56",
+          "source_identifier": "28-02"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-COGNITION-TEACHING-20261203",
+      "category": "language",
+      "title": "西群：認知、忘記及教導",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S150,S152,S453,S496,S325,S828",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "日常認知、忘記攜帶物品、請求教導",
+      "summary": "知道malrazam，S453為一般否定詞與認知述語組合。學習詞表否定詞ma'ulid另有不會、不知道義。忘記的詞表kalalup（2022詞表註祈使）與情境S150/152 malalup並存，不逕行推導構詞。S325與S828有教導語境。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "詞表為交叉參照；官方PDF文字已取得、原頁截圖失敗。錄音存取失敗，未聽辨。https://web.klokah.tw/text/sound/37070/587127.mp3",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S801,S804,S814,S852"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=39",
+          "source_identifier": "28-02"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "南王知道的書寫版本",
+      "summary": "舊malradram與新版malladram分存；2026官方詞表及情境S454支持新版，非音值實測。"
+    },
+    {
+      "topic": "西群忘記",
+      "summary": "詞表kalalup（2022公告版註祈使）及情境malalup均保留，待獨立構詞核對。"
+    },
+    {
+      "topic": "南王教導構詞",
+      "summary": "鄧芳青2007論文印刷頁255、401例60原頁核讀，pa-laDam為使動教導；例60含TR1祈使-u、第一人稱單數主格及不定指斜格的名物化補語。僅南王文獻，不推廣他語別。",
+      "source_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma,%20A%20Reference%20Grammar%20of%20(Teng).pdf#page=279",
+      "additional_source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma,%20A%20Reference%20Grammar%20of%20(Teng).pdf#page=425"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁、meta/languages/corpora API均無法由網頁工具取得；API規格及ePark README已讀。",
+    "四語別官方詞表原頁截圖失敗；語法概論正文未取得，四筆錄音存取失敗，未聽辨。",
+    "遮蔽複核：南王S412辨識誰的物品但錯猜物品（橡皮擦）；知本S457預測他是Acin，教材他叫Acin；建和S416與西群S497主要語義吻合。非獨立測驗，無法保證此前未見。",
+    "完整詞素分析、全庫語義去重、自由翻譯、文化與授權審核未完成。"
+  ],
+  "cross_references": {
+    "previous": "research/language/2026-12-03/180443-pyl05-06-07-10-12-20-visit-ask-487a1bba.json",
+    "readme": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/README.md"
+  }
+}
