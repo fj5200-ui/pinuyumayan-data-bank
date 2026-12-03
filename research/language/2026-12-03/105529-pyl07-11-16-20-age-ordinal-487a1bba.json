@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族語學習",
+  "research_date": "2026-12-03",
+  "batch_id": "105529-pyl07-11-16-20-age-ordinal",
+  "records": [
+    {
+      "category": "language",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "年齡階級、序數及詞義查證",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款及個別權利另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "PYL-EP-CUL-NANWANG-AGE-STAGE-20261203",
+      "title": "南王年齡階段與序數教材證據",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Nanwang_Puyuma:S359,S360,S370,S377,S120",
+      "record_type": "corpus_evidence_index",
+      "summary": "教材分列第一、第三階段，第三階段詞形可與南王序數文獻核對。S377有青年集體相關語境；S120為棒球場句段，複核未辨核心名詞。",
+      "notes": "原始XML有音訊參照 https://web.klokah.tw/text/sound/25645/424122.mp3，網頁存取失敗，未聽辨。僅保存索引及原創摘要。"
+    },
+    {
+      "category": "language",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "年齡階級、序數及詞義查證",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款及個別權利另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "PYL-EP-CUL-ZHIBEN-AGE-STAGE-20261203",
+      "title": "知本青年語境與成年男子詞條",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Zhiben_Puyuma:S412,S549,S550,S120",
+      "record_type": "corpus_evidence_index",
+      "summary": "獨立詞條549、550區別成年男子及青少年；S412為有名青年之描述，不能把所有該類描述當正式階級名稱。S120未辨溫泉療癒語境。",
+      "notes": "原始XML有音訊參照 https://web.klokah.tw/extension/cu_data/audio/39/39_7_V4.mp3，網頁存取失敗，未聽辨。僅保存索引及原創摘要。"
+    },
+    {
+      "category": "language",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "年齡階級、序數及詞義查證",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款及個別權利另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "PYL-EP-CUL-JIANHE-AGE-STAGE-20261203",
+      "title": "建和聚會所及成年禮詞彙",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Jianhe_Puyuma:S358,S488,S564,S821,S120",
+      "record_type": "corpus_evidence_index",
+      "summary": "S358為聚會所前集合的句段；S488、564、821分別是集會所、青少年、成年禮詞條。S120誤判竊盜與工作語境。",
+      "notes": "原始XML有音訊參照 https://web.klokah.tw/extension/cu_data/audio/41/41_28_V11.mp3，網頁存取失敗，未聽辨。僅保存索引及原創摘要。"
+    },
+    {
+      "category": "language",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "年齡階級、序數及詞義查證",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款及個別權利另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "PYL-EP-CUL-XIQUN-AGE-STAGE-20261203",
+      "title": "西群青少年與成年禮詞彙",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Xiqun_Puyuma:S334,S447,S719,S120",
+      "record_type": "corpus_evidence_index",
+      "summary": "S447及719分別為青少年與成年禮；S334描述青年，與知本同主題但拼寫有別。S120僅部分辨識農作物。未確定西群內部部落分布。",
+      "notes": "原始XML有音訊參照 https://web.klokah.tw/extension/cu_data/audio/40/40_28_V16.mp3，網頁存取失敗，未聽辨。僅保存索引及原創摘要。"
+    },
+    {
+      "category": "language",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": "Nanwang",
+      "period": "2007-07",
+      "context": "年齡階級、序數及詞義查證",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "PYL-BIB-TENG-2007-REDUP-58-63",
+      "title": "A Reference Grammar of Puyuma, an Austronesian Language of Taiwan",
+      "institution": "Australian National University",
+      "source_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma%2C%20A%20Reference%20Grammar%20of%20%28Teng%29.pdf",
+      "source_identifier": "Teng 2007: pp.58,63; §§3.4.2,3.4.4",
+      "record_type": "grammar_evidence_index",
+      "summary": "第58頁原頁支持重疊與-an可表集合，以及puka-序數與可選重疊。第63頁原頁指出非人物計量亦可能重疊，五的衍生形式另用不同詞基；不可一律把重疊分析成人數或練習。",
+      "notes": "原頁影像成功；不外推其他語別或祭名個別構詞。"
+    },
+    {
+      "category": "language",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "年齡階級、序數及詞義查證",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "PYL-ALILIN-6723025451296d55db27-200-202-HALL",
+      "title": "族語新聞：文化小辭典（會所相關章節）",
+      "institution": "Alilin原住民族電子書城",
+      "source_url": "https://alilin.cip.gov.tw/ebook/6723025451296d55db27/files/basic-html/page202.html",
+      "source_identifier": "6723025451296d55db27: HTML pp.200–202; printed pp.198–200",
+      "record_type": "lexical_context_source_index",
+      "summary": "會所詞彙解析以卡大地布為脈絡，明列少年會所詞形；前頁有少年稱呼及青年稱呼在不同語境使用。提供知本教材原欄與中文括注拼寫差異的外部補證，並非西群單一部落的證據。",
+      "notes": "語別依內容部落脈絡標示，未見本節明列語別；需再查出版版本及作者。僅索引，不轉載限制知識。"
+    },
+    {
+      "category": "language",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": "Zhiben",
+      "period": "2011-07-12",
+      "context": "年齡階級、序數及詞義查證",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "PYL-LNA-56932-ZHIBEN-VALISEN",
+      "title": "台東市知本卡地布部落卑南族收穫祭典展開",
+      "institution": "人間通訊社",
+      "source_url": "https://www.lnanews.com/news/4/56932",
+      "source_identifier": "56932",
+      "record_type": "lexical_context_source_index",
+      "summary": "地方報導把Valisen用於知本青少年活動，與文化篇S550相符；不證明所有年齡階段的制度或固定年齡。",
+      "notes": "公開報導，未確認文字與媒體授權，僅索引。"
+    },
+    {
+      "category": "language",
+      "tribes": [
+        "下賓朗",
+        "泰安",
+        "利嘉",
+        "初鹿"
+      ],
+      "dialect": "Xiqun",
+      "period": "2021-04-26",
+      "context": "年齡階級、序數及詞義查證",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "id": "PYL-TITV-10461-XIQUN-VARIATION",
+      "title": "卑南族-西群卑南語傳承與推廣",
+      "institution": "原住民族電視台",
+      "source_url": "https://news.ipcf.org.tw/program/aiyalaeho/10461",
+      "source_identifier": "10461",
+      "record_type": "public_program_index",
+      "summary": "節目公開說明西群涵蓋六個部落，邀多部落教育工作者討論族語復振。可作部落分別查證入口，不能作各部落詞形或發音證明。",
+      "notes": "節目頁及文字大綱可讀，未聽辨。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "知本少年會所及年齡階級",
+      "detail": "既有S193的原欄與中文括注差異保留；Alilin會所詞彙解析提供原欄拼寫的外部證據，知本S550與2011地方報導吻合。不將西群同形詞視為同一部落證據。",
+      "previous_ids": [
+        "PYL-EP-CUL-ZHIBEN-HALL-193",
+        "PYL-EP-CUL-ZHIBEN-AGE-20261202"
+      ]
+    },
+    {
+      "topic": "重疊及計量",
+      "detail": "Teng 2007 pp.58,63補證不同重疊功能及五的不同詞基；前輪祭名重疊仍不能據此直接分析。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora靜態API均無法透過網頁工具存取；GitHub API規格及ePark README讀取成功，未取得即時release ID。",
+    "四語別原始文化篇共3900筆S層紀錄回讀，非新增單詞。已讀取既有25批248筆；四組S120先取族語欄後取中文，南王未辨棒球場、知本未辨神水、建和誤判竊盜、西群僅辨識農作物；均未完整通過。",
+    "音訊原始網址四筆存取失敗，未聽辨；ePark README及download_audio_data.sh指出公共音訊下載工具，尚未取得音訊或驗證映射。",
+    "新版E樂園、2026詞表入口、認證教材索引、2024公告、語法概論出版索引已開啟；未逐項核對新版詞表與書寫附件，未取得語法概論全文。",
+    "建和及西群獨立構詞文獻、各部落祭名、南王lr/ll詞形更新及自由翻譯待驗；不改動正式資料庫。"
+  ],
+  "deduplication": {
+    "existing_language_batches": 25,
+    "existing_language_records": 248,
+    "excluded_prior_rows": [
+      "Nanwang:S1152",
+      "Zhiben:S193",
+      "Xiqun:S534"
+    ],
+    "new_records": 8,
+    "semantic_deduplication": "incomplete"
+  },
+  "limitations": "索引非部落審定及AI訓練授權；所有新增待審。"
+}
