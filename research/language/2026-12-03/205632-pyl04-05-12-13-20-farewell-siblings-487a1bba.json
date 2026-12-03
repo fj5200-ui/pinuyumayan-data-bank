@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-03",
+  "batch_id": "205632-pyl04-05-12-13-20-farewell-siblings-487a1bba",
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-FAREWELL-SIBLINGS-20261203",
+      "category": "language",
+      "title": "南王：告別、長手足與所有者",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S21,S424,S441,S451,S526",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "校園告別、親屬姓名、所有者及不同主題理解複核",
+      "summary": "告別公式與拜訪動詞不能依表面相似合併；S441、451為較新書寫的第一人稱長手足形式，男性及女性語境均有。第74、146頁提供南王親屬名詞分類與特殊所有者形式證據；S526為課本忘帶的理解測試。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "原始錄音索引 https://web.klokah.tw/text/sound/37006/585585.mp3 已嘗試開啟，未取得音訊，未聽辨。官方新版詞表及西群2022詞表文字核對，截圖失敗。既有研究JSON逐檔比對語別及來源層級；未完成全庫自由文字語義去重或族人審核。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=60",
+          "source_identifier": "30-07"
+        },
+        {
+          "source_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma%2C%20A%20Reference%20Grammar%20of%20%28Teng%29.pdf#page=100",
+          "source_identifier": "2007 p74 ex17; 影像核對"
+        },
+        {
+          "source_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma%2C%20A%20Reference%20Grammar%20of%20%28Teng%29.pdf#page=172",
+          "source_identifier": "2007 p146 table5.1; 影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-FAREWELL-SIBLINGS-20261203",
+      "category": "language",
+      "title": "知本：告別、長手足與所有者",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S21,S426,S443,S453,S557",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "校園告別、親屬姓名、所有者及不同主題理解複核",
+      "summary": "2026詞表04-20/21備註明分第一、第二、第三人稱長手足稱謂；S443、453證明第一人稱形式不限定男性。告別句S426含ziyan，官方2020及2026詞表用ziya。S557為找老師語境。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "原始錄音索引 https://web.klokah.tw/text/sound/37038/586362.mp3 已嘗試開啟，未取得音訊，未聽辨。官方新版詞表及西群2022詞表文字核對，截圖失敗。既有研究JSON逐檔比對語別及來源層級；未完成全庫自由文字語義去重或族人審核。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=60",
+          "source_identifier": "30-07"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=8",
+          "source_identifier": "04-20/21 人稱備註"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf",
+          "source_identifier": "109年12月版 p22 29-09、30-07，原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-FAREWELL-SIBLINGS-20261203",
+      "category": "language",
+      "title": "建和：告別、長手足與所有者",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S21,S426,S443,S453,S532",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "校園告別、親屬姓名、所有者及不同主題理解複核",
+      "summary": "2026詞表04-19至24區分長幼及性別，S443、453為第一人稱長手足語境；S426告別用diya，與官方30-07一致。S532為忘記攜帶筆的疑問語境。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "原始錄音索引 https://web.klokah.tw/text/sound/37102/587916.mp3 已嘗試開啟，未取得音訊，未聽辨。官方新版詞表及西群2022詞表文字核對，截圖失敗。既有研究JSON逐檔比對語別及來源層級；未完成全庫自由文字語義去重或族人審核。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=59",
+          "source_identifier": "30-07"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=8",
+          "source_identifier": "04-19至24"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-FAREWELL-SIBLINGS-20261203",
+      "category": "language",
+      "title": "西群：告別、長手足與所有者",
+      "institution": "原住民族語言研究發展基金會；FormosanBank",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S24,S466,S483,S493,S576",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark 2020來源引用；固定Git 487a1bba7d70ed8596be712076597b8a0af502dc",
+      "context": "校園告別、親屬姓名、所有者及不同主題理解複核",
+      "summary": "2022詞表30-07未列ta，S466、467及S24有ta，保留版本及語境差別；04-19至24提供長幼與性別區分，S483、493含第一人稱長手足形式。S576天氣及季節語境辨識未通過。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；個別權利及AI另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-03",
+      "notes": "原始錄音索引 https://web.klokah.tw/text/sound/37070/587139.mp3 已嘗試開啟，未取得音訊，未聽辨。官方新版詞表及西群2022詞表文字核對，截圖失敗。既有研究JSON逐檔比對語別及來源層級；未完成全庫自由文字語義去重或族人審核。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=41",
+          "source_identifier": "30-07"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=5",
+          "source_identifier": "04-19至24"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "南王告別前輪誤判",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "S425; S21,S424; 30-07",
+      "summary": "前輪把告別誤判為拜訪；官方詞表及多個實際語境證實為告別公式。S425僅回查，不列新增。"
+    },
+    {
+      "topic": "知本親屬稱謂",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "S34; S443,S453",
+      "summary": "前輪未辨識哥哥。2026詞表04-20/21備註明列所有者人稱差異，第一人稱長手足稱謂不限定男性；S34僅回查。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API本輪存取失敗，使用固定XML。",
+    "原始音訊四筆未取得，未聽辨；新舊拼寫及地域差異仍需族人核對。",
+    "南王2007文獻親屬名詞分析不自動推廣其他三語別。",
+    "2026西群個別詞表未取得；告別句ta、ziya/ziyan的語法及口語限制待查。",
+    "自我複核：南王S526與建和S532主要語義吻合；知本S557僅辨識前往老師相關情境；西群S576未辨識春天及暖和。非獨立測驗，不保證未見。",
+    "《卑南語語法概論》只取得出版索引，正文未讀。"
+  ]
+}
