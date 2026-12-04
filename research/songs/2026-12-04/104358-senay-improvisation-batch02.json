@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "task": "songs",
+  "research_date": "2026-12-04",
+  "batch_id": "20261204-104358-senay-improvisation-batch02",
+  "records": [
+    {
+      "category": "songs",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "audio_catalog_record",
+      "dialect": null,
+      "original_title": "Senay(1)",
+      "alternate_titles": [],
+      "recording_date": null,
+      "melody": null,
+      "rhythm": null,
+      "accompaniment": null,
+      "lyrics": null,
+      "translation": null,
+      "timestamps": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "evidence_status": "source_verified",
+      "media_access": "metadata_only",
+      "performance_restrictions": null,
+      "id": "S-TMI-M0907616",
+      "title": "Senay(1)",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e3537ca9698b5f10acf489d37e95215c",
+      "source_identifier": "M0907616",
+      "tribes": [
+        "建和",
+        "知本"
+      ],
+      "performer_affiliation": [
+        "建和"
+      ],
+      "collection_places": [
+        "建和里",
+        "知本里"
+      ],
+      "period": "2007年度採集計畫；錄音日期未載",
+      "context": "一般歌舞類填詞歌謠；年祭為填詞題材，實際採錄場合不明。",
+      "summary": "館藏描述年祭主題的成對句式，內容包含新年感恩及舞蹈情境，並記述聲韻配合。",
+      "performers": [
+        "建和部落老人會"
+      ],
+      "contributors": {
+        "transcription": "陀沅錄",
+        "translation": "洪渟嵐",
+        "project": "台東縣台東市建和社區發展協會"
+      },
+      "vocabulary": [
+        {
+          "term": "puvati",
+          "source_gloss": "填詞"
+        },
+        {
+          "term": "‘ecev",
+          "source_gloss": "對仗"
+        }
+      ],
+      "vocal_form": "館方記載兩行對句；領答及聲部未載",
+      "dance_relation": "歌詞涉及舞蹈，不代表錄音時有舞蹈",
+      "notes": "Senay(1)為原館藏題名而非已證實的部落專名。部落標引與演唱群分列；未直接聆聽。"
+    },
+    {
+      "category": "songs",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "audio_catalog_record",
+      "dialect": null,
+      "original_title": "Senay(5)",
+      "alternate_titles": [],
+      "recording_date": null,
+      "melody": null,
+      "rhythm": null,
+      "accompaniment": null,
+      "lyrics": null,
+      "translation": null,
+      "timestamps": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "evidence_status": "source_verified",
+      "media_access": "metadata_only",
+      "performance_restrictions": null,
+      "id": "S-TMI-M0907620",
+      "title": "Senay(5)",
+      "source_url": "https://openmuseum.tw/muse/digi_object/485cdd0645e07a3445cef29627b534ae",
+      "source_identifier": "M0907620",
+      "tribes": [
+        "建和",
+        "知本"
+      ],
+      "performer_affiliation": [
+        "建和",
+        "知本"
+      ],
+      "collection_places": [
+        "建和里",
+        "知本里"
+      ],
+      "period": "2007年度採集計畫；錄音日期未載",
+      "context": "一般歌舞類填詞歌謠；特定場合未載。",
+      "summary": "館藏記錄三次演唱，兩位具不同部落背景的領唱者使用古語或同義異音詞構成對句，並有集體襯詞段。",
+      "performers": [
+        "建和老人會",
+        "洪春妹（建和）",
+        "黃玉惠（知本背景，婚後居建和，依館方說明）"
+      ],
+      "contributors": {
+        "transcription": "陀沅錄",
+        "translation": "洪渟嵐",
+        "project": "台東縣台東市建和社區發展協會"
+      },
+      "vocabulary": [
+        {
+          "term": "’ecev",
+          "source_gloss": "相搭配的詞彙"
+        }
+      ],
+      "vocal_form": "依館方：即興領唱與集體襯詞相接；中段為襯詞。",
+      "dance_relation": null,
+      "notes": "不可由演唱者籍屬推定全段語別或曲調起源；未直接聆聽。Senay(1)與Senay(5)是否同曲調尚未核。"
+    },
+    {
+      "category": "songs",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "audio_catalog_record",
+      "dialect": null,
+      "original_title": "即興曲",
+      "alternate_titles": [
+        "vada na snay bibawayan"
+      ],
+      "recording_date": null,
+      "melody": null,
+      "rhythm": null,
+      "accompaniment": null,
+      "lyrics": null,
+      "translation": null,
+      "timestamps": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "evidence_status": "source_verified",
+      "media_access": "metadata_only",
+      "performance_restrictions": null,
+      "id": "S-TMI-M0000077",
+      "title": "即興曲",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/f7f37e2d318bccb25a19a58757977372",
+      "source_identifier": "M0000077",
+      "tribes": [
+        "知本"
+      ],
+      "performer_affiliation": [
+        "知本"
+      ],
+      "collection_places": [
+        "知本里"
+      ],
+      "period": "1993（館藏出版欄）；採錄日期未載",
+      "context": "非儀式性生活聚會，歌唱交流。",
+      "summary": "館方描述即興實詞與集體襯詞形成反覆樂段，提供知本生活歌謠的獨立採錄案例。",
+      "performers": [
+        "館方標示：台東縣知本村卑南族"
+      ],
+      "contributors": {
+        "recording": "吳榮順",
+        "production": "吳榮順",
+        "publisher": "風潮有聲出版有限公司"
+      },
+      "vocal_form": "館方文字分析：A段領唱實詞、眾人襯詞；B段集體襯詞；全架構反覆五次。",
+      "notes": "保留館方異名拼寫；卑南語已載但細分語別未核。與2007年度計畫不同錄製來源，僅互證一般即興領答特徵，不證明同一曲調。未直接聆聽。"
+    }
+  ],
+  "corrections": [],
+  "supporting_sources": [
+    {
+      "title": "卑南族音樂",
+      "author": "賴靈恩",
+      "institution": "臺灣原住民族事典",
+      "source_identifier": "9948",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=31&id=9948&race=0&search=&writer=",
+      "checked_on": "2026-12-04",
+      "summary": "非儀式歌謠的即興填詞、古語、成對修辭及押韻概述；參考書目含陀沅錄研究，不能作完全獨立的逐曲驗證。",
+      "evidence_status": "source_verified"
+    },
+    {
+      "title": "卑南族歌舞音樂研究─以建和部落與知本部落為研究對象",
+      "author": "陀沅錄",
+      "source_identifier": "097TNUA5249001",
+      "source_url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22097TNUA5249001%22.&searchmode=basic",
+      "period": "2009",
+      "evidence_status": "indexed_abstract_only; direct opening captcha",
+      "checked_on": "2026-12-04",
+      "summary": "索引摘要指出部落間同類歌舞名稱不必然有相同音調、舞步；全文未核，且作者與2007採譜者相同，不作獨立互證。"
+    }
+  ],
+  "open_questions": [
+    "建和與知本語別分段、原始錄音時間、歌名是否為採錄者編號及各曲調關係未核。",
+    "原始音檔及可核驗時間碼未取得；不聲稱聽辨、採譜、速度或舞步。",
+    "確認puvati、’ecev及事典pungadangadan的在地詞義與適用範圍，不能直接視為等義或同語別。",
+    "追查2026-01-02建和傳習成果中的換工休息歌、編花歌與早期典藏配對，及前輪kemay calun。",
+    "個別文字、錄音、傳統權利仍待確認；不得直接發布或供AI訓練。"
+  ],
+  "deduplication": {
+    "method": "核對main根records.json及前輪songs研究檔的機構、識別碼、網址和記錄層級；與祭儀研究主題分離。",
+    "new_catalog_items": 3,
+    "duplicates_in_new_batch": 0,
+    "work_identity_confirmed": 0
+  },
+  "limitations": [
+    "未逐一核讀其他領域全部歷史批次；已檢視研究目錄、根索引、前輪歌謠及相鄰祭儀批次。",
+    "只有公開館藏文字索引；不包含歌詞、錄音、樂譜、祭儀操作或私人素材。"
+  ]
+}
