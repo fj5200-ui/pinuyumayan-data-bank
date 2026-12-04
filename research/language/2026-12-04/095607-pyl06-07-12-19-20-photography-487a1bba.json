@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "095607-photography-487a1bba",
+  "pyl": [
+    "PYL02",
+    "PYL06",
+    "PYL07",
+    "PYL12",
+    "PYL19",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-PHOTOGRAPHY-20261204",
+      "category": "language",
+      "title": "南王卑南語：攝影活動與相機詞彙研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S210,S212,S213,S659",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "日常會話教材：攝影興趣、山景、相機及拍照",
+      "summary": "攝影興趣、攜帶攝影機及作品展示的語境；器材稱呼取自完整會話，作品另有獨立詞彙證據。重疊構詞僅作待核假說。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "錄音參照 https://klokah.tw/extension/con_data/sound/38/sentence/38c18s7.mp3 本輪開啟失敗，未聽辨。僅保存來源索引與原創摘要；未查得獨立新版官方詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S214（遮蔽複核）"
+        },
+        {
+          "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/dc2dcb1346f991e62e38629df5da542d.pdf#page=15",
+          "source_identifier": "An Overview of Reduplication in Formosan Languages (2006), p.111, §2.7；南王一般構詞規則，非攝影詞逐詞分析"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-PHOTOGRAPHY-20261204",
+      "category": "language",
+      "title": "知本卑南語：攝影活動與相機詞彙研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S190,S192,S583,S586,S588,S694",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "日常會話教材：攝影興趣、山景、相機及拍照",
+      "summary": "攝影興趣與相機、拍照的多種詞形；獨立相機詞條及完整例句的PHON對長音字元出現星號，不能作真人音標。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "錄音參照 https://klokah.tw/extension/con_data/sound/39/word/39c18w9.mp3 本輪開啟失敗，未聽辨。僅保存來源索引與原創摘要；未查得獨立新版官方詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S199（遮蔽複核）"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-PHOTOGRAPHY-20261204",
+      "category": "language",
+      "title": "建和卑南語：攝影活動與相機詞彙研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S177,S565,S570,S671",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "日常會話教材：攝影興趣、山景、相機及拍照",
+      "summary": "攝影興趣及器材詞條；獨立詞條與前輪已收錄的S179相互補證。S671教材義包含持續拍照，不直接將同形詞義套入知本；S179缺AUDIO。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "錄音參照 https://klokah.tw/extension/con_data/sound/41/word/41c18w12.mp3 本輪開啟失敗，未聽辨。僅保存來源索引與原創摘要；未查得獨立新版官方詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S190（遮蔽複核）"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S179（前輪已收錄，僅回查）"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-PHOTOGRAPHY-20261204",
+      "category": "language",
+      "title": "西群卑南語：攝影活動與相機詞彙研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S194,S196,S593,S596",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "日常會話教材：攝影興趣、山景、相機及拍照",
+      "summary": "攝影興趣及山中拍攝語境；獨立攝影動詞與相機詞彙互證。不將器材、作品或攝影活動當成同一詞性。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "錄音參照 https://klokah.tw/extension/con_data/sound/40/word/40c18w10.mp3 本輪開啟失敗，未聽辨。僅保存來源索引與原創摘要；未查得獨立新版官方詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S206（遮蔽複核）"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "S179",
+      "summary": "第55輪測試未辨識攝影；本輪獨立詞條S565、S570及同段語境補證。無AUDIO元素，未聽辨。"
+    }
+  ],
+  "open_questions": [
+    "攝影相關詞形的確切詞根、詞綴與語態需各語別專門文獻。",
+    "Kakarayan首頁及meta/languages/corpora API無法開啟；未取得release。",
+    "相機借詞來源、拍照與攝影機語義界線待族人確認。",
+    "中文版語法概論正文、2026個別詞條及真人音訊未取得。",
+    "遮蔽複核：南王S214部分理解；知本S199近義（未辨漸進）；建和S190主要語義吻合；西群S206近義（未確定賞花）。不等於能力認證。"
+  ],
+  "audit": {
+    "base_commit": "67e3381b85aedd8b6aaa9a5740cccf8b4363654d",
+    "corpus_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+    "existing_research_files": 51,
+    "existing_language_files": 47,
+    "checked_S_records": 3167,
+    "primary_source_ids": 18,
+    "duplicate_cross_reference": 1,
+    "semantic_dedup_complete": false
+  }
+}
