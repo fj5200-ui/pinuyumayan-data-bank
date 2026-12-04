@@ -1157,5 +1157,73 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0907616",
+    "category": "songs",
+    "title": "Senay(1)",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e3537ca9698b5f10acf489d37e95215c",
+    "record_type": "audio_catalog_record",
+    "summary": "館藏描述年祭主題的成對句式，內容包含新年感恩及舞蹈情境，並記述聲韻配合。",
+    "tribes": [
+      "建和",
+      "知本"
+    ],
+    "source_identifier": "M0907616",
+    "year": "2007年度採集計畫；錄音日期未載",
+    "indigenous_term": "Senay(1)",
+    "text_license": null,
+    "media_license": null,
+    "notes": "Senay(1)為原館藏題名而非已證實的部落專名。部落標引與演唱群分列；未直接聆聽。 一般歌舞類填詞歌謠；年祭為填詞題材，實際採錄場合不明。 詳細證據：research/songs/2026-12-04/104358-senay-improvisation-batch02.json",
+    "source_checked_on": "2026-12-04",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0907620",
+    "category": "songs",
+    "title": "Senay(5)",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/485cdd0645e07a3445cef29627b534ae",
+    "record_type": "audio_catalog_record",
+    "summary": "館藏記錄三次演唱，兩位具不同部落背景的領唱者使用古語或同義異音詞構成對句，並有集體襯詞段。",
+    "tribes": [
+      "建和",
+      "知本"
+    ],
+    "source_identifier": "M0907620",
+    "year": "2007年度採集計畫；錄音日期未載",
+    "indigenous_term": "Senay(5)",
+    "text_license": null,
+    "media_license": null,
+    "notes": "不可由演唱者籍屬推定全段語別或曲調起源；未直接聆聽。Senay(1)與Senay(5)是否同曲調尚未核。 一般歌舞類填詞歌謠；特定場合未載。 詳細證據：research/songs/2026-12-04/104358-senay-improvisation-batch02.json",
+    "source_checked_on": "2026-12-04",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0000077",
+    "category": "songs",
+    "title": "即興曲",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/f7f37e2d318bccb25a19a58757977372",
+    "record_type": "audio_catalog_record",
+    "summary": "館方描述即興實詞與集體襯詞形成反覆樂段，提供知本生活歌謠的獨立採錄案例。",
+    "tribes": [
+      "知本"
+    ],
+    "source_identifier": "M0000077",
+    "year": "1993（館藏出版欄）；採錄日期未載",
+    "indigenous_term": "vada na snay bibawayan",
+    "text_license": null,
+    "media_license": null,
+    "notes": "保留館方異名拼寫；卑南語已載但細分語別未核。與2007年度計畫不同錄製來源，僅互證一般即興領答特徵，不證明同一曲調。未直接聆聽。 非儀式性生活聚會，歌唱交流。 詳細證據：research/songs/2026-12-04/104358-senay-improvisation-batch02.json",
+    "source_checked_on": "2026-12-04",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
