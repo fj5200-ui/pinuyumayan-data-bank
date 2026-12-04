@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "20261204-220435-pyl05-08-10-13-14-20-health-duration",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL08",
+    "PYL09",
+    "PYL10",
+    "PYL13",
+    "PYL14",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-HEALTH-DURATION-20261204",
+      "category": "language",
+      "title": "南王卑南語：疾病時長、症狀、配偶與檢查證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S168,S171,S596,S602,S603,S604,S605,S606",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "疾病時長、症狀、配偶與檢查",
+      "summary": "同一配偶詞的獨立釋義涵蓋妻、夫；疼痛與身體部位詞條支持頭腹痛語境，嘔吐詞條明示反覆。前輪S165漏譯腳痛。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；中央AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc；原錄音 https://klokah.tw/extension/con_data/sound/38/sentence/38c15s4.mp3 存取失敗，未聽辨。只存來源索引及原創摘要，不含完整原文、影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S85,S135,S140,S146,S905,S922",
+          "notes": "獨立詞表交叉參照，不計新增主要ID。"
+        },
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=114",
+          "source_identifier": "Teng 2008 §5.3.1.1–2; ex.41; pp.95–96",
+          "notes": "文字取得、截圖失敗。第三人稱領屬詞素與腹部名詞的原始分析；舊版轉寫不改寫。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S165",
+          "notes": "前輪錯誤回查，漏腳痛。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-HEALTH-DURATION-20261204",
+      "category": "language",
+      "title": "知本卑南語：疾病時長、配偶與檢查證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S151,S529,S530,S531,S532,S543",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "疾病時長、配偶與檢查",
+      "summary": "獨立詞條核對配偶與第二人稱配偶形式、多久或幾天、檢查與生病；S154前輪漏譯三種症狀，會話嘔吐形式與109年12月官方詞表27-04及學習詞表S786不同，保留異形不判誤植。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；中央AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc；原錄音 https://klokah.tw/extension/con_data/sound/39/sentence/39c15s4.mp3 存取失敗，未聽辨。只存來源索引及原創摘要，不含完整原文、影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S85,S93,S135,S140,S146,S786,S908,S922",
+          "notes": "獨立詞表交叉參照，不計新增主要ID。"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=20",
+          "source_identifier": "109年12月版27-04，第20頁",
+          "notes": "原頁影像確認吐的詞形，與S154異寫。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S154",
+          "notes": "前輪理解修正。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-HEALTH-DURATION-20261204",
+      "category": "language",
+      "title": "建和卑南語：頭腹疼痛、嘔吐及醫治證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S143,S517,S518,S519,S520,S521",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "頭腹疼痛、嘔吐及醫治",
+      "summary": "三個症狀獨立詞條與S143互證；S140前輪漏譯配偶生病，學習詞表S85提供配偶義，S924提供生病義，句內病程形式尚未作形態分析。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；中央AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc；原錄音 https://klokah.tw/extension/con_data/sound/41/sentence/41c15s4.mp3 存取失敗，未聽辨。只存來源索引及原創摘要，不含完整原文、影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S85,S93,S135,S140,S146,S788,S910,S924",
+          "notes": "獨立詞表交叉參照，不計新增主要ID。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S140",
+          "notes": "前輪理解修正。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-HEALTH-DURATION-20261204",
+      "category": "language",
+      "title": "西群卑南語：病程問句、症狀、看病及檢查證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S154,S157,S543,S544,S545,S546,S547,S549",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "病程問句、症狀、看病及檢查",
+      "summary": "病程問句與獨立配偶詞表相符；吐的詞表與會話形式不同，檢查與看病各有獨立詞條，不合併義項。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；中央AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc；原錄音 https://klokah.tw/extension/con_data/sound/40/sentence/40c15s4.mp3 存取失敗，未聽辨。只存來源索引及原創摘要，不含完整原文、影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S85,S93,S135,S140,S146,S785,S907,S921",
+          "notes": "獨立詞表交叉參照，不計新增主要ID。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_identifier": "S165",
+      "summary": "補足腳痛原因，非僅不能騎車。"
+    },
+    {
+      "dialect": "Zhiben",
+      "source_identifier": "S154",
+      "summary": "補足頭疼、嘔吐、腹疼三項症狀；官方詞表吐義異形待核。"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "S140",
+      "summary": "補足配偶及生病語境。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁、meta/languages/corpora靜態API均無法透過網頁工具存取，API契約及ePark README已回讀。四語別日常會話3167 S層紀錄及學習詞表4364 S層紀錄，不是單詞數。",
+    "回讀60份族語與6份其他研究JSON，既有424筆族語索引；本批28個主要ID按同語別、日常會話路徑、明示S編號檢查主要與cross_references欄位未命中；未完整展開範圍、其他欄位或跨來源語義。",
+    "遮蔽複核南王S166漏辨載人方向，知本S155辨識到醫院檢查；建和S144及西群S158同為平行題，不計獨立樣本。不能保證未見。",
+    "新版詞表入口、認證索引及2024公告已讀；未重新核讀新版附件及中文版語法正文。四筆錄音存取失敗，未聽辨。",
+    "下一輪：配偶領屬、人稱角色、病程時間、醫療動詞及音訊封存單件。"
+  ]
+}
