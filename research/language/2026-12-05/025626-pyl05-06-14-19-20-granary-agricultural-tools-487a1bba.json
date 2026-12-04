@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "025626-pyl05-06-14-19-20-granary-agricultural-tools-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL14",
+    "PYL19",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CULTURE-NANWANG-GRANARY-20261205",
+      "category": "language",
+      "title": "南王卑南語：穀倉及農具名稱",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Nanwang_Puyuma:S342,S348,S569",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark引用2020；實際教材版本未標明",
+      "context": "文化篇農具與穀倉；學習詞表建築類",
+      "summary": "文化篇區別穀物收藏空間與農具收藏空間；農具列舉含牛犁、鐵耙、切割耙，風鼓相關形式與早期官方詞表存在差異。存在句可與南王語法文獻對照。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅公開來源索引與原創摘要；錄音來源 https://web.klokah.tw/text/sound/25642/424042.mp3 本輪存取失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S448",
+          "notes": "詞表穀倉；交叉參照，不列新增主要ID"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=45",
+          "source_identifier": "15-09,15-10,15-12",
+          "notes": "舊詞表文字；截圖未取得"
+        },
+        {
+          "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/64cf1087015635a472c1f7e130c414d9.pdf#page=9",
+          "source_identifier": "Zeitoun 2024 p725 ex12–13, citing Teng 2008",
+          "notes": "正文可讀，截圖未取得；僅南王對照"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-ZHIBEN-GRANARY-20261205",
+      "category": "language",
+      "title": "知本卑南語：穀倉及農具名稱",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Zhiben_Puyuma:S628,S632,S701",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark引用2020；實際教材版本未標明",
+      "context": "文化篇農具與穀倉；學習詞表建築類",
+      "summary": "文化篇獨立詞條涵蓋倉庫、風鼓機、牛犁；倉庫與學習詞表穀倉使用同形；風鼓機詞條含括號形式，是否借詞待查。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅公開來源索引與原創摘要；錄音來源 https://web.klokah.tw/extension/cu_data/audio/39/39_13_V5.mp3 本輪存取失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S448",
+          "notes": "詞表穀倉；交叉參照，不列新增主要ID"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-JIANHE-GRANARY-20261205",
+      "category": "language",
+      "title": "建和卑南語：穀倉及農具名稱",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Jianhe_Puyuma:S193,S624,S634",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark引用2020；實際教材版本未標明",
+      "context": "文化篇農具與穀倉；學習詞表建築類",
+      "summary": "文化篇獨立詞條及建築語境相互支持穀倉、風鼓機；2026詞表15-06為鐵耙，與其他語別相近但不裁定發音。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅公開來源索引與原創摘要；錄音來源 https://web.klokah.tw/extension/cu_data/audio/41/41_13_V12.mp3 本輪存取失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S449",
+          "notes": "詞表穀倉；交叉參照，不列新增主要ID"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=35",
+          "source_identifier": "2026版 p35 15-06",
+          "notes": "文字取得、截圖失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-XIQUN-GRANARY-20261205",
+      "category": "language",
+      "title": "西群卑南語：穀倉及農具名稱",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Xiqun_Puyuma:S132,S522,S523",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark引用2020；實際教材版本未標明",
+      "context": "文化篇農具與穀倉；學習詞表建築類",
+      "summary": "文化篇穀倉語境與學習詞表使用不同名稱；獨立脫穀機及風鼓機詞條提供明確對應。初鹿舊詞表另列穀倉及篩穀器具異形，不概括西群。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅公開來源索引與原創摘要；錄音來源 https://web.klokah.tw/extension/cu_data/audio/40/40_13_V5.mp3 本輪存取失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S447",
+          "notes": "詞表穀倉；交叉參照，不列新增主要ID"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_3.pdf#page=38",
+          "source_identifier": "15-09,15-12",
+          "notes": "舊初鹿教材文字，截圖失敗；不代表全部西群"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "S338,S342,S569",
+      "summary": "補足早期農具收藏及穀倉與農具倉庫的區別。"
+    },
+    {
+      "dialect": "Zhiben",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "S182,S632",
+      "summary": "以獨立風鼓機詞條補證前輪漏譯；其他漁具逐詞對應尚未確認。"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "S201",
+      "summary": "前輪漏辨收割期與蝦，依原譯補足；既有12月3日研究已收錄，不重計。"
+    },
+    {
+      "dialect": "Xiqun",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "S136,S522,S523",
+      "summary": "以獨立詞條補足脫穀、風鼓機語義；牛犁、鐵耙依教材及其他語境回查。"
+    }
+  ],
+  "open_questions": [
+    "固定前輪commit ef966359670d752dba5bb32afe06ea3c50c0cccd：71份研究JSON，65份族語444筆、其他51筆；根索引64筆、來源8筆。",
+    "文化篇3900及學習詞表4364筆S層，共8264；不是單詞數。12主要ID與4測試ID按同語別同子語料明示ID、主要來源及結構化交叉參照核對65份，無命中；範圍及自由文字、修正欄位和跨來源語義未完整查重。既有12月3日農具鐮刀、鋤頭和收割詞條不重計。",
+    "先取族語後取中文：南王S291僅辨存在列舉，漏全部稻米名稱；知本S106辨竊盜及限制，但漏聖經語境與財物列舉；建和S250辨介紹與當面稱呼母親，未完整辨識領屬差異；西群S84辨男子會所及女性限制，未完整理解急難處理理由。非正式能力認證，未能保證模型從未接觸。",
+    "Kakarayan首頁及meta/languages/corpora存取失敗；API契約與ePark README可讀；新版E樂園、2026詞表入口、認證、2024書寫公告、中文語法概論入口與西群教學索引可讀；中文語法正文未讀。",
+    "待查西群2026官方個別詞條、風鼓與倉庫語義差異、農具音文驗證、稻米類別及稱謂語用；不將一般教材的會所敘述直接推及各部落。"
+  ]
+}
