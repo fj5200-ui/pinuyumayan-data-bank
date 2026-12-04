@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "130404-meeting-gift-standard-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL09",
+    "PYL10",
+    "PYL12",
+    "PYL19",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-MEETING-GIFT-STANDARD-20261204",
+      "category": "language",
+      "title": "南王卑南語：會議、語言能力與贈禮會話索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S90,S98,S99,S106,S107,S480,S495,S506",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "生活會話篇會議及贈禮交際，詞表交叉參照及非平行理解複核",
+      "summary": "會議與討論獨立詞條補證前輪會議語境；語言能力回應區別感謝和自謙。禮物詞組與贈送動詞分開。S107遮蔽理解核心正確。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README 記載 CC BY-NC-SA 4.0，另受中央授權條款限制；不等同 AI 訓練授權",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始詞條錄音 https://klokah.tw/extension/con_data/sound/38/word/38c8w3.mp3 存取失敗、未聽辨；僅公開來源索引及原創短摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S649,S1044"
+        },
+        {
+          "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128334.php",
+          "source_identifier": "公開問候教材第1、2項"
+        },
+        {
+          "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=89",
+          "source_identifier": "印刷p.87 項171，原頁影像核對贈送義"
+        },
+        {
+          "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/578ae20b2b3d17ab6e76dacac884ac16.pdf#page=8",
+          "source_identifier": "Aldridge p.8 ex.14–15；引Teng 2008；原頁影像核對，名詞化與限定動詞不等同，未直接分析本輪會議詞形"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E7%A0%94%E7%99%BC%E7%B5%84/%E6%96%B0%E8%A9%9E/110%E5%B9%B4%E5%BA%A6%E6%B3%95%E8%A6%8F%E7%BF%BB%E8%AD%AF-%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E6%95%99%E8%82%B2%E6%B3%95.pdf#page=113",
+          "source_identifier": "110年12月版第7–8條附近；卑南族章，未明示語別，不作南王專屬證據，截圖失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-MEETING-GIFT-STANDARD-20261204",
+      "category": "language",
+      "title": "知本卑南語：會議、語言能力與贈禮會話索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S80,S87,S91,S93,S439,S448,S547",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "生活會話篇會議及贈禮交際，詞表交叉參照及非平行理解複核",
+      "summary": "會議與語言標準獨立詞條補證；贈送與盤纏／禮物語義分開。S91理解地名、昨日與送老師，但未辨麻糬。會議詞PHON含未映射字元。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README 記載 CC BY-NC-SA 4.0，另受中央授權條款限制；不等同 AI 訓練授權",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始詞條錄音 https://klokah.tw/extension/con_data/sound/39/word/39c9w1.mp3 存取失敗、未聽辨；僅公開來源索引及原創短摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S649"
+        },
+        {
+          "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128328.php",
+          "source_identifier": "公開問候教材第1、2項"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=32",
+          "source_identifier": "2022年4月1日公告版25-24，文字支持贈送；截圖失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-MEETING-GIFT-STANDARD-20261204",
+      "category": "language",
+      "title": "建和卑南語：會議、語言能力與贈禮會話索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S74,S80,S81,S83,S409,S425,S433,S531",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "生活會話篇會議及贈禮交際，詞表交叉參照及非平行理解複核",
+      "summary": "會議及開會同形詞有不同教材義項；名產獨立詞條支持前輪S87；標準回應有否定語境。S83漏辨祖母教學與放假。既有捕魚S755的網具詞形另有未細分語別的借詞文獻支持。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README 記載 CC BY-NC-SA 4.0，另受中央授權條款限制；不等同 AI 訓練授權",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始詞條錄音 https://klokah.tw/extension/con_data/sound/41/word/41c9w11.mp3 存取失敗、未聽辨；僅公開來源索引及原創短摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S651"
+        },
+        {
+          "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128302.php",
+          "source_identifier": "公開問候教材第1、2項"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S755（既有回查）"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/achievement/103_loanword/download/103loanword_5.pdf#page=5",
+          "source_identifier": "Yedda Palemeq 2014 p.5 #4 ami；卑南語總表，未標語別；原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-MEETING-GIFT-STANDARD-20261204",
+      "category": "language",
+      "title": "西群卑南語：會議、語言能力與贈禮會話索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S78,S82,S95,S96,S438,S454,S464",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "生活會話篇會議及贈禮交際，詞表交叉參照及非平行理解複核",
+      "summary": "會議、標準及禮物均有獨立詞條；S454支持既有S89自謙句。S96遮蔽理解核心吻合。贈送與禮物名稱分開；會議詞PHON含星號，未驗證發音。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README 記載 CC BY-NC-SA 4.0，另受中央授權條款限制；不等同 AI 訓練授權",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始詞條錄音 https://klokah.tw/extension/con_data/sound/40/word/40c9w3.mp3 存取失敗、未聽辨；僅公開來源索引及原創短摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S648"
+        },
+        {
+          "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128336.php",
+          "source_identifier": "公開問候教材第1、2項"
+        },
+        {
+          "source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-000069/",
+          "source_identifier": "西群生活說族語課程索引；未聽辨"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "既有情境族語S755；2014卑南語借詞表p.5 #4",
+      "summary": "原句網具語境已回讀；2014調查獨立收錄同形詞為網子、詞源日語。提升詞義支持度，不以未標語別的總表證明建和專屬詞源或取代其他網具名稱。",
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/achievement/103_loanword/download/103loanword_5.pdf#page=5"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "日常會話S81,S87；S433；臺東大學問候第2項",
+      "summary": "獨立名產詞條補證前輪；感謝在公開問候教材和生活會話中使用不同形式，不能一律將其中一式視為錯誤。"
+    },
+    {
+      "dialect": "Nanwang",
+      "source_identifier": "日常會話S99,S107；臺東大學問候第2,13項",
+      "summary": "感謝與見面愉悅語境保留；不客氣的回應有獨立完整句支持。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API均存取失敗；未取得release_id。API契約與原始ePark README已讀。",
+    "三語別會議借詞詞源未由卑南語2014總表確認；不得用其他族語的借詞資料充當直接證據。",
+    "中文語法概論閱讀頁無正文；原始音訊四筆未成功取得、未聽辨。",
+    "遮蔽測試南王S107及西群S96核心吻合，知本S91漏辨麻糬，建和S83漏辨祖母及放假；非獨立能力認證。",
+    "完整語義、自由文字、範圍識別碼去重及2026四語別個別詞表仍未完成。"
+  ],
+  "audit": {
+    "base_head": "8f4b1ffffe441bf80a0153adf7d64299cf76807d",
+    "corpus_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+    "existing_language_files": 51,
+    "existing_language_records": 388,
+    "existing_other_research_files": 6,
+    "existing_other_research_records": 51,
+    "checked_S_records": 7531,
+    "additional_targeted_context_id": "Jianhe:S755",
+    "primary_source_ids": 30,
+    "vocabulary_cross_references": 5,
+    "prior_round_test_ids_reused_only": 4,
+    "semantic_dedup_complete": false,
+    "root_records": 64,
+    "root_sha": "9c0868ad0d07adbc287b04abd1fab5b7dcfad029"
+  }
+}
