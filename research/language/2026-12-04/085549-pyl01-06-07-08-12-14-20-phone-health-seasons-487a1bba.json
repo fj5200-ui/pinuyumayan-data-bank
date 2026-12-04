@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "085549-phone-health-seasons-487a1bba",
+  "pyl": [
+    "PYL01",
+    "PYL02",
+    "PYL04",
+    "PYL06",
+    "PYL07",
+    "PYL08",
+    "PYL10",
+    "PYL12",
+    "PYL14",
+    "PYL19",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-PHONE-HEALTH-SEASONS-20261204",
+      "category": "language",
+      "title": "南王卑南語：電話、身體健康及季節疑問研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S188,S191,S207,S216,S314",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "日常會話：電話聯絡、身體健康、戶外活動、季節",
+      "summary": "補查電話留言、轉交聯絡資訊及接聽、健康與自然、全年季節偏好之語境。名字、身體、電話詞表另參照。2008年南王語法專著第165–166頁區別同形使動與非使動前綴；本輪健康句未有逐詞分析。既有電話問候S180僅回查。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始錄音 https://klokah.tw/extension/con_data/sound/38/sentence/38c18s4.mp3 本輪嘗試開啟失敗，未聽辨。僅保存公開索引及原創摘要；不含教材中的人名電話號碼、完整原文或影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S105,S138,S311"
+        },
+        {
+          "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128334.php",
+          "source_identifier": "問候詞彙第10、11項；語境補證；未聽辨"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S184（遮蔽複核）"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S180（既有回查）"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/B2B42DBDE795CEE4F1902311059684DE-info.html",
+          "source_identifier": "113年核定書寫系統附件印刷頁46–47，原頁影像核對"
+        },
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/content#page=183",
+          "source_identifier": "Teng 2008 §9.2.1.1 pp.165–166；文字核對，截圖失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-PHONE-HEALTH-SEASONS-20261204",
+      "category": "language",
+      "title": "知本卑南語：電話、身體健康及季節疑問研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S170,S194,S280,S545",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "日常會話：電話聯絡、身體健康、戶外活動、季節",
+      "summary": "電話留言、通話及季節列舉；健康句S187作前輪理解缺口補證。日常會話電話詞形有長音符號，PHON欄有星號未映射；學習詞表電話寫法不同，不覆寫。S545是詞彙層內容但原始容器為S。臺東大學健康問候補證。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始錄音 https://klokah.tw/extension/con_data/sound/39/sentence/39c18s4.mp3 本輪嘗試開啟失敗，未聽辨。僅保存公開索引及原創摘要；不含教材中的人名電話號碼、完整原文或影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S105,S138,S312"
+        },
+        {
+          "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128328.php",
+          "source_identifier": "問候詞彙第10、11項；語境補證；未聽辨"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S186（遮蔽複核）"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S187（既有回查）"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/B2B42DBDE795CEE4F1902311059684DE-info.html",
+          "source_identifier": "113年核定書寫系統附件印刷頁46–47，原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-PHONE-HEALTH-SEASONS-20261204",
+      "category": "language",
+      "title": "建和卑南語：電話、身體健康及季節疑問研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S158,S174,S181,S264,S691,S696",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "日常會話：電話聯絡、身體健康、戶外活動、季節",
+      "summary": "電話留言、健康、季節偏好及持續通話語境；S691與S696為獨立詞彙內容而置於S層，提供動作及名詞對照。健康句的使動相關詞組原文有空格，不套用南王構詞。臺東大學健康問候補證。測試S179無AUDIO元素。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始錄音 https://klokah.tw/extension/con_data/sound/41/sentence/41c18s4.mp3 本輪嘗試開啟失敗，未聽辨。僅保存公開索引及原創摘要；不含教材中的人名電話號碼、完整原文或影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S105,S138,S312"
+        },
+        {
+          "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128302.php",
+          "source_identifier": "問候詞彙第10、11項；語境補證；未聽辨"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S179（遮蔽複核）"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/B2B42DBDE795CEE4F1902311059684DE-info.html",
+          "source_identifier": "113年核定書寫系統附件印刷頁46–47，原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-PHONE-HEALTH-SEASONS-20261204",
+      "category": "language",
+      "title": "西群卑南語：電話、身體健康及季節疑問研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S174,S191,S286,S557",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "日常會話：電話聯絡、身體健康、戶外活動、季節",
+      "summary": "電話留言、登山與健康、通話動作；季節疑問S198作前輪缺口補證，不重複新增。S557為詞彙內容但原始容器為S。臺東大學問候健康用語與日常會話互補，部落分布未明。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始錄音 https://klokah.tw/extension/con_data/sound/40/sentence/40c18s4.mp3 本輪嘗試開啟失敗，未聽辨。僅保存公開索引及原創摘要；不含教材中的人名電話號碼、完整原文或影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S105,S138,S310"
+        },
+        {
+          "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128336.php",
+          "source_identifier": "問候詞彙第10、11項；語境補證；未聽辨"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S200（遮蔽複核）"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S198（既有回查）"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/B2B42DBDE795CEE4F1902311059684DE-info.html",
+          "source_identifier": "113年核定書寫系統附件印刷頁46–47，原頁影像核對"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "前輪三個理解缺口",
+      "summary": "南王S180電話問候已在2026-12-03收錄，不新增；知本S187健康、西群S198季節疑問已於第54輪測試收錄，補證原始日常會話及臺東大學健康問候。",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml"
+    },
+    {
+      "topic": "南王書寫系統及自動PHON",
+      "summary": "2024核定頁46–47明定南王舊lr改ll表[l]，其他三語別lr表[ɮ]，四語別l表[ɭ]；d有語別及地域差異。借詞可用額外字母。知本日常會話電話長音符號對應PHON星號，非真人轉寫，不推定發音。",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/B2B42DBDE795CEE4F1902311059684DE-info.html"
+    },
+    {
+      "topic": "語法來源版本與同形前綴",
+      "summary": "ANU官方典藏是2008年出版專著，不等同2007年博士論文或中文概論。第165–166頁區別使動pa-ka-及同形非使動paka-；不可見字即判使動，其他語別健康句未有直接形態分析。",
+      "source_url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/content#page=183"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁與meta/languages/corpora API存取失敗；API契約、固定ePark README已讀。",
+    "原語會2026下載入口及認證教材索引已開，未核讀本輪新版個別詞條。中文語法概論電子書閱讀器無正文。",
+    "本輪實際回讀日常會話3167個S層與學習詞表4364個S層，共7531；不等於單詞數。本輪未重讀情境族語。",
+    "遮蔽複核：南王S184辨識學校、下個月及部落活動但漏祭典；知本S186爬山有多項益處吻合；建和S179未辨識相機及拍攝；西群S200為何吻合。非獨立語言能力驗收。",
+    "既有47份語言JSON、4份其他研究JSON已回讀；主要及cross_references欄直接S識別碼按語別子語料比對，既有3個日常會話ID回查排除；範圍與自由文字及跨源語義尚未完整去重。",
+    "四份健康音訊未聽辨；建和S179無音訊元素，不能認定錄音不存在於其他來源。下一輪相機、攝影、季節詞形與使動跨語別研究。"
+  ]
+}
