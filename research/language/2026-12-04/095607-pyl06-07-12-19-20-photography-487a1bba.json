@@ -149,11 +149,13 @@
   "audit": {
     "base_commit": "67e3381b85aedd8b6aaa9a5740cccf8b4363654d",
     "corpus_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
-    "existing_research_files": 51,
-    "existing_language_files": 47,
+    "existing_research_files": 52,
+    "existing_language_files": 48,
     "checked_S_records": 3167,
     "primary_source_ids": 18,
     "duplicate_cross_reference": 1,
-    "semantic_dedup_complete": false
+    "semantic_dedup_complete": false,
+    "existing_language_records": 376,
+    "dedup_method": "四語別、日常會話子語料及識別碼字串比對；不保證範圍或語義去重"
   }
 }
