@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "20261204-150110-dance-difficulty-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL10",
+    "PYL12",
+    "PYL18",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-DANCE-DIFFICULTY-20261204",
+      "category": "language",
+      "title": "南王卑南語：舞蹈學習、難易程度及所有者語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S328,S332,S333",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "生活會話篇第28課舞蹈學習及難易程度；詞表交叉參照",
+      "summary": "舞蹈難易問句中第二人稱複數所有者形式，及學習歌唱、舞步難易的語境；2005／2008人稱代詞文獻表列南王形式，跨語別不推定同一格位功能。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0，另受中央授權條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "來源錄音 https://klokah.tw/extension/con_data/sound/38/sentence/38c28s9.mp3 存取失敗，未聽辨；僅索引及摘要。S為XML S層，識別碼在個別文件中為數字。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S679,S894,S985"
+        },
+        {
+          "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/ee830aa8100e7313cbf5444f1584e2c1.pdf#page=8",
+          "source_identifier": "p.172 Table 9, 原頁影像核對"
+        },
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/content#page=81",
+          "source_identifier": "Teng 2008 p.63 Table 4.5, 搜尋頁文字；全文開啟失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-DANCE-DIFFICULTY-20261204",
+      "category": "language",
+      "title": "知本卑南語：舞蹈學習、難易程度及所有者語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S295,S296,S513,S733",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "生活會話篇第28課舞蹈學習及難易程度；詞表交叉參照",
+      "summary": "舞步難易會話與價格難易共用相關詞形；兩個詞條的拼寫及釋義不同。跳舞的學習詞表與會話動詞形式亦不同；109年12月官方詞表中級26-02支持獨立詞條，尚未釐清各詞形的語義範圍。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0，另受中央授權條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "來源錄音 https://klokah.tw/extension/con_data/sound/39/sentence/39c28s7.mp3 存取失敗，未聽辨；僅索引及摘要。S為XML S層，識別碼在個別文件中為數字。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S679,S894"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=18",
+          "source_identifier": "109年12月版 p.18 26-02，原頁核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-DANCE-DIFFICULTY-20261204",
+      "category": "language",
+      "title": "建和卑南語：舞蹈學習、難易程度及所有者語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S277,S279,S720",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "生活會話篇第28課舞蹈學習及難易程度；詞表交叉參照",
+      "summary": "學習唱歌問句與舞步難易問句；獨立跳舞詞條支持會話動詞。2026官方詞表搜尋文字亦支持26-02。格位合流研究顯示說話者差異，不用該研究推定本句人稱代詞的完整分析。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0，另受中央授權條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "來源錄音 https://klokah.tw/extension/con_data/sound/41/sentence/41c28s7.mp3 存取失敗，未聽辨；僅索引及摘要。S為XML S層，識別碼在個別文件中為數字。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S681,S896"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=48",
+          "source_identifier": "2026公告版 p.48 26-02，搜尋文字，截圖失敗"
+        },
+        {
+          "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=5",
+          "source_identifier": "Watty et al. 2025 p.68 Table 1，原頁影像核對；名詞組標記非人稱代詞表"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-DANCE-DIFFICULTY-20261204",
+      "category": "language",
+      "title": "西群卑南語：舞蹈學習、難易程度及所有者語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S305,S630,S747",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "生活會話篇第28課舞蹈學習及難易程度；詞表交叉參照",
+      "summary": "前輪舞步難易理解缺口：相鄰完整會話與容易、舞蹈獨立詞條提供語境補證；S304已有索引，不重複新增。第二人稱複數所有者語境明確，但缺乏西群個別代詞分析的直接文獻。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0，另受中央授權條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "來源錄音 https://klokah.tw/extension/con_data/sound/40/sentence/40c28s9.mp3 存取失敗，未聽辨；僅索引及摘要。S為XML S層，識別碼在個別文件中為數字。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S893"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Xiqun",
+      "source_identifier": "S304,S305,S630,S747",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "summary": "回查S304難易及所有者理解缺口；S305及獨立詞條支持難易對比及舞蹈義，S304不重複新增。"
+    },
+    {
+      "dialect": "Zhiben",
+      "source_identifier": "S295,S296,S513,S733",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "summary": "與第52輪議價研究交叉參照；難度與價值義須分開，保留各詞形，不自動同義化。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁、meta/languages/corpora API均存取失敗；API契約及固定README已回讀。",
+    "四筆錄音皆存取失敗，未聽辨；封存音訊未下載。",
+    "四語別舞蹈詞形及重疊、-an分析尚缺逐詞文獻，尤其西群及建和代詞。",
+    "南王2008語法表文字可見但正文入口失敗；中文語法概論只開啟入口；2026詞表資源頁可見，建和個別詞條僅文字。",
+    "自我複核先讀取S329/S297/S280/S306各自族語欄，再取得答案；前者誤判聚會／交談細節，知本近義，建和漏辨牽手，西群主要語義吻合但方式不精確。測試未完成全庫先行查重，不視為未見過的獨立測驗。",
+    "僅主要識別碼及結構化交叉參照中的明示S編號比對；未全面展開範圍及語義去重。"
+  ],
+  "audit": {
+    "prior_language_files": 53,
+    "prior_language_records": 396,
+    "other_research_files": 6,
+    "other_research_records": 51,
+    "root_records": 64,
+    "root_blob_sha": "9c0868ad0d07adbc287b04abd1fab5b7dcfad029",
+    "new_indexes": 4,
+    "primary_ids": 13,
+    "existing_primary_ids_excluded": 1,
+    "correction_groups": 2,
+    "review_required": 4,
+    "xml_s_rows_read": 7531,
+    "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc"
+  }
+}
