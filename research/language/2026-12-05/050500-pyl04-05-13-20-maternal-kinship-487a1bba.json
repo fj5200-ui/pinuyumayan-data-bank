@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "050500-pyl04-05-13-20-maternal-kinship-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL05",
+    "PYL09",
+    "PYL13",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CULTURE-NANWANG-MATERNAL-KINSHIP-20261205",
+      "category": "language",
+      "title": "南王卑南語：母輩介紹與呼語",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Nanwang_Puyuma:S447,S448",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "文化篇公開親屬稱謂",
+      "summary": "母輩稱呼不限生母；父系及母系母輩的介紹式區別親屬關係，直接呼語一致。南王學術文獻亦指出特定長輩親屬詞與年幼手足的名詞格位不同。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引及原創短摘要。https://web.klokah.tw/text/sound/25653/424294.mp3 存取失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S444–S446",
+          "notes": "父輩範圍補證；不計入主識別碼。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=10",
+          "source_identifier": "p10 04-25,04-26",
+          "notes": "早期官方詞表原頁核對。"
+        },
+        {
+          "source_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma%2C%20A%20Reference%20Grammar%20of%20%28Teng%29.pdf#page=100",
+          "source_identifier": "2007 thesis p74, ex17, footnote4",
+          "notes": "原頁影像核對；南王個人名詞及普通名詞差異。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-ZHIBEN-MATERNAL-KINSHIP-20261205",
+      "category": "language",
+      "title": "知本卑南語：母輩介紹與呼語",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Zhiben_Puyuma:S262,S263,S678",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "文化篇公開親屬稱謂",
+      "summary": "父母雙方女性親屬可使用母輩呼語；獨立詞條與官方早期詞表支持，年長及年幼的介紹式仍區分。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引及原創短摘要。https://web.klokah.tw/text/sound/27709/460410.mp3 存取失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=3",
+          "source_identifier": "109年12月版 p3 04-02,04-26",
+          "notes": "原頁影像確認。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-JIANHE-MATERNAL-KINSHIP-20261205",
+      "category": "language",
+      "title": "建和卑南語：母輩介紹與呼語",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Jianhe_Puyuma:S254,S255",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "文化篇公開親屬稱謂",
+      "summary": "母輩介紹式分父系及母系參照，並列年長和年幼形式，直接呼稱不區分；原句使用的父母詞形與相鄰介紹父母課文形式不完全一致，保留來源，不推定同義或拼寫錯誤。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引及原創短摘要。https://web.klokah.tw/text/sound/27117/446007.mp3 存取失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S249,S250",
+          "notes": "前輪既有父母介紹語境，非新增。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-XIQUN-MATERNAL-KINSHIP-20261205",
+      "category": "language",
+      "title": "西群卑南語：母輩介紹與呼語",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Xiqun_Puyuma:S180,S181",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "文化篇公開親屬稱謂",
+      "summary": "母輩介紹式分父系及母系參照，保留相對年齡資訊；直接呼語相同。2022年官方詞表文字支持母輩用語，不將西群概括為初鹿或任何單一部落。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引及原創短摘要。https://web.klokah.tw/text/sound/27769/461101.mp3 存取失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=6",
+          "source_identifier": "2022-04-01 p6 04-26",
+          "notes": "正文索引取得，截圖失敗；非2026版。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "S444–S446",
+      "summary": "第74輪未完成南王父輩範圍確認，本輪補足父親年長與年幼同輩及舅舅的直接呼語。"
+    },
+    {
+      "dialect": "Zhiben",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "S107",
+      "summary": "第74輪否定意願理解缺口：教材描述偷竊者不願接近眾人，而非一般空間否定；完整構詞尚待證據。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及三靜態API未能存取；API契約、固定ePark README與四份文化篇XML取得。新版E樂園、2026詞表入口、認證索引、書寫公告及西群教學索引取得；2024附件未重新核讀；中文語法概論正文及ANU英文書下載未取得，2007論文第74頁影像補證。",
+    "原始文化篇S層3900筆，非獨立單詞數。固定前輪commit 726c4d389e428bfe5951860d896b6f2e18792b94：73份研究JSON（67族語452筆，其他51筆）。根64筆；查重採相同語別、來源路徑與明示S編號及常見範圍格式，主識別碼9筆無命中。未完整自由文字、語義查重。",
+    "自我複核先讀原文後讀中文：南王S475辨夫妻相互關係，未完全辨尊重信任；建和S290辨部落及建物，未辨氏族單位。知本S107、西群S86為既有缺口回查，不計作新題。未完成兩個新測試識別碼全庫事前查重，不是未見能力測試。",
+    "西群2026個別詞表仍未取得；官方2022版文字替代，原頁截圖失敗。四語別音訊未聽辨。下一步查第二、第三人稱親屬詞、姻親及否定意願，分別驗證名詞類別。"
+  ]
+}
