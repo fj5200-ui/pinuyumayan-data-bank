@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-04",
+  "batch_id": "230424-pyl04-05-06-08-20-transport-care-roles-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL08",
+    "PYL12",
+    "PYL13",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-TRANSPORT-CARE-ROLES-20261204",
+      "category": "language",
+      "title": "南王卑南語：載送者、受載者及照顧證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S166,S176,S177,S608",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "載送者、受載者及照顧",
+      "summary": "S166 載送提議中的第一人稱意願屬格及第二人稱主格有南王語法文獻支持；S176–177 照顧與送孩子上學，S608 獨立送去義項。未直接證實該載送動詞的全部詞素。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；中央AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc。原音訊來源 https://klokah.tw/extension/con_data/sound/38/sentence/38c14s11.mp3；未聽辨。僅索引及原創摘要，不存完整語料。",
+      "cross_references": [
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=131",
+          "source_identifier": "Teng 2008 §6.3.2.2, pp.113–114, ex.30–33",
+          "notes": "正文取得、截圖失敗；第一人稱意願與非現實構式。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-TRANSPORT-CARE-ROLES-20261204",
+      "category": "language",
+      "title": "知本卑南語：照顧及送孩子證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S159,S160,S535,S537",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "照顧及送孩子",
+      "summary": "照顧及送去在完整家庭分工對話及獨立詞條互證；新版官方詞表25-15維持相關詞形但中文義項由送客人改為送、寄。不得套用南王詞綴分析。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；中央AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc。原音訊來源 https://klokah.tw/extension/con_data/sound/39/sentence/39c15s10.mp3；未聽辨。僅索引及原創摘要，不存完整語料。",
+      "cross_references": [
+        {
+          "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=17",
+          "source_identifier": "109年12月版 25-15,25-28, p.17",
+          "notes": "原頁影像核對；送客與接人為不同詞條。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=45",
+          "source_identifier": "2026年公告版 25-15, p.45",
+          "notes": "文字取得，原頁影像失敗；送、寄。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-TRANSPORT-CARE-ROLES-20261204",
+      "category": "language",
+      "title": "建和卑南語：照顧、送學及交通目的地證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S137,S148,S149,S505,S523,S526",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "照顧、送學及交通目的地",
+      "summary": "S137 教材詢問搭計程車到車站，與南王在車站叫車語境不同。S148–149 及詞條S523、S526支持照顧與送去；不得以語序單獨確定施受事。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；中央AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc。原音訊來源 https://klokah.tw/extension/con_data/sound/41/sentence/41c14s8.mp3；未聽辨。僅索引及原創摘要，不存完整語料。",
+      "cross_references": [
+        {
+          "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf",
+          "source_identifier": "Watty et al. 2025 p.64 abstract",
+          "notes": "原頁影像確認五名語者377句；格位合流及主題化消歧，非對本句逐詞分析。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-TRANSPORT-CARE-ROLES-20261204",
+      "category": "language",
+      "title": "西群卑南語：叫車、送學及照顧證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S151,S162,S538,S539,S552",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "叫車、送學及照顧",
+      "summary": "S151 教材明示第一人稱單數、在車站叫車至飯店；S538、S539為叫車與計程車獨立詞條；S552明示送孩子上學。S163先前已收錄，僅回查。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；中央AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc。原音訊來源 https://klokah.tw/extension/con_data/sound/40/sentence/40c14s8.mp3；未聽辨。僅索引及原創摘要，不存完整語料。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S163",
+          "notes": "既有家庭分工語境，僅交叉參照。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_identifier": "S166",
+      "summary": "前輪漏辨載送方向；文獻支持第一人稱意願屬格及第二人稱主格，教材明示說話者載對方。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API無法存取；契約與ePark README回讀成功。四份會話XML共3167個S層紀錄，不是單詞數。",
+    "回讀61份族語、6份其他研究；既有428筆族語索引。主要及交叉參照的同語別會話路徑明示ID查重；南王S34、西群S152、S163命中，未作新增；未完整展開範圍及自由文字。",
+    "自我複核：南王S174辨識住院多久；知本S200漏辨冬季，建和S245未辨識人數，西群S290部分辨識女友與認識，誤判語氣。測試題未做全庫事前查重，不列正式未見驗收。",
+    "四筆交通錄音嘗試存取失敗；知本送學錄音未單獨嘗試；封存頁存取失敗。新版詞表入口與知本個別詞條文字取得、截圖失敗；中文語法概論正文未讀；2024公告取得未重讀附件。",
+    "下一輪：南王意願語氣與使動、其他語別人稱論元及照顧動詞；非平行事前查重測試；封存單件音訊。"
+  ]
+}
