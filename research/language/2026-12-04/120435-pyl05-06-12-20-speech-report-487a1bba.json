@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "120435-speech-report-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL12",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-SPEECH-REPORT-20261204",
+      "category": "language",
+      "title": "南王卑南語：告知、感知及轉述語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S60,S84",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "生活會話篇問路及非平行理解複核；固定版本學習詞表交叉參照",
+      "summary": "問路請求以paladam及受話者形式表達；S84會議出席測試誤辨活動。既有S43轉述回查。南王kema另有擬聲引用述語用法，不能固定翻譯為聽說。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README記載CC BY-NC-SA 4.0；另受中央授權條款限制",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始問路錄音參照 https://klokah.tw/extension/con_data/sound/38/sentence/38c6s1.mp3；存取失敗，未聽辨；不含原始語料副本。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Nanwang_Puyuma:S609,S803,S804,S811,S819,S826"
+        },
+        {
+          "source_url": "https://doi.org/10.1515/9783111053226-076",
+          "source_identifier": "Kuo & Chen, Onomatopoeia in Puyuma, p.903 §3.1.3 ex.3，原頁影像核對；南王田野研究"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-SPEECH-REPORT-20261204",
+      "category": "language",
+      "title": "知本卑南語：告知、感知及轉述語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S55,S86,S379",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "生活會話篇問路及非平行理解複核；固定版本學習詞表交叉參照",
+      "summary": "問路語境pakazalram與詞表mumalr的告知語義相關而非已證明同義。S379與既有S43的聽說詞形和獨立詞表異寫；S86族語稱讚測試大致理解。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README記載CC BY-NC-SA 4.0；另受中央授權條款限制",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始問路錄音參照 https://klokah.tw/extension/con_data/sound/39/sentence/39c6s1.mp3；存取失敗，未聽辨；不含原始語料副本。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Zhiben_Puyuma:S609,S803,S804,S811,S819,S826"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=58",
+          "source_identifier": "2026詞表28-03,04,11,19,26，文字可讀、截圖失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-SPEECH-REPORT-20261204",
+      "category": "language",
+      "title": "建和卑南語：告知、感知及轉述語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S50,S87,S380",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "生活會話篇問路及非平行理解複核；固定版本學習詞表交叉參照",
+      "summary": "問路例句及獨立詞條均有mumalr；固定版本學習詞表maumalr，2026詞表umalr，保留差異。S87贈送地方名產理解接近但不完整。既有S36轉述回查。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README記載CC BY-NC-SA 4.0；另受中央授權條款限制",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始問路錄音參照 https://klokah.tw/extension/con_data/sound/41/sentence/41c6s1.mp3；存取失敗，未聽辨；不含原始語料副本。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Jianhe_Puyuma:S611,S805,S806,S813,S821,S828"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=57",
+          "source_identifier": "2026詞表28-11,13,19，文字可讀、截圖失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-SPEECH-REPORT-20261204",
+      "category": "language",
+      "title": "西群卑南語：告知、感知及轉述語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S56,S89",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "生活會話篇問路及非平行理解複核；固定版本學習詞表交叉參照",
+      "summary": "問路例句有marengai，獨立詞表告訴為pakalrazam，不強制歸為同義；S89未辨識語言標準程度。既有S37轉述回查，部落細分未確認。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README記載CC BY-NC-SA 4.0；另受中央授權條款限制",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始問路錄音參照 https://klokah.tw/extension/con_data/sound/40/sentence/40c6s1.mp3；存取失敗，未聽辨；不含原始語料副本。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Xiqun_Puyuma:S608,S802,S803,S810,S818,S825"
+        },
+        {
+          "source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-000069/",
+          "source_identifier": "西群生活說族語第二季課程目錄可讀，未聽辨"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "日常會話S50,S380；學習詞表S813；2026詞表28-11",
+      "summary": "不同教材的告知相關詞形分存，未證實為拼寫錯誤或可互換。"
+    },
+    {
+      "dialect": "Nanwang",
+      "source_identifier": "Kuo & Chen p.903 ex.3；既有日常會話S43",
+      "summary": "kema有引用擬聲功能，不應以單一中文聽說義覆蓋所有語境。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API存取失敗，未確認release；API契約與ePark README可讀。",
+    "四語別告知詞形及收受者格位尚無逐句學術分析，不套用南王語法至其他語別。",
+    "原始音訊四筆未取得、未聽辨；中文語法概論僅入口。",
+    "遮蔽複核南王S84誤判會議、知本S86核心近義、建和S87贈送謝意近義但未辨名產、西群S89誤判不標準；不能保證模型從未見過；不計為獨立認證。",
+    "主要識別碼查重完成，交叉參照、自由文字、範圍與語義去重未完整，詞表不另計新詞。"
+  ],
+  "audit": {
+    "base_head": "1e39cdb2f327e6c463d792455c6356cbbcde668b",
+    "corpus_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+    "existing_language_files": 50,
+    "existing_language_records": 384,
+    "existing_other_research_files": 6,
+    "existing_other_research_records": 51,
+    "checked_S_records": 7531,
+    "primary_source_ids": 10,
+    "vocabulary_cross_references": 24,
+    "duplicate_reportative_examples_reused": 4,
+    "semantic_dedup_complete": false,
+    "root_records": 64,
+    "root_sha": "9c0868ad0d07adbc287b04abd1fab5b7dcfad029"
+  }
+}
