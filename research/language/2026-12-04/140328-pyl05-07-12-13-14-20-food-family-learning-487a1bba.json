@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "140328-food-family-learning-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL08",
+    "PYL09",
+    "PYL12",
+    "PYL13",
+    "PYL14",
+    "PYL20",
+    "PYL21",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-FOOD-FAMILY-LEARNING-20261204",
+      "category": "language",
+      "title": "南王卑南語：家庭語言學習、放假及贈禮食品語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S101,S103,S196,S279,S283,S632",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "生活會話篇家庭語言學習、返鄉及贈禮飲食；學習詞表交叉參照",
+      "summary": "家庭返鄉練習與贈送食品語境；糯米糕獨立詞條及店家會話支持abay；2024名詞謂語及所有者分析為直接南王文獻。S283遮蔽理解吻合。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README：CC BY-NC-SA 4.0，另受中央授權條款；不等同AI訓練授權",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "來源錄音 https://klokah.tw/extension/con_data/sound/38/sentence/38c9s6.mp3 本輪存取失敗，未聽辨；僅保存來源索引及原創短摘要，不提交原始語料或影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S82,S83,S478,S588,S853,S930"
+        },
+        {
+          "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/5c92eab7fe690a63e73ff770717e10e1.pdf#page=19",
+          "source_identifier": "Ross & Zeitoun 2024, p.152 ex.16a–b, 引Teng 2008 p.131，原頁影像核對"
+        },
+        {
+          "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10056&race=0&search=Be",
+          "source_identifier": "葉包食物詞條10056；名稱範圍及部落差異，非所有語別同義"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-FOOD-FAMILY-LEARNING-20261204",
+      "category": "language",
+      "title": "知本卑南語：家庭語言學習、放假及贈禮食品語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S89,S90,S183,S242,S250,S575",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "生活會話篇家庭語言學習、返鄉及贈禮飲食；學習詞表交叉參照",
+      "summary": "前輪贈禮S91所指食品與獨立麻糬詞條不可簡單合併；S183有另一食品名稱及完整食物語境。S89/90支持返鄉與祖輩教學；S242遮蔽理解吻合。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README：CC BY-NC-SA 4.0，另受中央授權條款；不等同AI訓練授權",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "來源錄音 https://klokah.tw/extension/con_data/sound/39/word/39c17w15.mp3 本輪存取失敗，未聽辨；僅保存來源索引及原創短摘要，不提交原始語料或影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S82,S83,S478,S588,S850,S853,S930"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S91 既有測試回查，不另計主識別碼"
+        },
+        {
+          "source_url": "https://ryoritaiwan.fcdc.org.tw/columns/7300",
+          "source_identifier": "2022-05-01 知本卡大地布與建和射馬干飲食名稱；區分葉包食物與樹豆餡食品，來源不分逐項方言"
+        },
+        {
+          "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/ReleasedExam/midhigh/exam_midhigh_39.pdf#page=4",
+          "source_identifier": "知本中高級模擬試卷 閱讀1-2；原頁影像核對詞形，未核定答案"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_2.pdf#page=36",
+          "source_identifier": "13-27 星期日，原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-FOOD-FAMILY-LEARNING-20261204",
+      "category": "language",
+      "title": "建和卑南語：家庭語言學習、放假及贈禮食品語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S82,S85,S207,S234,S427,S429",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "生活會話篇家庭語言學習、返鄉及贈禮飲食；學習詞表交叉參照",
+      "summary": "放假及勤勉的獨立詞條補證既有S83；贈禮食品與知本文化報導的名稱用法須分開保留。S82詢問學習對象，S234家庭語言練習。S207遮蔽理解吻合。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README：CC BY-NC-SA 4.0，另受中央授權條款；不等同AI訓練授權",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "來源錄音 https://klokah.tw/extension/con_data/sound/41/word/41c9w5.mp3 本輪存取失敗，未聽辨；僅保存來源索引及原創短摘要，不提交原始語料或影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S82,S83,S479,S590,S855,S932"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S83 既有測試回查"
+        },
+        {
+          "source_url": "https://ryoritaiwan.fcdc.org.tw/columns/7300",
+          "source_identifier": "2022-05-01 知本及建和食品名稱，非逐項語別詞表"
+        },
+        {
+          "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10056&race=0&search=Be",
+          "source_identifier": "詞條10056，另記建和葉包食物名稱"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-FOOD-FAMILY-LEARNING-20261204",
+      "category": "language",
+      "title": "西群卑南語：家庭語言學習、放假及贈禮食品語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S93,S187,S304,S586",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "生活會話篇家庭語言學習、返鄉及贈禮飲食；學習詞表交叉參照",
+      "summary": "贈禮食品、家庭飲食及獨立麻糬詞條支持不同詞形並存，不等同完全同義。S304遮蔽僅辨識舞蹈，未辨難易疑問。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README：CC BY-NC-SA 4.0，另受中央授權條款；不等同AI訓練授權",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "來源錄音 https://klokah.tw/extension/con_data/sound/40/word/40c17w15.mp3 本輪存取失敗，未聽辨；僅保存來源索引及原創短摘要，不提交原始語料或影音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S82,S83,S477,S587,S852,S929"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S255 既有家庭學習例句回查，排除重複主索引"
+        },
+        {
+          "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10056&race=0&search=Be",
+          "source_identifier": "詞條10056；未確認西群各部落名稱分布"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Zhiben",
+      "source_identifier": "日常會話S91,S183,S575；文化報導2022-05-01",
+      "summary": "S91贈禮食物的中文標籤不宜當獨立詞典定義；S575提供另一麻糬義項，報導區分兩種食品的材料及形態。保留教材譯文及文化語境，未確定各部落命名界線。",
+      "source_url": "https://ryoritaiwan.fcdc.org.tw/columns/7300"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "日常會話S83,S427,S429；學習詞表S479,S932",
+      "summary": "既有S83漏辨放假及勤勉；獨立詞條支持語境。同形時間詞在學習詞表另為星期日；勤勞詞表有另一形式，不合併。",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml"
+    },
+    {
+      "dialect": "Xiqun",
+      "source_identifier": "日常會話S93,S187,S586",
+      "summary": "相似中文食品名稱出現不同原文；S586的獨立詞義證據不可反推其他食品名詞完全同義。",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁與meta/languages/corpora API存取失敗；API契約及固定ePark README已讀，未取得release_id。",
+    "四筆來源錄音無法開啟，未聽辨；來源README另載固定Hugging Face影音下載方式，本輪未下載。",
+    "知本與建和文化報導未逐項標示方言，食品材料及名稱尚需各部落教師確認；西群不直接套用。",
+    "中文版語法概論僅出版入口；2026詞表資源頁取得但未核對個別詞條；2024核定公告已開啟。",
+    "遮蔽自我複核依序先取得原句後再讀答案：南王S283、知本S242、建和S207主要吻合，西群S304僅辨舞蹈；無法保證此前未見，不是獨立能力驗收。",
+    "查重核對結構化主識別碼與同子語料交叉參照；未完整展開範圍、自由文字及語義重複。"
+  ],
+  "audit": {
+    "base_head": "3153afa5ff589b9663dafb7c694171a8a08dbb45",
+    "corpus_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+    "existing_language_files": 52,
+    "existing_language_records": 392,
+    "existing_other_research_files": 6,
+    "existing_other_research_records": 51,
+    "checked_S_records": 7531,
+    "primary_source_ids": 22,
+    "prior_ids_excluded": [
+      "Zhiben:DC:S91",
+      "Jianhe:DC:S83",
+      "Xiqun:DC:S255"
+    ],
+    "test_ids": [
+      "Nanwang:DC:S283",
+      "Zhiben:DC:S242",
+      "Jianhe:DC:S207",
+      "Xiqun:DC:S304"
+    ],
+    "semantic_dedup_complete": false,
+    "root_records": 64,
+    "root_sha": "9c0868ad0d07adbc287b04abd1fab5b7dcfad029"
+  }
+}
