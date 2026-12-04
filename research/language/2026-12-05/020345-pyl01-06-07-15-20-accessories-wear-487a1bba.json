@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "020345-pyl01-06-07-15-20-accessories-wear-487a1bba",
+  "pyl": [
+    "PYL01",
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL15",
+    "PYL16",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-VOC-NANWANG-ACCESSORIES-20261205",
+      "category": "language",
+      "title": "南王卑南語：頭飾、妝扮物、背帶與戴帽語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Nanwang_Puyuma:S541,S550,S554",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark引用2020；教材實際版本未標明",
+      "context": "學習詞表18織布服飾；九階教材日常戴帽問答",
+      "summary": "頭飾、裝飾品及背負幼兒的背帶是分開詞條。2026詞表18-20與18-24調整裙類拼寫及借詞標示；原有胸兜及腰帶詞條只回查。九階戴帽問答與南王名詞動詞化文獻相符。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅索引及原創短摘要。九階教材來源 https://web.klokah.tw/ninew/sound/03/04/02-C-3-1.mp3 存取失敗；未聽辨，原始錄音可能含多句。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S889,S895",
+          "notes": "原始例句及對話語境；未完成獨立查重，不計新主要識別碼"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S338",
+          "notes": "自我複核題，非正式驗收"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf",
+          "source_identifier": "2026年公告版 18-04,18-09,18-11; 南王另18-20,18-24",
+          "notes": "PDF文字查閱；截圖失敗；未確認個別授權"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-VOC-ZHIBEN-ACCESSORIES-20261205",
+      "category": "language",
+      "title": "知本卑南語：頭飾、妝扮物、背帶與戴帽語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Zhiben_Puyuma:S541,S550,S554",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark引用2020；教材實際版本未標明",
+      "context": "學習詞表18織布服飾；九階教材日常戴帽問答",
+      "summary": "頭飾為多詞形式，與一般裝飾和幼兒背帶分列；2026版18-04仍作kelrep，與2023服飾分類表的pakelrep有異，兩者不擅自合併。九階戴帽問答未做語態逐詞切分。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅索引及原創短摘要。九階教材來源 https://web.klokah.tw/ninew/sound/02/04/02-C-3-1.mp3 存取失敗；未聽辨，原始錄音可能含多句。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S919,S926",
+          "notes": "原始例句及對話語境；未完成獨立查重，不計新主要識別碼"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S182",
+          "notes": "自我複核題，非正式驗收"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf",
+          "source_identifier": "2026年公告版 18-04,18-09,18-11; 南王另18-20,18-24",
+          "notes": "PDF文字查閱；截圖失敗；未確認個別授權"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-VOC-JIANHE-ACCESSORIES-20261205",
+      "category": "language",
+      "title": "建和卑南語：頭飾、妝扮物、背帶與戴帽語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Jianhe_Puyuma:S542,S551,S555",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark引用2020；教材實際版本未標明",
+      "context": "學習詞表18織布服飾；九階教材日常戴帽問答",
+      "summary": "頭飾、一般妝扮物及幼兒背帶分列；2026版18-04、18-09及18-11文字與XML對應。九階否定答句明示經常性，其他三語別相應答句未明示中文經常義。不以南王語態分析直接套用。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅索引及原創短摘要。九階教材來源 https://web.klokah.tw/ninew/sound/04/04/02-C-3-1.mp3 存取失敗；未聽辨，原始錄音可能含多句。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S894,S901",
+          "notes": "原始例句及對話語境；未完成獨立查重，不計新主要識別碼"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S201",
+          "notes": "自我複核題，非正式驗收"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf",
+          "source_identifier": "2026年公告版 18-04,18-09,18-11; 南王另18-20,18-24",
+          "notes": "PDF文字查閱；截圖失敗；未確認個別授權"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-VOC-XIQUN-ACCESSORIES-20261205",
+      "category": "language",
+      "title": "西群卑南語：頭飾、妝扮物、背帶與戴帽語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Xiqun_Puyuma:S540,S549,S553",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark引用2020；教材實際版本未標明",
+      "context": "學習詞表18織布服飾；九階教材日常戴帽問答",
+      "summary": "頭飾、妝扮物及幼兒背帶分列；九階戴帽問答保留兩種並列詞形。一般腰帶、帽子與胸兜已見12月2日紀錄，不另計。西群具體部落及2026詞表個別項目尚未取得。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅索引及原創短摘要。九階教材來源 https://web.klokah.tw/ninew/sound/01/04/02-C-3-1.mp3 存取失敗；未聽辨，原始錄音可能含多句。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S901,S908",
+          "notes": "原始例句及對話語境；未完成獨立查重，不計新主要識別碼"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S136",
+          "notes": "自我複核題，非正式驗收"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_identifier": "learning vocabulary S552,S556; 2026 18-20,18-24",
+      "summary": "舊語料一般裙子用借詞，2026詞表以llabit列為主詞條，sekatu列借詞備註；原拼寫lrabit不覆寫。",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf"
+    },
+    {
+      "dialect": "Zhiben",
+      "source_identifier": "learning vocabulary S536; 2026 18-04; 余明旂2023表1 p5",
+      "summary": "官方教材kelrep，學術服飾表pakelrep；保留差異，需語者核對。",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf"
+    },
+    {
+      "dialect": "Nanwang",
+      "source_identifier": "Teng 2008 p128 §7.2",
+      "summary": "名詞動詞化mi-可表示具有或穿戴，非每個動詞都具同一機制；其他語別僅教材對應。",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=146"
+    }
+  ],
+  "open_questions": [
+    "第71輪文化篇、四語別學習詞表及九階XML均實際回讀：文化篇3900、詞表4364、九階1804，共10068筆S層。非單詞數。",
+    "固定第71輪commit回讀70份研究JSON，其中64份族語440筆、6份其他文化。以關鍵詞、來源路徑及明示ID初查，排除既有12月2日服飾索引所含範圍；尚未完成全庫所有範圍、自由文字與語義查重。新主要ID為四語別各3個。",
+    "2023余明旂表1 p4–5 已見文字；截圖失敗。既有文化研究收錄，僅回查；臀鈴、胸兜及披肩術語不能擴張到未標記部落。",
+    "Kakarayan首頁及meta/languages/corpora API失敗，契約及ePark README可讀；新版E樂園、2026詞表入口、認證、2024書寫公告、中文語法概論入口及西群教學索引可讀。",
+    "自我複核先取族語後取中文：南王S338辨倉庫農具但未精確辨早期；知本S182辨大型工具、愉悅但未能列全農具及漁具；建和S201辨季節與魚蟹但漏收割期及蝦；西群S136辨農機、漁蟹、愉悅但未精確列出器具。知本西群題同類平行，不計正式未見能力測試。",
+    "待查知本第三種工藝、四語別具體臀鈴和頭巾語別、九階音訊切片、2026西群詞表、正式雙向翻譯驗收。"
+  ]
+}
