@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "175612-pyl05-13-16-20-social-organization-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL10",
+    "PYL13",
+    "PYL16",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-SOCIAL-ORGANIZATION-20261204",
+      "category": "language",
+      "title": "南王卑南語：社會組織與族群辨識證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S354,S356,S357,S843,S846,S847,S848",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "日常會話第29、30課；親屬制度、年齡組織、族群辨識",
+      "summary": "教材分別詢問母系社會、社會階級與年齡組織；獨立詞條區分掌管、具有頭目或社會階級、同年齡伙伴。識別句的繫詞有獨立教材證據及學術例句。文化史資料只能輔證制度背景，不等同逐詞語義。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原錄音連結 https://klokah.tw/extension/con_data/sound/38/sentence/38c30s9.mp3 嘗試網頁存取失敗；未聽辨。固定語料 commit 487a1bba7d70ed8596be712076597b8a0af502dc；原始教材細部年代未知。僅保存索引與原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/9d818bf5846d8fba3eb8a196b6d807f5.pdf#page=12",
+          "source_identifier": "p12:ex25",
+          "notes": "Aldridge、Yanagida 文稿引用 Teng 2008:192；原頁影像確認 amau 為繫詞，例句具有主題化關係子句。"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/zh-tw/tribe/grid-list/913F9B9D35D49AC3D0636733C6861689/info.html?cumid=8F19BF08AE220D65",
+          "source_identifier": "親屬組織與婚姻制度",
+          "notes": "文化背景，不作逐詞驗證。"
+        },
+        {
+          "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+          "source_identifier": "2024年4月第58期、註3",
+          "notes": "部落制度及各語別會所拼寫差異；不可混同語別與部落。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-SOCIAL-ORGANIZATION-20261204",
+      "category": "language",
+      "title": "知本卑南語：社會組織與族群辨識證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S321,S743,S758,S774,S775",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "日常會話第29、30課；親屬制度、年齡組織、族群辨識",
+      "summary": "母系社會問句S319回查；階級社會另有完整問句，兩種階級相關詞形各有獨立詞條。族群與詢問詞亦有詞表證據。不將兩種階級詞形判為完全同義或自動切分。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原錄音連結 https://klokah.tw/extension/con_data/sound/39/sentence/39c30s7.mp3 嘗試網頁存取失敗；未聽辨。固定語料 commit 487a1bba7d70ed8596be712076597b8a0af502dc；原始教材細部年代未知。僅保存索引與原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://www.cip.gov.tw/zh-tw/tribe/grid-list/913F9B9D35D49AC3D0636733C6861689/info.html?cumid=8F19BF08AE220D65",
+          "source_identifier": "親屬組織與婚姻制度",
+          "notes": "文化背景，不作逐詞驗證。"
+        },
+        {
+          "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+          "source_identifier": "2024年4月第58期、註3",
+          "notes": "部落制度及各語別會所拼寫差異；不可混同語別與部落。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-SOCIAL-ORGANIZATION-20261204",
+      "category": "language",
+      "title": "建和卑南語：社會組織與族群辨識證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S299,S729,S754",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "日常會話第29、30課；親屬制度、年齡組織、族群辨識",
+      "summary": "母系社會問句及掌權的獨立詞條支持前輪語境理解修正；S301為前輪測試，S755提供階級制度獨立詞條補證，保守不列新主要ID。短形階級詞與較長形式的構詞關係未確定。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原錄音連結 https://klokah.tw/extension/con_data/sound/41/word/41c30w16.mp3 嘗試網頁存取失敗；未聽辨。固定語料 commit 487a1bba7d70ed8596be712076597b8a0af502dc；原始教材細部年代未知。僅保存索引與原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S301,S755",
+          "notes": "前輪回查與保守排重，不宣告已驗證詞素分析。"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/zh-tw/tribe/grid-list/913F9B9D35D49AC3D0636733C6861689/info.html?cumid=8F19BF08AE220D65",
+          "source_identifier": "親屬組織與婚姻制度",
+          "notes": "文化背景，不作逐詞驗證。"
+        },
+        {
+          "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+          "source_identifier": "2024年4月第58期、註3",
+          "notes": "部落制度及各語別會所拼寫差異；不可混同語別與部落。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-SOCIAL-ORGANIZATION-20261204",
+      "category": "language",
+      "title": "西群卑南語：社會組織與族群辨識證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S326,S328,S756,S758,S780",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "日常會話第29、30課；親屬制度、年齡組織、族群辨識",
+      "summary": "日常會話第30課具族群辨識、地域分布與紋面傳統問句，未見與其他三語別相同的母系或階級制度問句；第29課有升等及勇士詞條。不可將知本同形階級詞的中文義項移植至西群。S325為前輪回查。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原錄音連結 https://klokah.tw/extension/con_data/sound/40/sentence/40c30s8.mp3 嘗試網頁存取失敗；未聽辨。固定語料 commit 487a1bba7d70ed8596be712076597b8a0af502dc；原始教材細部年代未知。僅保存索引與原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://www.cip.gov.tw/zh-tw/tribe/grid-list/913F9B9D35D49AC3D0636733C6861689/info.html?cumid=8F19BF08AE220D65",
+          "source_identifier": "親屬組織與婚姻制度",
+          "notes": "文化背景，不作逐詞驗證。"
+        },
+        {
+          "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+          "source_identifier": "2024年4月第58期、註3",
+          "notes": "部落制度及各語別會所拼寫差異；不可混同語別與部落。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第63輪知本母系社會與建和階級制度理解缺口",
+      "detail": "回查知本S319、建和S301及其他語別平行問句；建和掌權及階級制度詞條提供補證，不能由母系社會譯文倒推單一詞等於母系。西群原始日常會話未見相同問句。"
+    },
+    {
+      "topic": "跨語別階級詞義",
+      "detail": "知本與西群同形詞在獨立教材中分別標為階級及進階／升等；建和短形階級與長形階級制度分開；南王頭目相關社會階級與同齡伙伴詞條分開。"
+    },
+    {
+      "topic": "識別句",
+      "detail": "Aldridge、Yanagida 文稿第12頁例25原頁影像確認南王相關繫詞分析；未套用至其餘三語別。",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/9d818bf5846d8fba3eb8a196b6d807f5.pdf#page=12"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API本輪存取失敗；API規格及ePark README讀取成功。四語別日常會話共3167 S層紀錄，不等於單詞數。",
+    "新版E樂園、2026詞表下載入口、認證教材入口、2024書寫系統公告、中文版語法概論入口、西群真人教學索引已開啟；未取得中文版正文或新版逐詞驗證。英文專著入口失敗，改用學術文稿原頁。四筆錄音未取得可播放內容。",
+    "查閱62份既有研究JSON：56份族語408筆，其他6份51筆；候選ID與詞形在records欄位作字串比對，建和S755命中非確定匹配（可能為網址數字），保守僅列交叉參照。範圍ID、修正欄位及自由文字語義去重未完成。",
+    "遮蔽測試先取得原文後取譯文：南王S358辨識理解與感謝教導，漏原住民族；知本S323辨識理解、感謝答覆及臺灣原住民族；建和S303部分辨識，漏對對方知識的肯定；西群S317大致辨識分工活動，祭歌與佈置凱旋門未精確辨識。南王與知本為平行句且未事前全面去重，不作正式非平行驗收。",
+    "下一輪：社會組織用語與部落制度差異、識別構式與疑問詞、音文配對；根SQLite未改。"
+  ]
+}
