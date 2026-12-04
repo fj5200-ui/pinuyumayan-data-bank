@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "20261204-165609-special-voice-state-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL06",
+    "PYL07",
+    "PYL08",
+    "PYL10",
+    "PYL14",
+    "PYL17",
+    "PYL18",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-SPECIAL-VOICE-STATE-20261204",
+      "category": "language",
+      "title": "南王卑南語：特殊性、歌唱與狀態詞彙證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S822,S820",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "日常會話；特殊性、祭典問句、歌唱及身體狀態",
+      "summary": "特殊性描述及體力詞彙有獨立詞條；祭典問句S336用於補證而非新收。早期千詞表第4頁亦在種類條目備註列相關特殊性詞形，不能據此視為完全同義。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原錄音連結 https://klokah.tw/extension/con_data/sound/38/word/38c29w2.mp3 嘗試網頁存取失敗；未聽辨。只保存索引與原創摘要，不公開第三方原句。原始教材細部年份未知；固定語料 commit 487a1bba7d70ed8596be712076597b8a0af502dc。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=4",
+          "source_identifier": "p4:01-41",
+          "notes": "原頁影像核對；種類義備註，不視為完全同義。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-SPECIAL-VOICE-STATE-20261204",
+      "category": "language",
+      "title": "知本卑南語：特殊性、歌唱與狀態詞彙證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S739,S740,S737",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "日常會話；特殊性、祭典問句、歌唱及身體狀態",
+      "summary": "獨立詞條區別最重視的、祭典及旋律／聲音；S301呈現重要祭典問句。與價格、難度相關詞形可能有語義關聯，未確認構詞。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原錄音連結 https://klokah.tw/extension/con_data/sound/39/word/39c29w1.mp3 嘗試網頁存取失敗；未聽辨。只保存索引與原創摘要，不公開第三方原句。原始教材細部年份未知；固定語料 commit 487a1bba7d70ed8596be712076597b8a0af502dc。",
+      "cross_references": []
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-SPECIAL-VOICE-STATE-20261204",
+      "category": "language",
+      "title": "建和卑南語：特殊性、歌唱與狀態詞彙證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S723,S724,S725,S283",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "日常會話；特殊性、祭典問句、歌唱及身體狀態",
+      "summary": "獨立詞條補證體力精神、聲音沙啞與特別義；S282為既有理解缺口回查，停唱詞形仍無獨立義項。S283為特殊祭典問句，不能將會話教材當祭儀權威。2026行政院公報建和譯文另呈相關特殊／重要詞形，僅查得索引文字。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原錄音連結 https://klokah.tw/extension/con_data/sound/41/word/41c28w17.mp3 嘗試網頁存取失敗；未聽辨。只保存索引與原創摘要，不公開第三方原句。原始教材細部年份未知；固定語料 commit 487a1bba7d70ed8596be712076597b8a0af502dc。",
+      "cross_references": [
+        {
+          "source_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032083/ch05/type3/gov46/num12/Eg.pdf#page=4",
+          "source_identifier": "第032卷083期:2026-05-11:p4",
+          "notes": "搜尋文字取得，PDF直接存取失敗；未核原頁。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-SPECIAL-VOICE-STATE-20261204",
+      "category": "language",
+      "title": "西群卑南語：特殊性、歌唱與狀態詞彙證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S750,S751,S752",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "日常會話；特殊性、祭典問句、歌唱及身體狀態",
+      "summary": "獨立詞條區別辛苦、唱出及特別義；S308問句為前輪回查，未確立特殊性構詞及各部落語用分布。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原錄音連結 https://klokah.tw/extension/con_data/sound/40/word/40c29w1.mp3 嘗試網頁存取失敗；未聽辨。只保存索引與原創摘要，不公開第三方原句。原始教材細部年份未知；固定語料 commit 487a1bba7d70ed8596be712076597b8a0af502dc。",
+      "cross_references": []
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第61輪南王第二人稱複數所有者",
+      "detail": "原語會早期南王千詞表印刷頁5之02-07同列兩種既有詞形為你們的，原頁影像核對。並列不證明實際發音或語域一致。",
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=5"
+    },
+    {
+      "topic": "第62輪特殊性與沙啞理解缺口",
+      "detail": "南王S336、建和S282、西群S308作前輪測試回查；新增獨立詞條證據，仍不宣告停止詞形之詞素分析。建和祭名衝突保留2026-12-03原研究，不新增S727狩獵祭譯名。"
+    },
+    {
+      "topic": "南王時貌與重疊",
+      "detail": "鄧芳青2007博士論文印刷頁57、174原頁核對：語態與重疊組合可區分進行及非現實語氣；連續重疊通常表延續。狀態動詞的部分重疊具起始變化功能。僅南王；非本批詞形直接分析。",
+      "source_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma%2C%20A%20Reference%20Grammar%20of%20%28Teng%29.pdf#page=200"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API未能存取；API規格、ePark README及四語別日常會話原始XML成功。3167筆S層非單詞數。",
+    "新版E樂園、2026詞表下載頁、認證教材入口、2024書寫系統公告、語法概論入口、西群真人教學索引已查閱；未讀中文版正文、未聽辨錄音；新版詞條未獨立核實。",
+    "遮蔽測試先取族語後讀中文：南王S349辨識14族（歷史教材，非現況），知本S319誤判家庭照顧（母系社會），建和S301未辨階級制度社會，西群S325辨識邵族但未辨完整語氣；未完成測試ID全庫事前查重，不計正式成績。",
+    "全庫回讀55份族語JSON共404筆、6份其他文化研究共51筆；對本批候選的詞形和明示S識別碼查重未命中既有主要記錄，但前輪3句仍排除新增；範圍ID、跨來源語義及修正欄位未全面展開。根SQLite不修改。",
+    "建和停止相關詞形及其他語別的相應狀態構詞需獨立文獻與教師驗證；音訊封存尚未下載。"
+  ]
+}
