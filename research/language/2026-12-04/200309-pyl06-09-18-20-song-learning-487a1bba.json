@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "20261204-200309-pyl06-09-18-20-song-learning",
+  "pyl": [
+    "PYL06",
+    "PYL07",
+    "PYL09",
+    "PYL10",
+    "PYL12",
+    "PYL18",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-SONG-LEARNING-20261204",
+      "category": "language",
+      "title": "南王卑南語：歌謠學習與共同歌唱證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S274,S284,S285,S690",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "日常會話第20、23、24課",
+      "summary": "日常會話第20、23、24課；教材記載學唱族語歌謠、學習語言與購買唱片等生活語境，並有共同歌唱的獨立詞條。歌曲名稱與特定祭儀歌種不能僅憑一般歌唱詞推定。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定來源版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；原錄音 https://klokah.tw/extension/con_data/sound/38/sentence/38c24s9.mp3 本輪存取失敗，未聽辨。僅來源索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/799",
+          "source_identifier": "2025-10:第65期；陳俊斌",
+          "notes": "南王歌種與一般歌唱的文化區分；並引泰安在地作者的樂舞異名，保留其部落及書寫慣例，不套用至四語別。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S193",
+          "notes": "不知道的飲食疑問構式回查，與建和、知本、西群平行語境比較；不列主識別碼。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-SONG-LEARNING-20261204",
+      "category": "language",
+      "title": "知本卑南語：音樂課、歌唱與祭典證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S245,S291,S292,S729",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "日常會話第23、28課",
+      "summary": "日常會話第23、28課；教材分別描述音樂課學習、祭典歌舞及歌曲在祭典中的角色；獨立詞條兼具歌唱與歌曲的中文義項。句中詞形的名詞化與語態未完成獨立分析。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定來源版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；原錄音 https://klokah.tw/extension/con_data/sound/39/sentence/39c28s4.mp3 本輪存取失敗，未聽辨。僅來源索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S173",
+          "notes": "飲食疑問中文含不知道；族語原文沒有明示相同於南王或西群的否定認知動詞，不可硬加語素。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-SONG-LEARNING-20261204",
+      "category": "language",
+      "title": "建和卑南語：從小跟隨長輩與共同歌唱證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S278,S597",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "日常會話第20、28課",
+      "summary": "日常會話第20、28課；完整句子涉及從小跟隨長輩學唱，獨立詞條為共同歌唱。不能直接將南王構詞規則套用於建和的重疊形式。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定來源版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；原錄音 https://klokah.tw/extension/con_data/sound/41/sentence/41c28s6.mp3 本輪存取失敗，未聽辨。僅來源索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S161",
+          "notes": "飲食疑問中文含不知道；族語原文沒有明示相同於南王或西群的否定認知動詞，不可硬加語素。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-SONG-LEARNING-20261204",
+      "category": "language",
+      "title": "西群卑南語：家庭歌唱與長輩傳承證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S217,S301",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "日常會話第20、28課",
+      "summary": "日常會話第20、28課；家庭共同歌舞及陪伴長輩學唱的會話提供一般歌唱語境。另回查既有第29課祭歌語境，與公開文化文獻的儀式歌種稱呼相互支持；不是全部西群部落制度的證明。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定來源版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；原錄音 https://klokah.tw/extension/con_data/sound/40/sentence/40c28s6.mp3 本輪存取失敗，未聽辨。僅來源索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10007&race=0&search=%E7%8B%A9%E7%8D%B5&writer=",
+          "source_identifier": "10007",
+          "notes": "賴靈恩祭歌詞條：區分儀式歌謠形式及不同儀式情境；不代表語別或演唱授權，僅保存來源索引。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S317",
+          "notes": "既有紀錄回查，祭歌語境補證；不重複新增。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S177",
+          "notes": "飲食疑問含明示否定及認知動詞；比較參照。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Xiqun",
+      "source_identifier": "S317",
+      "summary": "回查祭歌語境及臺灣原住民族事典10007，可補證儀式歌謠詞形所指的文化類別；未取得同語別獨立詞條、詞素分析或真人聽辨，不能視為已解決全部問題。",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10007&race=0&search=%E7%8B%A9%E7%8D%B5&writer="
+    },
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "S161",
+      "summary": "前輪漏辨教材中文不知道；比較知本S173與南王S193、西群S177可見同一中文意圖的形式並不相同。建和及知本例句沒有明示與另外兩語別相同的否定認知動詞，故不得增補未出現的詞素。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API本輪存取失敗；GitHub API規格與ePark README已讀。四語別日常會話3167 S層記錄，不是單詞數。",
+    "回讀58份族語研究JSON合計416筆、其他6份合計51筆；四批以同語別紀錄內明示S編號掃描候選；範圍ID及跨語料誤命中、自由文字未完全解決。12筆主要識別碼未命中明示S編號。",
+    "遮蔽複核（先擷取原文後讀中文，非正式能力認證）：南王S128結婚三年、知本S129歡迎及預約、西群S130聽起來辛苦核心意思吻合；建和S133辨識火車及舒服但誤加欣賞景色，部分理解。未保證未曾接觸或完整範圍查重。",
+    "2026官方詞表僅入口，未核對當期個別詞條；中文版語法概論電子書入口可達、正文未讀，2008英文版入口失敗。四筆指定錄音均未能開啟，未聽辨。",
+    "2024書寫公告已查閱，舊教材原文不改寫；下一輪查找歌唱動詞的語態/名詞化直接文獻及四語別獨立詞條、封存音文映射；不提交受限祭歌內容、不改根SQLite。"
+  ]
+}
