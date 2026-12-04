@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "20261204-205603-pyl01-06-07-12-19-20-transport-comparison",
+  "pyl": [
+    "PYL01",
+    "PYL02",
+    "PYL06",
+    "PYL07",
+    "PYL12",
+    "PYL19",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-TRANSPORT-COMPARISON-20261204",
+      "category": "language",
+      "title": "南王卑南語：旅運舒適、季節舒適與預約問句證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S159,S672,S144,S560",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "旅運舒適、季節舒適與預約問句",
+      "summary": "交通比較句與舒適感的詞義按情境區分；舊詞表另有溫暖語境。歡迎預約句提供感謝詞的另一語用證據，認證指南第152項核實火車名稱。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": "audio_permissions.json: published_public, CC BY-NC-SA 4.0（資料集層級；個別音檔未核實）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；原錄音 https://klokah.tw/extension/con_data/sound/38/sentence/38c14s4.mp3 存取失敗，未聽辨。音訊清單固定 HF revision 395a50c84e4e4630fbfb6679a09e8c767d8b8d4b，未驗證單件。",
+      "cross_references": [
+        {
+          "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=88",
+          "source_identifier": "印刷頁86 項152",
+          "notes": "原頁影像核對；交通詞條。"
+        },
+        {
+          "source_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma%2C%20A%20Reference%20Grammar%20of%20%28Teng%29.pdf#page=115",
+          "source_identifier": "2007博士論文印刷頁89",
+          "notes": "原頁影像核對；比較與最高級前綴的分布與可分級性有關，不可由此直接解析本句所有詞素。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S583,S578",
+          "notes": "同語別明示ID曾命中舊研究；僅交叉參照，不新增。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-TRANSPORT-COMPARISON-20261204",
+      "category": "language",
+      "title": "知本卑南語：搭火車的偏好及舒適程度證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S143,S144,S517",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "搭火車的偏好及舒適程度",
+      "summary": "比較交通方式的對話與舒適獨立詞條互證；不將詞形直接分析成南王的比較前綴。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": "audio_permissions.json: published_public, CC BY-NC-SA 4.0（資料集層級；個別音檔未核實）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；原錄音 https://klokah.tw/extension/con_data/sound/39/sentence/39c14s4.mp3 存取失敗，未聽辨。音訊清單固定 HF revision 395a50c84e4e4630fbfb6679a09e8c767d8b8d4b，未驗證單件。",
+      "cross_references": []
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-TRANSPORT-COMPARISON-20261204",
+      "category": "language",
+      "title": "建和卑南語：交通偏好與比較構式證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S132,S498,S502",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "交通偏好與比較構式",
+      "summary": "交通偏好問句與火車、較舒適獨立詞條提供前輪誤譯修正；2024建和比較句論文摘要區分物件、事件及其他比較，不能將所有比較句歸為同一型。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": "audio_permissions.json: published_public, CC BY-NC-SA 4.0（資料集層級；個別音檔未核實）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；原錄音 https://klokah.tw/extension/con_data/sound/41/sentence/41c14s4.mp3 存取失敗，未聽辨。音訊清單固定 HF revision 395a50c84e4e4630fbfb6679a09e8c767d8b8d4b，未驗證單件。",
+      "cross_references": [
+        {
+          "source_url": "https://etd.lib.nycu.edu.tw/cgi-bin/gs32/hugsweb.cgi?o=dnthucdr&s=id%3D%22G021071975140%22.&searchmode=basic",
+          "source_identifier": "G021071975140；2024；摘要",
+          "notes": "原始館藏摘要已核對；差比、等比、劣比與最高級構式，未核讀全文或指定例句。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S133",
+          "notes": "前輪測試回查，較舒適，不含欣賞風景。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-TRANSPORT-COMPARISON-20261204",
+      "category": "language",
+      "title": "西群卑南語：交通選擇、舒適及時刻表證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S146,S147,S148",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "交通選擇、舒適及時刻表",
+      "summary": "比較偏好、乘車感受及查詢時刻表的會話語境；舒適相關句段不可直接當單一詞的獨立義項。保留與建和不同詞形。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": "audio_permissions.json: published_public, CC BY-NC-SA 4.0（資料集層級；個別音檔未核實）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；原錄音 https://klokah.tw/extension/con_data/sound/40/sentence/40c14s4.mp3 存取失敗，未聽辨。音訊清單固定 HF revision 395a50c84e4e4630fbfb6679a09e8c767d8b8d4b，未驗證單件。",
+      "cross_references": []
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "S133,S502",
+      "summary": "前輪火車句誤加欣賞景色；獨立詞條與句子確認較舒適語境。"
+    },
+    {
+      "dialect": "Nanwang",
+      "source_identifier": "S144",
+      "summary": "歡迎與預約語境補充 semangalan 的語用證據，不固定為謝謝。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API存取失敗；GitHub API規格及ePark README成功。四語別3167 S層記錄，不是單詞數。",
+    "實際回讀59份既有族語研究檔及6份其他研究檔；13個本批主要ID以同語別紀錄明示S編號保守查重，未展開範圍及跨來源語義；不能保證唯一。",
+    "事前明示ID查重後分開擷取測試原文和答案：南王S165辨識不能騎腳踏車但漏腳痛；知本S154未辨頭痛嘔吐及腹痛；建和S140辨識時間問句但漏妻子生病；西群S153近義理解。非獨立驗收，不能保證模型未曾見過。",
+    "2024核定書寫系統第47頁原始影像已查，南王lr改ll，其餘三語別保留lr；不對舊文做全域替換。建和比較句論文只讀摘要，南王博士論文89頁影像已查，中文版正文未讀。",
+    "音訊封存資料集及權利清單已核對，HF固定版本頁存取失敗，未下載或聽辨；2026官方詞表僅入口。下一輪補足四語別疾病詞彙及比較、時長疑問。"
+  ]
+}
