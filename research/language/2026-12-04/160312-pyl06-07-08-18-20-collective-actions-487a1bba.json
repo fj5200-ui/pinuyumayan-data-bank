@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "20261204-160312-collective-actions-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL08",
+    "PYL12",
+    "PYL18",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-COLLECTIVE-ACTIONS-20261204",
+      "category": "language",
+      "title": "南王卑南語：共同活動及交談語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S239,S696,S770",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "生活會話教材；共同活動、歌舞學習及相關獨立詞條",
+      "summary": "聚集圍坐與交談的詞義區別；同一生活情境中兩者可並列；獨立詞條支持不同義項。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0，另受中央授權條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始詞條錄音 https://klokah.tw/extension/con_data/sound/38/word/38c20w17.mp3 嘗試存取失敗，未聽辨；僅保存索引及原創摘要。教材版本以固定語料commit為準，原始教材細部年份未知。",
+      "cross_references": [
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=190",
+          "source_identifier": "Teng 2008 §9.3.1–9.3.5 pp.172–177，正文可讀，截圖失敗；相互標記亦有非相互功能。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-COLLECTIVE-ACTIONS-20261204",
+      "category": "language",
+      "title": "知本卑南語：共同活動及交談語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S294,S730,S735",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "生活會話教材；共同活動、歌舞學習及相關獨立詞條",
+      "summary": "長輩交談及歌舞學習的多分句語境，獨立詞條支持討論、聊天；容易一詞亦有價格義，不宜只設一個中文譯義。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0，另受中央授權條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始詞條錄音 https://klokah.tw/extension/con_data/sound/39/word/39c28w7.mp3 嘗試存取失敗，未聽辨；僅保存索引及原創摘要。教材版本以固定語料commit為準，原始教材細部年份未知。",
+      "cross_references": []
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-COLLECTIVE-ACTIONS-20261204",
+      "category": "language",
+      "title": "建和卑南語：共同活動及交談語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S721,S722",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "生活會話教材；共同活動、歌舞學習及相關獨立詞條",
+      "summary": "獨立詞條補證牽手及持續舞蹈語境，與前輪理解不完整的S280互證；不據南王文獻切分建和詞綴。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0，另受中央授權條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始詞條錄音 https://klokah.tw/extension/con_data/sound/41/word/41c28w14.mp3 嘗試存取失敗，未聽辨；僅保存索引及原創摘要。教材版本以固定語料commit為準，原始教材細部年份未知。",
+      "cross_references": []
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-COLLECTIVE-ACTIONS-20261204",
+      "category": "language",
+      "title": "西群卑南語：共同活動及交談語境索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S152,S163,S171,S564,S748",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "生活會話教材；共同活動、歌舞學習及相關獨立詞條",
+      "summary": "獨立詞條及不同日常語境支持參與、兼行活動與牽手等義；不能將參與相關形式固定為同時或使動；牽手詞有獨立詞條支持。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0，另受中央授權條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始詞條錄音 https://klokah.tw/extension/con_data/sound/40/word/40c28w12.mp3 嘗試存取失敗，未聽辨；僅保存索引及原創摘要。教材版本以固定語料commit為準，原始教材細部年份未知。",
+      "cross_references": []
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "S329,S696,S770",
+      "summary": "前輪交談理解缺口修正：聚集圍坐與交談是不同詞義，不由整句譯文將兩者合併。S329僅補證。"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "S280,S721",
+      "summary": "獨立詞條確認前輪漏辨的手牽手義；S280僅補證。"
+    },
+    {
+      "dialect": "Xiqun",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "S306,S152,S163,S171,S564",
+      "summary": "前輪同步活動理解補證，獨立詞條及其他語境顯示參與和兼行相關語義，不將同形形式固定翻成邊…邊…。S306僅補證。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁、meta/languages/corpora API存取失敗；API契約可讀。",
+    "2026個別詞條未取得；認證教材與中文語法概論僅入口。四筆原始音訊存取失敗；封存音訊未下載。",
+    "Teng 2008 §9.3正文取得，原頁截圖失敗；無本輪特定動詞逐詞分析及其他三語別的直接語法證據。",
+    "先擷取原文後取得答案：南王S336誤判特別為其他；知本S299主要語義吻合；建和S282誤判有時停止及沙啞；西群S308漏辨特別。南王與西群為平行題，未完成測試題全庫事前去重，不作正式能力分數。",
+    "全庫主要及結構化交叉參照明示S碼查重已執行；未完整涵蓋範圍碼、自由文字、修正欄及語義去重。"
+  ],
+  "audit": {
+    "prior_language_files": 54,
+    "prior_language_records": 400,
+    "other_research_files": 6,
+    "other_research_records": 51,
+    "root_records": 64,
+    "root_blob_sha": "9c0868ad0d07adbc287b04abd1fab5b7dcfad029",
+    "new_indexes": 4,
+    "primary_ids": 13,
+    "existing_or_prior_test_ids_excluded": 4,
+    "correction_groups": 3,
+    "review_required": 4,
+    "xml_s_rows_read": 3167,
+    "source_commit": "487a1bba7d70ed8596be712076597b8a0af502dc"
+  }
+}
