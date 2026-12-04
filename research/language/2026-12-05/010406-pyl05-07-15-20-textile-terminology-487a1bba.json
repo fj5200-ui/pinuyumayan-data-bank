@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "010406-pyl05-07-15-20-textile-terminology-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL15",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CUL-NANWANG-TEXTILE-20261205",
+      "category": "language",
+      "title": "南王卑南語：織作、刺繡及圖紋語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Nanwang_Puyuma:S319,S321,S325,S1337",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "文化篇公開教材，服飾織作與刺繡語境",
+      "summary": "文化篇區分織布、刺繡、貼布裝飾；獨立詞條S1337涵蓋所織與所刺繡兩種義項。S324敞褲片已於12月2日收錄，僅回查。文化資產登錄可補證織與繡是不同技藝，不將歷史工藝說明當成各部落穿戴規則。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅索引及原創摘要；原音訊 https://web.klokah.tw/text/sound/25640/423997.mp3 存取失敗，未聽辨。不推定各部落服飾規範一致。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S324",
+          "notes": "既有資料，不重複新增"
+        },
+        {
+          "source_url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/",
+          "source_identifier": "20250912000001",
+          "notes": "既有文化資產索引，回查補證"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CUL-ZHIBEN-TEXTILE-20261205",
+      "category": "language",
+      "title": "知本卑南語：織布、男子敞褲及刺繡技法",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Zhiben_Puyuma:S170,S173,S175",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "文化篇公開教材，服飾織作與刺繡語境",
+      "summary": "教材列舉三種衣飾工藝，第三項中文為勾針繡，與南王、西群的貼布飾譯義不同；男子敞褲及三類繡法具有獨立句段證據。不可按中文並列順序即斷定每個族語詞素的功能。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅索引及原創摘要；原音訊 https://web.klokah.tw/text/sound/26702/437385.mp3 存取失敗，未聽辨。不推定各部落服飾規範一致。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S198,S123",
+          "notes": "秋季語境補證及新工作問句回查，不計為文化篇新增ID"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CUL-JIANHE-TEXTILE-20261205",
+      "category": "language",
+      "title": "建和卑南語：織布與敞褲名稱",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Jianhe_Puyuma:S185,S187,S190,S617",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "文化篇公開教材，服飾織作與刺繡語境",
+      "summary": "S617獨立詞條為織布動詞，S185織作語境相符；S187男子敞褲用詞與南王、知本、西群有拼寫差異。S190列舉三類繡法；未取得逐詞形態學驗證。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅索引及原創摘要；原音訊 https://web.klokah.tw/text/sound/26923/440331.mp3 存取失敗，未聽辨。不推定各部落服飾規範一致。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S233,S277",
+          "notes": "學習方式疑問回查，不另計"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CUL-XIQUN-TEXTILE-20261205",
+      "category": "language",
+      "title": "西群卑南語：圖案、敞褲與刺繡技法",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Xiqun_Puyuma:S125,S128,S130,S506",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "文化篇公開教材，服飾織作與刺繡語境",
+      "summary": "獨立詞條S506為圖案，S125提供繡紋與人生閱歷語境，S128為男子敞褲織法，S130列舉繡法。未確認具體西群部落、音韻與完整詞素。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅索引及原創摘要；原音訊 https://web.klokah.tw/text/sound/26903/439897.mp3 存取失敗，未聽辨。不推定各部落服飾規範一致。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S98,S99,S468",
+          "notes": "出生詞義與年份問答補證；不另計"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_identifier": "daily conversation S101",
+      "summary": "前輪漏辨都市、放假及返祖父母家；回查原句，不再推測完整詞素。另Teng 2008 p142 §7.3.4.3之非本地詞形與都市語境相關但不可直接當同義。",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml"
+    },
+    {
+      "dialect": "Zhiben",
+      "source_identifier": "daily conversation S123,S198",
+      "summary": "新工作疑問不可理解為家庭工作；秋季詞形除S194及既有官方詞表外，S198同一子語料明確為秋季語境，S598冬天義仍保留為衝突。",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml"
+    },
+    {
+      "dialect": "Xiqun",
+      "source_identifier": "daily conversation S98,S99,S468",
+      "summary": "前輪出生年份誤判為生育；獨立詞條與回答年份相符，不據此推斷完整語態。",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API本輪未取得；API契約、固定ePark README成功。新E樂園、2026詞表下載入口、認證教材、書寫系統公告、中文語法概論入口、西群真人教學索引取得，未完成2026個別詞條及真人聽辨。",
+    "固定main前輪提交bc02ac4b32c5ce3382c51cbea378a5d7f4b2522b回讀63份族語與6份其他研究JSON；436筆族語。以文化篇路徑、語別及明示ID比對，排除已見南王S324；未展開所有範圍與自由文字。新增15主要ID，4索引。",
+    "文化篇四XML分別1369/946/845/740筆S層共3900；日常會話854/776/756/781共3167。並非詞彙數。",
+    "分開擷取原文後初步預測再讀答案：南王文化S337只辨房屋牆面未辨有錢人家及木板；知本S180辨識較富裕者磚瓦房，亦誤加茅草語義；建和S195辨泥土稻草牆與茅草屋頂，漏支撐材料；西群S140辨現代少見茅草穀倉及農地變遷，未完整辨細節。題目同主題、有前文提示，非獨立未見驗收。",
+    "Teng 2008 §7.3.4.3-7.3.5 p142 正文可讀，截圖失敗；名詞化有多類型，不從形似詞綴強行分析。下輪優先補四語別配件獨立詞條與部落、來源版本，核對知本第三種工藝的詞義與西群出生構式。"
+  ]
+}
