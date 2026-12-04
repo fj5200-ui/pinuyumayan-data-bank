@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "070323-pyl05-06-07-13-20-child-possession-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL08",
+    "PYL13",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DAILY-NANWANG-CHILD-POSSESSION-20261205",
+      "category": "language",
+      "title": "南王卑南語：子女領有與幼兒詞彙",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S129,S130",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開家庭會話及親屬詞彙",
+      "summary": "有子女問答使用由子女名詞衍生的動詞；回答另有數人形式與年齡敘述。文化篇男女嬰幼兒的直接呼稱不同；2022官方詞表女童備註拼寫與文化篇不同。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另有AI使用附加條款）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引與原創短摘要；https://web.klokah.tw/text/sound/25653/424316.mp3 本輪工具無法存取，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S468",
+          "notes": "幼兒相關來源；未獨立另計索引。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S91,S106,S107",
+          "notes": "親屬及人物詞表；未獨立另計索引。"
+        },
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=140",
+          "source_identifier": "Teng 2008 p122 §6.5.6",
+          "notes": "正文取得，截圖失敗；南王名詞衍生動詞mi-/pi-交替。"
+        },
+        {
+          "source_url": "https://www.twlls.org.tw/Attachment/Journal/17.1-4.pdf#page=32",
+          "source_identifier": "Chen 2022 p148 footnote example (ii), citing Teng 2008 p203",
+          "notes": "原頁影像成功；南王子女數量斜格構式。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=7",
+          "source_identifier": "2022 p7 05-02,05-03",
+          "notes": "文字取得，截圖失敗；女性幼兒呼語異形需真人確認。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DAILY-ZHIBEN-CHILD-POSSESSION-20261205",
+      "category": "language",
+      "title": "知本卑南語：子女領有與幼兒詞彙",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S113,S114,S469",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開家庭會話及親屬詞彙",
+      "summary": "問句使用名詞衍生動詞，答句改用存在構式和領屬名詞組。獨立詞條支持有孩子義；文化篇另有嬰兒詞條。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另有AI使用附加條款）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引與原創短摘要；https://klokah.tw/extension/con_data/sound/39/sentence/39c11s8.mp3 本輪工具無法存取，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S615",
+          "notes": "幼兒相關來源；未獨立另計索引。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S91,S106,S107",
+          "notes": "親屬及人物詞表；未獨立另計索引。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DAILY-JIANHE-CHILD-POSSESSION-20261205",
+      "category": "language",
+      "title": "建和卑南語：子女領有與幼兒詞彙",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S109,S462",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開家庭會話及親屬詞彙",
+      "summary": "會話中子女衍生動詞用於已有一名孩子的敘述，獨立詞條譯作生孩子；保留狀態和生育事件兩種教材語境。文化篇另有嬰兒詞條。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另有AI使用附加條款）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引與原創短摘要；https://klokah.tw/extension/con_data/sound/41/sentence/41c11s10.mp3 本輪工具無法存取，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S836",
+          "notes": "幼兒相關來源；未獨立另計索引。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S91,S106,S107",
+          "notes": "親屬及人物詞表；未獨立另計索引。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DAILY-XIQUN-CHILD-POSSESSION-20261205",
+      "category": "language",
+      "title": "西群卑南語：子女領有與幼兒詞彙",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S117,S118",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開家庭會話及親屬詞彙",
+      "summary": "問答均採存在及領屬相關構式，與其他語別名詞衍生動詞不同；文化篇另有嬰兒獨立詞條，詞表有孫輩及男女人物詞。未指定西群單一部落。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另有AI使用附加條款）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引與原創短摘要；https://klokah.tw/extension/con_data/sound/40/sentence/40c11s11.mp3 本輪工具無法存取，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S728",
+          "notes": "幼兒相關來源；未獨立另計索引。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S91,S106,S107",
+          "notes": "親屬及人物詞表；未獨立另計索引。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "S467",
+      "summary": "第76輪未辨嬰幼兒男孩；本輪原文和中文及相鄰S468補證，並核對2022詞表男童備註。女童兩來源拼寫差異待驗。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁、meta/languages/corpora API與2026官方整包下載在本輪工具內無法開啟；API契約、ePark README及12份XML讀取成功。2024書寫公告入口取得未重新核讀附件，中文語法書僅出版入口，西群教學索引未播放。四筆錄音連結存取失敗，未聽辨。",
+    "四語別相信詞條（南王S815、知本S815、建和S817、西群S814）已存在2026-12-03/185517認知研究，未重複新增。知本109年12月官方詞表p21原頁影像核對；西群2022詞表p40文字取得、截圖失敗。",
+    "固定前輪commit f7a6d1048567e9a779b152f17725c87c43a0445d 讀取75份研究JSON，其中69份族語460筆，其餘6份51筆。候選主要與交叉參照同語別同子語料明示S號及常見範圍比對，四筆相信詞條命中；其餘候選無命中，不代表自由文字或語義全庫去重完成。12份XML共11431個S層紀錄，非單詞數。",
+    "分階段理解：南王日常S134誤判時間為空閒時而非之前；知本S183辨回家與食物但漏列具體食品；建和S205未辨驕傲；西群S252核心意思吻合。測試未完成事前全庫查重，不列正式未見語料能力認證。",
+    "建和生育事件／領有狀態的語義分布、知本與西群領屬人稱、南王幼兒女童呼語異形、四語別發音與2026詞表待確認。"
+  ]
+}
