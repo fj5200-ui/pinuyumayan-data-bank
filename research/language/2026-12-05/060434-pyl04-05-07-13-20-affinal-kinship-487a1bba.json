@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "060434-pyl04-05-07-13-20-affinal-kinship-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL13",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CULTURE-NANWANG-AFFINAL-KINSHIP-20261205",
+      "category": "language",
+      "title": "南王卑南語：姻親、呼語與領屬",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Nanwang_Puyuma:S458,S459,S462",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開親屬稱謂及家庭會話",
+      "summary": "教材分別以同一長手足呼語稱兄嫂與姊夫，弟媳另有稱呼。配偶與手足領屬句段不能簡化為單一名詞。2008語法書9.3.6提供配偶與親屬關係衍生證據；不能據此逐詞分解整句。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另受AI附加條款約束）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引與原創短摘要；https://web.klokah.tw/text/sound/25653/424305.mp3 存取失敗，未聽辨。XML實際id為數字，S為記錄層標示。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S86,S88,S89,S90,S94",
+          "notes": "詞表獨立義項交叉比對，不另計主識別碼。"
+        },
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=196",
+          "source_identifier": "2008 p178 §9.3.6; p177 §9.3.5",
+          "notes": "正文取得，截圖失敗；限南王分析。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-ZHIBEN-AFFINAL-KINSHIP-20261205",
+      "category": "language",
+      "title": "知本卑南語：姻親、呼語與領屬",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Zhiben_Puyuma:S272,S266",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開親屬稱謂及家庭會話",
+      "summary": "教材以共同姻親呼語涵蓋兄嫂、姊夫、妹婿、弟媳；介紹式不同。另有堂兄姊例句原文呼語和中文譯文不一致，官方詞表及相鄰句支持長手足呼語義，保留衝突不擅改。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另受AI附加條款約束）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引與原創短摘要；https://web.klokah.tw/text/sound/27709/460419.mp3 存取失敗，未聽辨。XML實際id為數字，S為記錄層標示。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S86,S88,S89,S90,S94",
+          "notes": "詞表獨立義項交叉比對，不另計主識別碼。"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=3",
+          "source_identifier": "109年12月版 p3 04-08–04-12,04-16,04-19",
+          "notes": "原頁影像核對。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-JIANHE-AFFINAL-KINSHIP-20261205",
+      "category": "language",
+      "title": "建和卑南語：姻親、呼語與領屬",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Jianhe_Puyuma:S270,S271",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開親屬稱謂及家庭會話",
+      "summary": "文化篇小舅子送早餐給女婿的家庭情境；學習詞表嫂嫂詞條明示第一人稱領屬，弟媳詞條不帶同一詞尾。保留教材形式，尚無充分形態學證據。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另受AI附加條款約束）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引與原創短摘要；https://web.klokah.tw/text/sound/27118/446023.mp3 存取失敗，未聽辨。XML實際id為數字，S為記錄層標示。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S86,S88,S89,S90,S94",
+          "notes": "詞表獨立義項交叉比對，不另計主識別碼。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-XIQUN-AFFINAL-KINSHIP-20261205",
+      "category": "language",
+      "title": "西群卑南語：姻親、呼語與領屬",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Xiqun_Puyuma:S194,S426",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開親屬稱謂及家庭會話",
+      "summary": "文化篇女婿語境及姻親獨立詞條；學習詞表姻親詞形不同，兩來源分存。嫂嫂與弟媳詞頭不同；女婿與媳婦亦不強制同形。未指定個別部落，不概括全部西群。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另受AI附加條款約束）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引與原創短摘要；https://web.klokah.tw/text/sound/27795/461298.mp3 存取失敗，未聽辨。XML實際id為數字，S為記錄層標示。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S86,S88,S89,S90,S94",
+          "notes": "詞表獨立義項交叉比對，不另計主識別碼。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "S475",
+      "summary": "前輪夫妻相互關係理解不足；2008語法書§9.3.6支持配偶名詞衍生表示雙方關係，但不能把全句每個動詞依中文並列逐一配對。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁、meta/languages/corpora API未能開啟；API契約、固定ePark README與八份XML取得。2026詞表下載入口、認證索引、2024書寫公告、中文語法概論出版頁、西群教學索引取得；未重新讀書寫附件，中文正文未讀。2026年西群個別詞表未取得；官方網站2026-05-20公告部分查詢與瀏覽暫停。",
+    "固定前輪commit f9ad4c913fdab63f5b4c81063d8a96c8882c3bd4 回讀74份研究JSON。主識別碼9筆未命中同語別/子語料的結構化source_identifier與常見範圍；尚未全面自由文字及語義去重。原始XML共8264個S層紀錄，非單詞數。",
+    "分階段自我複核（非正式未見語料）：南王S467辨介紹及呼語但未辨幼兒；知本S274辨長輩稱呼但未確認不禮貌的否定評價；建和S310未辨氏族及祭祀關聯；西群S125辨刺繡圖案及人生經驗，與教材主要意思相近。未對測試題完成事前全庫查重，不宣告獨立能力成績。",
+    "知本S266原文與中文呼語衝突、西群姻親詞形差異、建和領屬詞尾與相互動詞、真人錄音均待驗。"
+  ]
+}
