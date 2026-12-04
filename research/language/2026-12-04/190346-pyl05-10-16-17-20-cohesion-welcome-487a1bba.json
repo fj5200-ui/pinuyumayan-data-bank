@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "190346-pyl05-10-16-17-20-cohesion-welcome-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL10",
+    "PYL16",
+    "PYL17",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-COHESION-WELCOME-20261204",
+      "category": "language",
+      "title": "南王卑南語：凝聚、延續與祭典交際證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S338,S344,S347,S826,S827,S836",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "日常會話第29課；公開教材的社會組織與交際語境",
+      "summary": "教材將祭前準備、迎接歸來者的門及尊重參與的問答分開；獨立詞條支持準備、延續、尊重語義。疑問句的原因與地點不應混為同一問詞。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定來源版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；錄音來源 https://klokah.tw/extension/con_data/sound/38/sentence/38c29s12.mp3 本輪網頁存取失敗，未聽辨。只存來源索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20090220000013&indexCode=BOCH_CountryCulture_51",
+          "source_identifier": "20090220000013",
+          "notes": "2009年登錄民俗之公開文化背景，不證明各部落現行細節或語別詞義。"
+        },
+        {
+          "source_url": "https://cons.judicial.gov.tw/jcc/Uploads/files/yafen/20_%E8%87%BA%E6%9D%B1%E7%B8%A3%E5%8D%91%E5%8D%97%E6%97%8F%E6%B0%91%E6%97%8F%E8%87%AA%E6%B2%BB%E4%BA%8B%E5%8B%99%E4%BF%83%E9%80%B2%E7%99%BC%E5%B1%95%E5%8D%94%E6%9C%83%E6%B3%95%E5%BA%AD%E4%B9%8B%E5%8F%8B%E6%84%8F%E8%A6%8B%E6%9B%B8.pdf#page=8",
+          "source_identifier": "2021-03-02:PDF p8",
+          "notes": "民族議會同意提出的法庭之友意見書；支持迎獵門的文化意義與中文譯名差異，文字查得、截圖失敗，未細分語別。"
+        },
+        {
+          "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/e380390a4b914e394fedc0346b5c696d.pdf#page=12",
+          "source_identifier": "Aldridge 2024: manuscript p12 ex38a-b",
+          "notes": "原頁影像已核對：南王疑問代詞與個人／普通名詞主格的區別；不是本批會話的逐句分析。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-COHESION-WELCOME-20261204",
+      "category": "language",
+      "title": "知本卑南語：凝聚、延續與祭典交際證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S303,S309,S312,S744,S745,S754",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "日常會話第29課；公開教材的社會組織與交際語境",
+      "summary": "教材將凝聚與延續分別列為詞條；迎獵門另有獨立詞條，會話涉及迎接親人。保留尊重與遵守規範的交際語境，不把該文化規範直接視作開放參加授權。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定來源版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；錄音來源 https://klokah.tw/extension/con_data/sound/39/word/39c29w16.mp3 本輪網頁存取失敗，未聽辨。只存來源索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20090220000013&indexCode=BOCH_CountryCulture_51",
+          "source_identifier": "20090220000013",
+          "notes": "2009年登錄民俗之公開文化背景，不證明各部落現行細節或語別詞義。"
+        },
+        {
+          "source_url": "https://cons.judicial.gov.tw/jcc/Uploads/files/yafen/20_%E8%87%BA%E6%9D%B1%E7%B8%A3%E5%8D%91%E5%8D%97%E6%97%8F%E6%B0%91%E6%97%8F%E8%87%AA%E6%B2%BB%E4%BA%8B%E5%8B%99%E4%BF%83%E9%80%B2%E7%99%BC%E5%B1%95%E5%8D%94%E6%9C%83%E6%B3%95%E5%BA%AD%E4%B9%8B%E5%8F%8B%E6%84%8F%E8%A6%8B%E6%9B%B8.pdf#page=8",
+          "source_identifier": "2021-03-02:PDF p8",
+          "notes": "民族議會同意提出的法庭之友意見書；支持迎獵門的文化意義與中文譯名差異，文字查得、截圖失敗，未細分語別。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-COHESION-WELCOME-20261204",
+      "category": "language",
+      "title": "建和卑南語：凝聚、延續與祭典交際證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S287,S288,S730,S731,S732,S733",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "日常會話第29課；公開教材的社會組織與交際語境",
+      "summary": "慎重舉行的原因問答涉及族人凝聚及習俗延續；獨立詞條分別支持慎重、凝聚、延續及習俗語義。較早研究已指出祭名翻譯衝突，本輪不裁定祭名。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定來源版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；錄音來源 https://klokah.tw/extension/con_data/sound/41/sentence/41c29s6.mp3 本輪網頁存取失敗，未聽辨。只存來源索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20090220000013&indexCode=BOCH_CountryCulture_51",
+          "source_identifier": "20090220000013",
+          "notes": "2009年登錄民俗之公開文化背景，不證明各部落現行細節或語別詞義。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-COHESION-WELCOME-20261204",
+      "category": "language",
+      "title": "西群卑南語：凝聚、延續與祭典交際證據索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S311,S313,S759,S761,S762,S765",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "日常會話第29課；公開教材的社會組織與交際語境",
+      "summary": "凝聚、家家戶戶、互相幫助與迎接歸來者的門均有獨立詞條；分工合作的會話補證相互活動語境。前輪S317之門名理解缺口由S765補證，祭歌詞形尚缺直接獨立詞條。",
+      "evidence_status": "source_verified",
+      "text_license": "ePark README: CC BY-NC-SA 4.0；另受 FormosanBank 中央條款",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "固定來源版本 487a1bba7d70ed8596be712076597b8a0af502dc；原教材細部年代未知；錄音來源 https://klokah.tw/extension/con_data/sound/40/word/40c29w14.mp3 本輪網頁存取失敗，未聽辨。只存來源索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20090220000013&indexCode=BOCH_CountryCulture_51",
+          "source_identifier": "20090220000013",
+          "notes": "2009年登錄民俗之公開文化背景，不證明各部落現行細節或語別詞義。"
+        },
+        {
+          "source_url": "https://cons.judicial.gov.tw/jcc/Uploads/files/yafen/20_%E8%87%BA%E6%9D%B1%E7%B8%A3%E5%8D%91%E5%8D%97%E6%97%8F%E6%B0%91%E6%97%8F%E8%87%AA%E6%B2%BB%E4%BA%8B%E5%8B%99%E4%BF%83%E9%80%B2%E7%99%BC%E5%B1%95%E5%8D%94%E6%9C%83%E6%B3%95%E5%BA%AD%E4%B9%8B%E5%8F%8B%E6%84%8F%E8%A6%8B%E6%9B%B8.pdf#page=8",
+          "source_identifier": "2021-03-02:PDF p8",
+          "notes": "民族議會同意提出的法庭之友意見書；支持迎獵門的文化意義與中文譯名差異，文字查得、截圖失敗，未細分語別。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Xiqun",
+      "source_identifier": "S317",
+      "summary": "前輪未完整理解迎接狩獵歸來者的門；同子語料S765為獨立詞條補證。S317只作回查，不列新增主識別碼；祭歌的精確詞形分析仍待驗證。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API存取失敗；GitHub API規格與ePark README成功讀取。四語別日常會話共3167 S層記錄，非單詞數。",
+    "官方新版E樂園、2026詞表、認證教材、2024書寫公告、中文版語法概論入口及西群教學索引已查閱；未完成個別新版詞條核對、中文版正文或錄音聽辨。",
+    "讀取57份族語JSON共412筆、其他6份51筆；候選主ID在records與cross_references中按原始子語料及語別明示S編號比對，24筆未命中；範圍ID、自由文字、修正欄位及跨來源語義去重仍未全面完成。",
+    "遮蔽複核：南王S232主要語義吻合；知本S148辨識火車站及計程車疑問但未完全掌握因果銜接；建和S161辨識飲食疑問但漏前句不知道的語義。西群S121命中既有記錄，事前排除未測。非獨立正式能力認證。",
+    "下一輪：疑問詞、尊重及互助構式，西群祭歌獨立詞條及音訊映射；根SQLite不修改。"
+  ]
+}
