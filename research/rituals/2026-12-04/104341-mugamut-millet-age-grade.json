@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族祭儀文化深入研究",
+  "research_date": "2026-12-04",
+  "batch_id": "20261204-104341-mugamut-millet-age-grade",
+  "records": [
+    {
+      "category": "rituals",
+      "text_license": "內容描述：政府資料開放授權條款第1版",
+      "media_license": "數位物件：僅限原平台有限度公開瀏覽",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "dialect": null,
+      "id": "R-BOCH-20121226000005",
+      "title": "卑南族婦女工團小米祭",
+      "institution": "文化部文化資產局／國家文化資產網",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20121226000005&indexCode=BOCH_CountryCulture_51",
+      "source_identifier": "20121226000005；府文資字1010247577",
+      "record_type": "heritage_registration",
+      "tribes": [
+        "南王",
+        "下賓朗",
+        "巴布麓"
+      ],
+      "period": "2012-12-26登錄；通常3月",
+      "year": "2012",
+      "indigenous_term": "misa’ur; Mugamut",
+      "context": "婦女互助農作與除草完工慶",
+      "summary": "登錄範圍含三部落，南王發展為三日活動。婦女工團連結農作互助與節慶；男子提供支援。",
+      "evidence_status": "source_verified_text; general context independently corroborated by R-TITV-159478 and R-TITV-161553",
+      "notes": "文化資產局與記憶庫是同一來源鏈。保存團體不等於其他部落無此文化；不固定各年日期。"
+    },
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "dialect": "南王",
+      "id": "R-TITV-159478",
+      "title": "南王婦女除草完工慶 Kiyabatrang添柴送祝福",
+      "institution": "原住民族文化事業基金會／原視新聞",
+      "source_url": "https://news.ipcf.org.tw/159478",
+      "source_identifier": "159478",
+      "record_type": "news_report",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2025-03-08起三日；2025-03-11報導",
+      "year": "2025",
+      "indigenous_term": "Kiyabatrang",
+      "context": "婦女完工慶、長幼互助",
+      "summary": "2025年南王三日活動末日以添柴向年長婦女致意；報導記錄婦女會長的文化解說及新住民媳婦參與。",
+      "evidence_status": "source_verified_text; corroborated for broad festival context by heritage record and ILRDF description",
+      "notes": "族人公開訪談的摘要，不將當年辦法固定為永久規則；未播放影片。"
+    },
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "dialect": null,
+      "id": "R-TITV-161553",
+      "title": "渡假飯店緊鄰Muhamut場域 下賓朗部落提憂慮",
+      "institution": "原住民族文化事業基金會／原視新聞",
+      "source_url": "https://news.ipcf.org.tw/161553",
+      "source_identifier": "161553",
+      "record_type": "news_report",
+      "tribes": [
+        "下賓朗"
+      ],
+      "period": "2025-03-30活動與報導",
+      "year": "2025",
+      "indigenous_term": "Muhamut; Misa’ur",
+      "context": "婦女完工慶與文化空間",
+      "summary": "下賓朗於2025年3月30日舉辦完工慶；報導描述婦女報訊及族人對周邊開發影響祭儀空間的憂慮。",
+      "evidence_status": "source_verified_text; festival existence corroborated by heritage record; spelling and date single report",
+      "notes": "保留原文Muhamut，不判定是正式方言拼法；不提供祭儀行進路線、私人資料或精確位置。"
+    },
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "dialect": "南王",
+      "id": "R-ILRDF-8XRPdtynyHY",
+      "title": "Kita!說族語：婦女除草完工祭（慶）",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://www.youtube.com/watch?v=8XRPdtynyHY",
+      "source_identifier": "8XRPdtynyHY；Kita!說族語第3期",
+      "record_type": "video_catalog_record",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2026-11-11發布",
+      "year": "2026",
+      "indigenous_term": "mugamut; misaur; meraparapas; kiyabatrang",
+      "context": "南王語別文化教材、婦女完工慶",
+      "summary": "公開影片說明區分慰藉亡靈、婦女完工慶與敬老感恩三個文化情境；互助農作是節慶的重要背景。",
+      "evidence_status": "source_verified_metadata_only; broad festival and elder respect corroborated by R-TITV-159478",
+      "notes": "搜尋取得發布者及影片說明；原影片頁開啟失敗，未播放，無可驗證時間碼。不得視為錄音、發音或儀程操作證據。"
+    },
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "dialect": null,
+      "id": "R-MOA-32251",
+      "title": "2011利嘉部落小米祭",
+      "institution": "農業部農業知識入口網",
+      "source_url": "https://kmweb.moa.gov.tw/subject/subject.php?id=32251",
+      "source_identifier": "32251",
+      "record_type": "public_article",
+      "tribes": [
+        "利嘉",
+        "下賓朗"
+      ],
+      "period": "2011-10-19發布",
+      "year": "2011",
+      "indigenous_term": "Kalawakan",
+      "context": "利嘉收穫祭及下賓朗名稱比較",
+      "summary": "利嘉小米收穫祭記錄連結祭師、青年及部落聚會；文中另記下賓朗收穫祭稱Kalawakan。",
+      "evidence_status": "source_verified_text; local spelling single source",
+      "notes": "Kalawakan指下賓朗而非利嘉；不是除草完工慶的名稱。歷史人口或部落數不作當代名錄。照片未檢視。"
+    },
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "dialect": null,
+      "id": "R-NEWS-PINASKI-20250712",
+      "title": "臺東卑南族下檳榔部落舉辦小米收穫祭",
+      "institution": "Yahoo新聞刊載地方報導（鄭沾誠）",
+      "source_url": "https://tw.news.yahoo.com/%E8%87%BA%E6%9D%B1%E5%8D%91%E5%8D%97%E6%97%8F%E4%B8%8B%E6%AA%B3%E6%A6%94%E9%83%A8%E8%90%BD%E8%88%89%E8%BE%A6%E5%B0%8F%E7%B1%B3%E6%94%B6%E7%A9%AB%E7%A5%AD-093133870.html",
+      "source_identifier": "093133870",
+      "record_type": "news_report",
+      "tribes": [
+        "下賓朗",
+        "阿里擺"
+      ],
+      "period": "2025-07-12報導；下賓朗7/11–12、阿里擺7/12–13",
+      "year": "2025",
+      "indigenous_term": null,
+      "context": "夏季收穫祭、地方知識傳承",
+      "summary": "報導分列兩部落2025年活動日期，並記錄下賓朗祭師、青年及長者參與；阿里擺僅確認報導日期，不套用下賓朗細節。",
+      "evidence_status": "source_verified_text; dates single report",
+      "notes": "轉載原始媒體尚待確認；不提供祭場細部、祭品組合或操作流程；不以平台二次摘要作獨立來源。"
+    },
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "dialect": "南王",
+      "id": "R-NMP-BETAN-420",
+      "title": "卑南族南王部落的男子布裙betan",
+      "institution": "國立臺灣史前文化博物館（王勁之）",
+      "source_url": "https://icloud.nmp.gov.tw/fapi/AttFile?id=420",
+      "source_identifier": "420；頁58–61；表1",
+      "record_type": "museum_research_article",
+      "tribes": [
+        "南王"
+      ],
+      "period": "文章原始出版日期未核；所述典藏品為2003年製作",
+      "year": null,
+      "indigenous_term": "maranakan; maradawan; miyabetan; kitubangsar; bangsaran",
+      "context": "會所教育、大獵祭與成年身分轉換",
+      "summary": "表1區分少年有裝飾圍布、成年會所前段素藍圍布及轉換階段素黑圍布；成年後改穿短褲與後敞褲。文中另記教父及大獵祭的身分轉換關係。",
+      "evidence_status": "source_verified_text; blue/black garment distinction supported by existing C003 and C-NMP-20010200032; specific timing single source",
+      "notes": "頁58–61文字可核讀，兩頁截圖工具均失敗，不聲稱檢視圖1–5。表列成年會所第1–2年及第3年轉換，非當代固定年限規則。文獻入口https://library.yabit.org.tw/literature/introduction/1780（2025-06-09為入口發布，非原文出版）。"
+    },
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "dialect": null,
+      "id": "R-IOE-KASAHARA-2009-13",
+      "title": "臺灣卑南族的兩個祭祀",
+      "institution": "《東台灣研究》第13期；中研院民族學研究所提供檔案",
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=100208_Pinuyumayan_20210119100347..pdf&Siteid=530167135246736660&fd=ResearcherPublication",
+      "source_identifier": "2009-07；第13期95–138頁；表4–5頁115",
+      "record_type": "journal_article",
+      "tribes": [
+        "初鹿",
+        "南王"
+      ],
+      "period": "1977–1978初鹿田調；1980原著；2009中文編譯",
+      "year": "2009",
+      "indigenous_term": "palakakuwan; valisen; vangsaran; miyabutan; bangsaran",
+      "context": "歷史會所年齡組織、冬季祭儀及身分轉換",
+      "summary": "笠原政治初鹿田調分列三個層級；南王表5另引宋龍生等舊研究並使用miyabutan。不同部落的分級與拼寫不可互換。",
+      "evidence_status": "source_verified_text; historical primary fieldwork for Chulu; Nanwang table partly derivative",
+      "notes": "頁95、114–116文字；頁115截圖失敗。南王表與王勁之miyabetan並列，不判定同音、錯字或現行年齡。歷史狩獵與考驗不提供操作；不泛化當代習慣。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "完工慶不等於收穫祭",
+      "source_ids": [
+        "R-BOCH-20121226000005",
+        "R-TITV-161553",
+        "R-MOA-32251",
+        "R-NEWS-PINASKI-20250712"
+      ],
+      "summary": "春季婦女完工慶與夏季小米收穫祭是不同情境；下賓朗2025年兩次活動及名稱分列。南王三日形式不能套到下賓朗、巴布麓。",
+      "status": "cross_supported_general; spelling needs local review"
+    },
+    {
+      "topic": "成年服役年限與詞形",
+      "source_ids": [
+        "R-NMP-BETAN-420",
+        "R-IOE-KASAHARA-2009-13",
+        "C003",
+        "C-NMP-20010200032"
+      ],
+      "summary": "miyabetan與miyabutan原文分存；王勁之表1為前兩年藍圍布、第三年轉換黑圍布，歷史南王表5列18–22歲，不合併為固定當代年齡。",
+      "status": "partial_cross_support; historical chronology and spelling unresolved"
+    }
+  ],
+  "cross_references": [
+    {
+      "id": "C003",
+      "reason": "既有藍圍布實物"
+    },
+    {
+      "id": "C-NMP-20010200032",
+      "reason": "既有黑圍布實物"
+    },
+    {
+      "id": "H011",
+      "reason": "巴布麓部落歷史背景，不重複索引"
+    },
+    {
+      "id": "C-IOE-FM29-01",
+      "reason": "既有織布術語及部落衣飾分類，不重複索引"
+    }
+  ],
+  "open_questions": [
+    "巴布麓史前館電子報nid=969搜尋可見摘要但開啟跳轉首頁，未收入正式新條目，需補全文與現行部落資料。",
+    "下賓朗Muhamut及Kalawakan的正式地方拼法、初鹿現代祭名與各部落實際日期待核。",
+    "兩個PDF截圖皆失敗，未核服飾照片或影音逐幀；南王各年級配件與實際服役期限不能由文獻表單定案。",
+    "未取得影音重用權、部落文化審核或AI訓練授權。"
+  ],
+  "deduplication": {
+    "new": 8,
+    "existing_reused": 4,
+    "excluded_candidates": 1
+  },
+  "limitations": "已核根索引、治理、schema、全部祭儀批次、文化與歌謠批次索引及相關族語祭名批次；未逐份核讀全部49份族語歷史批次，跨任務全量去重仍待補。只保存公開來源短摘要。"
+}
