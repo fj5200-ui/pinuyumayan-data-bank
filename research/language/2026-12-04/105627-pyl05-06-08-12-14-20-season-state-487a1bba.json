@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "105627-season-state-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL08",
+    "PYL12",
+    "PYL14",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-SEASON-STATE-20261204",
+      "category": "language",
+      "title": "南王卑南語：季節、氣溫及日常活動語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S217,S219,S220,S221",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "生活會話篇，第19課季節語境；固定XML版本",
+      "summary": "夏秋偏好及夏季活動；S219理解未辨溪邊及冰飲，與中文教材核對後修正。另回查S214告知親人爬山好處，無逐詞構詞依據。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README所載；另受中央授權條款限制）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始音訊參照 https://klokah.tw/extension/con_data/sound/38/sentence/38c19s2.mp3；網頁存取失敗，未聽辨。僅索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=21",
+          "source_identifier": "2022詞表11-08,11-09,11-25,11-27；文字可讀、截圖失敗"
+        },
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=176",
+          "source_identifier": "Teng 2008 p.158 examples 53–54；感知動詞語態及詞義對比，非S214逐詞分析；文字可讀、截圖失敗"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-SEASON-STATE-20261204",
+      "category": "language",
+      "title": "知本卑南語：季節、氣溫及日常活動語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S195,S198,S200,S201,S204",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "生活會話篇，第19課季節語境；固定XML版本",
+      "summary": "夏秋偏好、否定冷熱、冬天快速天黑、春季花開及冬季火鍋；S199漸進變冷作前輪回查。109年12月版官方詞表冬季詞與會話異寫，不能自行統一。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README所載；另受中央授權條款限制）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始音訊參照 https://klokah.tw/extension/con_data/sound/39/sentence/39c19s6.mp3；網頁存取失敗，未聽辨。僅索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=11",
+          "source_identifier": "109年12月版第11頁 11-08,11-09,11-25,11-27,11-30；原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-SEASON-STATE-20261204",
+      "category": "language",
+      "title": "建和卑南語：季節、氣溫及日常活動語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S182,S184,S185,S187,S189",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "生活會話篇，第19課季節語境；固定XML版本",
+      "summary": "夏秋偏好與冷熱語境；S190前輪回查，氣溫整句可證，不擅自指定單一詞形為氣溫。早期千詞表秋季形式與日常會話異寫。S194既有索引，排除新測試。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README所載；另受中央授權條款限制）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始音訊參照 https://klokah.tw/extension/con_data/sound/41/sentence/41c19s7.mp3；網頁存取失敗，未聽辨。僅索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_4.pdf#page=36",
+          "source_identifier": "早期千詞表第36頁 11-25,11-27；原頁影像核對"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-SEASON-STATE-20261204",
+      "category": "language",
+      "title": "西群卑南語：季節、氣溫及日常活動語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S199,S202,S203,S204,S205",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "生活會話篇，第19課季節語境；固定XML版本",
+      "summary": "夏秋偏好、漸進變冷、冬季天黑及春季開花；S206賞花為前輪回查，不把觀看相關形式單獨定為賞花。2022詞表冬季與夏季可交叉核對，秋季有多形，部落分布未明。S210既有索引，排除新測試。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README所載；另受中央授權條款限制）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "原始音訊參照 https://klokah.tw/extension/con_data/sound/40/sentence/40c19s6.mp3；網頁存取失敗，未聽辨。僅索引及原創摘要。",
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=20",
+          "source_identifier": "2022詞表11-08,11-09,11-25,11-27；文字核對"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Zhiben",
+      "source_identifier": "日常會話S199",
+      "summary": "漸進變冷的整句語義已確認；冬季詞表與會話e/u異寫分存。未證明maka-為固定漸進標記。"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "日常會話S190",
+      "summary": "整句比較春秋氣溫舒適程度；早期秋季詞與會話異寫保留，不判定誤植。"
+    },
+    {
+      "dialect": "Xiqun",
+      "source_identifier": "日常會話S206",
+      "summary": "觀看及花卉共同提供賞花語境，未證明單一詞獨立義。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API開啟失敗；API契約、ePark README已回讀，未取得即時release。",
+    "官方2026下載索引可讀，知本個別PDF開啟失敗；中文語法概論正文未得。",
+    "四筆音訊未聽辨。ePark README提醒音文不一定完全對齊。",
+    "遮蔽測試先讀原文：南王S219部分理解（誤認海、漏冰飲）；知本S204近義（開頭反問誤判肯定）；建和S194及西群S210查重發現既有索引，排除。不保證其餘兩題模型過去未見。",
+    "四語別漸進變化及感知動詞須各自取得構詞直接文獻；完整跨來源語義去重未完成。"
+  ],
+  "audit": {
+    "base_tree": "9385124409f520a5eb6bb846b6863410f777f841",
+    "corpus_commit": "487a1bba7d70ed8596be712076597b8a0af502dc",
+    "existing_language_files": 49,
+    "existing_language_records": 380,
+    "existing_other_research_files": 6,
+    "checked_S_records": 3167,
+    "primary_source_ids": 19,
+    "duplicate_ids_excluded": 2,
+    "semantic_dedup_complete": false,
+    "dedup_method": "49份族語JSON主要及cross_references的日常會話來源URL、語別與直接S識別碼比對；未完整解析範圍及自由文字",
+    "root_records": 64,
+    "root_sha": "9c0868ad0d07adbc287b04abd1fab5b7dcfad029"
+  }
+}
