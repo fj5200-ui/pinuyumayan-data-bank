@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-04",
+  "batch_id": "235655-pyl04-10-11-13-14-20-invitation-winter-487a1bba",
+  "pyl": [
+    "PYL04",
+    "PYL09",
+    "PYL10",
+    "PYL11",
+    "PYL12",
+    "PYL13",
+    "PYL14",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-INVITATION-WINTER-20261204",
+      "category": "language",
+      "title": "南王卑南語：邀請介紹朋友、否定存在與意願",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S316,S318,S320,S321",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "南王卑南語：邀請介紹朋友、否定存在與意願",
+      "summary": "同課四句呈現邀約、人物介紹、否定存在與提出協助等不同交際功能；S321可作第一人稱意願構式的語境參照，但未核實全部詞素。女性朋友義項S798及人數問詞S524先前已收錄，不另計。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅保存索引與摘要。S316音訊 https://klokah.tw/extension/con_data/sound/38/sentence/38c27s5.mp3 存取失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S798,S524,S290",
+          "notes": "既有來源，回查不另計。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-INVITATION-WINTER-20261204",
+      "category": "language",
+      "title": "知本卑南語：冬季教材異形、好處及介紹朋友",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S203,S598,S284,S287",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "知本卑南語：冬季教材異形、好處及介紹朋友",
+      "summary": "S203的冬季形式與109年12月版及2026版官方11-08異寫；S598獨立詞條中文標為冬天，但兩版11-27標為秋天，與S194季節列舉的順序相容，不能逕自修正原文。S284及S287分別為邀約認識、請人協助介紹；S200為既有回查。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "2026版PDF文字取得，截圖失敗；109年12月版p11影像成功。S203音訊 https://klokah.tw/extension/con_data/sound/39/sentence/39c19s10.mp3 存取失敗。",
+      "cross_references": [
+        {
+          "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=11",
+          "source_identifier": "109年12月版 11-08,11-27,11-30 p11"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=29",
+          "source_identifier": "2026年公告版 11-08 p29",
+          "notes": "文字取得，截圖失敗"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S194,S200",
+          "notes": "既有語料回查，不另計。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-INVITATION-WINTER-20261204",
+      "category": "language",
+      "title": "建和卑南語：冬季語境及既有的人數問答修正",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S188,S583",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "建和卑南語：冬季語境及既有的人數問答修正",
+      "summary": "冬季問句與獨立冬天詞條相互補證；S245與S246的人數疑問及五人回答早於本輪已收錄，修正第69輪只辨認一般數量的理解，不重複新增。另回查人物介紹課次S268、S269，中文語境有帶來認識與婚姻對象親切之別；未完成該二筆全庫查重，僅研究線索。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "S666音訊 https://klokah.tw/extension/con_data/sound/41/word/41c25w6.mp3 存取失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S245,S246,S666",
+          "notes": "既有研究回查。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-INVITATION-WINTER-20261204",
+      "category": "language",
+      "title": "西群卑南語：戀人介紹、否定存在及提出協助",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S292,S294,S295",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "來源引用2020；實際教材版本未標明",
+      "context": "西群卑南語：戀人介紹、否定存在及提出協助",
+      "summary": "同課S292、294、295分別為稱讚戀人、目前沒有戀人、提出介紹一位對象。S290邀請帶來認識為既有來源；S732詞條義涵蓋男女朋友與情人，不能限定女性。未完整解析邀請語氣或使動構詞。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "S290音訊 https://klokah.tw/extension/con_data/sound/40/sentence/40c27s7.mp3 存取失敗；未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S290,S732",
+          "notes": "先前已有研究，不重複列入主要識別碼。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Zhiben",
+      "source_identifier": "S200,S598",
+      "summary": "S200冬季天黑為已收錄資料；S598的冬天譯義與兩版官方秋天詞條存在衝突，並非裁定誤植；保留原文及版本。"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_identifier": "S245,S246,S666",
+      "summary": "第69輪一般數量理解不足；人數獨立詞條及五人回答已於12月3日人數研究收錄，僅修正回查。"
+    },
+    {
+      "dialect": "Xiqun",
+      "source_identifier": "S290,S732",
+      "summary": "第69輪語氣理解不足；教材為肯定及邀約，戀人稱謂不限定女性，原有索引已存在。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora API未取得；API契約及固定ePark README回讀成功。四份會話XML共3167個S層紀錄，不是單詞數。",
+    "回讀62份族語及6份其他研究共68份；既有432筆族語索引。候選同語別日常會話明示ID比對有命中，既有例句不新增。未完整展開範圍、修正欄及跨來源語義；13個本批主要ID未命中本輪明示ID檢查。",
+    "第69輪理解修正優先回查三組。南王Teng 2007 §12.3.3.4 p350原頁驗證人數及非人計量疑問，該文獻已有索引，不重複新增。",
+    "分兩階段擷取原文及中文：南王S101辨識返家與族語練習但漏都市、假日及祖父母；知本S123誤猜家庭工作，教材詢問是否喜歡她的新工作；建和S233主要吻合怎麼學；西群S98將出生誤判為生育。題目未做全庫事前查重，不作正式未見驗收。",
+    "四筆原音訊及Hugging Face封存頁存取失敗；未聽辨。中文語法概論只取得出版入口；2024公告開啟但未重讀附件；2026知本個別詞表文字取得、截圖失敗。",
+    "下一輪：人物介紹動詞、否定存在和意願；服飾詞彙與年齡階級從專屬子語料取證；冬季詞形請族語教師驗證。"
+  ]
+}
