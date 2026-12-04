@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "task": "卑南族語學習",
+  "research_date": "2026-12-04",
+  "batch_id": "080444-clothing-care-modification-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL12",
+    "PYL15",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CTX-NANWANG-CLOTHING-CARE-MODIFICATION-20261204",
+      "category": "language",
+      "title": "南王卑南語：衣物選購、修飾與清洗研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Nanwang_Puyuma:S692,S694,S698,S891",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": null,
+      "context": "一般衣物購買、顏色及短袖修飾、清洗照護",
+      "summary": "衣物購買、短袖描述、藍色衣物請求及黑色衣物選擇。借衣句使用上衣相關詞形，與一般衣服詞表有區別；洗衣、晾乾詞表另有來源，替換一詞未明列衣服。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；錄音 https://web.klokah.tw/text/sound/37032/586186.mp3 存取失敗，未聽辨。借衣S338作補證，不計主要新增；測試日常會話S180。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S360,S762,S840,S869,S885"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S338"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S180（遮蔽複核）"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-ZHIBEN-CLOTHING-CARE-MODIFICATION-20261204",
+      "category": "language",
+      "title": "知本卑南語：衣物選購、修飾與清洗研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Zhiben_Puyuma:S696,S698,S702,S895",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": null,
+      "context": "一般衣物購買、顏色及短袖修飾、清洗照護",
+      "summary": "補證借衣詞義，購買、短袖、藍色及黑色衣物會話。109年12月官方詞表p22確認洗衣、曝曬與晾乾三項；鄧2024知本研究p26註8說明名詞修飾語重複標記的格位與連接功能區別。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；錄音 https://web.klokah.tw/text/sound/37064/586963.mp3 存取失敗，未聽辨。借衣S340作補證，不計主要新增；測試日常會話S187。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S361,S762,S840,S864,S869,S885"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S340"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S187（遮蔽複核）"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=22",
+          "source_identifier": "109年12月版 p22, 30-02,30-26,30-31,29-09；原頁影像核對"
+        },
+        {
+          "source_url": "https://api.pageplace.de/preview/DT0400.9783110730753_A48815038/preview-9783110730753_A48815038.pdf#page=32",
+          "source_identifier": "Teng 2024 The role of prominence in Katripul Puyuma, p26 ex8 and fn8；原頁影像核對"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S205,S608（洗衣會話及詞形）"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-JIANHE-CLOTHING-CARE-MODIFICATION-20261204",
+      "category": "language",
+      "title": "建和卑南語：衣物選購、修飾與清洗研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Jianhe_Puyuma:S694,S696,S700,S893",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": null,
+      "context": "一般衣物購買、顏色及短袖修飾、清洗照護",
+      "summary": "衣物選購中給予動詞並非每筆都明示；原始短袖名詞組詞序及詞形保留。洗衣、晾乾、曬乾與換衣詞表分列，不套用知本修飾規則。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；錄音 https://web.klokah.tw/text/sound/37128/588517.mp3 存取失敗，未聽辨。借衣S341作補證，不計主要新增；測試日常會話S192。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S361,S764,S842,S866,S871,S887"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S341"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S192（遮蔽複核）"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CTX-XIQUN-CLOTHING-CARE-MODIFICATION-20261204",
+      "category": "language",
+      "title": "西群卑南語：衣物選購、修飾與清洗研究索引",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "qing_jing_zu_yu_contextual_indigenous_language_Xiqun_Puyuma:S767,S768,S770,S771,S775,S776,S970",
+      "record_type": "corpus_sentence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": null,
+      "context": "一般衣物購買、顏色及短袖修飾、清洗照護",
+      "summary": "衣服兩種詞形分別出現在購買、短袖、請求及借衣平行句，獨立音訊標記，部落分布未確認。洗衣、曬乾、晾乾及換衣詞表分列。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI使用須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-04",
+      "notes": "僅來源索引及原創摘要；錄音 https://web.klokah.tw/text/sound/37096/587740.mp3 存取失敗，未聽辨。借衣S372,S373作補證，不計主要新增；測試日常會話S198。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S359,S761,S839,S863,S868,S884"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/qing_jing_zu_yu_contextual_indigenous_language/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S372,S373"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S198（遮蔽複核）"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "summary": "前輪知本借衣句的衣服義已由既有詞表及本輪衣物選購句補證；不是新增一般衣服詞條。",
+      "source": "知本詞表S534、情境S340,S696"
+    },
+    {
+      "summary": "重複名詞組標記不能全部視為格位；Teng 2024知本p26註8區分首標記格位與後續連接功能。知本109年12月官方詞表29-09另確認semangalan的快樂義，與致謝語境分開。",
+      "source": "https://api.pageplace.de/preview/DT0400.9783110730753_A48815038/preview-9783110730753_A48815038.pdf#page=32"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及三靜態API存取失敗；API規格及固定XML成功。2026三語別個別PDF開啟失敗，西群2022相關頁截圖失敗。",
+    "四筆錄音未聽辨；語法概論僅取得電子書入口。",
+    "付款找零關鍵詞檢索未取得可靠四語別平行句；不以已知折價或借貸句替代。",
+    "日常會話不同ID先取族語再讀中文：南王S180近義但誤猜訪問；知本S187部分，未解健康；建和S192主要吻合；西群S198部分，誤猜夏季、未辨季節。不能證明過去未見，非獨立能力測試。",
+    "既有46份族語、3份其他研究JSON分批讀取；主要ID及結構化交叉參照依語別、子語料與範圍比對，19情境及23詞表候選無直接命中；自由文字與跨來源語義未完整去重。",
+    "本輪只保存索引；根SQLite不變。"
+  ]
+}
