@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "035556-pyl01-04-05-13-14-20-kinship-address-rice-487a1bba",
+  "pyl": [
+    "PYL01",
+    "PYL04",
+    "PYL05",
+    "PYL13",
+    "PYL14",
+    "PYL20",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-CULTURE-NANWANG-KINSHIP-ADDRESS-20261205",
+      "category": "language",
+      "title": "南王卑南語：親屬介紹與呼語、米食詞義補證",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Nanwang_Puyuma:S442,S443,S292",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "文化篇親屬稱謂、傳統米食及學習詞表",
+      "summary": "文化篇區別介紹父母與當面呼稱；特殊親屬領屬形式有南王語法專著支持。稻米文化篇與詞表須按米種及烹調語境分類，不能將小米粥與小米直接合併。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅公開來源索引及原創摘要；https://web.klokah.tw/text/sound/25653/424290.mp3 存取失敗、未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S79,S80,S588,S589,S595",
+          "notes": "詞表交叉參照，不計入新增主ID；既有詞條不重計。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S291,S295",
+          "notes": "語境或前輪修正補證，非新增主ID。"
+        },
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+          "source_identifier": "2008 §3.3.4; §5.3.2 p97 Table 5.1",
+          "notes": "正文；截圖失敗；文獻轉寫不同於教材。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=52",
+          "source_identifier": "p52 21-16–18",
+          "notes": "原頁影像確認小米粥備註。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=42",
+          "source_identifier": "2026 p42 21-16,21-17,21-23",
+          "notes": "文字確認，截圖失敗。"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/B2B42DBDE795CEE4F1902311059684DE-info.html",
+          "source_identifier": "11300502531; 核定附件 p47 註6",
+          "notes": "核定附件影像確認南王ll；2024-10-21生效、緩衝3年。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-ZHIBEN-KINSHIP-ADDRESS-20261205",
+      "category": "language",
+      "title": "知本卑南語：親屬介紹與呼語、米食詞義補證",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Zhiben_Puyuma:S258,S259,S260,S261",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "文化篇親屬稱謂、傳統米食及學習詞表",
+      "summary": "文化篇區別父母領屬式和直接呼語；父母雙方男性手足也使用父親呼語，不等同生父。2026詞表與文化篇的米種及粥類須按語境區分。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅公開來源索引及原創摘要；https://web.klokah.tw/text/sound/27709/460406.mp3 存取失敗、未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S79,S80,S588,S589,S595",
+          "notes": "詞表交叉參照，不計入新增主ID；既有詞條不重計。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S162,S163",
+          "notes": "語境或前輪修正補證，非新增主ID。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=42",
+          "source_identifier": "2026 p42 21-16,21-17,21-23",
+          "notes": "文字確認，截圖失敗。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-JIANHE-KINSHIP-ADDRESS-20261205",
+      "category": "language",
+      "title": "建和卑南語：親屬介紹與呼語、米食詞義補證",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Jianhe_Puyuma:S249,S251,S252",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "文化篇親屬稱謂、傳統米食及學習詞表",
+      "summary": "介紹父親、較年長及較年幼父輩的形式有別；當面稱呼使用同一形式。前輪母親例句保留為交叉參照。2026詞表支持糯米、粥與在來米分類。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅公開來源索引及原創摘要；https://web.klokah.tw/text/sound/27117/446003.mp3 存取失敗、未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S79,S80,S590,S591,S597",
+          "notes": "詞表交叉參照，不計入新增主ID；既有詞條不重計。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S250,S174",
+          "notes": "語境或前輪修正補證，非新增主ID。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=42",
+          "source_identifier": "2026 p42 21-16,21-17,21-23",
+          "notes": "文字確認，截圖失敗。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-CULTURE-XIQUN-KINSHIP-ADDRESS-20261205",
+      "category": "language",
+      "title": "西群卑南語：親屬介紹與呼語、米食詞義補證",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "wen_hua_pian_cultural_section_Xiqun_Puyuma:S175,S176,S177,S178",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "文化篇親屬稱謂、傳統米食及學習詞表",
+      "summary": "文化篇父母介紹式和直接呼語有別；較年長及較年幼父輩的介紹形式不同但呼語相同。詞表粥有並列異形，文化篇另有小米鹹粥名稱，不概括各部落。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；AI附加條款另核）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅公開來源索引及原創摘要；https://web.klokah.tw/text/sound/27769/461085.mp3 存取失敗、未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S79,S80,S587,S588,S594",
+          "notes": "詞表交叉參照，不計入新增主ID；既有詞條不重計。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S121,S501",
+          "notes": "語境或前輪修正補證，非新增主ID。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "S291,S292,S295",
+      "summary": "前輪稻米列舉漏辨；S292另確認蓬萊米日常食用。S291將小米粥相關形式作小米列舉，舊官方詞表明列小米粥，保留語境差異。"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/wen_hua_pian_cultural_section/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "S250,S251,S252",
+      "summary": "補正前輪母親介紹與當面稱呼的語用區別；父輩年長／年幼亦有直接例句。"
+    }
+  ],
+  "open_questions": [
+    "Kakarayan首頁及meta/languages/corpora不可讀；API契約與ePark README可讀。新版E樂園、2026詞表入口、認證、2024核定附件、西群教學索引可讀；中文語法概論正文未讀。西群2026個別PDF兩個候選網址均存取失敗。",
+    "固定前輪commit 80860b80aebb480bba8c94e85b05a83345db762b：72份研究JSON（66族語448筆、其他51筆）；根64、來源8。四批回讀18份各，計168+180+72+79=499筆（含其他研究）。",
+    "原始8份XML合計8264 S層紀錄；非單詞數。候選同子語料、語別、主要及交叉參照、修正欄明示S編號及常見範圍格式查重無命中；既有測試S291、S250等不重計，未全面自由文字與跨來源語義去重。",
+    "自我複核先取原文後取中文：南王S292辨日常食用、未辨蓬萊米；知本S107辨偷竊及黑暗、誤判人際語義；建和S252辨較年輕父輩與直接叔叔稱呼；西群S86只辨部分禁止事項，未辨全句。部分測試使用本輪相鄰語境，不是獨立未見語料能力認證。",
+    "待查西群2026詞表、南王米食分類的完整語義、三語別特殊領屬系統、親屬呼語與稱謂的族人驗證，以及原音聽辨。"
+  ]
+}
