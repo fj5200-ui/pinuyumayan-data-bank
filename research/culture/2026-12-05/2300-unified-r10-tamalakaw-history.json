@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "task": "culture",
+  "research_date": "2026-12-05",
+  "batch_id": "20261205-2300-r10-culture",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-ALCD-11353",
+      "category": "history",
+      "title": "Tamalakaw大巴六九部落",
+      "institution": "臺灣原住民族事典（編輯部）",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=11353&race=0&search=Be&writer=",
+      "source_identifier": "11353",
+      "record_type": "encyclopedia_article",
+      "summary": "泰安村大巴六九部落歷史，記載約1936年起的遷居、1974年地災遷移、2003年會所重建及2013年部落登記；載使用初鹿卑南語。",
+      "tribes": [
+        "大巴六九"
+      ],
+      "year": null,
+      "indigenous_term": "Tamalakaw",
+      "notes": "起源有知本系統及大南分支等不同說法，保留來源觀點，不推定唯一祖源。部落、歷史文化系統與語別分開。2016及2023數據具不同統計時點/範圍，未當作當代人口；未核讀原始鄉志及歷史檔案。",
+      "evidence_status": "source_verified",
+      "dialect": "初鹿卑南語（事典所載）",
+      "period": null,
+      "context": "部落歷史與語別來源",
+      "visual_observed": false
+    },
+    {
+      "text_license": "CC0（描述文字）",
+      "media_license": "CC0（該數位物件標示）",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-272057",
+      "category": "history",
+      "title": "大巴六九部落（Tamalakaw）",
+      "institution": "國立臺東生活美學館（國家文化記憶庫）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272057&indexCode=Culture_Object",
+      "source_identifier": "272057",
+      "record_type": "community_history_source",
+      "summary": "2018年地方文化記錄，保存泰安村大巴六九社及1894、1909、1920、1944年歷史行政稱名線索。",
+      "tribes": [
+        "大巴六九"
+      ],
+      "year": "2018",
+      "indigenous_term": "Tamalakaw",
+      "notes": "撰寫者劉莒安；行政沿革須回原始檔案複核，不等同傳統領域邊界或現行部落地理座標。與272364同作者同系列，分別保存不同內容，不算兩次獨立田野證實。未轉載原圖。",
+      "evidence_status": "source_verified",
+      "dialect": null,
+      "period": "2018",
+      "context": "部落歷史與語別來源",
+      "visual_observed": false
+    },
+    {
+      "text_license": "CC0（描述文字）",
+      "media_license": "CC BY-NC 3.0 TW +（館方數位物件標示）",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-272364",
+      "category": "history",
+      "title": "大巴六九部落（Tamalakaw）",
+      "institution": "國立臺東生活美學館（國家文化記憶庫）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272364&indexCode=Culture_Object",
+      "source_identifier": "272364",
+      "record_type": "community_history_source",
+      "summary": "2018年地方文化記錄，敘述大巴六九多次遷徙、Duladulaw舊稱及1974年崩塌遷居；與事典11353比較歷史敘述。",
+      "tribes": [
+        "大巴六九"
+      ],
+      "year": "2018",
+      "indigenous_term": "Tamalakaw",
+      "notes": "撰寫者劉莒安。事典與本記錄可能共享史料，不宣稱完全獨立交叉驗證。保留地名原拼寫；未確認其與其他歷史地名完全同義。不將舊人口當現況、不保存敏感地點精確座標或未獲授權圖檔。",
+      "evidence_status": "source_verified",
+      "dialect": null,
+      "period": "2018",
+      "context": "部落歷史與語別來源",
+      "visual_observed": false
+    }
+  ],
+  "corrections": [
+    "大巴六九部落祖源假說、文化系統、初鹿語別、歷史行政區與現代行政區分開保存。",
+    "272057與272364同系列不同資料，不重複宣稱獨立史料。"
+  ],
+  "open_questions": [
+    "待核原始行政檔案、1936遷村與2003會所重建之部落來源。",
+    "地名異拼、歷史地點精度及部落當代用法需另核。"
+  ]
+}
