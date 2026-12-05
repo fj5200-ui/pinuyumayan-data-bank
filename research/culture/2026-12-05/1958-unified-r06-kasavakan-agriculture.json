@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "task": "culture",
+  "research_date": "2026-12-05",
+  "batch_id": "20261205-1958-r06-culture",
+  "records": [
+    {
+      "year": null,
+      "text_license": "CC BY 3.0 TW +（來源頁描述文字標示）",
+      "media_license": "CC BY-NC 3.0 TW +（來源頁數位物件標示）",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "AG-TCMB-568159",
+      "category": "agriculture",
+      "title": "Kasavakan部落傳統食材小米_栽種過程(二)：播種(temhus)",
+      "institution": "財團法人東台灣研究會文化藝術基金會（國家文化記憶庫）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568159&indexCode=Culture_Invisible",
+      "source_identifier": "568159",
+      "record_type": "cultural_practice_source",
+      "summary": "建和地方紀錄以temhus指播種，並記述小米撒播與覆土的分工及農業生活。",
+      "tribes": [
+        "建和"
+      ],
+      "indigenous_term": "temhus",
+      "notes": "同頁mumu為祖母輩敬稱。僅保留地方文獻詞義，不當發音或其他語別證據；根SQLite沒有農業類別，留獨立研究批次。 撰寫者卓幸君；不轉載原始圖文；仍待文化審查。",
+      "dialect": "建和",
+      "period": null,
+      "context": "小米農業文化",
+      "evidence_status": "source_verified"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "補其他獨立農業文獻與族語真人錄音。"
+  ]
+}
