@@ -2877,5 +2877,49 @@
     "year": "2018",
     "indigenous_term": "Tamalakaw",
     "notes": "撰寫者劉莒安。事典與本記錄可能共享史料，不宣稱完全獨立交叉驗證。保留地名原拼寫；未確認其與其他歷史地名完全同義。不將舊人口當現況、不保存敏感地點精確座標或未獲授權圖檔。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-BA-DAI-ISBN9789578323858",
+    "category": "songs",
+    "title": "吟唱．祭儀：當代卑南族大巴六九部落的祭儀歌謠",
+    "institution": "臺灣原住民族圖書資訊中心（巴代著，耶魯國際文化）",
+    "source_url": "https://epaper.ntu.edu.tw/view.php?id=14453&listid=134",
+    "source_identifier": "ISBN 9789578323858",
+    "record_type": "bibliographic_record",
+    "summary": "部落文史工作者與耆老及音樂研究者合作的2011年專書，含大巴六九祭儀歌曲研究及附錄音光碟；書目可作後續曲目和情境查證入口。",
+    "tribes": [
+      "大巴六九"
+    ],
+    "year": "2011",
+    "indigenous_term": null,
+    "notes": "核讀2011-10-27原圖中心館藏導覽與公開出版目錄 https://www.eslite.com/product/1001114432098175，交叉確認ISBN。書目列有Bahirahiraw、Snay za daguvaguvan及Demaladilaw等章節；不將章節數算曲目數、未讀全書或聽附CD。不擴寫敏感祭儀歌詞/程序。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-NCL-104NTNU5248010",
+    "category": "songs",
+    "title": "從俗唱到聖詠：以卑南族下賓朗部落為中心的研究",
+    "institution": "國立臺灣師範大學／賴靈恩（國家圖書館論文系統）",
+    "source_url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22104NTNU5248010%22.&searchmode=basic",
+    "source_identifier": "104NTNU5248010",
+    "record_type": "doctoral_thesis_record",
+    "summary": "2016年博士論文以Pinaski部落為中心，討論Pahirahiraw與Senay的分類及兩類間歌舞形式的轉換、不同演唱情境與文化傳承。",
+    "tribes": [
+      "下賓朗"
+    ],
+    "year": "2016",
+    "indigenous_term": "Pahirahiraw；Senay",
+    "notes": "實讀國圖書目及摘要；372頁全文、曲譜、錄音均未取得。摘要拼寫temilratrilraw與關鍵詞temilatrilaw不一致，保留待核；不得據此將不同部落曲目及演唱資格統一。與巴代專書為不同部落及作者，僅可比較研究分類與方法。"
   }
 ]
