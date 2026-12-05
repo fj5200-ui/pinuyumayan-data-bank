@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "task": "clothing",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-0358-r15-clothing",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "year": null,
+      "indigenous_term": null,
+      "text_license": "CC BY（館藏描述）",
+      "media_license": "CC BY-NC（館藏圖）",
+      "tribes": [],
+      "category": "clothing",
+      "institution": "國立臺灣史前文化博物館",
+      "record_type": "artifact_catalog",
+      "id": "C-NMP-19930200108",
+      "title": "頭飾",
+      "source_identifier": "19930200108",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMSMPM2",
+      "summary": "成對金屬頭飾，細鏈承托連續金屬片及下垂小飾件，端部可繫結；館方登錄卑南族，採集地不詳。",
+      "notes": "本輪實際目視館方第1、2張JPG200縮圖：第一張為兩條分開平放的鏈狀飾件；第二張為一條環狀放置、邊緣多層金屬垂飾及鈴狀件。https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930200108_0001.JPG 與 https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930200108_0002.jpg 。18個主片與半鈴屬館載文字，非本輪精確逐件計數；半鈴成因不明。不指定性別、部落、年代或現代實穿資格，不等同臀鈴或花環。",
+      "dialect": null,
+      "period": null,
+      "context": "服飾配件結構研究",
+      "evidence_status": "source_and_catalog_thumbnails_observed"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "year": null,
+      "indigenous_term": null,
+      "text_license": "CC BY（館藏描述）",
+      "media_license": "CC BY-NC（館藏圖）",
+      "tribes": [],
+      "category": "clothing",
+      "institution": "國立臺灣史前文化博物館",
+      "record_type": "artifact_catalog",
+      "id": "C-NMP-20043000120",
+      "title": "瑪瑙珠項飾",
+      "source_identifier": "20043000120",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M2MSMQMA",
+      "summary": "單圈35公分瑪瑙珠項飾，館載細繩穿連橢圓柱狀珠粒，頸後繫合。",
+      "notes": "本輪實際目視第1張縮圖 https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20043000120_0001.JPG ，單圈橢圓形、珠粒呈橙褐及淺色。館方僅推測可能供兒童穿戴，不能由長度確定年齡身分；部落與製作時期不明。不將其他族群瑪瑙用途當卑南族文化通則。",
+      "dialect": null,
+      "period": null,
+      "context": "服飾配件結構研究",
+      "evidence_status": "source_and_catalog_thumbnails_observed"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "year": null,
+      "indigenous_term": null,
+      "text_license": "CC BY（館藏描述）",
+      "media_license": "CC BY-NC（館藏圖）",
+      "tribes": [],
+      "category": "clothing",
+      "institution": "國立臺灣史前文化博物館",
+      "record_type": "artifact_catalog",
+      "id": "C-NMP-19950400003",
+      "title": "攜物袋",
+      "source_identifier": "19950400003",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MWMFMPMD",
+      "summary": "白棉布倒梯形隨身袋，繡面與織帶以編繩接合，帶端有毛球和黑流蘇；館載右肩斜向左身、流蘇向後。",
+      "notes": "採集地臺東，部落不詳。實際目視 https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19950400003_0001.jpg 及 https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19950400003_0002.jpg ，第一圖可見袋體、長帶、獨立大束黑流蘇；第二圖可辨中央方形裝飾區及兩側斜形紋區。館載男女可用及三小袋為文字描述，尚未核實實物內部、穿戴照片及各部落資格，不把檳榔袋尾穗當臀鈴。",
+      "dialect": null,
+      "period": null,
+      "context": "服飾配件結構研究",
+      "evidence_status": "source_and_catalog_thumbnails_observed"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "year": null,
+      "indigenous_term": null,
+      "text_license": "CC BY（館藏描述）",
+      "media_license": "CC BY-NC（館藏圖）",
+      "tribes": [],
+      "category": "clothing",
+      "institution": "國史館臺灣文獻館",
+      "record_type": "artifact_catalog",
+      "id": "C-TH-20130010546",
+      "title": "卑南族男子檳榔袋",
+      "source_identifier": "20130010546",
+      "source_url": "https://collections.culture.tw/th_collectionsweb/Collection?GID=MXM4MAMCMD",
+      "summary": "館載70×33公分男子檳榔袋，正面幾何紋、綠色袋背、兩端毛球及多色尾穗。",
+      "notes": "製作與年代不詳；實際目視 https://collections.culture.tw/th_collectionsweb/File/107/JPG200/20130010546_A001.jpg 與 https://collections.culture.tw/th_collectionsweb/File/107/JPG200/20130010546_A002.jpg ，正面長帶及袋身有密集花紋、端點彩球和多色長穗；背面袋體素綠、背帶較淺且紋樣減少。與19950400003不同實物，不能合併款式、性別資格或確定部落。",
+      "dialect": null,
+      "period": null,
+      "context": "服飾配件結構研究",
+      "evidence_status": "source_and_catalog_thumbnails_observed"
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "source_identifier": "19930200075",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MAMAMKM2",
+      "reason": "原館族群欄明列排灣族；泛族群介紹命中卑南關鍵字不是卑南服飾證據。排除正式卑南族素材及根索引。"
+    }
+  ],
+  "pending_candidates": [
+    {
+      "source_identifier": "20070700001",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwNzA3MDAwMDE%3D&SYSUID=16",
+      "reason": "文化部頁面描述南王耆老對陶珠、銀飾與交流的說明，未核定此件具體族群與部落欄；原圖連結存取失敗。暫不計入根索引。"
+    }
+  ],
+  "coverage_delta": [
+    {
+      "item": "金屬頭飾",
+      "status": "館藏及2縮圖已讀，實穿待驗"
+    },
+    {
+      "item": "項飾",
+      "status": "館藏及1縮圖已讀，資格待驗"
+    },
+    {
+      "item": "攜物袋",
+      "status": "兩件館藏及4縮圖已讀，內部及實穿待驗"
+    }
+  ],
+  "corrections": [
+    "不要將頭部金屬垂飾、頸珠、檳榔袋流蘇與臀鈴混合；不同館藏的圖案與使用資格不統一。",
+    "文化部跨館搜尋命中族名不能替代館方族群欄；原圖權利皆CC BY-NC，未發布原圖。"
+  ],
+  "open_questions": [
+    "實穿年代、部落、性別、年齡及資格；金屬片尺寸、固定方式、鈴件完整性；袋身內部隔層。",
+    "另查已排除項及待審琉璃珠項飾原始館方欄位。"
+  ]
+}
