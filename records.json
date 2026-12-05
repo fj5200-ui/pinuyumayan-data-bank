@@ -3374,5 +3374,94 @@
     "year": null,
     "indigenous_term": "Panapanayan；Ruvuwanhan",
     "notes": "實讀官方完整後設資料；創作年代僅戰後，2017為圖錄出版年，非手稿創作年。林子賢撰述、高邦光創作。與2014林建成文獻對照，屬不同來源；異拼保留，不統一祖源傳說或推定地理坐標。不轉載手稿。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-IOE-8480",
+    "category": "clothing",
+    "title": "長袖短上衣",
+    "institution": "中央研究院民族學研究所博物館",
+    "source_url": "https://mioe.openmuseum.tw/muse/digi_object/d394467f11d1dd27f56ff5f484754dde",
+    "source_identifier": "8480",
+    "record_type": "artifact_catalog",
+    "summary": "南王里來源的寶藍色人造纖維圓領短衣，館載衣長37公分、肩連袖寬163公分；黑色領緣、領部兩顆與胸前四顆金屬扣、淺藍袖緣及細色線裝飾。",
+    "tribes": [
+      "南王"
+    ],
+    "year": "2003年12月蒐藏；2004年2月入藏",
+    "indigenous_term": null,
+    "notes": "館藏原頁完整後設資料已讀，來源地不等同實際穿著者身分；未取得原圖，未目視或確認背面。和19950400004不同實物，不能將色彩、領口與扣件合併成通用短衣版型；製作者、衣長均不證明少年階級或使用資格。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-IPCF-213280",
+    "category": "history",
+    "title": "卑南年聚2027春節開跑 大巴六九接棒報訊",
+    "institution": "原住民族文化事業基金會（原視新聞）",
+    "source_url": "https://news.ipcf.org.tw/213280",
+    "source_identifier": "213280",
+    "record_type": "public_event_report",
+    "summary": "2026年10月17日報導大巴六九部落赴其他部落報訊，部落會議主席說明2027年2月9日聯合年聚規劃及歌舞展演方向。",
+    "tribes": [
+      "大巴六九",
+      "南王"
+    ],
+    "year": "2026-10-17",
+    "indigenous_term": null,
+    "notes": "原頁文字已讀。屬當代跨部落文化交流活動，非各部落歲末年祭固定曆法；2027-02-09為來源公布之未來預定活動日期，未核最新主辦方最終公告。報訊服飾的描述是記者觀察，非本輪影像目視，不據以推定階級。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-IPCF-212282",
+    "category": "history",
+    "title": "卑南族聯合年聚暖身 慢壘、樂樂棒倡運動",
+    "institution": "原住民族文化事業基金會（原視新聞）",
+    "source_url": "https://news.ipcf.org.tw/212282",
+    "source_identifier": "212282",
+    "record_type": "public_event_report",
+    "summary": "2026年10月5日報導10月3日起兩日的跨部落運動交流，並載大巴六九預定2027年2月9日承辦聯合年聚。",
+    "tribes": [
+      "大巴六九"
+    ],
+    "year": "2026-10-05",
+    "indigenous_term": null,
+    "notes": "原頁文字已讀；此報導與213280同機構及同記者，兩筆不同活動紀錄但不是獨立田野互證。暖身運動競賽與主活動歌舞規劃分開。"
+  },
+  {
+    "text_license": "頁面標示 CC BY 3.0 TW；個別內容與文化權利另核",
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "R-PEOPO-392923",
+    "category": "rituals",
+    "title": "卑南族年祭　大巴六九部落慶豐收",
+    "institution": "PeoPo 公民新聞",
+    "source_url": "https://www.peopo.org/news/392923",
+    "source_identifier": "392923",
+    "record_type": "community_news_report",
+    "summary": "2019年1月22日的地方公民報導，描述泰安大巴六九歲末年祭前後的文化活動、除喪及節慶飲食；與跨部落聯合年聚屬不同研究情境。",
+    "tribes": [
+      "大巴六九"
+    ],
+    "year": "2019-01-22",
+    "indigenous_term": null,
+    "notes": "原頁文字已讀，公民報導不是部落官方公告或全族規範；未開啟內嵌影音，不記歌詞、限制傳承程序或具體服飾。不同時期的祭期仍須由部落核定。"
   }
 ]
