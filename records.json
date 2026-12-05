@@ -1646,5 +1646,160 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-ALCD-11354",
+    "category": "history",
+    "title": "Danadanaw龍過脈部落",
+    "institution": "臺灣原住民族事典",
+    "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=11354&race=0&search=Be&writer=",
+    "record_type": "reference_article",
+    "summary": "地方史條目記載龍過脈源自初鹿耕地，1951及1961年間陸續遷居，1979年獨立舉行大獵祭及成年禮，2015年部落名稱登記。",
+    "tribes": [
+      "龍過脈"
+    ],
+    "source_identifier": "11354",
+    "year": null,
+    "indigenous_term": "Danadanaw",
+    "text_license": null,
+    "media_license": null,
+    "notes": "1979為此來源所述特定祭儀日期；文化記憶庫272361將廣泛祭儀獨立轉變記在1981年前後，可能事件範圍不同，保留兩說，待地方史及部落確認。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-272361",
+    "category": "history",
+    "title": "龍過脈部落（Danadanaw）",
+    "institution": "國家文化記憶庫／國立臺東生活美學館",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272361&indexCode=Culture_Object",
+    "record_type": "reference_article",
+    "summary": "記錄初鹿與斑鳩遷入及1981年前後地方祭儀分開舉行的過程，並列多項祭儀地方名稱。",
+    "tribes": [
+      "龍過脈",
+      "初鹿"
+    ],
+    "source_identifier": "272361",
+    "year": "2018",
+    "indigenous_term": "Danadanaw",
+    "text_license": "CC0（描述文字）",
+    "media_license": "CC BY-NC 3.0 TW +（數位物件；依原頁標示）",
+    "notes": "作者劉莒安；出版2018-06-01。人口資料是歷史快照，不能用於當代統計。與ALCD 11354日期範圍待釐清。祭儀名稱不自動視為現行唯一拼法。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-272238",
+    "category": "history",
+    "title": "龍過脈部落（Danadanaw）",
+    "institution": "國家文化記憶庫／國立臺東生活美學館",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272238&indexCode=Culture_Object",
+    "record_type": "reference_article",
+    "summary": "地方地理與命名條目指出龍過脈位於明峰村、原為北絲鬮社耕作地域，並記載2015年8月31日核定部落。",
+    "tribes": [
+      "龍過脈"
+    ],
+    "source_identifier": "272238",
+    "year": "2018",
+    "indigenous_term": "Danadanaw",
+    "text_license": "CC0（描述文字）",
+    "media_license": "CC0（數位物件；不等於解除文化限制）",
+    "notes": "與272361屬同一建檔機構及撰寫者，不計作獨立田野互證。Dananaw地名解釋與Danadanaw部落名分欄保存。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-ALCD-11348",
+    "category": "history",
+    "title": "Pinaski下賓朗部落",
+    "institution": "臺灣原住民族事典",
+    "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11348&race=0",
+    "record_type": "reference_article",
+    "summary": "條目記載下賓朗具卑南社與知本兩支源流，1996年聯合年祭促使少年訓練復振，1998年重建成人會所，2004年成立青少年文化樂舞團。",
+    "tribes": [
+      "下賓朗"
+    ],
+    "source_identifier": "11348",
+    "year": null,
+    "indigenous_term": "Pinaski",
+    "text_license": null,
+    "media_license": null,
+    "notes": "遷至現址在同頁有1916及1937–1950兩種敘述；不任意指定唯一年份。區分少年、成人會所與當代聚會空間；需部落原始紀錄確認。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-272055",
+    "category": "history",
+    "title": "下賓朗部落（Pinaski）",
+    "institution": "國家文化記憶庫／國立臺東生活美學館",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272055&indexCode=Culture_Object",
+    "record_type": "reference_article",
+    "summary": "記錄下賓朗聚落地理、名稱及遷移背景，並提供其與南王及其他卑南族部落的關聯。",
+    "tribes": [
+      "下賓朗"
+    ],
+    "source_identifier": "272055",
+    "year": "2018",
+    "indigenous_term": "Pinaski",
+    "text_license": "CC0（描述文字）",
+    "media_license": "CC0（數位物件；不等於解除文化限制）",
+    "notes": "劉莒安撰寫；Pinaski原頁解釋為上坡地，須按地方用法保留，不由中文上、下賓朗直接推演族語。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-NTUGITL-PINASKI-20260416",
+    "category": "rituals",
+    "title": "台東卑南族下賓朗Pinaski部落的猴祭及大獵祭（演講紀錄）",
+    "institution": "國立臺灣大學臺灣文學研究所",
+    "source_url": "https://gitl.ntu.edu.tw/%E3%80%90%E5%B0%88%E9%A1%8C%E6%BC%94%E8%AC%9B%EF%BC%9A%E8%B3%B4%E9%9D%88%E6%81%A9__%E5%8F%B0%E6%9D%B1%E5%8D%91%E5%8D%97%E6%97%8F%E4%B8%8B%E8%B3%93%E6%9C%97pinaski%E9%83%A8%E8%90%BD/",
+    "record_type": "reference_article",
+    "summary": "賴靈恩講座紀錄涵蓋下賓朗少年養成、祭儀歌舞、親屬協作及教育制度與假期造成的當代調整。",
+    "tribes": [
+      "下賓朗"
+    ],
+    "source_identifier": "2026-04-16 lecture; 2026-06-16 published",
+    "year": "2026",
+    "indigenous_term": "Pinaski",
+    "text_license": null,
+    "media_license": null,
+    "notes": "頁面為陳霽心撰寫之講座報導，並非完整田野影像或錄音。地方用語、會所名稱、各階級角色及歌舞需進一步原始查證；不轉載儀式細節、歌詞或影像。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-IPCF-24072220235992560",
+    "category": "history",
+    "title": "龍過脈聚會所拚8月完工 部落號召協力興建",
+    "institution": "原住民族文化事業基金會",
+    "source_url": "https://www.ipcf.org.tw/-/News/Detail?newsId=24072220235992560",
+    "record_type": "news_report",
+    "summary": "2024年7月22日報導以族人訪談記錄傳統男子聚會所拆除後的協力重建，以及人口外流對文化空間修復的影響。",
+    "tribes": [
+      "龍過脈"
+    ],
+    "source_identifier": "24072220235992560",
+    "year": "2024",
+    "indigenous_term": "Danadanaw",
+    "text_license": null,
+    "media_license": null,
+    "notes": "報導時為施工中；8月是預計完工時間，尚未查證實際完工或現況；不由文字猜測建築精確構造。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
