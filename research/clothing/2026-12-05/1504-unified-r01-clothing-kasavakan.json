@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "task": "unified-cultural-research",
+  "research_date": "2026-12-05",
+  "batch_id": "1504-unified-r01-kasavakan",
+  "records": [
+    {
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "卑南族現代服飾；部落未明",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": "CC BY-NC（圖檔標示）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "category": "clothing",
+      "id": "C-NMP-19920300078",
+      "title": "臀飾",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwNzg&SYSUID=16",
+      "source_identifier": "19920300078",
+      "record_type": "object_catalog_record",
+      "summary": "館方描述一件布製腰後附鈴臀飾，具四鈴、彩色絨球及拼布結構；腰帶尺寸欄175.5×8.2公分，內文另有173×8.3公分。",
+      "notes": "只讀館方描述，未目視實物圖；兩組尺寸分開留存，四鈴僅此件，不當全族固定鈴數。"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "尺寸欄及內文不一致；部落、資格、實穿待核。"
+  ]
+}
