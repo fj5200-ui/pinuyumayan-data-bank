@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "task": "clothing",
+  "research_date": "2026-12-05",
+  "batch_id": "unified-r04",
+  "records": [
+    {
+      "id": "C-NMP-19950400004",
+      "category": "clothing",
+      "title": "長袖短上衣",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4MFMPMD",
+      "source_identifier": "19950400004",
+      "record_type": "object",
+      "summary": "館藏為黑棉布對襟短衣，藍布緣飾、領袖內白細布及五組扣件。館方指出此類短衣男女可穿、女性另有胸兜搭配；部落與階級未明。",
+      "tribes": [],
+      "year": null,
+      "indigenous_term": "kiping na makiteng / paing",
+      "text_license": "CC BY",
+      "media_license": "CC BY-NC",
+      "notes": "文字已讀，兩張館藏圖連結無法直接讀取；不將跨族形制說明當作混搭許可。",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "context": "館藏構件",
+      "evidence_status": "source_verified"
+    },
+    {
+      "id": "C-NMH-88-00143",
+      "category": "clothing",
+      "title": "卑南族女子長裙",
+      "institution": "國立歷史博物館",
+      "source_url": "https://collections.culture.tw/nmh_collectionsweb/Collection?GID=MNMSMBM8MA",
+      "source_identifier": "88-00143",
+      "record_type": "object",
+      "summary": "1940–1950年代單片外裙，黑棉底、上緣接藍布，右側及下緣刺繡；館方記錄內外裙開口相反的搭配方式。",
+      "tribes": [],
+      "year": "1940–1950",
+      "indigenous_term": null,
+      "text_license": "CC BY",
+      "media_license": "CC BY",
+      "notes": "70×113.5 cm；1999年購藏；僅存一側繫帶痕跡。原始部落未明，不能推論婚姻階級；圖像連結讀取失敗。",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": "1940–1950",
+      "context": "館藏構件",
+      "evidence_status": "source_verified"
+    }
+  ],
+  "corrections": [
+    "短上衣的館藏形制不能推及特定部落、階級。外裙與內裙須分層，來源未明者不套用南王規則。"
+  ],
+  "open_questions": [
+    "館藏圖像與實穿正背側核對",
+    "知本建和paliusan原始實物仍缺"
+  ],
+  "coverage": {
+    "source_pages_read": 2,
+    "raw_media_observed": 0,
+    "source_status": "catalog_text",
+    "publication": "review_required"
+  }
+}
