@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-r11-language",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "L-JIANG-2023-PERSON-MARKERS",
+      "category": "language",
+      "title": "卑南语的人称标记",
+      "institution": "《语言学论丛》／江豪文",
+      "source_url": "https://ccj.pku.edu.cn/Article/DownLoad?id=520145026719813&type=ArticleFile#page=1",
+      "source_identifier": "520145026719813",
+      "record_type": "journal_article",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": "利嘉（研究語料）；南王、泰安、知本比較",
+      "year": "2023",
+      "period": "2023年第4期",
+      "context": "PYL04人稱、PYL06語態、PYL20部落語料差異",
+      "summary": "田野研究區分附著式與獨立式人稱標記。在利嘉的特定非主事焦點構式，第一、二人稱的相對排列不能單獨判斷施事與受事；研究者分析 taw 為反向標記。",
+      "evidence_status": "text_and_selected_pdf_pages_verified",
+      "notes": "實際檢視印刷頁23、26（PDF第4、7頁），例6–7與14–16；其他頁的截圖存取部分失敗。利嘉主語附著式第一複數排除 =mi，包含 =ta；南王第二人稱單數與利嘉形式不同。知本兩套旁語資料分列為來源A/B，不當唯一標準。文獻的音位寫法不等於2024核定族語正字；不將利嘉研究直接推廣全西群。本文與2015同一研究者共同論文屬相關研究脈絡，不算完全獨立田野互證。未直接聽辨錄音。"
+    },
+    {
+      "text_license": "論文集版權頁標示 CC BY 4.0；個別文化材料權利另查",
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "L-JIANG-BILLINGS-2015-RIKAVUNG",
+      "category": "language",
+      "title": "Person-based ordering of pronominal clitics in Rikavung Puyuma: An inverse analysis",
+      "institution": "Asia-Pacific Linguistics／Haowen Jiang、Loren Billings",
+      "source_url": "https://core.ac.uk/download/pdf/156698439.pdf#page=98",
+      "source_identifier": "ISBN 9781922185280; AFLA21 pp.87–106",
+      "record_type": "conference_proceedings_article",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": "Rikavung Puyuma（利嘉）",
+      "year": "2015",
+      "period": "AFLA21 2014會議；2015出版",
+      "context": "PYL04、PYL06",
+      "summary": "比較利嘉人稱附著詞位置與語義角色，提出 ta(w) 的反向標記分析；第一人稱在第二人稱之前的排列不等於施事在受事之前。",
+      "evidence_status": "abstract_and_volume_metadata_verified",
+      "notes": "查讀論文摘要、論文集版權頁及目次；原PDF第98頁截圖失敗，未聲稱完成圖版或全文核讀。與江2023共享研究脈絡，待尋不同作者與真人語料複核。"
+    }
+  ],
+  "corrections": [
+    "附著式人稱標記與獨立代詞分開；不能僅以人稱順序判定施受事，也不能把2023論文記音直接當2024官方拼寫。"
+  ],
+  "open_questions": [
+    "利嘉語料需與現行西群教材逐例核對；找其他獨立田野與真人錄音。",
+    "PDF非全部頁面成功圖版檢視；未進行真人聽辨或ASR。"
+  ],
+  "coverage": {
+    "PYL04": "selected_pages_verified",
+    "PYL06": "selected_pages_verified",
+    "PYL20": "partial_comparison",
+    "PYL22": "pending_audio_alignment"
+  }
+}
