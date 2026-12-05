@@ -2967,5 +2967,49 @@
     "year": null,
     "indigenous_term": "Senay",
     "notes": "已實讀典藏原頁。不同識別碼及演唱名單，不能認定是不同旋律或同曲異本；亦未核實個人部落或錄音日期。未播放，未下載原媒體；權利另審。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "R-CIP-1090805000007",
+    "category": "rituals",
+    "title": "卑南族Kasavakan（建和部落）的tikelruwan（鞦韆）文化",
+    "institution": "原住民族委員會",
+    "source_url": "https://www.titic.cip.gov.tw/public/order/1090805000007/text/%E8%AD%89%E6%9B%B8.pdf",
+    "source_identifier": "1090805000007；卑IJ000083",
+    "record_type": "traditional_intellectual_creation_registration",
+    "summary": "2022年5月23日公告建和鞦韆文化專用權；登記類別為民俗技藝及其他文化成果表達，權人為建和部落。",
+    "tribes": [
+      "建和"
+    ],
+    "year": "2022",
+    "indigenous_term": "tikelruwan",
+    "notes": "實際目視官方證書PDF第1頁：勾選I、J及內容公開，非使用許可。行政院公報原民教字第11100233821號索引文字相符，但直開失敗；兩者為同一行政登記事實，不算獨立田野互證。https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028095/ch02/type3/gov13/num3/Eg.htm 。應獨立核查傳統智慧創作權、各素材著作權、文化許可及實際用途；未取得授權不產出可正式導入的鞦韆文化資產。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-IHC-263",
+    "category": "history",
+    "title": "從照片裡的「老」房子看卡地布",
+    "institution": "原住民族文獻（高獻庭）",
+    "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/263",
+    "source_identifier": "263；第22期；2015/08",
+    "record_type": "community_authored_historical_article",
+    "summary": "卡地布族人以老照片及家族記憶討論知本歷史建築、家族組織及場所變遷，區別祖靈屋、會所與臨時休憩建築。",
+    "tribes": [
+      "知本"
+    ],
+    "year": "2015",
+    "indigenous_term": "Katatipul；kauamaan；palakuwan",
+    "notes": "已實讀原文及圖1、2原圖：https://ihc.cip.gov.tw/ihcfile/EJournals/22/Content/22_08-1.jpg 與 https://ihc.cip.gov.tw/ihcfile/EJournals/22/Content/22_08-2.jpg 。圖1可見一列低矮獨立建築、坡屋頂及條狀外牆；圖2可見低矮臨時建築、外露斜構件、橫向構件及植物性覆面。黑白照片不推定色彩、精確尺寸、材料種類或完整工法；具體場所與受限知識不公開展開。歷史家族記憶非現代全族通則。照片僅線上檢視，未保存、未公開複製。"
   }
 ]
