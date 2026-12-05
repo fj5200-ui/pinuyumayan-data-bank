@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "110501-pyl05-06-10-12-20-politeness-fit-direction-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL10",
+    "PYL12",
+    "PYL19",
+    "PYL20",
+    "PYL21",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-POLITENESS-FIT-DIRECTION-20261205",
+      "category": "language",
+      "title": "南王卑南語：致謝回應、適合及方向語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S449,S549,S359",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark引用2020；個別教材版次未標；另核2014-09-01高中版",
+      "context": "公開日常會話；致謝、購物、工作及方向",
+      "summary": "補足十字路口的獨立詞條及適合／剛好的義項，另有致謝回應的延伸語境；2014高中版有不同回應公式，不能將其合為單一標準詞。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創摘要；原音訊 https://klokah.tw/extension/con_data/sound/38/word/38c6w3.mp3 嘗試開啟失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/38_senior_book.pdf#page=10",
+          "source_identifier": "2014-09-01 高中版 會話1-3",
+          "notes": "已核原頁影像；授權未確認，不轉載原文。"
+        },
+        {
+          "source_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma%2C%20A%20Reference%20Grammar%20of%20%28Teng%29.pdf#page=101",
+          "source_identifier": "Teng 2007 p.75 ex.21–23, fn.6",
+          "notes": "原頁影像已核；處所名詞標記及來源構式，限南王，不套用其他語別。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-POLITENESS-FIT-DIRECTION-20261205",
+      "category": "language",
+      "title": "知本卑南語：致謝回應、適合及方向語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S56,S95,S257,S490",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark引用2020；個別教材版次未標；另核2014-09-01高中版",
+      "context": "公開日常會話；致謝、購物、工作及方向",
+      "summary": "方向會話與致謝回應有明確教材譯義；同一教材的購物及工作情境使用不同適合詞形，獨立詞條支持後者。2014高中版另有致謝回應公式。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創摘要；原音訊 https://klokah.tw/extension/con_data/sound/39/sentence/39c9s10.mp3 嘗試開啟失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/39_senior_book.pdf#page=9",
+          "source_identifier": "2014-09-01 高中版 會話1-3",
+          "notes": "已核原頁影像；授權未確認，不轉載原文。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-POLITENESS-FIT-DIRECTION-20261205",
+      "category": "language",
+      "title": "建和卑南語：致謝回應、適合及方向語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S51,S117,S241,S402",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark引用2020；個別教材版次未標；另核2014-09-01高中版",
+      "context": "公開日常會話；致謝、購物、工作及方向",
+      "summary": "與三語別相應方向會話相比，此句只明示直走後可看到，並未明示十字路口或公園。工作語境與獨立詞條支持適合義；致謝回應在2014高中版與日常會話有拼寫差異。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創摘要；原音訊 https://klokah.tw/extension/con_data/sound/41/word/41c7w10.mp3 嘗試開啟失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/41_senior_book.pdf#page=9",
+          "source_identifier": "2014-09-01 高中版 會話1-3",
+          "notes": "已核原頁影像；授權未確認，不轉載原文。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-POLITENESS-FIT-DIRECTION-20261205",
+      "category": "language",
+      "title": "西群卑南語：致謝回應、適合及方向語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S57,S466,S507",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark引用2020；個別教材版次未標；另核2014-09-01高中版",
+      "context": "公開日常會話；致謝、購物、工作及方向",
+      "summary": "方向會話包含路口及公園；前輪未辨認的致謝回應由獨立詞條及2014高中版會話1-3雙重補證，後者另列替代回應。適合詞條在工作語境與購物用語中應分開核對。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創摘要；原音訊 https://klokah.tw/extension/con_data/sound/40/word/40c9w15.mp3 嘗試開啟失敗，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/40_senior_book.pdf#page=9",
+          "source_identifier": "2014-09-01 高中版 會話1-3",
+          "notes": "已核原頁影像；授權未確認，不轉載原文。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "S61",
+      "summary": "前輪漏辨十字路口，S449獨立詞條支持。"
+    },
+    {
+      "dialect": "Zhiben",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "S72",
+      "summary": "前輪將適合誤判為足夠；完整購物句之中文重點是帽子適合及價格，原詞形與其他義項不得合併。"
+    },
+    {
+      "dialect": "Xiqun",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "S97",
+      "summary": "前輪未辨不客氣；獨立詞條S466及2014高中版會話1-3補證。"
+    }
+  ],
+  "open_questions": [
+    "基準樹17924f155f7c9c34192b2a2df1fa69fb4eb1110c；83份既有研究JSON回讀成功（73份族語476筆；10份其他79筆），根92筆；來源8筆。按語別、日常會話來源路徑、明示識別碼與常見區間掃描records/corrections/cross_references，29候選有5命中（南王81、107；知本72；建和68；西群75），排除，另保留修正；14個主要識別碼。本次不宣稱完整語義去重，未檢查全部自由文字與特殊識別碼格式。",
+    "Kakarayan首頁及meta/languages/corpora存取失敗；API規格與ePark README已讀。四份日常會話XML共3167 S層（854/776/756/781）。新版E樂園、詞表入口、認證教材、2024核定公告、中文語法概論入口及西群公開教學索引已讀；2026整包ZIP失敗，西群個別詞表未取得；未重讀2024附件。四份2014高中版原頁影像與Teng 2007第75頁原頁影像已核，2008專著入口失敗。四筆錄音開啟失敗；未聽辨。",
+    "分階段測試（先擷取族語欄位，後提交初步理解並擷取中文）：南王S177誤判送小孩上學、煮飯及身兼母職；知本S199未辨天氣轉冷；建和S143核心症狀吻合；西群S188將興趣泛化為喜歡什麼。未做測試ID全庫事前查重、未完成中譯卑，非正式獨立未見測試。",
+    "下一輪補家庭照顧作息、天氣轉冷、興趣及症狀；保留教材異形，不裁定正誤；继续核對新版音訊映射及2026詞表。"
+  ]
+}
