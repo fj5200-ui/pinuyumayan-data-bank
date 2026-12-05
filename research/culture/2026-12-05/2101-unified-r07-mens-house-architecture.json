@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "research_date": "2026-12-05",
+  "batch_id": "20261205-2101-r07-culture",
+  "task": "culture",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence_status": "source_verified",
+      "id": "H-ALCD-10041",
+      "category": "history",
+      "title": "卑南族會所",
+      "institution": "臺灣原住民族事典（許勝發）",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=26&id=10041&race=0&search=&writer=",
+      "source_identifier": "10041",
+      "record_type": "encyclopedia_article",
+      "summary": "區分少年與青年會所功能及建築；南王、知本少年會所高架，其他部落有類家屋形式；青年會所可見矩形、雙坡頂及竹構架。",
+      "tribes": [
+        "南王",
+        "知本"
+      ],
+      "year": null,
+      "indigenous_term": "takoban；parakoan",
+      "dialect": null,
+      "period": "文獻及2024圖版",
+      "context": "社會制度及建築",
+      "notes": "原文已讀；圖1、圖5點開失敗，僅圖說可用，不算目視。南王例示圓形架高平台與竹梯，不能套用所有部落；來源所述入階年齡非當代全族統一規則。交叉參照原民會文化發展中心 https://www.tacp.gov.tw/cultural-park/introduction/17；其文中年代與現況未另核，不視為即時部落狀態。"
+    }
+  ],
+  "corrections": [
+    "高架少年會所造型不能用作所有卑南族會所或青年會所圖示。"
+  ],
+  "open_questions": [
+    "知本及下建和圖版未能實際開啟；待補同時期公開外觀及部落可允許的視覺資料。"
+  ]
+}
