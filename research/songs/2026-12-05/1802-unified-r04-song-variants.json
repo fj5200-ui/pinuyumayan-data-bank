@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "task": "songs",
+  "research_date": "2026-12-05",
+  "batch_id": "unified-r04",
+  "records": [
+    {
+      "id": "S-TMI-M0904166",
+      "category": "songs",
+      "title": "卑南鄉賓朗村卑南族年祭歌舞",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/1b70576bed7fd4462bb4c5c8be0553da",
+      "source_identifier": "M0904166",
+      "record_type": "audio_catalog",
+      "summary": "館方記述獵後返村的年祭歌舞 Temiratiraw，描述領唱與舞蹈節奏的配合。",
+      "tribes": [],
+      "year": null,
+      "indigenous_term": "Temiratiraw",
+      "text_license": null,
+      "media_license": null,
+      "notes": "題名為賓朗村，採集地欄為南王里，須保留衝突；呂炳川錄音。未聽原音，不確認旋律或部落版本。",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "context": "典藏歌謠",
+      "evidence_status": "source_verified"
+    },
+    {
+      "id": "S-TMI-M0907636",
+      "category": "songs",
+      "title": "Takuvakuvan na senay(3)",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/12f3b86c7780df034460979b86c6b439",
+      "source_identifier": "M0907636",
+      "record_type": "audio_catalog",
+      "summary": "2007年度建和與知本歌舞採集計畫所列少年階級歌舞紀錄。",
+      "tribes": [
+        "知本",
+        "建和"
+      ],
+      "year": null,
+      "indigenous_term": "Takuvakuvan na senay",
+      "text_license": null,
+      "media_license": null,
+      "notes": "計畫年度不等同錄音日；同系列(1)(5)(6)已有索引，本件為不同典藏ID。未聽原音。",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "context": "典藏歌謠",
+      "evidence_status": "source_verified"
+    },
+    {
+      "id": "S-TMI-M0907619",
+      "category": "songs",
+      "title": "Senay(4)",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/74ced6a719f0a3662c49b61c4d26b258",
+      "source_identifier": "M0907619",
+      "record_type": "audio_catalog",
+      "summary": "館方說明此為可依當下情境填詞的單行構式歌謠，記錄建和老人會演唱。",
+      "tribes": [
+        "知本",
+        "建和"
+      ],
+      "year": null,
+      "indigenous_term": "puvati na senay",
+      "text_license": null,
+      "media_license": null,
+      "notes": "採集地兩處，演唱者與採集地分開。2007年度採集計畫；未聽原音，不複製歌詞。",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "context": "典藏歌謠",
+      "evidence_status": "source_verified"
+    },
+    {
+      "id": "S-TMI-M0907623",
+      "category": "songs",
+      "title": "Senay(8)",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/d9d6df21abed64f626eca68ee4efd42d",
+      "source_identifier": "M0907623",
+      "record_type": "audio_catalog",
+      "summary": "館方列為以虛詞演唱的傳統歌謠，隸屬知本建和歌舞採集計畫。",
+      "tribes": [
+        "知本",
+        "建和"
+      ],
+      "year": null,
+      "indigenous_term": "Senay",
+      "text_license": null,
+      "media_license": null,
+      "notes": "採集地欄有知本與建和；未確認個別演唱者、旋律、節拍、歌詞或語別。",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "context": "典藏歌謠",
+      "evidence_status": "source_verified"
+    }
+  ],
+  "corrections": [
+    "M0904166題名與採集地不一致；不自動歸屬。"
+  ],
+  "open_questions": [
+    "錄音及文化授權、語別、曲調及節奏仍待驗證"
+  ],
+  "coverage": {
+    "source_pages_read": 4,
+    "raw_media_observed": 0,
+    "source_status": "catalog_text",
+    "publication": "review_required"
+  }
+}
