@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "task": "songs",
+  "research_date": "2026-12-05",
+  "batch_id": "20261205-r08-songs",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-ALCD-9948",
+      "category": "songs",
+      "title": "卑南族音樂",
+      "institution": "臺灣原住民族事典（賴靈恩）",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=31&id=9948&race=0&search=&writer=",
+      "source_identifier": "9948",
+      "record_type": "encyclopedia_article",
+      "summary": "介紹卑南族歌謠分類、演唱情境及樂舞關聯，提及快慢板的動作特色與傳統即興填詞。",
+      "tribes": [],
+      "year": null,
+      "indigenous_term": "senay；muwarak；temilratrilraw",
+      "notes": "本輪讀取公開文字，與既有H009陳俊斌研究交叉比對歌舞互相回應的形式；兩來源拼寫保留，不擅自統一。未直接聽辨或驗證完整舞步；個別部落、演唱資格及文化權利須另核。",
+      "evidence_status": "source_verified",
+      "dialect": null,
+      "period": null,
+      "context": "公開歌謠研究來源"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TELDAP-9481",
+      "category": "songs",
+      "title": "林秀玉耆老訪談-卑南歌謠創作",
+      "institution": "數位典藏與數位學習聯合目錄（原住民族文化園區相關典藏）",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/45/bd/6a.html",
+      "source_identifier": "9481",
+      "record_type": "oral_history_catalog",
+      "summary": "2009年初鹿部落歌謠創作口述訪談，後設資料涉及古調、詞句與歌謠傳承的變化。",
+      "tribes": [
+        "初鹿"
+      ],
+      "year": "2009",
+      "indigenous_term": null,
+      "notes": "館載日期2009-11-28、時長1分37秒、中文與卑南語。僅實讀後設資料，未實際播放或轉錄；不把個人敘述當全族通則。原影音權利需向管理方確認。",
+      "evidence_status": "source_verified",
+      "dialect": null,
+      "period": "2009",
+      "context": "公開歌謠研究來源"
+    }
+  ],
+  "corrections": [
+    "tremilratilraw與temilratrilraw保留原始來源拼寫；音樂與舞蹈不得分割成已驗證舞步。"
+  ],
+  "open_questions": [
+    "初鹿口述原音與授權待核。",
+    "舞蹈快慢板實際影像與參與資格待分部落查證。"
+  ]
+}
