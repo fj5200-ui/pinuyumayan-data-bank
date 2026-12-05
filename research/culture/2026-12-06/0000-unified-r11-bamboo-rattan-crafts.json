@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "task": "crafts",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-r11-crafts",
+  "records": [
+    {
+      "text_license": "藏品描述 CC BY（館方頁面）",
+      "media_license": "CC BY-NC（館方圖檔標示）",
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "K-NMP-19940200138",
+      "category": "crafts",
+      "title": "藤籃",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MDMGMNMD",
+      "source_identifier": "19940200138",
+      "record_type": "artifact_catalog",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "year": null,
+      "period": null,
+      "context": "日常編器；原採集地南王",
+      "summary": "大型方底圓形藤籃，籃身緊密斜紋編成；四處提耳及方形底座，外表另有彩繪花紋。",
+      "evidence_status": "catalog_text_verified",
+      "notes": "實讀館藏描述，兩個原圖連結均轉向館藏首頁，未目視原圖。製作年代未知，不由登錄號推定。不可將此件彩繪當所有南王藤籃或全族通則。"
+    },
+    {
+      "text_license": null,
+      "media_license": "CC BY-NC（館藏頁圖檔標示）",
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "K-NMP-19940200130",
+      "category": "crafts",
+      "title": "背簍",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAxMzA%3D&SYSUID=16",
+      "source_identifier": "19940200130",
+      "record_type": "artifact_catalog",
+      "tribes": [],
+      "dialect": null,
+      "year": null,
+      "period": null,
+      "context": "搬運編器",
+      "summary": "方底、向上展開的圓錐形背簍，緻密籃身，單一提耳，底框與縱向藤條構成補強結構。",
+      "evidence_status": "catalog_text_verified",
+      "notes": "部落、製作時間及實際背負方式未獨立核對；未目視圖檔。不能由提耳數推定性別身分或所有用途。"
+    },
+    {
+      "text_license": "政府資料開放授權條款第1版（記憶庫描述）",
+      "media_license": "CC BY-NC 3.0 TW 及後版本（記憶庫數位物件）",
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "K-TCMP-121000000993",
+      "category": "crafts",
+      "title": "竹揹簍、藤簍",
+      "institution": "原住民族委員會原住民族文化發展中心（國家文化記憶庫轉載）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000993&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "121000000993",
+      "record_type": "artifact_catalog",
+      "tribes": [],
+      "dialect": null,
+      "year": null,
+      "period": null,
+      "context": "竹藤混合編器；搬運用具",
+      "summary": "方形開孔底與六角孔籃身；兩側提耳向下延伸並兼具支腳作用，與緊密斜紋背簍的結構有別。",
+      "evidence_status": "catalog_text_verified",
+      "notes": "原始典藏頁與一張照片點開失敗，尚未核對原始館號及部落歸屬；保留記憶庫識別碼，日後原始館號查重，不計為兩件。"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "K-TELDAP-3228",
+      "category": "crafts",
+      "title": "卑南族-藤編",
+      "institution": "原住民族委員會（數位典藏與數位學習聯合目錄）",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/43/3b/5e.html",
+      "source_identifier": "3228",
+      "record_type": "audiovisual_catalog",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "year": "2008",
+      "period": "2008年4月",
+      "context": "傳統編器技術影音索引",
+      "summary": "2008年以南王為資料範圍的編器影音紀錄，提供竹藤編及月桃編織的技術研究入口。",
+      "evidence_status": "catalog_metadata_verified",
+      "notes": "目錄地點欄寫台東縣卑南鄉南王村，保留原資料語境，不以此推定現行行政區；未播放原影片、未核對技法動作或影像授權。目錄文字中的跨族介紹不當成卑南族獨有特徵。"
+    }
+  ],
+  "corrections": [
+    "方底圓籃、方身開孔背簍與單耳密編背簍分開記錄；不得套用同一籃型或推定全族共同紋樣。",
+    "crafts分類尚不在根SQLite schema，獨立保留，不強制歸入歷史或服飾。"
+  ],
+  "open_questions": [
+    "館藏原圖及實穿、搬運或製作影像待核。",
+    "追溯原始館號及採集地；與部落工藝師核對名稱、技法、用途。"
+  ],
+  "coverage": {
+    "craft_catalog_text": 3,
+    "audiovisual_metadata": 1,
+    "original_images_observed": 0,
+    "video_observed": 0
+  }
+}
