@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0",
+  "task": "culture",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-050544-r16-papulu",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-ALCD-11337",
+      "category": "history",
+      "title": "Papulu巴布麓部落",
+      "institution": "臺灣原住民族事典（編輯部）",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11337&race=0&search=&writer=",
+      "source_identifier": "11337",
+      "record_type": "encyclopedia_article",
+      "summary": "記錄巴布麓與南王共同舊社淵源、北町新社形成及戰後獨立，並載會所土地取回、文化協會及部落名稱登記。",
+      "tribes": [
+        "巴布麓"
+      ],
+      "year": null,
+      "indigenous_term": "Papulu",
+      "notes": "事典概述記1930遷居，但歷史事件細述1936–1937組成北町新社；與H011（2022陳俊斌）所述1930年代中期遷移比較，須分開保留年代說法。事典列2004重建會所舉辦大獵祭；H011稱傳統成年會所2003完工，可能事件階段不同，待原始紀錄核對。語別記為南王，不等於部落身份為南王。",
+      "dialect": "Nanwang (source classification)",
+      "period": null,
+      "context": "部落歷史與文化組織",
+      "evidence_status": "source_verified"
+    },
+    {
+      "text_license": "CC0（描述文字）",
+      "media_license": "CC BY-NC 3.0 TW +（數位物件）",
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-272460",
+      "category": "history",
+      "title": "巴布麓部落（Papulu）",
+      "institution": "國立臺東生活美學館（國家文化記憶庫）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272460&indexCode=Culture_Object",
+      "source_identifier": "272460",
+      "record_type": "local_history_catalog",
+      "summary": "地方文史條目記錄寶桑地名及聚落形成、北町新社與巴布麓戰後分立。",
+      "tribes": [
+        "巴布麓"
+      ],
+      "year": "2018-06-01",
+      "indigenous_term": "Papulu",
+      "notes": "撰寫者邱泰嘉。記1930遷居及1950獨立；與事典概述相近，不計作獨立田野。原始圖片點開失敗，未目視、未轉載；人口為歷史資料而非2026現況。",
+      "dialect": null,
+      "period": "2018-06-01",
+      "context": "部落歷史與文化組織",
+      "evidence_status": "source_verified"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TTICC-ORG33",
+      "category": "history",
+      "title": "臺東縣巴布麓文化協進會",
+      "institution": "臺東縣原住民文化創意產業聚落（臺東縣政府）",
+      "source_url": "https://tticc.taitung.gov.tw/zh-tw/cci/organization/33",
+      "source_identifier": "organization/33",
+      "record_type": "organization_profile",
+      "summary": "2020年團體介紹記錄巴布麓文化協進會的對外聯繫及不同年齡組織共同承擔文化活動。",
+      "tribes": [
+        "巴布麓"
+      ],
+      "year": "2020-04-27",
+      "indigenous_term": "mangayaw",
+      "notes": "所載組織與表演介紹屬2020年資料，不能當現任人員或2026祭儀時間。與H011的少年營研究相互補充，不引用個人資料、不將演出視作完整祭儀。",
+      "dialect": null,
+      "period": "2020-04-27",
+      "context": "部落歷史與文化組織",
+      "evidence_status": "source_verified"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "R-PTS-662954",
+      "category": "rituals",
+      "title": "相隔15年再辦守護神祭 傳承巴布麓部落祭典文化",
+      "institution": "公視新聞網",
+      "source_url": "https://news.pts.org.tw/article/662954",
+      "source_identifier": "662954；R6NHek7pkik",
+      "record_type": "public_news_report",
+      "summary": "2023年10月22日報導巴布麓恢復全體參與的守護神祈福活動。報導區分家族持續舉行與部落共同舉行，並指出日期由部落決定。",
+      "tribes": [
+        "巴布麓"
+      ],
+      "year": "2023-10-22",
+      "indigenous_term": null,
+      "notes": "實讀公視原文，嵌入影音ID R6NHek7pkik已以公開正常播放介面核對同名影片。僅核實播放可行，未擷取影格、未目視畫面或聽辨音訊。非固定年度日期、非完整儀式重建，文化及影音權利待審。",
+      "dialect": null,
+      "period": "2023-10-22",
+      "context": "公開祭儀復振報導",
+      "evidence_status": "source_verified"
+    }
+  ],
+  "cross_references": [
+    {
+      "id": "H011",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/618",
+      "sections": [
+        "I.關於巴布麓（寶桑）部落",
+        "II.巴布麓薪傳少年營與semimusimuk"
+      ],
+      "note": "2022年族人家庭參與研究者的田野文章，既有索引。本輪核對少年營與少年會所制度的差異：巴布麓報佳音活動屬當代傳承，不與南王少年活動直接等同。文載2003完工與事典2004活動分開，保留兩版本；不複製歌詞、祭文或敏感程序。"
+    }
+  ],
+  "media_verification": [
+    {
+      "source_url": "https://www.youtube.com/watch?v=R6NHek7pkik",
+      "source_identifier": "R6NHek7pkik",
+      "metadata_access": true,
+      "browser_access": true,
+      "playback_verified": true,
+      "timestamp_verified": true,
+      "requested_timestamp_s": 15,
+      "observed_player_clock_s": [
+        19.901547,
+        23.868278
+      ],
+      "ad_showing": false,
+      "frame_capture": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "media_saved": false,
+      "note": "只核對公開播放時間及播放器狀態，因文化/圖像使用權未核定，不擷取儀式影格或分析動作。"
+    }
+  ],
+  "corrections": [
+    "巴布麓與南王共有語言與歷史淵源，不混用部落制度或祭儀。",
+    "北町新社年代來源記載有差異；2003會所完工、2004大獵祭活動分開核對。",
+    "全體守護神祭與家族祈福不能混作活動中斷或固定年例。"
+  ],
+  "open_questions": [
+    "北町新社原始行政史料與會所竣工紀錄待補。",
+    "文化記憶庫原圖讀取失敗，公開報導影片未做文化影像辨讀。",
+    "歌謠版本、動作及授權仍待核。"
+  ],
+  "coverage": [
+    {
+      "topic": "部落歷史",
+      "scope": "巴布麓",
+      "state": "multiple_sources_with_date_discrepancy"
+    },
+    {
+      "topic": "祭儀復振",
+      "scope": "巴布麓",
+      "state": "public_report_verified"
+    },
+    {
+      "topic": "歌謠與少年營",
+      "scope": "巴布麓",
+      "state": "existing_source_recheck"
+    },
+    {
+      "topic": "影音",
+      "scope": "公開公視報導",
+      "state": "playback_verified_visual_audio_not_observed"
+    }
+  ]
+}
