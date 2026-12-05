@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "125625-pyl04-05-06-07-12-20-interest-nominalization-audio-487a1bba",
+  "pyl": [
+    "PYL01",
+    "PYL04",
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL12",
+    "PYL20",
+    "PYL21",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-INTEREST-NOMINALIZATION-20261205",
+      "category": "language",
+      "title": "南王卑南語：興趣、喜好及構詞證據",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S204,S205,S268,S269",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話與獨立詞條；興趣及喜好",
+      "summary": "同一段爬山會話以喜歡述語及所愛／興趣名物形式先後表達；課程疑問與回答補充最喜歡語境。Teng 2008 §7.3.5 例44直接分析同形名物構式，§8第159頁例59顯示喜歡與特定原因的關愛及物構式有論元差異。不能將所有名物用法理解為完成事件。早期詞表28-29與29-01分項；2026詞表維持28-29喜歡。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只保存來源索引及原創摘要；第82輪部分文字已回查但未提交，不宣稱全部為首次見到。原音訊開啟失敗，未聽辨。",
+      "audio_reference": {
+        "xml_id": "205",
+        "file": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma_205.wav",
+        "url": "https://klokah.tw/extension/con_data/sound/38/sentence/38c18s2.mp3",
+        "start": 0,
+        "end": 8.01,
+        "access": "web_access_failed",
+        "listened": false
+      },
+      "cross_references": [
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=160",
+          "source_identifier": "Teng 2008 p.142 §7.3.5 ex.44",
+          "notes": "正文取得、截圖失敗；直接名物構詞及論元分析，限南王。"
+        },
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=177",
+          "source_identifier": "Teng 2008 p.159 ex.59",
+          "notes": "正文取得；非及物與及物的語義和格位差異。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=73",
+          "source_identifier": "28-29、29-01，p.73",
+          "notes": "原頁影像核對；喜歡與喜愛分項。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=58",
+          "source_identifier": "2026 p.58 28-29",
+          "notes": "文字取得；截圖失敗。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-INTEREST-NOMINALIZATION-20261205",
+      "category": "language",
+      "title": "知本卑南語：興趣、喜好及構詞證據",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S184,S185,S578,S596,S285",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話與獨立詞條；興趣及喜好",
+      "summary": "興趣獨立詞條含喜歡做的，爬山回答採喜歡述語；另有喜愛對象的人際句形，不能視為興趣名詞的任意異寫。尚缺知本專屬詞綴及格位分析。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只保存來源索引及原創摘要；第82輪部分文字已回查但未提交，不宣稱全部為首次見到。原音訊開啟失敗，未聽辨。",
+      "audio_reference": {
+        "xml_id": "578",
+        "file": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma_578.wav",
+        "url": "https://klokah.tw/extension/con_data/sound/39/word/39c18w1.mp3",
+        "start": 0,
+        "end": 4.52,
+        "access": "web_access_failed",
+        "listened": false
+      },
+      "cross_references": []
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-INTEREST-NOMINALIZATION-20261205",
+      "category": "language",
+      "title": "建和卑南語：興趣、喜好及構詞證據",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S171,S172,S559,S654,S577,S641",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話與獨立詞條；興趣及喜好",
+      "summary": "興趣及當興趣為獨立教材義項；爬山回答使用喜歡述語。兩筆最喜歡的詞形在同份語料有不同拼寫，均保留，未由錄音裁定差異；不套用南王名物化規則。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只保存來源索引及原創摘要；第82輪部分文字已回查但未提交，不宣稱全部為首次見到。原音訊開啟失敗，未聽辨。",
+      "audio_reference": {
+        "xml_id": "559",
+        "file": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma_559.wav",
+        "url": "https://klokah.tw/extension/con_data/sound/41/word/41c18w1.mp3",
+        "start": 0,
+        "end": 1.34,
+        "access": "web_access_failed",
+        "listened": false
+      },
+      "cross_references": []
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-INTEREST-NOMINALIZATION-20261205",
+      "category": "language",
+      "title": "西群卑南語：興趣、喜好及構詞證據",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S188,S189,S588,S354,S269",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話與獨立詞條；興趣及喜好",
+      "summary": "興趣名詞及有興趣獨立詞條支持前輪理解修正；爬山回答使用興趣名詞，另有最喜歡景點的不同衍生形式。不能把所有喜歡相關形式直接統一成名詞。2022官方28-29支持喜歡的基本詞義。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只保存來源索引及原創摘要；第82輪部分文字已回查但未提交，不宣稱全部為首次見到。原音訊開啟失敗，未聽辨。",
+      "audio_reference": {
+        "xml_id": "588",
+        "file": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma_588.wav",
+        "url": "https://klokah.tw/extension/con_data/sound/40/word/40c18w2.mp3",
+        "start": 0,
+        "end": 1.23,
+        "access": "web_access_failed",
+        "listened": false
+      },
+      "cross_references": [
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=40",
+          "source_identifier": "2022 p.40 28-29",
+          "notes": "文字取得、截圖失敗；不冒充2026版。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Xiqun",
+      "source_identifier": "S188,S588,S354",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "summary": "第81輪將興趣泛譯為喜歡什麼；第82輪已回查，本輪補持久化獨立詞條及爬山語境。"
+    }
+  ],
+  "open_questions": [
+    "基準Commit f7e773a9434b8f73806080e14c11baaed11a2b00；84份研究JSON均讀取成功，74份族語480筆、10份其他79筆；根92筆，來源8筆。31候選ID按語別、日常會話子語料、明示S號及範圍、records/corrections/cross_references查重，西群S198命中兩份舊檔，排除；本批20個主要ID未命中此掃描。未涵蓋所有裸數字、自由文字及語義重複，不能視為20個獨立新詞。",
+    "四份日常會話XML共3167 S層（854/776/756/781）；S層不等於單詞數。Kakarayan首頁與meta/languages/corpora失敗，API規格已讀；新版E樂園、詞表入口、認證教材、中文語法概論入口及西群真人教學索引取得；2026整包ZIP失敗。2024核定附件第47頁原頁核對：南王ll取代lr，其他三語別lr不變；不得用相同拼寫推定同音。",
+    "音訊封存索引：固定XML版本的audio_sources.json宣告日常會話資料集 FormosanBank/ePark_sheng_huo_hui_hua_pian_daily_conversation，revision 395a50c84e4e4630fbfb6679a09e8c767d8b8d4b，path_mode xml_stem，expected_audio_files 32463（全語別，不是卑南語數量）。下載腳本及manifest已讀；HF目錄開啟失敗，未下載任何鏡像音檔，原始四筆連結也無法開啟。Kakarayan鏡像片段時間與原始錄音時間須區分。",
+    "分階段複核先取FORM後取TRANSL：南王S157辨飛機及轉折、漏快及太貴；知本S140辨條件否定、漏加點；建和S157辨第一人稱不能、漏能否參加及做主；西群S167辨開會、漏不在座位。四筆部分理解，無完整吻合；測試ID未做全庫事前查重，不是正式未見或雙向測試。",
+    "下一輪優先查直接知本、建和、西群形態文獻、喜好程度及否定；核對原始音文映射及2026個別詞表。"
+  ]
+}
