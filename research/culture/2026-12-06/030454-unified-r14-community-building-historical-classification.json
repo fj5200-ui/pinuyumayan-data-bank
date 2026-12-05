@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "task": "culture",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-030454-r14-culture",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "year": "1967；2020",
+      "indigenous_term": null,
+      "id": "H-TCMB-630080",
+      "category": "history",
+      "title": "臺東泰安部落的太平分堂",
+      "institution": "國立東華大學人文社會科學院大眾史學研究中心（國家文化記憶庫）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=630080&indexCode=Culture_Place",
+      "source_identifier": "630080",
+      "record_type": "historical_place_record",
+      "summary": "大巴六九部落的地方建築變遷紀錄：太平天主堂1967年落成，後作文化聚會所，2020年文化廣場啟用；與傳統年齡組織會所須分開分類。",
+      "tribes": [
+        "大巴六九"
+      ],
+      "text_license": "CC BY 3.0 TW +（描述）",
+      "media_license": "CC BY-NC 3.0 TW +（數位物件）",
+      "notes": "已讀盧詩雨撰寫的典藏描述及授權欄。原圖連結存取失敗，未目視建築；1967-01-11及2020-08-22為此來源所載日期，尚待獨立來源核對，不宣稱現在開放或舞蹈活動現況。",
+      "dialect": null,
+      "period": "1967；2020",
+      "context": "部落歷史與建築",
+      "evidence_status": "source_verified_image_unavailable"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "year": "1931（出版）",
+      "indigenous_term": null,
+      "id": "H-TCMB-268619",
+      "category": "history",
+      "title": "排灣族知本蕃社",
+      "institution": "國立臺東生活美學館（國家文化記憶庫）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=268619&indexCode=Culture_Object",
+      "source_identifier": "268619",
+      "record_type": "colonial_historical_image_catalog",
+      "summary": "1931年出版寫真集的知本房舍條目。保留歷史題名；現代館藏說明指出殖民時期曾把卑南族錯分為排灣族的一支，不應以舊分類作當代族群標籤。",
+      "tribes": [
+        "知本"
+      ],
+      "text_license": "CC0（描述）",
+      "media_license": "CC BY-NC 3.0 TW +（數位物件）",
+      "notes": "已讀曾乙正撰寫的典藏描述及授權欄；原書1931-06-28出版，不等同拍攝日。原圖連結開啟失敗，未目視；原書完整圖文未讀，不據此復原房屋或斷定原書全部分類。現代語名、歷史族稱及原始題名分欄；與R13 H-IHC-263族人文獻相參照，不能當同一年代或同一建築物。",
+      "dialect": null,
+      "period": "1931（出版）",
+      "context": "部落歷史與建築",
+      "evidence_status": "source_verified_image_unavailable"
+    }
+  ],
+  "corrections": [
+    "文化聚會所改作歷史不等同傳統年齡組織會所。",
+    "歷史題名與現代文化分類須分開；不以殖民史料題名當作現在族群分類。"
+  ],
+  "open_questions": [
+    "兩筆原圖存取失敗，補合法原圖及獨立文獻。",
+    "不以館藏頁現況欄作即時開放查證。"
+  ],
+  "coverage_delta": [
+    {
+      "item": "部落建築與歷史",
+      "status": "two_new_source_indexes"
+    },
+    {
+      "item": "歷史影像",
+      "status": "two_image_requests_failed"
+    }
+  ]
+}
