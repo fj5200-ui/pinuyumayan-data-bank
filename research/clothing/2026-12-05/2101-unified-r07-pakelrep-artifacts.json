@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "research_date": "2026-12-05",
+  "batch_id": "20261205-2101-r07-clothing",
+  "task": "clothing",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence_status": "source_verified",
+      "id": "C-SHUNGYE-M103400",
+      "category": "clothing",
+      "title": "腹兜",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=883",
+      "source_identifier": "M103400",
+      "record_type": "artifact_catalog",
+      "summary": "1970年代初賓朗村製作的女性胸兜，44.1×52.8公分；黑布底、扇形下方口袋、邊緣刺繡與三處繫帶端點。",
+      "tribes": [],
+      "year": "1970年代初",
+      "indigenous_term": "pakelrep",
+      "dialect": null,
+      "period": "1970年代初製作；1995收藏",
+      "context": "女性服飾實物",
+      "notes": "實際檢視館方原始正面照 https://www.museum.org.tw/uploads/collections_files/202209201014297156.jpg：黑色中央留白區、窄邊繡帶、下方弧形繡袋與紅色繫繩。館方描述腰繩後交叉再往前結，屬此件穿法詮釋；照片為平放實物，不能獨立證實背後繫法。歷史行政賓朗村不直接等於特定部落；勿覆蓋南王已核定穿戴規則。"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence_status": "source_verified",
+      "id": "C-SHUNGYE-M104100",
+      "category": "clothing",
+      "title": "女子胸兜",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1618&lang=zh-tw",
+      "source_identifier": "M104100",
+      "record_type": "artifact_catalog",
+      "summary": "1990年賓朗村製作的48×43公分女性胸兜，黑色扇形布底，邊緣與下方分區刺繡，腰側彩色編繩。",
+      "tribes": [],
+      "year": "1990",
+      "indigenous_term": "pakelrep",
+      "dialect": null,
+      "period": "1990",
+      "context": "女性服飾實物",
+      "notes": "實際檢視館方原始正面照 https://museum.org.tw/uploads/collections_files/202211060220186807.jpg：紅色頸繩、左右長彩繩及紅流蘇、鮮色邊繡、下方密集幾何繡區，上端另見銀白星形飾；材質未獨立查證。館方腰帶繫法敘述與M103400相同，非獨立來源，不由平放照推斷實穿。行政村與實際部落歸屬待核。"
+    }
+  ],
+  "corrections": [
+    "同一胸兜名不等於同一裁片、紋樣、繫繩長度或實穿方式。館方平放照片與穿戴文字分列；未確認部落之前不得生成特定部落穿法。"
+  ],
+  "open_questions": [
+    "賓朗村歷史行政範圍與兩件製作者文化脈絡；背面、實穿以及外衣與裙層次須另補證。"
+  ]
+}
