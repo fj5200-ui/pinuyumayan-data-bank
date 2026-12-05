@@ -2191,5 +2191,93 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0904307",
+    "category": "songs",
+    "title": "南王卑南族護鄉兵之歌",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/5ed6409d05a5d0cad85f2d9c4c676c95",
+    "record_type": "audio_catalog_record",
+    "summary": "呂炳川採錄；目錄引述南王長老將曲意聯繫日治護鄉兵及其鈴聲。採錄年代與實際曲調未核。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "M0904307",
+    "year": null,
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "與M0904323分開記錄；兩目錄對曲意均引述南王同一長老，非獨立口述互證；未聽辨。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0904323",
+    "category": "songs",
+    "title": "知本卑南族護鄉兵之歌",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/54fbb1d0db05d2391ae778c8ce81b5ef",
+    "record_type": "audio_catalog_record",
+    "summary": "呂炳川採錄；目錄記載知本演唱及舞蹈情境。曲意援引南王長老的護鄉兵解釋，仍需知本自身傳承說法。",
+    "tribes": [
+      "知本"
+    ],
+    "source_identifier": "M0904323",
+    "year": null,
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "不能由相同中文題名推定兩版旋律、歌詞或隊形相同；未聽辨。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-NTCH-PR002671",
+    "category": "songs",
+    "title": "2010台灣國際藝術節：很久沒有敬我了你",
+    "institution": "國家兩廳院",
+    "source_url": "https://collection.npac-ntch.org/detail/browse/01357ec55fa6b6d0ac4704d706a6e960/",
+    "record_type": "performance_program",
+    "summary": "節目單區分卑南族古謠、知本冬祭歌、陸森寶原創及改編曲；適合作作品歸屬索引，非原始祭場歌舞紀錄。",
+    "tribes": [],
+    "source_identifier": "NTCH CH 990226; PR002671",
+    "year": "2010-02-26",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "懷念年祭、美麗的稻穗列陸森寶詞曲，卑南王列詞及改編；祭猴歌、勇士歌舞、除草歌、野火列傳統歌謠。只計一筆節目單。未讀實體節目單或聽辨。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-IHC-721",
+    "category": "history",
+    "title": "宣稱（claim）跟取回（reclaim）的第一步：跟著成長班認識自己的土地與故事",
+    "institution": "原住民族委員會原住民族文獻會",
+    "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+    "record_type": "research_article",
+    "summary": "林頌恩以三部落成長班案例研究土地教育及青年自主組織；不同部落青年會性別與婚姻資格、會所銜接及女性參與方式不完全相同。",
+    "tribes": [
+      "知本",
+      "南王",
+      "初鹿"
+    ],
+    "source_identifier": "721；第58期；2024/04",
+    "year": "2024/04；歷史及2020等田野例",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "§III–IV；課程活動與歷史制度分開；作者田野記述非全族統一規則。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
