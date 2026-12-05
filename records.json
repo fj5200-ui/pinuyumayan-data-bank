@@ -2408,5 +2408,69 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "year": null,
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-SHUNGYE-M119500",
+    "category": "clothing",
+    "title": "布片",
+    "institution": "順益台灣原住民博物館",
+    "source_url": "https://museum.org.tw/collection_detail.php?id=1039",
+    "source_identifier": "M119500",
+    "record_type": "artifact_catalog",
+    "summary": "34.5公分見方的卑南族服飾殘片。館方記錄知本語名sinilretrav，並以知本系雙箭頭紋及服飾邊緣的帶狀紋樣解釋其可能用途。",
+    "tribes": [],
+    "indigenous_term": "sinilretrav",
+    "notes": "實際檢視館方正面圖：紅色上下寬邊、褐黃色接布、中央黑色連續幾何主紋及下方兩道交錯三角紋帶。來源社名未記載；披肩或無袖上衣僅為館方推測，不能指定部落、階級或完整服飾。原始影像未保存或轉載。"
+  },
+  {
+    "year": null,
+    "text_license": "CC BY 3.0 TW +（來源頁描述文字標示）",
+    "media_license": "CC BY-NC 3.0 TW +（來源頁數位物件標示）",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "R-TCMB-568162",
+    "category": "rituals",
+    "title": "Kasavakan部落傳統食材小米_栽種過程(四)：misa’ur(除草完工祭)",
+    "institution": "財團法人東台灣研究會文化藝術基金會（國家文化記憶庫）",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568162&indexCode=Culture_Invisible",
+    "source_identifier": "568162",
+    "record_type": "cultural_practice_source",
+    "summary": "建和的地方紀錄以misa’ur指小米除草完工祭，記載婦女集體勞動及年長婦女帶領、以鈴召集的情境。",
+    "tribes": [
+      "建和"
+    ],
+    "indigenous_term": "misa’ur",
+    "notes": "tawlrliwlr為本來源所載警鈴名稱；對照既有R-BOCH-20121226000005，南王、下賓朗及巴布麓的misa’ur可指換工團，南王完工慶稱Mugamut。不得合併為單一詞義。 撰寫者卓幸君；不轉載原始圖文；仍待文化審查。"
+  },
+  {
+    "year": null,
+    "text_license": "CC BY 3.0 TW +（來源頁描述文字標示）",
+    "media_license": "CC BY-NC 3.0 TW +（來源頁數位物件標示）",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "R-TCMB-568164",
+    "category": "rituals",
+    "title": "Kasavakan部落傳統食材小米_栽種過程(六)：採收",
+    "institution": "財團法人東台灣研究會文化藝術基金會（國家文化記憶庫）",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568164&indexCode=Culture_Invisible",
+    "source_identifier": "568164",
+    "record_type": "cultural_practice_source",
+    "summary": "建和的地方紀錄區分小米收割、乾燥與新收成正式使用前的嚐新祭dimilar’。",
+    "tribes": [
+      "建和"
+    ],
+    "indigenous_term": "dimilar’",
+    "notes": "屬同一地方記憶系列，並非另一獨立田野證據；不擴寫限制傳承程序。 撰寫者卓幸君；不轉載原始圖文；仍待文化審查。"
   }
 ]
