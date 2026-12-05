@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "080323-pyl06-07-08-09-20-pride-temporal-487a1bba",
+  "pyl": [
+    "PYL06",
+    "PYL07",
+    "PYL08",
+    "PYL09",
+    "PYL10",
+    "PYL14",
+    "PYL20",
+    "PYL21",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-PRIDE-20261205",
+      "category": "language",
+      "title": "南王卑南語：驕傲與否定評價",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S246,S247,S707",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話：人物性格評價",
+      "summary": "獨立詞彙與問答均支持負面自我評價的驕傲義；否定回答另有虛心學習語義。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另有AI使用附加條款）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引及原創短摘要；https://klokah.tw/extension/con_data/sound/38/sentence/38c21s7.mp3 本輪無法開啟，未聽辨。不得由詞形相似推定同一詞綴或發音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S134,S544",
+          "notes": "之前時間語境修正"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=41",
+          "source_identifier": "p41 13-08,13-12,13-15",
+          "notes": "原頁影像核對；前天、大前天、之後詞形補證"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=33",
+          "source_identifier": "2026 p33 13-08,13-15",
+          "notes": "文字取得；原頁截圖失敗"
+        },
+        {
+          "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=12",
+          "source_identifier": "高級應考指南 p10 例1",
+          "notes": "原頁影像成功；先做某事的相對時間語境"
+        },
+        {
+          "source_url": "https://www.ic.nanzan-u.ac.jp/LINGUISTICS/publication/pdf/NLSI3_1-8-li.pdf#page=13",
+          "source_identifier": "Chao-Lin Li p177 examples 27–29",
+          "notes": "原頁影像成功；時間名詞可有TAM，不直接分析本次詞形"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-PRIDE-20261205",
+      "category": "language",
+      "title": "知本卑南語：驕傲與否定評價",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S220,S221,S631",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話：人物性格評價",
+      "summary": "獨立詞條含驕傲與傲慢義，問句含否定形式；回答額外表達不自以為是，與南王的虛心學習敘述非完全等義。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另有AI使用附加條款）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引及原創短摘要；https://klokah.tw/extension/con_data/sound/39/sentence/39c21s5.mp3 本輪無法開啟，未聽辨。不得由詞形相似推定同一詞綴或發音。",
+      "cross_references": []
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-PRIDE-20261205",
+      "category": "language",
+      "title": "建和卑南語：驕傲與否定評價",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S206,S607",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話：人物性格評價",
+      "summary": "獨立詞條含驕傲、自高義，否定回答包含虛心學習及不自作聰明。前輪測試S205另作修正參照，不計新增主要識別碼。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另有AI使用附加條款）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引及原創短摘要；https://klokah.tw/extension/con_data/sound/41/sentence/41c21s5.mp3 本輪無法開啟，未聽辨。不得由詞形相似推定同一詞綴或發音。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S205",
+          "notes": "第77輪錯誤修正"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-PRIDE-20261205",
+      "category": "language",
+      "title": "西群卑南語：驕傲與否定評價",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S224,S225,S637",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話：人物性格評價",
+      "summary": "獨立詞條和問答支持驕傲義，否定回答亦表達虛心學習。未指定單一西群部落。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；另有AI使用附加條款）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "只存來源索引及原創短摘要；https://klokah.tw/extension/con_data/sound/40/sentence/40c21s5.mp3 本輪無法開啟，未聽辨。不得由詞形相似推定同一詞綴或發音。",
+      "cross_references": []
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "S134,S544",
+      "summary": "前輪誤將之前理解為空閒時間；獨立詞條、舊詞表、2026詞表及高級應考指南支持相對時間先後。不能單純標記為過去時。"
+    },
+    {
+      "dialect": "Zhiben",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "S183,S565",
+      "summary": "前輪漏辨具體食物；回查中文、原文及糯米飯獨立詞條；S183已見既有食品研究，不重複新增。"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "S205,S607",
+      "summary": "前輪未辨驕傲問句，獨立詞條支持驕傲、自高。"
+    }
+  ],
+  "open_questions": [
+    "固定前輪commit ef9c07bfa3ccfafcbad694922774c7d5a4519690 回讀76份研究JSON（70族語、6其他）。根文化64、來源8。以同語別、日常會話路徑與明示S號掃描records文字；知本S183與建和S116命中，S116不作測試；未完整展開範圍、修正欄及跨來源語義。4份日常會話共3167筆S層；另讀4份詞表4364筆，共7531筆，非單詞數。",
+    "Kakarayan首頁及三API無法開啟，GitHub API契約與ePark README成功。2026詞表整包ZIP失敗，南王個別PDF文字成功、截圖失敗。2024書寫公告、中文語法書入口、認證教材索引、新版E樂園首頁、西群真人課程索引取得；未重新讀書寫附件、未讀中文語法正文、未播放課程。四筆原始錄音失敗。",
+    "分階段測試：南王S151漏辨炒地瓜葉與蕨各一盤；知本S131誤辨抽菸疑問為問父親；建和S215辨疑問數量但未辨房號；西群S139誤辨菜名為服飾。原文先取，後取中文；建和S215未事前全庫比對，南王與西群題目屬相近點餐語境，非正式獨立測試。",
+    "四語別驕傲詞形的詞根、重疊和語態缺直接比較文獻；不可由相同中文推定構詞等同。西群2026詞表及真人錄音待確認。"
+  ]
+}
