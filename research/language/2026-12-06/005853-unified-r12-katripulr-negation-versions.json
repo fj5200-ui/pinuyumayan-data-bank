@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-005853-r12-language",
+  "task": "language",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-KATRIPULR-NEG-2020-P27",
+      "category": "language",
+      "title": "知本卑南語學習詞表（109年12月版）",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=27",
+      "source_identifier": "109年12月版；p.27；35-01至35-06",
+      "record_type": "official_learning_glossary_section",
+      "tribes": [],
+      "dialect": "知本",
+      "period": "2020-12",
+      "context": "PYL09 肯否、PYL10 祈使、PYL21 教材分級",
+      "summary": "第35類六個否定用法均列初級；拒絕、禁止、否定回答、領屬否定與祈使用途分項。",
+      "evidence_status": "page_image_and_text_checked",
+      "notes": "實際檢視第27頁圖版，保留舊版用法，不推論全句句法。無真人音文連結；此處只保存版本及列號索引。"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-KATRIPULR-NEG-2022-P51",
+      "category": "language",
+      "title": "知本卑南語學習詞表（2022年4月1日公告版）",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-39知本卑南語.pdf#page=51",
+      "source_identifier": "2022-04-01；p.51；35-01至35-04",
+      "record_type": "official_learning_glossary_section",
+      "tribes": [],
+      "dialect": "知本",
+      "period": "2022-04-01",
+      "context": "PYL09 教材版本差異",
+      "summary": "文本索引顯示一般拒絕詞條已有兩種選項，否定回答與領屬否定仍區分。",
+      "evidence_status": "indexed_pdf_text_checked_image_unavailable",
+      "notes": "PDF文字表格抽取有跨列重複欄位，截圖第51及52頁失敗，不宣稱圖版目視；未核第35-05後續列。"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-KATRIPULR-NEG-2026-P74",
+      "category": "language",
+      "title": "知本卑南語學習詞表（2026年公告版）",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-39知本卑南語.pdf#page=74",
+      "source_identifier": "2026公告版；p.74；35-01至35-06",
+      "record_type": "official_learning_glossary_section",
+      "tribes": [],
+      "dialect": "知本",
+      "period": "2026",
+      "context": "PYL09/PYL10/PYL21 版本比對",
+      "summary": "新版詞表把一般拒絕用語、祈使禁止、回答否定和領屬否定分列；一般拒絕新增選項的現象已見2022版文字。",
+      "evidence_status": "indexed_pdf_text_checked_image_unavailable",
+      "notes": "兩個2026檔案網址的搜尋文字一致，視為同一版本、不是獨立來源。第74頁截圖均失敗；表格抽取前一列重複，不批次匯入。原語會2026-05-20公告維運期間仍提供資源下載。需核原PDF/Excel及使用情境、實際錄音、文化與權利，不從詞表推斷完整句法。"
+    }
+  ],
+  "corrections": [
+    "不同教材年度並非不同語別或獨立語者，保留來源列號、版本、備註；不以PDF抽取的重複欄位建立詞彙。",
+    "一般拒絕新增選項非2026年首次出現，2022版已有文字證據。"
+  ],
+  "open_questions": [
+    "2022、2026原始圖版/Excel未取得，須補證；否定與祈使實際句法、四語別對照、音文對應均待查。"
+  ],
+  "coverage": [
+    {
+      "topic": "PYL09",
+      "scope": "知本",
+      "evidence": "2020圖版；2022/2026索引文字",
+      "state": "partial"
+    },
+    {
+      "topic": "PYL10",
+      "scope": "知本",
+      "evidence": "教材列號、用法分項",
+      "state": "partial"
+    },
+    {
+      "topic": "PYL22",
+      "scope": "四語別",
+      "state": "open",
+      "missing": "具合法授權的真人原音及精確文本連結"
+    }
+  ]
+}
