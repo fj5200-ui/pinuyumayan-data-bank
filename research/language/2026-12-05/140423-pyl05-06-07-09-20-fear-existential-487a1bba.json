@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "140423-pyl05-06-07-09-20-fear-existential-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL09",
+    "PYL20",
+    "PYL21",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-VOC-NANWANG-FEAR-20261205",
+      "category": "language",
+      "title": "南王卑南語：恐懼詞彙、否定存在與心理動詞",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Nanwang_Puyuma:S831",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "固定語料版本；個別原教材版次未標",
+      "context": "公開教材情緒思維及否定存在構式",
+      "summary": "獨立詞表列兩種害怕形式；九階教材以否定存在和害怕對象相關形式表達無所畏懼。Teng 2007例62區分恐懼狀態的非及物構式與疾病對象的及物構式，例60另區別尷尬與尊敬的論元配置。歷史轉寫與現行教材不互相覆寫。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅存來源索引及原創短摘要。詞表主識別碼掃描未命中；九階教材為交叉參照，未完成全部識別碼範圍與語義去重。未聽辨。",
+      "audio_reference": {
+        "xml_id": "831",
+        "file": "xue_xi_ci_biao_learning_vocabulary_Nanwang_Puyuma_831.wav",
+        "url": "https://web.klokah.tw/vocabulary/audio/word/38/29-02.wav",
+        "start": 0,
+        "end": 2.93,
+        "access": "web_access_failed",
+        "listened": false
+      },
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S1531; W1531-1534",
+          "notes": "句層及詞層義項互證；未作詞素推斷。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=73",
+          "source_identifier": "29-02 p.73",
+          "notes": "原頁影像確認。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=59",
+          "source_identifier": "2026 29-02 p.59",
+          "notes": "文字取得；截圖失敗。"
+        },
+        {
+          "source_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma%2C%20A%20Reference%20Grammar%20of%20%28Teng%29.pdf#page=268",
+          "source_identifier": "Teng 2007 pp.242–243 ex.60,62",
+          "notes": "PDF頁索引267、268原頁核對，限南王；星號句為不合語法示例。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-VOC-ZHIBEN-FEAR-20261205",
+      "category": "language",
+      "title": "知本卑南語：恐懼詞彙、否定存在與心理動詞",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Zhiben_Puyuma:S831",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "固定語料版本；個別原教材版次未標",
+      "context": "公開教材情緒思維及否定存在構式",
+      "summary": "獨立詞表害怕義與109年12月版一致；九階教材否定存在構式另有表示所害怕事物的詞層釋義。相同字母序列不代表與建和具有相同音值或語態規則。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅存來源索引及原創短摘要。詞表主識別碼掃描未命中；九階教材為交叉參照，未完成全部識別碼範圍與語義去重。未聽辨。",
+      "audio_reference": {
+        "xml_id": "831",
+        "file": "xue_xi_ci_biao_learning_vocabulary_Zhiben_Puyuma_831.wav",
+        "url": "https://web.klokah.tw/vocabulary/audio/word/39/29-02.wav",
+        "start": 0,
+        "end": 1.1,
+        "access": "web_access_failed",
+        "listened": false
+      },
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S1552; W1552-1555",
+          "notes": "句層及詞層義項互證；未作詞素推斷。"
+        },
+        {
+          "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=21",
+          "source_identifier": "109年12月版 29-02 p.21",
+          "notes": "原頁影像核對。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-VOC-JIANHE-FEAR-20261205",
+      "category": "language",
+      "title": "建和卑南語：恐懼詞彙、否定存在與心理動詞",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Jianhe_Puyuma:S833",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "固定語料版本；個別原教材版次未標",
+      "context": "公開教材情緒思維及否定存在構式",
+      "summary": "獨立詞表害怕義與2022年官方詞表一致。九階教材使用否定存在及害怕對象相關形式；日常會話另有表示害怕著的獨立詞條。重疊、時貌或語態功能仍需建和專屬證據。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅存來源索引及原創短摘要。詞表主識別碼掃描未命中；九階教材為交叉參照，未完成全部識別碼範圍與語義去重。未聽辨。",
+      "audio_reference": {
+        "xml_id": "833",
+        "file": "xue_xi_ci_biao_learning_vocabulary_Jianhe_Puyuma_833.wav",
+        "url": "https://web.klokah.tw/vocabulary/audio/word/41/29-02.wav",
+        "start": 0,
+        "end": 0.87,
+        "access": "web_access_failed",
+        "listened": false
+      },
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S1502; W1502-1505",
+          "notes": "句層及詞層義項互證；未作詞素推斷。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=41",
+          "source_identifier": "2022-04-01 29-02 p.41",
+          "notes": "文字取得；截圖失敗。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S737",
+          "notes": "獨立詞條，持續恐懼義；無直接形態學裁定。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-VOC-XIQUN-FEAR-20261205",
+      "category": "language",
+      "title": "西群卑南語：恐懼詞彙、否定存在與心理動詞",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "xue_xi_ci_biao_learning_vocabulary_Xiqun_Puyuma:S830",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "固定語料版本；個別原教材版次未標",
+      "context": "公開教材情緒思維及否定存在構式",
+      "summary": "獨立詞表與2022年官方詞表均採較短害怕形式；九階教材採不同於前三語別的否定存在形式及所害怕事物的詞形。不能按南王或建和模式自動添加詞綴。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅存來源索引及原創短摘要。詞表主識別碼掃描未命中；九階教材為交叉參照，未完成全部識別碼範圍與語義去重。未聽辨。",
+      "audio_reference": {
+        "xml_id": "830",
+        "file": "xue_xi_ci_biao_learning_vocabulary_Xiqun_Puyuma_830.wav",
+        "url": "https://web.klokah.tw/vocabulary/audio/word/40/29-02.wav",
+        "start": 0,
+        "end": 0.96,
+        "access": "web_access_failed",
+        "listened": false
+      },
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S1513; W1513-1516",
+          "notes": "句層及詞層義項互證；未作詞素推斷。"
+        },
+        {
+          "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=41",
+          "source_identifier": "2022-04-01 29-02 p.41",
+          "notes": "文字取得；截圖失敗。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "scope": "南王／Teng 2007",
+      "summary": "博士論文例62的星號例句是不可接受句，不能當成可直接使用的例句；例62c須保留原文中名詞組形式，不自行規整。博士論文和2008出版版例號不可混用。"
+    }
+  ],
+  "open_questions": [
+    "南王兩種害怕詞形的語氣、語態及實際使用差別。",
+    "知本、建和、西群名物形式的專屬形態學證據；否定存在形式的完整格位分析。",
+    "Kakarayan靜態API、舊站音檔與Hugging Face封存的實際存取；真人聽辨未完成。",
+    "四語別2026年詞表完整下載及獨立中譯卑驗收。"
+  ],
+  "audio_archive": {
+    "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/audio_sources.json",
+    "repository": "FormosanBank/ePark_xue_xi_ci_biao_learning_vocabulary",
+    "revision": "b3369e611afe7a82903cb3bf396006b442676945",
+    "expected_audio_files": 45690,
+    "path_mode": "xml_stem",
+    "scope": "全語別學習詞表；清單宣告，非實測下載數",
+    "access": "web_access_failed",
+    "downloaded": 0,
+    "listened": 0
+  },
+  "review": {
+    "baseline_commit": "1facf7d899b13e634775a4097d8fbe4c2017614c",
+    "existing_research_files_read": 85,
+    "existing_language_records": 484,
+    "primary_candidate_count": 4,
+    "primary_exact_identifier_hits": 0,
+    "limitations": "依明示詞形及S號掃描各研究records；未完整展開區間、自由文字、修正及跨來源語義。",
+    "self_check": {
+      "method": "先提取族語FORM再獨立提取中文TRANSL；非全庫事前查重或未見語料認證。",
+      "results": [
+        {
+          "dialect": "Nanwang",
+          "source_identifier": "daily S158",
+          "result": "部分理解；交通工具錯判為船，教材為火車。"
+        },
+        {
+          "dialect": "Zhiben",
+          "source_identifier": "daily S141",
+          "result": "核心吻合，赴臺北及飛機疑問。"
+        },
+        {
+          "dialect": "Jianhe",
+          "source_identifier": "daily S158",
+          "result": "部分理解，姓名電話及轉告負責人已辨；後續聯絡未完整辨識。"
+        },
+        {
+          "dialect": "Xiqun",
+          "source_identifier": "daily S168",
+          "result": "核心吻合，請協助傳話。"
+        }
+      ]
+    }
+  }
+}
