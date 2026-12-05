@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-050544-r16-language",
+  "records": [],
+  "rechecks": [
+    {
+      "id": "PYL-LIT-TENG-2011-COORD",
+      "previous_path": "research/language/2026-12-03/030316-pyl04-05-12-13-20-24-coordination-487a1bba.json",
+      "category": "language",
+      "title": "Noun Phrase Conjunction in Three Puyuma Dialects：知本領屬與名詞組連接圖版補證",
+      "institution": "中央研究院語言學研究所；作者公開研究頁",
+      "source_url": "https://www.researchgate.net/publication/290761522_Noun_Phrase_Conjunction_in_Three_Puyuma_Dialects",
+      "source_identifier": "Teng 2011, Language and Linguistics 12(1):171–204; §3.1 D (34–35), Tables 4,5,6",
+      "record_type": "existing_source_reverification",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": "Zhiben (Katripul local sample)",
+      "period": "2011",
+      "context": "領屬語義及名詞組連接；口語與書面差異",
+      "summary": "知本語料中個別所有與共同所有使用不同構式；人名與人稱代詞接續條件不同。作者所列歷史口述與教材樣本的明示連接詞分布不同，不能以單一連詞翻譯全部中文「和」。",
+      "evidence_status": "author_figure_observed_and_text_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-06",
+      "notes": "中研院期刊目錄確認刊載，但全文下載連結失敗；作者公開頁文字核對，實際目視作者上傳Table 4及Table 6兩張圖版，未取得PDF頁面，不另計獨立來源。僅原創短摘要；不重製圖表、完整句例或原文。",
+      "evidence_urls": [
+        "https://www.ling.sinica.edu.tw/item/zh-tw?act=journal&code=directory&period=1&volume=12",
+        "https://www.researchgate.net/figure/Conjunctive-strategies-in-Katripul_tbl2_290761522",
+        "https://www.researchgate.net/figure/The-occurrence-of-zi-in-texts_tbl3_290761522"
+      ],
+      "observed_figures": 2,
+      "audio_observed": false,
+      "independent_source_count_added": 0
+    }
+  ],
+  "corrections": [
+    "先前2011研究已有索引，本輪只追加知本領屬構式與兩圖版實際複驗，不重複計算。不同所有關係不能僅由中文連接詞決定。"
+  ],
+  "open_questions": [
+    "尚無本輪真人錄音與文本對應、語調及語者驗收；建和與西群各地的所有構式仍待查證。",
+    "原始PDF下載失敗，圖版為作者公開圖檔，不能宣稱PDF全文目視完成。"
+  ],
+  "coverage": [
+    {
+      "topic": "PYL05 格位及領屬",
+      "scope": "知本",
+      "evidence": "§3.1 D及表4、5",
+      "state": "partial_verified"
+    },
+    {
+      "topic": "PYL24 口語書面",
+      "scope": "知本",
+      "evidence": "表6作者圖版",
+      "state": "partial_verified"
+    },
+    {
+      "topic": "PYL22 真人音文",
+      "scope": "四語別",
+      "state": "not_verified_this_round"
+    }
+  ]
+}
