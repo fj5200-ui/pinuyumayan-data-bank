@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "090058-pyl05-06-11-12-14-20-restaurant-distribution-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL10",
+    "PYL11",
+    "PYL12",
+    "PYL14",
+    "PYL19",
+    "PYL20",
+    "PYL21",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-RESTAURANT-DISTRIBUTION-20261205",
+      "category": "language",
+      "title": "南王卑南語：餐廳會話、蔬菜及分配數量",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S150,S562,S570,S571",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話：餐廳用餐、食材及座位",
+      "summary": "菜單列舉與獨立詞條支持地瓜葉及蕨的區別；點餐句與詞表有地瓜葉拼寫差異，保留原文，不指定正誤。另有抽菸動詞獨立詞條。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創短摘要；錄音 https://klokah.tw/extension/con_data/sound/38/sentence/38c13s8.mp3 本輪網頁工具不能存取，未聽辨。未獨立核對2026版同義詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S151",
+          "notes": "前輪理解錯誤回查，不計新增主要識別碼。"
+        },
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=91",
+          "source_identifier": "Teng 2008 §4.5.4.2, p73; §5.4, p99",
+          "notes": "非人數詞與格位一致的學術補證，正文取得，截圖失敗；不直接證明分配前綴。"
+        },
+        {
+          "source_url": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Austronesian/Puyuma%2C%20A%20Reference%20Grammar%20of%20%28Teng%29.pdf#page=89",
+          "source_identifier": "Teng 2007 §3.4.4 p63",
+          "notes": "原頁影像成功，數詞重疊規則非單一模式。"
+        },
+        {
+          "source_url": "https://brill.com/downloadpdf/journals/bki/147/1/article-p17_3.pdf#page=42",
+          "source_identifier": "Cauquelin 1991 p57",
+          "notes": "南王分配數詞歷史文獻，文字取得，截圖失敗；不能直接概括其他語別。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-RESTAURANT-DISTRIBUTION-20261205",
+      "category": "language",
+      "title": "知本卑南語：餐廳會話、蔬菜及分配數量",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S130,S136,S500,S504",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話：餐廳用餐、食材及座位",
+      "summary": "獨立詞條支持抽菸及地瓜葉／藤蔓義；點餐的分配數量及座位詢問依原語境記錄，不把抽菸誤析為父親稱謂。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創短摘要；錄音 https://klokah.tw/extension/con_data/sound/39/sentence/39c13s3.mp3 本輪網頁工具不能存取，未聽辨。未獨立核對2026版同義詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S131",
+          "notes": "前輪理解錯誤回查，不計新增主要識別碼。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-RESTAURANT-DISTRIBUTION-20261205",
+      "category": "language",
+      "title": "建和卑南語：餐廳會話、蔬菜及分配數量",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S122,S126,S127,S482,S490,S491",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話：餐廳用餐、食材及座位",
+      "summary": "抽菸相關詞條中文是抽菸者，完整問句卻詢問有無抽菸；詞性尚待文獻證明。獨立詞條與點餐句支持地瓜葉、龍鬚菜及分配份量。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創短摘要；錄音 https://klokah.tw/extension/con_data/sound/41/sentence/41c13s8.mp3 本輪網頁工具不能存取，未聽辨。未獨立核對2026版同義詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S215",
+          "notes": "前輪理解錯誤回查，不計新增主要識別碼。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-RESTAURANT-DISTRIBUTION-20261205",
+      "category": "language",
+      "title": "西群卑南語：餐廳會話、蔬菜及分配數量",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S134,S517,S526",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話：餐廳用餐、食材及座位",
+      "summary": "抽菸問句及詞條互證，地瓜葉獨立詞條補足前輪點餐理解缺口；龍鬚菜只確認句中語境，未取得獨立詞條；不指定單一部落。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創短摘要；錄音 https://klokah.tw/extension/con_data/sound/40/sentence/40c13s8.mp3 本輪網頁工具不能存取，未聽辨。未獨立核對2026版同義詞條。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S139",
+          "notes": "前輪理解錯誤回查，不計新增主要識別碼。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Nanwang",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "S151",
+      "summary": "前輪未辨菜名；回查地瓜葉、蕨獨立詞條及點餐原句，注意原句與詞條拼寫差異。"
+    },
+    {
+      "dialect": "Zhiben",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "S131",
+      "summary": "前輪誤解為親屬；本句是座位及抽菸疑問，獨立詞條補證。"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "S215",
+      "summary": "前輪未辨房號；教材中文明確為詢問房號，詞素切分待查。"
+    },
+    {
+      "dialect": "Xiqun",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "S139",
+      "summary": "前輪誤把菜名當服飾；教材明確是地瓜葉、龍鬚菜，各一盤；獨立地瓜葉詞條補證。"
+    }
+  ],
+  "open_questions": [
+    "固定樹3dc1e66a7deb791fd3e8b0fd7f0ce07144563899，讀71份族語及8份其他研究JSON，既有族語468筆、其他69筆（與根索引可能重疊）。根索引82筆、來源8筆，根SHA 1cf4db24489195605cac5e88d27f7a4af43344f3。全71份族語檔以語別、日常會話路徑、明示S號與常見範圍掃描records及corrections，排除南王S146、知本S135、西群S138三個候選命中；四筆前輪測試另作修正；未完整處理所有識別碼格式及跨語料語義去重。17筆新主要識別碼不等於17新詞。",
+    "Kakarayan首頁及三API無法開啟，API契約及ePark README可讀。8份XML S層共7531筆（3167會話、4364詞表），非單詞數。2026詞表整包ZIP及南王PDF網址本輪失敗；四語別詞表XML可讀，但本輪目標詞未檢得對應獨立詞條。認證教材索引、書寫公告、中文語法書入口及閱讀器外殼、西群真人課程索引取得，未讀中文語法正文、未聽錄音。",
+    "新版E樂園2026-12-02公告舊站12/7 18:00關閉、12/8新站全面更新：https://klokah.iformosa.com.tw/news/312 。舊錄音網址能否繼續使用未知；保存原網址、固定XML版本及file/start/end映射，不擅自重新託管。",
+    "分階段測試先擷取原文，後取中文：南王S52核心吻合；知本S112接近但同學關係表達不精確；建和S282僅辨唱歌及健康；西群S303僅辨肯定和認知，漏從小隨長輩學習的語境。未做四筆全庫事前查重，非正式未見語料驗收。",
+    "南王歷史分配數詞與點餐句對應待形態學細查；其他三語別的量詞、分配構詞、抽菸詞性及菜名異形均待教師／官方新版教材驗證。"
+  ]
+}
