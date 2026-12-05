@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "task": "clothing",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-060430-r17-clothing",
+  "records": [
+    {
+      "id": "C-NMP-19950400004",
+      "category": "clothing",
+      "title": "長袖短上衣",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4MFMPMD",
+      "source_identifier": "19950400004",
+      "record_type": "object",
+      "summary": "館藏為黑棉布對襟短衣，藍布緣飾、領袖內白細布及五組扣件。館方指出此類短衣男女可穿、女性另有胸兜搭配；部落與階級未明。",
+      "tribes": [],
+      "year": null,
+      "indigenous_term": "kiping na makiteng / paing",
+      "text_license": "CC BY",
+      "media_license": "CC BY-NC",
+      "notes": "R04已收錄，不新增根索引。本輪成功目視兩張館方原始200px縮圖：正面黑衣、藍色圓領外緣與袖口、下襬窄藍邊、中央開襟扣件；背面大面積素黑、藍色後領及袖口，未見背中明顯繡線。小圖不能確認微細織線。原圖 https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19950400004_0001.JPG 及 https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19950400004_0002.jpg 。服飾部落與階級未知，不能當南王少年或其他身分模板。",
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence_status": "source_verified_and_thumbnail_observed",
+      "dialect": null,
+      "period": null,
+      "context": "館藏長袖短上衣；非實穿"
+    },
+    {
+      "id": "C-NMP-20010200018",
+      "category": "clothing",
+      "title": "女子長袖上衣",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTg%3D&SYSUID=16",
+      "record_type": "object",
+      "summary": "素黑右襟立領五扣長袖衣，長至腰；館方另記天藍版本，與20010200020長褲成套。",
+      "tribes": [
+        "南王"
+      ],
+      "source_identifier": "20010200018",
+      "year": "2001",
+      "indigenous_term": "paing na tinuidrangan",
+      "text_license": null,
+      "media_license": "CC BY-NC",
+      "notes": "本輪實讀館藏文字，確認右襟、立領、領口及腋側五組扣件，與20010200020長褲成套。館藏本件為黑色，天藍為文字提及款式。圖檔多次讀取失敗；80歲門檻僅使用者核定南王情境，不由本館藏推得。",
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence_status": "source_text_rechecked",
+      "dialect": null,
+      "period": "2001",
+      "context": "南王較年長女性上衣"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "C-NMP-20043100006",
+      "source_identifier": "20043100006",
+      "title": "長袖短上衣",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=20043100006&p=1433",
+      "evidence_status": "indexed_text_only",
+      "summary": "檢索文字載黑色短衣、右襟片、六扣與背中桃紅包梗繡；直接開啟轉址，未目視，不入根索引。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "id": "C-NMTH-2003.012.0048.0001",
+      "source_identifier": "2003.012.0048.0001",
+      "title": "卑南族男子長袖短上衣",
+      "institution": "國立臺灣歷史博物館",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0048.0001",
+      "evidence_status": "indexed_text_only",
+      "summary": "檢索文字載南王採集、右襟片、五扣、前後中線包梗繡；直接開啟失敗。與既有C005短褲同一套件，按部件而非整組重複計數；本輪不入根索引。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    "素背短衣與背中刺繡短衣應分款；不能自動加背繡、統一右襟或扣件數。",
+    "衣長與女性完整穿戴應分開；館藏短衣不等於女性露腹許可。"
+  ],
+  "coverage": [
+    {
+      "domain": "PVC",
+      "component": "短衣正背面",
+      "state": "原始縮圖兩張已目視，部落身分待核"
+    },
+    {
+      "domain": "PVC",
+      "component": "右襟及背中繡線",
+      "state": "文字來源有差異；兩候選直讀受阻"
+    }
+  ],
+  "open_questions": [
+    "補原始高解析度及實穿正背面。",
+    "兩候選原頁及圖片授權待核。"
+  ]
+}
