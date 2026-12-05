@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "task": "clothing",
+  "research_date": "2026-12-05",
+  "batch_id": "20261205-1958-r06-clothing",
+  "records": [
+    {
+      "year": null,
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-SHUNGYE-M119500",
+      "category": "clothing",
+      "title": "布片",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1039",
+      "source_identifier": "M119500",
+      "record_type": "artifact_catalog",
+      "summary": "34.5公分見方的卑南族服飾殘片。館方記錄知本語名sinilretrav，並以知本系雙箭頭紋及服飾邊緣的帶狀紋樣解釋其可能用途。",
+      "tribes": [],
+      "indigenous_term": "sinilretrav",
+      "notes": "實際檢視館方正面圖：紅色上下寬邊、褐黃色接布、中央黑色連續幾何主紋及下方兩道交錯三角紋帶。來源社名未記載；披肩或無袖上衣僅為館方推測，不能指定部落、階級或完整服飾。原始影像未保存或轉載。",
+      "dialect": "知本（館方用語）",
+      "period": null,
+      "context": "服飾構件",
+      "evidence_status": "source_verified"
+    }
+  ],
+  "corrections": [
+    "館藏殘片不能直接當作知本某一階級的完整衣飾；主紋、橫帶及貼縫邊緣須分層。"
+  ],
+  "open_questions": [
+    "同社同年代完整披肩與無袖衣實物比較；背面及織法待查。"
+  ]
+}
