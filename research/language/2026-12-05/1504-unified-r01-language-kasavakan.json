@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "task": "unified-cultural-research",
+  "research_date": "2026-12-05",
+  "batch_id": "1504-unified-r01-kasavakan",
+  "records": [
+    {
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "period": "2024",
+      "context": "比較句、焦點、構詞與教學",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "category": "language",
+      "id": "PYL-NTHU-KASAVAKAN-COMP-2024",
+      "title": "建和卑南語比較句結構與教學之應用",
+      "institution": "國立清華大學",
+      "source_url": "https://etd.lib.nycu.edu.tw/cgi-bin/gs32/hugsweb.cgi?o=dnthucdr&s=id%3D%22G021071975140%22.&searchmode=basic",
+      "source_identifier": "G021071975140",
+      "record_type": "thesis_abstract",
+      "summary": "洪艷玉的摘要區分並列比較與事件比較，並說明 mara-、melri、maresan、-an 及重疊在不同比較構式的功能。",
+      "notes": "摘要及目次已核讀；第三章頁28–49為後續查證範圍，未讀全文例句，未聽辨；不能套用其他語別。"
+    },
+    {
+      "tribes": [],
+      "dialect": "南王及其他受研究語別",
+      "period": "2009",
+      "context": "格位形式融合",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "category": "language",
+      "id": "PYL-TENG-2009-CASE-SYNCRETISM",
+      "title": "Case Syncretism in Puyuma",
+      "institution": "中央研究院語言學研究所",
+      "source_url": "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22A10027358%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search",
+      "source_identifier": "A10027358",
+      "record_type": "journal_abstract",
+      "summary": "南王的屬格與斜格存在形式融合；其他研究語別仍有部分區別，不能因形式相同就取消語法功能標註。",
+      "notes": "卷10期4頁819–844；作者公開摘要 https://www.researchgate.net/publication/242132596_Case_Syncretism_in_Puyuma 與書目互核；同一研究非兩獨立研究。未建立完整四語別格位表。"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "全文例句及四語別格位比較仍待核；音訊未聽辨。"
+  ]
+}
