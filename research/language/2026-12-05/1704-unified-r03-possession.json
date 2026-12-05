@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "task": "unified-cultural-research",
+  "research_date": "2026-12-05",
+  "batch_id": "1704-unified-r03",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "evidence_status": "source_verified",
+      "id": "PYL-SINICA-1652-POSSESSION",
+      "category": "language",
+      "title": "「可讓渡」及「不可讓渡」：淺談卑南語兩種領屬結構",
+      "institution": "中央研究院語言學研究所／中央研究院週報",
+      "source_url": "https://newsletter.sinica.edu.tw/reviews/file/file/144/14445.pdf",
+      "source_identifier": "第1652期；PDF頁1–2；表一、例(1)–(4)",
+      "record_type": "linguistic_article",
+      "tribes": [],
+      "dialect": "南王、知本、泰安（文獻分類）",
+      "period": null,
+      "context": "領屬、人稱代詞、格位與定指",
+      "summary": "鄧芳青區分前置領屬的格位／定指功能，以及各語別親屬詞後置屬格的適用範圍。南王後置範圍較小，知本同輩晚輩可用前後置；知本複數包含式長輩稱謂受限制。",
+      "notes": "PDF前兩頁實際截圖已核；原例非2024拼寫驗收。與既有親屬教材索引互補，非獨立口語驗收。泰安地方變體不等同全部西群。"
+    }
+  ],
+  "pyl": [
+    "PYL04",
+    "PYL05",
+    "PYL13",
+    "PYL20"
+  ],
+  "corrections": [
+    {
+      "finding": "領屬形式應分格位、定指、人稱、單複數、親屬相對輩分及前後置，不宜單欄翻譯。"
+    }
+  ],
+  "open_questions": [
+    "四語別真人錄音與當代書寫複核",
+    "S3個別研究樣本合法分析授權及安全窗口"
+  ]
+}
