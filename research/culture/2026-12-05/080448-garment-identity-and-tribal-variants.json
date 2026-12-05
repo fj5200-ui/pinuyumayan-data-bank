@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.0",
+  "task": "culture",
+  "research_date": "2026-12-05",
+  "batch_id": "080448-garment-identity-and-tribal-variants",
+  "records": [
+    {
+      "id": "H-ALCD-11827",
+      "category": "history",
+      "title": "年齡組織",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=26&id=11827&race=0&search=&writer=",
+      "source_identifier": "11827；陳文德；表2",
+      "record_type": "reference_article",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "南王生命歷程理想型",
+      "summary": "表2明確區分女性練習外裙及正式外裙階段；成年後男性身分依生命歷程變化，並非固定命名年齡組。",
+      "evidence_status": "source_metadata_checked",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "表列年齡非現行強制門檻；作者稱表2，正文另稱表3。"
+    },
+    {
+      "id": "C-ALCD-10047",
+      "category": "clothing",
+      "title": "卑南族服飾",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10047&race=7&search=%E7%8B%A9%E7%8D%B5&writer=",
+      "source_identifier": "10047；王勁之",
+      "record_type": "reference_article",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "跨部落比較及歷史變遷",
+      "summary": "區別青年短褲與年長或已婚者後敞褲；南王披肩從左腋至右肩，女性外裙與工作圍裙分件；服飾差異可另分類，非等同語別。",
+      "evidence_status": "source_metadata_checked",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "屬綜述；各部落現行資格及具體穿戴仍待查。"
+    },
+    {
+      "id": "C-NMP-19920500286",
+      "category": "clothing",
+      "title": "男子腰帶",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjA1MDAyODY&SYSUID=16",
+      "source_identifier": "19920500286",
+      "record_type": "object",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "腰帶歷史形制",
+      "summary": "綠黃麻線織帶帶有端部編繩穗；館方區分後來綠色布帶加矩形刺繡片的形制及成年後敞褲自帶腰帶。",
+      "evidence_status": "source_metadata_checked",
+      "text_license": null,
+      "media_license": "CC BY-NC",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "未確認來源部落；兩張圖索引，未檢視原圖。"
+    },
+    {
+      "id": "C-TN-2004.080207.003",
+      "category": "clothing",
+      "title": "卑南族長腰帶",
+      "institution": "臺南市原住民文物館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/3ec64cb859a52b1c8117e19998c43ec5",
+      "source_identifier": "2004.080207.003",
+      "record_type": "object",
+      "tribes": [
+        "南王",
+        "寶桑"
+      ],
+      "dialect": null,
+      "period": "2004入藏；2021拍攝",
+      "context": "少年及女性腰帶",
+      "summary": "綠色斜紋布對折成帶，兩端白底刺繡片及紅穗；館方記單、雙帶與女性左側垂掛。",
+      "evidence_status": "source_metadata_checked",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "實物來源南王；說明另及寶桑，引史前館與臺博館，非獨立穿戴調查；年級及單側方向待查。"
+    },
+    {
+      "id": "C-NMTH-2003.012.0078",
+      "category": "clothing",
+      "title": "卑南族男子腰帶",
+      "institution": "國立臺灣歷史博物館",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0078",
+      "source_identifier": "2003.012.0078",
+      "record_type": "object",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "1945–1965",
+      "context": "歷史男子腰帶",
+      "summary": "212×13公分多彩棉毛線織帶、兩端長穗；館方記配刀固定用途及後來與後敞褲搭配。",
+      "evidence_status": "source_metadata_checked",
+      "text_license": null,
+      "media_license": "僅限公開瀏覽",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "獨立織腰帶不等同少年素綠腰帶，不能推定當代成年必配。"
+    },
+    {
+      "id": "C-TN-2004.080299.010",
+      "category": "clothing",
+      "title": "卑南族附鈴腰飾",
+      "institution": "臺南市原住民文物館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/e306d4706908078a88b7c678c1ab1390",
+      "source_identifier": "2004.080299.010",
+      "record_type": "object",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2004入藏；2021拍攝",
+      "context": "慶典及舞蹈",
+      "summary": "後臀鈴與前腰繫帶分明；館方記南王sinsingan、初鹿利嘉建和kamulin，以及特定少年青年及少女以上女性。",
+      "evidence_status": "source_metadata_checked",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "詞形及現行階段配戴限制須各部落確認；不等同順益singesingan的最終標準拼法。"
+    },
+    {
+      "id": "C-NMP-19930300021",
+      "category": "clothing",
+      "title": "披肩",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MRMSMLMD",
+      "source_identifier": "19930300021",
+      "record_type": "object",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "男女不同使用方式",
+      "summary": "印花底布貼縫兩塊分別織成的菱紋織片，接縫紋樣不完全對齊，兩上角有彩色繫帶；男子斜披、女子可作外裙或長衣。",
+      "evidence_status": "source_metadata_checked",
+      "text_license": "CC BY",
+      "media_license": "CC BY-NC",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "三張圖索引，兩張原圖開啟失敗；未確認當年畢業專用披肩。"
+    },
+    {
+      "id": "C-IOE-8473",
+      "category": "clothing",
+      "title": "長背心",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/e6e8cf188c34ebb8690c9157ba5a68f3",
+      "source_identifier": "8473",
+      "record_type": "object",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2003年12月蒐藏；2004年2月入藏",
+      "context": "男子紅色長背心",
+      "summary": "肩46、襬59、長74公分；上段菱紋、下段橫帶分區、肩口及下襬串飾流蘇，胸前白繫帶。",
+      "evidence_status": "source_metadata_checked",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "與史前館20010200011為不同實物；單件紋樣不可當唯一標準。"
+    },
+    {
+      "id": "C-NMP-20010200018",
+      "category": "clothing",
+      "title": "女子長袖上衣",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTg%3D&SYSUID=16",
+      "source_identifier": "20010200018",
+      "record_type": "object",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2001",
+      "context": "女性年長者",
+      "summary": "素黑右襟立領五扣長袖衣，長至腰；館方另記天藍版本，與20010200020長褲成套。",
+      "evidence_status": "source_metadata_checked",
+      "text_license": null,
+      "media_license": "CC BY-NC",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "實物為黑，不得當成天藍實物；未見80歲門檻。"
+    },
+    {
+      "id": "C-NMP-20010200020",
+      "category": "clothing",
+      "title": "女子長褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004130&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "20010200020",
+      "record_type": "object",
+      "tribes": [
+        "南王",
+        "寶桑"
+      ],
+      "dialect": null,
+      "period": "2001",
+      "context": "女性年長者",
+      "summary": "黑色及膝寬鬆長褲，外罩圍裙或裙、另配護腳布；館方另記天藍款。",
+      "evidence_status": "source_metadata_checked",
+      "text_license": "CC BY 3.0 TW+",
+      "media_license": "CC BY-NC 3.0 TW+",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "由成套上衣原頁核對編號；褲原館頁失敗，文化記憶庫轉載目錄可讀；未見天藍實物。"
+    },
+    {
+      "id": "C-NTM-AT3996",
+      "category": "clothing",
+      "title": "女子胸兜",
+      "institution": "國立臺灣博物館／數位典藏國家型科技計畫",
+      "source_url": "https://content.teldap.tw/main/dc_detail.php?dc_id=20284",
+      "source_identifier": "AT3996",
+      "record_type": "object",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "1999入藏",
+      "context": "知本胸兜歷史館藏",
+      "summary": "pakelep，青色外布、粉紅內裏、兩袋及側套環，420×250毫米；編目引圖錄頁33記腰帶後交叉再回前繫。",
+      "evidence_status": "source_metadata_checked",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "不知使用者；未核原始圖錄及實穿；不可套用南王或將腰繩解讀為肩背帶。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "女性生命歷程",
+      "source_ids": [
+        "H-ALCD-11827",
+        "C-NMP-19930200024"
+      ],
+      "status": "partial_cross_support",
+      "summary": "miyatubilr、meladaladam milrabit、paseket milrabit可區分貼身裙、練習及正式外裙；非全部為會所階級，現代年齡門檻不定。"
+    },
+    {
+      "topic": "成年男性配件",
+      "source_ids": [
+        "C-ALCD-10047",
+        "C001",
+        "C-NMP-19920500286",
+        "C-NMTH-2003.012.0078"
+      ],
+      "status": "partial_cross_support",
+      "summary": "後敞褲整合腰帶與另繫腰帶分件；未婚青年短褲與已婚或年長男子後敞褲有文獻支持，但婚姻非唯一資格。"
+    },
+    {
+      "topic": "女性年長者",
+      "source_ids": [
+        "C-NMP-20010200018",
+        "C-NMP-20010200020",
+        "C004",
+        "C-ALCD-10047"
+      ],
+      "status": "partial_cross_support",
+      "summary": "同色素面衣褲搭圍裙有館藏及綜述支持；黑或天藍有記載，未證實80歲以上限定規則。"
+    },
+    {
+      "topic": "腰繩跨部落",
+      "source_ids": [
+        "C-NTM-AT3996",
+        "C-TN-2004.080207.006"
+      ],
+      "status": "local_difference_candidate",
+      "summary": "知本歷史胸兜編目與南王胸兜編目描述不同，腰帶走向不得互套；實穿待驗。"
+    },
+    {
+      "topic": "南王背面照片",
+      "source_ids": [
+        "C-PH-TESD-20160615"
+      ],
+      "status": "existing_source_new_view",
+      "summary": "同一2016年網誌圖組中另見背向相機人群的藍衣、背中窄飾、後腰鈴及垂帶、踝部白色裝飾；不認定個別階級、日期或畢業披肩；同一來源不重複計數。"
+    }
+  ],
+  "open_questions": [
+    "單條腰帶館藏說明多為腰後，尚未證明南王中年級左側；低階無帶及畢業披肩遮鈴待實穿。",
+    "知本與建和逐部落服飾及護腿布分類衝突待補；未完成獨立實穿比對。",
+    "女性藍紅黑圍裙與年齡婚姻規則仍待部落公開證據；歷史文獻不替代當代規範。",
+    "指定三支YouTube原頁無法開啟，未逐幀；中研院1986摘要重讀，未播放。",
+    "私人實拍原檔未取得，僅使用公開來源；不推定文化權利或重用授權。"
+  ],
+  "deduplication": {
+    "existing_source_new_view": 1,
+    "existing_root_records_referenced": [
+      "C001",
+      "C004",
+      "C009",
+      "C-NMP-19930200024",
+      "C-TN-2004.080207.006"
+    ],
+    "new_records": 11
+  },
+  "limitations": [
+    "館藏文字為主要新增證據；披肩原圖連結失敗。",
+    "所有內容待審核；只公開來源與原創摘要，不含私人資料、圖片或完整原文。"
+  ]
+}
