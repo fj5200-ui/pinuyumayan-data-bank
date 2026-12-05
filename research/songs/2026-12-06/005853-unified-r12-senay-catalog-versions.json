@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-005853-r12-songs",
+  "task": "songs",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0907624",
+      "category": "songs",
+      "title": "Senay(9)",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/8a8b0dcc089f2997bebfa4c460ce09d5",
+      "source_identifier": "M0907624",
+      "record_type": "song_catalog_record",
+      "summary": "知本與建和歌舞採集計畫中，以襯詞演唱的傳統民歌典藏項目；館載馬榮俊、黃玉惠演唱，陀沅錄採譜。",
+      "tribes": [
+        "知本",
+        "建和"
+      ],
+      "year": null,
+      "indigenous_term": "Senay",
+      "notes": "已實讀典藏原頁；96年度計畫不直接等於錄音年份，採集地與演唱者語別分開。未取得錄音或樂譜，時長、節奏、唱法與授權未核。與同系列其它典藏非獨立田野互證。",
+      "evidence_status": "catalog_page_read",
+      "dialect": null,
+      "period": null,
+      "context": "一般性歌舞音樂，館藏採集計畫紀錄"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0907628",
+      "category": "songs",
+      "title": "Senay(13)",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/1bfb1af2b72f54715214433fb3a37b4d",
+      "source_identifier": "M0907628",
+      "record_type": "song_catalog_record",
+      "summary": "同計畫的另一筆襯詞民歌典藏；館載馬榮俊、黃玉惠、高仁智演唱，陀沅錄採譜、洪渟嵐翻譯。",
+      "tribes": [
+        "知本",
+        "建和"
+      ],
+      "year": null,
+      "indigenous_term": "Senay",
+      "notes": "已實讀典藏原頁。不同識別碼及演唱名單，不能認定是不同旋律或同曲異本；亦未核實個人部落或錄音日期。未播放，未下載原媒體；權利另審。",
+      "evidence_status": "catalog_page_read",
+      "dialect": null,
+      "period": null,
+      "context": "一般性歌舞音樂，館藏採集計畫紀錄"
+    }
+  ],
+  "corrections": [
+    "同一採集計畫的不同館藏識別碼保留獨立錄音候選；不當作已驗證曲調或不同曲目的數量。",
+    "既有2009陀沅錄論文索引於research/songs/2026-12-04/104358-senay-improvisation-batch02.json已收錄，不重複新增。"
+  ],
+  "open_questions": [
+    "尚未直接播放、辨讀音訊或動作；待核歌謠各版本的曲調、節奏、年代、文化適用及媒體權利。"
+  ],
+  "coverage": [
+    {
+      "topic": "歌謠",
+      "scope": "知本、建和",
+      "state": "catalog_partial",
+      "evidence": "M0907624、M0907628館方原頁"
+    },
+    {
+      "topic": "歌舞實際辨讀",
+      "scope": "知本、建和",
+      "state": "open",
+      "missing": "合法錄音、時間碼、獨立實穿/連續動作證據"
+    }
+  ]
+}
