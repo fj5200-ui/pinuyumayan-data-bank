@@ -2535,5 +2535,91 @@
     "year": null,
     "indigenous_term": "takoban；parakoan",
     "notes": "原文已讀；圖1、圖5點開失敗，僅圖說可用，不算目視。南王例示圓形架高平台與竹梯，不能套用所有部落；來源所述入階年齡非當代全族統一規則。交叉參照原民會文化發展中心 https://www.tacp.gov.tw/cultural-park/introduction/17；其文中年代與現況未另核，不視為即時部落狀態。"
+  },
+  {
+    "text_license": null,
+    "media_license": "館藏頁圖檔 CC BY-NC；文化權利另審",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-NMP-20010200022",
+    "category": "clothing",
+    "title": "護腳布",
+    "institution": "國立臺灣史前文化博物館",
+    "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+    "source_identifier": "20010200022",
+    "record_type": "artifact_catalog",
+    "summary": "2001年委託南王部落工藝者製作的成對女性護腳布；深藍底、中央縱向菱形刺繡、側邊印花接布、上下分設繫帶，開口朝後。",
+    "tribes": [
+      "南王"
+    ],
+    "year": "2001",
+    "indigenous_term": "katring",
+    "notes": "本輪實讀館藏文字，未成功目視館藏圖。與臺史博2003.012.0105為不同實物，可互證後開口與分設繫帶，不能合併為同一款式；不當作全族或全部女性身分通則。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-NMTH-2003.012.0105",
+    "category": "clothing",
+    "title": "卑南族女子護腳布組",
+    "institution": "國立臺灣歷史博物館",
+    "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0105",
+    "source_identifier": "2003.012.0105",
+    "record_type": "artifact_catalog",
+    "summary": "南王採集的一組兩件女性護腳布。館載黑棉布底、正面中央及邊緣十字繡，背面無紋，後開口及背側綁帶。",
+    "tribes": [
+      "南王"
+    ],
+    "year": null,
+    "indigenous_term": null,
+    "notes": "館載歷史分期跨日治及戰後初期，確切製作年份未知。本輪查讀文字，非實物目視；兩件一組不重複計算。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-ALCD-9948",
+    "category": "songs",
+    "title": "卑南族音樂",
+    "institution": "臺灣原住民族事典（賴靈恩）",
+    "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=31&id=9948&race=0&search=&writer=",
+    "source_identifier": "9948",
+    "record_type": "encyclopedia_article",
+    "summary": "介紹卑南族歌謠分類、演唱情境及樂舞關聯，提及快慢板的動作特色與傳統即興填詞。",
+    "tribes": [],
+    "year": null,
+    "indigenous_term": "senay；muwarak；temilratrilraw",
+    "notes": "本輪讀取公開文字，與既有H009陳俊斌研究交叉比對歌舞互相回應的形式；兩來源拼寫保留，不擅自統一。未直接聽辨或驗證完整舞步；個別部落、演唱資格及文化權利須另核。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TELDAP-9481",
+    "category": "songs",
+    "title": "林秀玉耆老訪談-卑南歌謠創作",
+    "institution": "數位典藏與數位學習聯合目錄（原住民族文化園區相關典藏）",
+    "source_url": "https://catalog.digitalarchives.tw/item/00/45/bd/6a.html",
+    "source_identifier": "9481",
+    "record_type": "oral_history_catalog",
+    "summary": "2009年初鹿部落歌謠創作口述訪談，後設資料涉及古調、詞句與歌謠傳承的變化。",
+    "tribes": [
+      "初鹿"
+    ],
+    "year": "2009",
+    "indigenous_term": null,
+    "notes": "館載日期2009-11-28、時長1分37秒、中文與卑南語。僅實讀後設資料，未實際播放或轉錄；不把個人敘述當全族通則。原影音權利需向管理方確認。"
   }
 ]
