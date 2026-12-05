@@ -1911,5 +1911,115 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0907634",
+    "category": "songs",
+    "title": "Takuvakuvan na senay(1)",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/5ad4fa85e622302ee1e1465a7435ee0c",
+    "record_type": "audio_catalog_record",
+    "summary": "建和少年階級採錄，館方描述以襯詞演唱；未證實與2026展演中的同類歌名是相同曲調。",
+    "tribes": [
+      "建和"
+    ],
+    "source_identifier": "M0907634",
+    "year": "2007",
+    "indigenous_term": "Takuvakuvan na senay",
+    "text_license": null,
+    "media_license": null,
+    "notes": "以館方明列的部落及採集地為準；共同計畫的建和、知本關鍵字不等於兩部落共同演唱。未聆聽錄音、未取得時碼、未核旋律。；詳細證據狀態見獨立研究檔。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0907638",
+    "category": "songs",
+    "title": "Takuvakuvan na senay(5)",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/3a1ad6c3da2cae1f5e4ca45bf9e120f7",
+    "record_type": "audio_catalog_record",
+    "summary": "知本採集的少年階級歌謠，館方記述以襯詞演唱。採錄演出者的當時年齡及身分未確認。",
+    "tribes": [
+      "知本"
+    ],
+    "source_identifier": "M0907638",
+    "year": "2007",
+    "indigenous_term": "Takuvakuvan na senay",
+    "text_license": null,
+    "media_license": null,
+    "notes": "以館方明列的部落及採集地為準；共同計畫的建和、知本關鍵字不等於兩部落共同演唱。未聆聽錄音、未取得時碼、未核旋律。；詳細證據狀態見獨立研究檔。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TMI-M0907639",
+    "category": "songs",
+    "title": "Takuvakuvan na senay(6)",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/1bb293f18721ce7999e881e13966ab7b",
+    "record_type": "audio_catalog_record",
+    "summary": "館方描述歌唱使用襯詞，後接關於世代分工的戲謔呼應；與同部落M0000072存在主題近似，不能據此認定相同作品。",
+    "tribes": [
+      "知本"
+    ],
+    "source_identifier": "M0907639",
+    "year": "2007",
+    "indigenous_term": "Takuvakuvan na senay",
+    "text_license": null,
+    "media_license": null,
+    "notes": "以館方明列的部落及採集地為準；共同計畫的建和、知本關鍵字不等於兩部落共同演唱。未聆聽錄音、未取得時碼、未核旋律。；詳細證據狀態見獨立研究檔。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-NAER-9786263453272-P2-8",
+    "category": "songs",
+    "title": "召喚伙伴（saraipan）",
+    "institution": "國家教育研究院",
+    "source_url": "https://teric.naer.edu.tw/wSite/ct?ctNode=645&mp=teric_b&xItem=2064618",
+    "record_type": "song_text_documentation",
+    "summary": "讀本區分除草祭的核心儀式吟詠與伴隨除草完工的古謠；文中以婦女換工、合作及互助解釋歌謠背景。",
+    "tribes": [
+      "下賓朗"
+    ],
+    "source_identifier": "ISBN 9786263453272; pp.2–8",
+    "year": "2024",
+    "indigenous_term": "saraipan",
+    "text_license": null,
+    "media_license": null,
+    "notes": "原書目授權欄標已授權，範圍不明，不等於重製歌詞、錄音或AI授權。PDF文字頁5–7已讀，截圖失敗，拼字細節不作校訂。建和同名展演只是候選關聯。；詳細證據狀態見獨立研究檔。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-CNA-320593-KEMAY-MV",
+    "category": "songs",
+    "title": "獵人歸來（kemay calun）MV",
+    "institution": "中央社訊息平台（刊載文化部相關訊息）",
+    "source_url": "https://www.cna.com.tw/postwrite/chi/320593",
+    "record_type": "music_video_documentation",
+    "summary": "文化部相關訊息確認此部落歌謠經當代編曲與MV製作，由跪父樂團演繹；影片發布者索引另載創作者及族語指導。",
+    "tribes": [
+      "建和"
+    ],
+    "source_identifier": "320593; MV pHCOXm70fCw",
+    "year": "2021",
+    "indigenous_term": "kemay calun",
+    "text_license": null,
+    "media_license": null,
+    "notes": "影片索引列原曲創作者洪渟嵐、洪鈦琛及其對本MV音樂授權；不推論第三方授權或原始曲調年代。原片直接開啟失敗；不可確認畫面、旋律與時間碼。建和欄依發布說明的演唱歸屬，不推論曲調起源。；詳細證據狀態見獨立研究檔。",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
