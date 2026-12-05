@@ -1801,5 +1801,115 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-CHULU-LIN-20160229",
+    "category": "rituals",
+    "title": "記憶中的成年禮：當代初鹿部落青年kituvangsar族群記憶及部落認同",
+    "institution": "林頌恩／卑南學公開研究部落格",
+    "source_url": "https://pinuyumayian2013.pixnet.net/blog/posts/9444738725",
+    "record_type": "author_research_excerpt",
+    "summary": "作者依訪談與參與觀察區分少年、服役青少年及成年青年；藍圍布與成年服飾各有身分意涵，預備成年者另有夏季服飾標示。少年教育並不必然有獨立建築。",
+    "tribes": [
+      "初鹿"
+    ],
+    "source_identifier": "9444738725",
+    "year": "2016",
+    "indigenous_term": "kituvangsar; valisen; vangsaran; palakuwan; trakuvan; katupaydiyan",
+    "text_license": null,
+    "media_license": null,
+    "notes": "原頁僅節錄，全文、頁碼與現行服飾影像未核。泰安sizung為作者比較主張，待泰安獨立來源。不得用於自動人物判級。 證據：source_verified_excerpt; historical terms corroborated by R-IOE-KASAHARA-2009-13; mentoring and social service independently supported by R-TITV-154615",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-TITV-154615",
+    "category": "rituals",
+    "title": "播撒文化種子！ 非原民青年通過初鹿成年禮",
+    "institution": "原住民族文化事業基金會／原視新聞",
+    "source_url": "https://news.ipcf.org.tw/154615",
+    "record_type": "news_report",
+    "summary": "公開訪談記錄三年服役、長期服務及教父引導；部落認可的非卑南族參與者亦可接受成年教育，並非僅換穿服飾。",
+    "tribes": [
+      "初鹿"
+    ],
+    "source_identifier": "154615",
+    "year": "2025",
+    "indigenous_term": "palakuwan; ’ali’",
+    "text_license": null,
+    "media_license": null,
+    "notes": "只描述已報導案例，不推論其他部落、任意外人或法定族別資格。未播放影像，不保存受訪者個資。 證據：source_verified_text; mentoring corroborated by R-CHULU-LIN-20160229 and R-NTHU-Q25IR0hqjAY",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-NTHU-Q25IR0hqjAY",
+    "category": "rituals",
+    "title": "第七季 原住民族傳統文化智慧講座－卑南族陳登財「初鹿部落年祭」",
+    "institution": "國立清華大學原住民族科學發展中心",
+    "source_url": "https://www.youtube.com/watch?v=Q25IR0hqjAY",
+    "record_type": "video_catalog_record",
+    "summary": "主辦方公開說明列出地方年祭名稱與多項子祭儀，將成年教育與教父引導、群體責任相連。",
+    "tribes": [
+      "初鹿"
+    ],
+    "source_identifier": "Q25IR0hqjAY",
+    "year": "2026",
+    "indigenous_term": "'Amiyan; Kiyalutung; Kasangalan; Puviyaw; Palawus; Venasivas; Kituvangesar; Puwazangi",
+    "text_license": null,
+    "media_license": null,
+    "notes": "影片頁開啟失敗；只依搜尋擷取的發布者說明，不聲稱播放、發音核對或時間碼。Kituvangesar與2016 kituvangsar並存，未判定詞形差異原因。 證據：source_verified_metadata_only; mentoring corroborated by R-TITV-154615 and R-CHULU-LIN-20160229; local festival labels require further confirmation",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-LIKAVUNG-ISBN9786269777921-CH15",
+    "category": "rituals",
+    "title": "找回部落傳統文化：重建利嘉Likavung部落傳統聚會所巴拉冠parakuwan記事",
+    "institution": "臺東縣卑南族研究發展學會（林幸福、江堅壽）",
+    "source_url": "https://www.kingstone.com.tw/basic/freeread/2025360122108/",
+    "record_type": "published_chapter_excerpt",
+    "summary": "公開試閱描述歷史利嘉年齡組織與少年升入服役階段的禮俗，並將其與收穫祭或年祭相連；不能直接等同初鹿成年禮。",
+    "tribes": [
+      "利嘉"
+    ],
+    "source_identifier": "ISBN 9786269777921；第15篇；第二節",
+    "year": "2026",
+    "indigenous_term": "parakuwan; Trakupakuvan; Valisen; Puvalisen; murawak",
+    "text_license": null,
+    "media_license": null,
+    "notes": "國圖書目https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780 。FindBook及金石堂同一書稿，非獨立田調。未取得全文、頁碼及現代活動核證；不公開具體儀程或服裝復原規格。 證據：source_verified_excerpt; publication identity confirmed by NCL ISBN catalog; historical ritual details single source chain",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-IHC-203",
+    "category": "rituals",
+    "title": "卑南族南王部落傳統祭儀巡禮",
+    "institution": "原住民族委員會原住民族文獻會（陳韻如）",
+    "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/203",
+    "record_type": "journal_article",
+    "summary": "文中區分少年年祭、大獵祭、婦女完工祭及海祭，記錄會所教育、性別分工及祭儀時節。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "203；第18期",
+    "year": "2014",
+    "indigenous_term": "mangamangayaw; mangayaw; muhamut; misa’ur; mulaliyaban",
+    "text_license": null,
+    "media_license": null,
+    "notes": "2014原文muhamut亦用於南王，不能把異寫限定為下賓朗。與既有mugamut並列，不指定當代標準拼法。原頁照片未逐一檢視；不保存祭文、操作或敏感位置。 證據：source_verified_text; women festival context supported by R-BOCH-20121226000005 and R-TITV-159478",
+    "source_checked_on": "2026-12-05",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
