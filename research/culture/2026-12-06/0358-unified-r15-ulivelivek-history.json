@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "task": "culture",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-0358-r15-culture",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "year": null,
+      "indigenous_term": "Ulivelivek；Pasikaw；Palakuwan",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "初鹿"
+      ],
+      "id": "H-ALCD-11345",
+      "category": "history",
+      "title": "Ulivelivek初鹿部落",
+      "institution": "臺灣原住民族事典（編輯部）",
+      "source_identifier": "11345",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11345&race=0&search=&writer=",
+      "record_type": "encyclopedia_article",
+      "summary": "記錄初鹿部落聚落重整、北絲鬮名稱、1937年更名、尋根活動及2006年會所重建等歷史；使用初鹿卑南語。",
+      "notes": "事典正文遷徙與歷史事件段有兩套不同拼法，例如Vavene’/Vavune'、Kaytasan/Kaidasan、Vinatalay/Finatalay/Pinatarai，保留來源形式與段落，未確定為同一正字或不同音形。2016與2023統計口徑不同，不作現況人口比較。2006會所重建、2007祖靈屋建築、2012部落登記為本來源記載，仍需獨立互證。不公開祖靈屋精確位置。",
+      "dialect": null,
+      "period": null,
+      "context": "部落遷徙與文化名稱",
+      "evidence_status": "source_verified_text_only"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "year": "2018",
+      "indigenous_term": "Ulivelivek",
+      "text_license": "CC0（描述文字）",
+      "media_license": "CC BY-NC 3.0 TW +（數位物件）",
+      "tribes": [
+        "初鹿"
+      ],
+      "id": "H-TCMB-272360",
+      "category": "history",
+      "title": "初鹿部落（Ulivelivek）",
+      "institution": "國立臺東生活美學館（國家文化記憶庫）",
+      "source_identifier": "272360",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272360&indexCode=Culture_Object",
+      "record_type": "community_history_source",
+      "summary": "2018年出版的初鹿部落歷史介紹，記錄日治時期多處舊聚落集中及會所制度脈絡。",
+      "notes": "撰寫者劉莒安，與272053同系列；與事典文字高度近似，不能當獨立田野證據。僅讀原頁及授權；未目視數位物件，不轉載地點及受限知識。",
+      "dialect": null,
+      "period": "2018",
+      "context": "部落遷徙與文化名稱",
+      "evidence_status": "source_verified_text_only"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "year": "2018",
+      "indigenous_term": "Ulivelivek；muriburibooku",
+      "text_license": "CC0（描述文字）",
+      "media_license": "CC0（數位物件）",
+      "tribes": [
+        "初鹿"
+      ],
+      "id": "H-TCMB-272053",
+      "category": "history",
+      "title": "初鹿部落（Ulivelivek）",
+      "institution": "國立臺東生活美學館（國家文化記憶庫）",
+      "source_identifier": "272053",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272053&indexCode=Culture_Object",
+      "record_type": "community_name_source",
+      "summary": "2018年地方資料說明初鹿名稱及兩種語源解釋，涉及山間地形與潮濕環境。",
+      "notes": "撰寫者劉莒安。原文兩種語源說法均保留為待查，不把muriburibooku或其翻譯當核定族語詞源。與272360同作者同系列，分開識別但不重複當獨立田野證據；未核讀整部2018部落事典或目視數位物件。",
+      "dialect": null,
+      "period": "2018",
+      "context": "部落遷徙與文化名稱",
+      "evidence_status": "source_verified_text_only"
+    }
+  ],
+  "coverage_delta": [
+    {
+      "item": "初鹿聚落史",
+      "status": "三個來源索引，來源依存及年代待互證"
+    },
+    {
+      "item": "PYL20語別與地名",
+      "status": "異拼記錄，未建立標準拼寫或語源"
+    }
+  ],
+  "corrections": [
+    "行政聚落、文化部落與語別分開；舊聚落合併不是現代部落權利界線。",
+    "事典內異拼與名稱解釋須留來源，不依相近字形全域取代；三筆不等於三份獨立田野證據。"
+  ],
+  "open_questions": [
+    "各舊聚落名稱的族語發音與當代族人核定；1937更名與會所重建獨立史料；不公開敏感地點。"
+  ]
+}
