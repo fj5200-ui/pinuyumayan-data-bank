@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "task": "unified-cultural-research",
+  "research_date": "2026-12-05",
+  "batch_id": "1704-unified-r03",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "evidence_status": "source_verified",
+      "id": "H-IHC-721",
+      "category": "history",
+      "title": "宣稱（claim）跟取回（reclaim）的第一步：跟著成長班認識自己的土地與故事",
+      "institution": "原住民族委員會原住民族文獻會",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+      "source_identifier": "721；第58期；2024/04",
+      "record_type": "research_article",
+      "tribes": [
+        "知本",
+        "南王",
+        "初鹿"
+      ],
+      "dialect": null,
+      "period": "2024/04；歷史及2020等田野例",
+      "context": "部落成長班與青年會、文化教育",
+      "summary": "林頌恩以三部落成長班案例研究土地教育及青年自主組織；不同部落青年會性別與婚姻資格、會所銜接及女性參與方式不完全相同。",
+      "notes": "§III–IV；課程活動與歷史制度分開；作者田野記述非全族統一規則。"
+    }
+  ],
+  "corrections": [
+    {
+      "source_id": "H-IHC-721",
+      "finding": "成長班的哥哥姊姊是相對稱呼，不是固定傳統階級。青年會成員資格與組織會因部落及時期改變。文獻另區分南王trakuban、知本及西群trakuvan、建和cakuvan；少年會所結業時間須依部落核實。"
+    }
+  ],
+  "open_questions": [
+    "補原始部落自身紀錄交叉查證",
+    "知本建和披身長衣實穿證據"
+  ],
+  "coverage_delta": [
+    {
+      "module": "CR01/07/13",
+      "status": "語法與青年教育文獻補證"
+    },
+    {
+      "module": "CR09/10",
+      "status": "兩個採錄目錄及一舞台節目單；未直接聽辨"
+    },
+    {
+      "module": "CR02/15",
+      "status": "S3有限索引抽樣三筆交付版本與來源hash匹配；未取音訊"
+    },
+    {
+      "module": "CR16/17",
+      "status": "無足夠新視覺證據，不生成"
+    }
+  ]
+}
