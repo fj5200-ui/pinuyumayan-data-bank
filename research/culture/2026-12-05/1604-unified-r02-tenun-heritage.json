@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "task": "unified-cultural-research",
+  "research_date": "2026-12-05",
+  "batch_id": "1604-unified-r02",
+  "records": [
+    {
+      "dialect": null,
+      "period": "2024",
+      "context": "地方傳統工藝登錄",
+      "text_license": "OGDL 1.0（內容描述）",
+      "media_license": "僅限平台有限度公開瀏覽",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "id": "H-BOCH-20240229000001",
+      "category": "history",
+      "title": "卑南族傳統織布技藝(tenun)",
+      "institution": "文化部文化資產局／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20240229000001&indexCode=BOCH_CountryCulture_42",
+      "source_identifier": "20240229000001",
+      "record_type": "heritage_registration",
+      "tribes": [],
+      "summary": "臺東縣2024-02-23登錄，保存者孫菊花。織紋涉及性別、年齡與家系身分，不能將紋樣當成無差別裝飾。",
+      "evidence_status": "source_verified",
+      "notes": "府文資字第1130037126號；不等同2025中央重要傳統工藝登錄。"
+    },
+    {
+      "dialect": null,
+      "period": "2025",
+      "context": "中央重要傳統工藝登錄",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "id": "H-BOCH-20250912000001",
+      "category": "history",
+      "title": "tenun kana Pinuyumayan卑南族傳統織布",
+      "institution": "文化部文化資產局",
+      "source_url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/",
+      "source_identifier": "20250912000001",
+      "record_type": "heritage_registration",
+      "tribes": [],
+      "summary": "2025年9月登錄重要傳統工藝並認定孫菊花為保存者；行政院公報索引及公視報導互證登錄事實。",
+      "evidence_status": "cross_checked",
+      "notes": "文授資局傳字第11430093342號；國家文化資產網搜尋索引列9/10，記憶庫列9/11，公報索引9/12；原公告全文未開啟，不統一日期欄位。公報 https://gazette.nat.gov.tw/egFront/e_detail.do?metaid=160074；公視 https://news.pts.org.tw/article/771283"
+    }
+  ],
+  "corrections": [
+    {
+      "source_id": "C-IOE-FM29-01",
+      "page": "4–5, 表1與註6",
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?CN=PCID&CNV=PDF&MSID=1&Menuid=530404247153600426&Pname=FM29-01.pdf&Siteid=530164240637641451&TB=PeriodicalsContent&fd=Periodicals_PDF",
+      "evidence_status": "parsed_text_only",
+      "finding": "女性披身長衣 paliusan：註6限定知本及建和有此形制；不是普遍全族款式。女性護腿布與男性護腿褲片、外裙與圍裙應分設資產構件。表格是歷史文獻，不足以確定現代穿法；原頁截圖失敗。",
+      "asset_gate": "待實物與實穿正背側證據，不生成角色或紋樣"
+    },
+    {
+      "finding": "2024地方登錄與2025中央認定是不同事件，不能用單一日期合併。兩筆索引不計作兩個獨立技藝。"
+    }
+  ],
+  "open_questions": [
+    "原公告公文日期差異",
+    "披身長衣實物形制與實穿資料",
+    "各部落織紋適用資格及公開使用權"
+  ],
+  "coverage_delta": [
+    {
+      "module": "CR03/04",
+      "status": "既有文獻補證；圖版待查"
+    },
+    {
+      "module": "CR11/13",
+      "status": "新增兩級登錄歷史及傳承來源"
+    },
+    {
+      "module": "CR16/17",
+      "status": "製圖准入缺口更新；未新增圖像"
+    }
+  ]
+}
