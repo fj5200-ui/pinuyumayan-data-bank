@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "task": "unified-cultural-research",
+  "research_date": "2026-12-05",
+  "batch_id": "1504-unified-r01-kasavakan",
+  "records": [
+    {
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "period": null,
+      "context": "少年祭與年齡階段教育",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY 3.0 TW +（描述文字）",
+      "media_license": "CC BY-NC 3.0 TW +（數位物件）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "category": "rituals",
+      "id": "R-TCMB-568145",
+      "title": "Kasavakan部落傳統飲食相關祭儀_少年祭mangayangayaw",
+      "institution": "財團法人東台灣研究會文化藝術基金會／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568145&indexCode=Culture_Invisible",
+      "source_identifier": "568145",
+      "record_type": "cultural_record",
+      "summary": "地方紀錄將 mangayangayaw 與少年教育相聯，描述歷史及當代形式的差異；不與其他部落猴祭細節合併。",
+      "notes": "只公開最低限度索引，不重製儀式素材。"
+    },
+    {
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "period": null,
+      "context": "年祭與山林文化",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY 3.0 TW +（描述文字）",
+      "media_license": "CC BY-NC 3.0 TW +（數位物件）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "category": "rituals",
+      "id": "R-TCMB-568146",
+      "title": "Kasavakan部落傳統飲食相關祭儀_大獵祭(mangayaw)",
+      "institution": "財團法人東台灣研究會文化藝術基金會／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568146&indexCode=Culture_Invisible",
+      "source_identifier": "568146",
+      "record_type": "cultural_record",
+      "summary": "地方紀錄稱2013年復振大獵祭，並將其與年祭、青年教育及部落迎接活動相連。",
+      "notes": "復振年份目前僅此原始來源明載；2017公視報導可互證活動存在，不能互證2013年份。"
+    },
+    {
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2017-12",
+      "context": "大獵祭新聞紀錄",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "category": "rituals",
+      "id": "R-TITV-OIaj13H4pLk",
+      "title": "卑南族傳統年祭 建和部落大獵祭展開 2017-12-26 TITV 原視新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=OIaj13H4pLk",
+      "source_identifier": "OIaj13H4pLk",
+      "record_type": "video_observation",
+      "summary": "Z1實際播放並目視約13.51–13.87秒單影格，可見數人於林間道路活動；無法由遠景確認服飾構件或個別階級。",
+      "notes": "公視報導 https://news.pts.org.tw/article/380790 為文字互參，可能同源新聞，不重計兩獨立事件。影片標題12/26、發布頁12/25分開。無聲未辨音、未下載或保存影格。",
+      "observation": {
+        "browser_access": true,
+        "playback_verified": true,
+        "timestamp_verified": true,
+        "requested_timestamp_s": 5,
+        "frame_capture": [
+          13.506644,
+          13.866816
+        ],
+        "visual_observed": true,
+        "audio_observed": false,
+        "media_saved": false
+      }
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "2013復振需第二獨立史料；影格未確認服飾；音訊未聽辨。"
+  ]
+}
