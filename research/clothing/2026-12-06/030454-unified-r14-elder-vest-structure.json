@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "task": "clothing",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-030454-r14-clothing",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "year": null,
+      "indigenous_term": "Irungpaw；maaidrangan",
+      "id": "C-NMP-20043100002",
+      "category": "clothing",
+      "title": "男子無袖長衣",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4MBMQMA",
+      "source_identifier": "20043100002",
+      "record_type": "artifact_catalog",
+      "summary": "館方以此件說明長老級男子織繡無袖衣的方衣與後來背心式剪裁差異，以及織製到刺繡的歷史變化。",
+      "tribes": [],
+      "text_license": "CC BY（館藏描述）",
+      "media_license": "CC BY-NC（館藏圖）",
+      "notes": "實際檢視館方第1、2張縮圖：https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20043100002_0001.jpg 及 https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20043100002_0002.jpg 。正面開襟可見灰色內側、紅底連續多彩菱紋；背面為大面積連續菱紋，近下緣有分隔橫向紋帶。照片不足以辨別每一針線工法、全部繫帶或實穿資格。館方記述1980年代後背心剪裁漸普及，非每件實物製作年份。保留館載Irungpaw原字形，不當四語別核定拼寫；部落歸屬未確定。原圖未複製。",
+      "dialect": null,
+      "period": null,
+      "context": "男性無袖衣實物構造比較",
+      "evidence_status": "source_and_two_catalog_thumbnails_observed"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "year": null,
+      "indigenous_term": null,
+      "id": "C-TACP-2008.090207.001",
+      "category": "clothing",
+      "title": "無袖上衣、男子無袖長衣",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_url": "https://collections.culture.tw/tacp_collectionsweb/Collection?GID=MEMSMLM2",
+      "source_identifier": "2008.090207.001",
+      "record_type": "artifact_catalog",
+      "summary": "黑麻布男子對襟無袖衣，館載55×100公分，領袖紅布裝飾、無扣與繫帶、背面下方花紋；館方推測為年長者衣物。",
+      "tribes": [],
+      "text_license": "政府資料開放授權條款（館藏描述）",
+      "media_license": "CC BY-NC（館藏圖）",
+      "notes": "實際檢視第1、2張縮圖：https://collections.culture.tw/tacp_collectionsweb/File/121/JPG200/2008090207001_P001.jpg 及 https://collections.culture.tw/tacp_collectionsweb/File/121/JPG200/2008090207001_P002.jpg 。正面可見黑底、紅色領袖及下緣局部裝飾，背面大面積素黑、下方橫向花紋及彩色底邊；與20043100002滿版菱紋不同。館方尺寸欄長55寬100，勿按名稱自行交換或推斷穿著衣長。長者歸屬僅館方推測，未確認部落、年代或具體階級；不能覆蓋已確認南王長老服飾規則。原圖未複製。",
+      "dialect": null,
+      "period": null,
+      "context": "男性無袖衣實物構造比較",
+      "evidence_status": "source_and_two_catalog_thumbnails_observed"
+    }
+  ],
+  "corrections": [
+    "滿版菱紋與素黑花紋長衣分開保存；不依長度或顏色獨自判定部落及階級。",
+    "區分館藏描述文字授權、圖片非商業授權與文化許可。"
+  ],
+  "open_questions": [
+    "補更高解析原圖、正背側實穿、年代及部落歸屬。",
+    "館載Irungpaw、既有lrungpaw之正字與語別差異待核。"
+  ],
+  "coverage_delta": [
+    {
+      "item": "PVC 男性無袖衣／正背面／裁片／圖紋",
+      "status": "4_original_catalog_thumbnails_observed"
+    },
+    {
+      "item": "PYL15 服飾專詞",
+      "status": "source_form_only"
+    }
+  ]
+}
