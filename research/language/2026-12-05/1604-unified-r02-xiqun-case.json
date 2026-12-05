@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "task": "unified-language-research",
+  "research_date": "2026-12-05",
+  "batch_id": "1604-unified-r02",
+  "records": [
+    {
+      "dialect": "西群卑南語",
+      "period": "2022",
+      "context": "PYL05/20",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "id": "PYL-ILRDF-XIQUN-2022-P54-CASE",
+      "category": "language",
+      "title": "2022西群卑南語學習詞表：格位標記",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=54",
+      "source_identifier": "2022-04-01/40/p54/36-32–34",
+      "record_type": "vocabulary_source_index",
+      "tribes": [],
+      "summary": "詞表末頁分列主格、斜格與屬格，為上輪形式融合研究提供西群教材版本補證；不據詞表單獨推論句法分布。",
+      "evidence_status": "parsed_text_only",
+      "notes": "PDF文字表格已讀；截圖失敗、待原圖校對及真人音文比對。僅保存最小來源索引，不提交完整詞表。"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "按人名與普通名詞區分格位實例；2024後新版拼寫查核",
+    "S3音檔樣本授權和對應句段核實；未取得音訊"
+  ],
+  "coverage_delta": [
+    {
+      "module": "CR01",
+      "status": "新增西群教材版本來源"
+    },
+    {
+      "module": "CR02/15",
+      "status": "S3候選清冊實測，重型工作及I/O壓力限制音訊取得"
+    }
+  ]
+}
