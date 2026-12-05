@@ -3329,5 +3329,50 @@
     "year": "2023-10-22",
     "indigenous_term": null,
     "notes": "實讀公視原文，嵌入影音ID R6NHek7pkik已以公開正常播放介面核對同名影片。僅核實播放可行，未擷取影格、未目視畫面或聽辨音訊。非固定年度日期、非完整儀式重建，文化及影音權利待審。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-NTTU-LIN-2014-A16004683",
+    "category": "history",
+    "title": "邊際發聲－卑南族知本（Katipol）部落的傳統藝術秩序與空間",
+    "institution": "臺東大學人文學報（林建成）",
+    "source_url": "https://wcoh.nttu.edu.tw/var/file/31/1031/img/881/396198380.pdf",
+    "source_identifier": "A16004683；4(1):35–62",
+    "record_type": "journal_article",
+    "summary": "以知本部落為主體研究傳統藝術、生命觀、歷史變遷與文化復振，區別具文化資格的符號和一般裝飾。",
+    "tribes": [
+      "知本"
+    ],
+    "year": "2014",
+    "indigenous_term": "Katipol；bilala；Ruvoahan",
+    "notes": "國圖書目核對2014年第4卷1期35–62頁；實際目視印刷56、57頁（PDF第22、23頁）。文獻的歷史與文化解釋並非所有部落通則；不重製特殊身分帽飾、祭祀細節或原圖。原文權利未確認。"
+  },
+  {
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-TCMB-274850",
+    "category": "history",
+    "title": "高邦光手繪臺灣原住民祖先發祥地及附記",
+    "institution": "臺東縣政府文化處（國家文化記憶庫）",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=274850&indexCode=Culture_Object",
+    "source_identifier": "274850；ISBN 978-986-05-3226-5，頁94",
+    "record_type": "manuscript_catalog",
+    "summary": "跨族祖源記憶的手稿典藏，編目說明記載知本1960年設紀念碑，建和其後亦有紀念設施；傳說及現代學術起源研究須分開。",
+    "tribes": [
+      "知本",
+      "建和"
+    ],
+    "year": null,
+    "indigenous_term": "Panapanayan；Ruvuwanhan",
+    "notes": "實讀官方完整後設資料；創作年代僅戰後，2017為圖錄出版年，非手稿創作年。林子賢撰述、高邦光創作。與2014林建成文獻對照，屬不同來源；異拼保留，不統一祖源傳說或推定地理坐標。不轉載手稿。"
   }
 ]
