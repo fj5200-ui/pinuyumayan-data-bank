@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "task": "culture",
+  "research_date": "2026-12-05",
+  "batch_id": "20261205-2203-r09-culture",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-ALCD-11347",
+      "category": "history",
+      "title": "Likavung利嘉部落",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=11347&race=0&search=%E9%98%BF%E7%BE%8E%E6%97%8F&writer=",
+      "source_identifier": "11347",
+      "record_type": "encyclopedia_article",
+      "summary": "記述利嘉部落的歷史稱名、遷徙與日治聚落重整，載1928年四個小地區集中遷居、1931年成年會所合併。",
+      "tribes": [
+        "利嘉"
+      ],
+      "year": null,
+      "indigenous_term": "Likavung",
+      "notes": "事典載使用初鹿卑南語，不能由文化系統推定語別。與國家文化記憶庫272365互相參照，史料源流是否獨立待查；原始檔案與族人歷史待補。人口數具歷史時點，非現況。",
+      "evidence_status": "source_verified",
+      "dialect": null,
+      "period": null,
+      "context": "部落歷史資料"
+    },
+    {
+      "text_license": "CC0（描述文字）",
+      "media_license": "CC0（該數位物件標示）",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-272058",
+      "category": "history",
+      "title": "利嘉部落（Likavung）",
+      "institution": "國立臺東生活美學館（國家文化記憶庫）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272058&indexCode=Culture_Object",
+      "source_identifier": "272058",
+      "record_type": "community_history_source",
+      "summary": "2018年地方文化記錄保存利嘉部落歷史稱名及兩種地名由來說法，需分列口傳與文字音譯。",
+      "tribes": [
+        "利嘉"
+      ],
+      "year": "2018",
+      "indigenous_term": "Likavung；Rikavon",
+      "notes": "撰寫者劉莒安；與同作者同系列272365不當作兩個獨立田野證據。詞源說法為地方傳說，不當成已驗證語源；不轉載圖檔。",
+      "evidence_status": "source_verified",
+      "dialect": null,
+      "period": "2018",
+      "context": "部落歷史資料"
+    }
+  ],
+  "corrections": [
+    "利嘉使用初鹿語別的事典記載與文化系統、祖源及歷史名稱分欄。"
+  ],
+  "open_questions": [
+    "同系列272365僅作參照，不重複當獨立來源；原始行政史料、部落口述、名稱由來及歷史事件待核。"
+  ]
+}
