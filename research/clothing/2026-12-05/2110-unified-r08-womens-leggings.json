@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "task": "clothing",
+  "research_date": "2026-12-05",
+  "batch_id": "20261205-r08-clothing",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": "館藏頁圖檔 CC BY-NC；文化權利另審",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-NMP-20010200022",
+      "category": "clothing",
+      "title": "護腳布",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "source_identifier": "20010200022",
+      "record_type": "artifact_catalog",
+      "summary": "2001年委託南王部落工藝者製作的成對女性護腳布；深藍底、中央縱向菱形刺繡、側邊印花接布、上下分設繫帶，開口朝後。",
+      "tribes": [
+        "南王"
+      ],
+      "year": "2001",
+      "indigenous_term": "katring",
+      "notes": "本輪實讀館藏文字，未成功目視館藏圖。與臺史博2003.012.0105為不同實物，可互證後開口與分設繫帶，不能合併為同一款式；不當作全族或全部女性身分通則。",
+      "evidence_status": "source_verified",
+      "dialect": null,
+      "period": "2001",
+      "context": "女性護腿布館藏"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-NMTH-2003.012.0105",
+      "category": "clothing",
+      "title": "卑南族女子護腳布組",
+      "institution": "國立臺灣歷史博物館",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0105",
+      "source_identifier": "2003.012.0105",
+      "record_type": "artifact_catalog",
+      "summary": "南王採集的一組兩件女性護腳布。館載黑棉布底、正面中央及邊緣十字繡，背面無紋，後開口及背側綁帶。",
+      "tribes": [
+        "南王"
+      ],
+      "year": null,
+      "indigenous_term": null,
+      "notes": "館載歷史分期跨日治及戰後初期，確切製作年份未知。本輪查讀文字，非實物目視；兩件一組不重複計算。",
+      "evidence_status": "source_verified",
+      "dialect": null,
+      "period": null,
+      "context": "女性護腿布館藏"
+    },
+    {
+      "text_license": null,
+      "media_license": "僅限公開瀏覽",
+      "source_checked_on": "2026-12-05",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-NTM-AT000155-002-CANDIDATE",
+      "category": "clothing",
+      "title": "護腿布",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MAMI04MG",
+      "source_identifier": "AT000155-002",
+      "record_type": "artifact_catalog_conflicting_metadata",
+      "summary": "館藏詳細描述指呂家社採集的知本群女性護腿布，登錄族群欄卻為排灣族；歸屬有待館方及部落複核。",
+      "tribes": [],
+      "year": null,
+      "indigenous_term": null,
+      "notes": "登錄名稱腳絆，語名欄cacavu、サラゲ，研究描述katring。館述黑棉底、雙箭頭紋及白底藍格接布；不能直接指定族群或語別。已嘗試開啟兩張圖，失敗，未目視。排除正式設計及根索引直入，保留待釐清。",
+      "evidence_status": "conflicting_metadata",
+      "dialect": null,
+      "period": null,
+      "context": "女性護腿布館藏"
+    }
+  ],
+  "corrections": [
+    "女性護腿布前後、繫帶與男子踝飾獨立。AT000155-002族群欄與研究描述衝突，不進根索引。"
+  ],
+  "open_questions": [
+    "館藏圖未目視；須補原圖及實穿證據。",
+    "臺博館歸屬與族語名稱待核；不能依圖紋直接推定族群。"
+  ]
+}
