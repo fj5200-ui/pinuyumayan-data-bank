@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "task": "clothing",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-070250-r18-clothing",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-IOE-8480",
+      "category": "clothing",
+      "title": "長袖短上衣",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://mioe.openmuseum.tw/muse/digi_object/d394467f11d1dd27f56ff5f484754dde",
+      "source_identifier": "8480",
+      "record_type": "artifact_catalog",
+      "summary": "南王里來源的寶藍色人造纖維圓領短衣，館載衣長37公分、肩連袖寬163公分；黑色領緣、領部兩顆與胸前四顆金屬扣、淺藍袖緣及細色線裝飾。",
+      "tribes": [
+        "南王"
+      ],
+      "year": "2003年12月蒐藏；2004年2月入藏",
+      "indigenous_term": null,
+      "notes": "館藏原頁完整後設資料已讀，來源地不等同實際穿著者身分；未取得原圖，未目視或確認背面。和19950400004不同實物，不能將色彩、領口與扣件合併成通用短衣版型；製作者、衣長均不證明少年階級或使用資格。",
+      "dialect": null,
+      "period": "2003年12月蒐藏；2004年2月入藏",
+      "context": "館藏實物",
+      "evidence_status": "source_verified"
+    }
+  ],
+  "corrections": [
+    "8480屬獨立實物，不把寶藍色、六個扣件與19950400004或20010200018合併。",
+    "R17兩件右襟候選20043100006、2003.012.0048.0001重新檢索仍無可直接讀取的完整原頁，維持候選而不重複新增。"
+  ],
+  "open_questions": [
+    "館藏原圖及背中細節、性別與階級、實穿情境待補。"
+  ]
+}
