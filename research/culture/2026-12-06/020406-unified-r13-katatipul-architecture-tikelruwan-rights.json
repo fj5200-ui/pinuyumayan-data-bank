@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "task": "culture",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-020406-r13-rights-and-katatipul-architecture",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "R-CIP-1090805000007",
+      "category": "rituals",
+      "title": "卑南族Kasavakan（建和部落）的tikelruwan（鞦韆）文化",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.titic.cip.gov.tw/public/order/1090805000007/text/%E8%AD%89%E6%9B%B8.pdf",
+      "source_identifier": "1090805000007；卑IJ000083",
+      "record_type": "traditional_intellectual_creation_registration",
+      "summary": "2022年5月23日公告建和鞦韆文化專用權；登記類別為民俗技藝及其他文化成果表達，權人為建和部落。",
+      "tribes": [
+        "建和"
+      ],
+      "year": "2022",
+      "indigenous_term": "tikelruwan",
+      "notes": "實際目視官方證書PDF第1頁：勾選I、J及內容公開，非使用許可。行政院公報原民教字第11100233821號索引文字相符，但直開失敗；兩者為同一行政登記事實，不算獨立田野互證。https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028095/ch02/type3/gov13/num3/Eg.htm 。應獨立核查傳統智慧創作權、各素材著作權、文化許可及實際用途；未取得授權不產出可正式導入的鞦韆文化資產。",
+      "dialect": null,
+      "period": "2022",
+      "context": "文化權利與年祭研究",
+      "evidence_status": "official_certificate_visually_verified"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-IHC-263",
+      "category": "history",
+      "title": "從照片裡的「老」房子看卡地布",
+      "institution": "原住民族文獻（高獻庭）",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/263",
+      "source_identifier": "263；第22期；2015/08",
+      "record_type": "community_authored_historical_article",
+      "summary": "卡地布族人以老照片及家族記憶討論知本歷史建築、家族組織及場所變遷，區別祖靈屋、會所與臨時休憩建築。",
+      "tribes": [
+        "知本"
+      ],
+      "year": "2015",
+      "indigenous_term": "Katatipul；kauamaan；palakuwan",
+      "notes": "已實讀原文及圖1、2原圖：https://ihc.cip.gov.tw/ihcfile/EJournals/22/Content/22_08-1.jpg 與 https://ihc.cip.gov.tw/ihcfile/EJournals/22/Content/22_08-2.jpg 。圖1可見一列低矮獨立建築、坡屋頂及條狀外牆；圖2可見低矮臨時建築、外露斜構件、橫向構件及植物性覆面。黑白照片不推定色彩、精確尺寸、材料種類或完整工法；具體場所與受限知識不公開展開。歷史家族記憶非現代全族通則。照片僅線上檢視，未保存、未公開複製。",
+      "dialect": null,
+      "period": "2015",
+      "context": "歷史建築及部落名稱",
+      "evidence_status": "source_and_two_figures_observed"
+    }
+  ],
+  "corrections": [
+    "官方公告之內容公開不等於素材授權、文化核定、正式發布或AI訓練許可；登記種類I/J不擴張成所有卑南族祭儀或圖紋。",
+    "卡地布歷史祖靈屋與臨時建築不能套用成所有會所的通用造型；原住民族文獻作者提醒部落名稱應區別，不把南王名稱代稱全部族人。"
+  ],
+  "open_questions": [
+    "登記權目前是否有後續變更、實際素材利用需何種權利許可，待正式權利窗口核實。",
+    "老照片拍攝年份、原始典藏號及權利尚待核查；圖像只支持外觀，不支持精確工法或完整建築復原。"
+  ],
+  "language_reverification": {
+    "pyl": [
+      "PYL12",
+      "PYL16",
+      "PYL17",
+      "PYL20",
+      "PYL22"
+    ],
+    "existing_batch": "research/language/2026-12-03/010456-pyl02-04-12-19-greeting-semantics-487a1bba.json",
+    "sources": [
+      {
+        "url": "https://web.klokah.tw/lifesentences/",
+        "finding": "原頁四語別招呼詞分別核對；南王與知本、建和、西群拼寫不同；與舊批次一致，不另增來源數。"
+      },
+      {
+        "url": "https://isrc.nttu.edu.tw/p/404-1067-128334.php",
+        "finding": "南王教學第1、2項招呼及致謝；第1項標音檔待上傳。"
+      },
+      {
+        "url": "https://isrc.nttu.edu.tw/p/404-1067-128302.php",
+        "finding": "建和教學第1、2項招呼及致謝；頁面無法直接播放音檔。"
+      }
+    ],
+    "finding": "問候及致謝不由中文字義反向統一語別或直接推導構詞；卡地布祖靈屋、會所稱謂與建和鞦韆文化名稱另由本輪新增原始來源核實。semangalan其他語境保留既有研究，本輪未新增構詞或語用證據。",
+    "audio_observed": false,
+    "new_source_count": 0
+  },
+  "coverage_delta": [
+    {
+      "item": "PYL12/PYL20",
+      "status": "existing_source_reverified"
+    },
+    {
+      "item": "PYL16/PYL17",
+      "status": "new_public_cultural_lexical_sources"
+    },
+    {
+      "item": "PYL22",
+      "status": "no_new_audio"
+    },
+    {
+      "item": "PVC clothing",
+      "status": "no_new_evidence"
+    },
+    {
+      "item": "history/architecture",
+      "status": "two_original_figures_observed"
+    },
+    {
+      "item": "rituals/cultural_rights",
+      "status": "official_registration_verified"
+    },
+    {
+      "item": "songs/movement",
+      "status": "no_new_evidence"
+    }
+  ]
+}
