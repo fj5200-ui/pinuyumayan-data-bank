@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族歌謠深入研究",
+  "research_date": "2026-12-05",
+  "batch_id": "104913-saraipan-takuvakuvan-kemay-batch03",
+  "records": [
+    {
+      "category": "songs",
+      "dialect": null,
+      "period": "2007年度採集計畫；錄音實際日期未知",
+      "context": "少年階級歌謠；現行演唱限制未確認",
+      "performers": [
+        "建和部落少年階級（館載）"
+      ],
+      "collectors": [
+        "陀沅錄（採譜）"
+      ],
+      "performance_form": null,
+      "melody": null,
+      "rhythm": null,
+      "dance": null,
+      "accompaniment": null,
+      "lyrics_status": "not_reproduced",
+      "media_timestamp": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "audio_catalog_record",
+      "year": "2007",
+      "evidence_status": "primary_catalog_text_verified; audio_not_accessed; cultural_review_pending",
+      "indigenous_term": "Takuvakuvan na senay",
+      "notes": "以館方明列的部落及採集地為準；共同計畫的建和、知本關鍵字不等於兩部落共同演唱。未聆聽錄音、未取得時碼、未核旋律。",
+      "id": "S-TMI-M0907634",
+      "title": "Takuvakuvan na senay(1)",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/5ad4fa85e622302ee1e1465a7435ee0c",
+      "source_identifier": "M0907634",
+      "tribes": [
+        "建和"
+      ],
+      "summary": "建和少年階級採錄，館方描述以襯詞演唱；未證實與2026展演中的同類歌名是相同曲調。"
+    },
+    {
+      "category": "songs",
+      "dialect": null,
+      "period": "2007年度採集計畫；錄音實際日期未知",
+      "context": "少年階級歌謠；現行演唱限制未確認",
+      "performers": [
+        "周森男",
+        "許玉好",
+        "高筱韋"
+      ],
+      "collectors": [
+        "陀沅錄（採譜）"
+      ],
+      "performance_form": null,
+      "melody": null,
+      "rhythm": null,
+      "dance": null,
+      "accompaniment": null,
+      "lyrics_status": "not_reproduced",
+      "media_timestamp": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "audio_catalog_record",
+      "year": "2007",
+      "evidence_status": "primary_catalog_text_verified; audio_not_accessed; cultural_review_pending",
+      "indigenous_term": "Takuvakuvan na senay",
+      "notes": "以館方明列的部落及採集地為準；共同計畫的建和、知本關鍵字不等於兩部落共同演唱。未聆聽錄音、未取得時碼、未核旋律。",
+      "id": "S-TMI-M0907638",
+      "title": "Takuvakuvan na senay(5)",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/3a1ad6c3da2cae1f5e4ca45bf9e120f7",
+      "source_identifier": "M0907638",
+      "tribes": [
+        "知本"
+      ],
+      "summary": "知本採集的少年階級歌謠，館方記述以襯詞演唱。採錄演出者的當時年齡及身分未確認。"
+    },
+    {
+      "category": "songs",
+      "dialect": null,
+      "period": "2007年度採集計畫；錄音實際日期未知",
+      "context": "少年階級歌謠；現行演唱限制未確認",
+      "performers": [
+        "周森男",
+        "許玉好",
+        "高筱韋"
+      ],
+      "collectors": [
+        "陀沅錄（採譜）",
+        "洪渟嵐（翻譯）"
+      ],
+      "performance_form": "館載後段一人呼喊與集體呼應；非直接聽辨",
+      "melody": null,
+      "rhythm": null,
+      "dance": null,
+      "accompaniment": null,
+      "lyrics_status": "not_reproduced",
+      "media_timestamp": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "audio_catalog_record",
+      "year": "2007",
+      "evidence_status": "primary_catalog_text_verified; audio_not_accessed; cultural_review_pending",
+      "indigenous_term": "Takuvakuvan na senay",
+      "notes": "以館方明列的部落及採集地為準；共同計畫的建和、知本關鍵字不等於兩部落共同演唱。未聆聽錄音、未取得時碼、未核旋律。",
+      "id": "S-TMI-M0907639",
+      "title": "Takuvakuvan na senay(6)",
+      "source_url": "https://openmuseum.tw/muse/digi_object/1bb293f18721ce7999e881e13966ab7b",
+      "source_identifier": "M0907639",
+      "tribes": [
+        "知本"
+      ],
+      "summary": "館方描述歌唱使用襯詞，後接關於世代分工的戲謔呼應；與同部落M0000072存在主題近似，不能據此認定相同作品。"
+    },
+    {
+      "category": "songs",
+      "dialect": "下賓朗方言（讀本原稱；與四語別分類對應未核）",
+      "period": "2024/12出版；歌謠形成與原始採錄年代未知",
+      "context": "下賓朗婦女集體勞動及除草完工相關情境（讀本描述）",
+      "performers": [
+        "tiv tiv（讀本文本採用的傳唱參考）"
+      ],
+      "collectors": null,
+      "performance_form": null,
+      "melody": null,
+      "rhythm": null,
+      "dance": null,
+      "accompaniment": null,
+      "lyrics_status": "讀本選錄並有注釋；不轉錄",
+      "media_timestamp": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "id": "S-NAER-9786263453272-P2-8",
+      "title": "召喚伙伴（saraipan）",
+      "institution": "國家教育研究院",
+      "source_url": "https://teric.naer.edu.tw/wSite/ct?ctNode=645&mp=teric_b&xItem=2064618",
+      "source_identifier": "ISBN 9786263453272; pp.2–8",
+      "record_type": "song_text_documentation",
+      "tribes": [
+        "下賓朗"
+      ],
+      "year": "2024",
+      "indigenous_term": "saraipan",
+      "summary": "讀本區分除草祭的核心儀式吟詠與伴隨除草完工的古謠；文中以婦女換工、合作及互助解釋歌謠背景。",
+      "evidence_status": "publisher_catalog_and_pdf_text_verified; pdf_screenshot_unavailable; melody_not_verified",
+      "notes": "原書目授權欄標已授權，範圍不明，不等於重製歌詞、錄音或AI授權。PDF文字頁5–7已讀，截圖失敗，拼字細節不作校訂。建和同名展演只是候選關聯。",
+      "supporting_sources": [
+        {
+          "url": "https://teric.naer.edu.tw/wSite/PDFReader?fileName=1745913951549&format=pdf&xmlId=2064618#page=15",
+          "role": "讀本導讀及文本簡介"
+        }
+      ]
+    },
+    {
+      "category": "songs",
+      "dialect": "建和卑南語（影片發布說明的族語指導欄；未聽辨）",
+      "period": "2021-09-26發布（影片索引）；2022-07-28訊息發布",
+      "context": "當代音樂影像詮釋狩獵文化；非原始祭儀實錄",
+      "performers": [
+        "跪父樂團"
+      ],
+      "collectors": null,
+      "performance_form": null,
+      "melody": null,
+      "rhythm": null,
+      "dance": null,
+      "accompaniment": null,
+      "lyrics_status": "發布說明有對照詞；不轉錄",
+      "media_timestamp": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "id": "S-CNA-320593-KEMAY-MV",
+      "title": "獵人歸來（kemay calun）MV",
+      "institution": "中央社訊息平台（刊載文化部相關訊息）",
+      "source_url": "https://www.cna.com.tw/postwrite/chi/320593",
+      "source_identifier": "320593; MV pHCOXm70fCw",
+      "record_type": "music_video_documentation",
+      "tribes": [
+        "建和"
+      ],
+      "year": "2021",
+      "indigenous_term": "kemay calun",
+      "summary": "文化部相關訊息確認此部落歌謠經當代編曲與MV製作，由跪父樂團演繹；影片發布者索引另載創作者及族語指導。",
+      "evidence_status": "press_source_opened; creator_video_description_indexed_only; media_not_accessed",
+      "notes": "影片索引列原曲創作者洪渟嵐、洪鈦琛及其對本MV音樂授權；不推論第三方授權或原始曲調年代。原片直接開啟失敗；不可確認畫面、旋律與時間碼。建和欄依發布說明的演唱歸屬，不推論曲調起源。",
+      "supporting_sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=pHCOXm70fCw",
+          "role": "原始MV；發布者說明由搜尋索引取得，直接開啟失敗"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "同名saraipan不得自動合併",
+      "source_ids": [
+        "S-NAER-9786263453272-P2-8"
+      ],
+      "summary": "下賓朗讀本與建和展演候選中文名稱、情境不同；保留分版本關聯待查，南王S001亦不因休息情境相似而合併。",
+      "status": "classification_guard"
+    },
+    {
+      "topic": "少年階級歌謠與現代展演分層",
+      "source_ids": [
+        "S-TMI-M0907634",
+        "S-TMI-M0907638",
+        "S-TMI-M0907639",
+        "S-TMI-M0000072"
+      ],
+      "summary": "建和及知本分別有館藏；同類名稱與戲謔主題不證同曲，現代演出資格不可由館藏推論。",
+      "status": "classification_guard"
+    },
+    {
+      "topic": "獵人歸來著作與演繹",
+      "source_ids": [
+        "S-CNA-320593-KEMAY-MV"
+      ],
+      "summary": "原曲創作者由影片索引列載，MV為當代演繹；不得把採集版、MV、歷史迎獵歌當成同一版本或宣稱無著作權。",
+      "status": "metadata_clarification"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "C-SONG-YT-gaHbHezZTyc",
+      "source_url": "https://www.youtube.com/watch?v=gaHbHezZTyc",
+      "tribes": [
+        "建和"
+      ],
+      "source_identifier": "gaHbHezZTyc",
+      "period": "2026-01-02",
+      "source_checked_on": "2026-12-05",
+      "evidence_status": "publisher_description_indexed; page_open_failed; timestamps_not_playback_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "segments": [
+        {
+          "title": "換工休息歌 saraipan",
+          "timestamp": "00:00"
+        },
+        {
+          "title": "數字歌 isa duwa telu pat",
+          "timestamp": "02:10"
+        },
+        {
+          "title": "放在心裡的 piniangeran",
+          "timestamp": "05:30"
+        },
+        {
+          "title": "編花歌 ma'upid",
+          "timestamp": "08:48"
+        },
+        {
+          "title": "少年猴祭之歌 cakuvakuvan",
+          "timestamp": "11:07"
+        }
+      ],
+      "notes": "前輪已有5個候選，本輪重核不計新增曲目。不得據名稱判定儀式資格。"
+    },
+    {
+      "id": "C-SONG-YT-d6fV3eFiQjQ",
+      "source_url": "https://www.youtube.com/watch?v=d6fV3eFiQjQ",
+      "source_identifier": "d6fV3eFiQjQ",
+      "title": "kemay calun 獵人歸來（採集版）",
+      "tribes": [
+        "建和"
+      ],
+      "source_checked_on": "2026-12-05",
+      "evidence_status": "secondary_index_only; original_open_failed",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "前輪待查原始影音仍不可存取；不視為已確認採錄。"
+    }
+  ],
+  "supporting_sources": [
+    {
+      "url": "https://news.ipcf.org.tw/195746",
+      "institution": "原視新聞網",
+      "date": "2026-02-17",
+      "summary": "傳習過程包含部落重新詮釋及樂譜採錄；報導支持計畫脈絡，並不逐曲確認建和展演清單。"
+    }
+  ],
+  "open_questions": [
+    "取得2025傳習曲目與館藏編號對照、建和saraipan及ma'upid原始歷史採錄、現代影片時間碼。",
+    "下賓朗與建和saraipan的詞義、曲調及用途是否相關；下賓朗方言與四語別分類對應。",
+    "M0907634、M0907638、M0907639及M0000072旋律關係、現行演唱規範。",
+    "取得kemay calun採集版、原始創作年代及第三方授權；東風報喜待查。"
+  ],
+  "deduplication": {
+    "root_matches_added": 0,
+    "new_records": 5,
+    "existing_candidates_rechecked": 6,
+    "unique_work_count": null
+  },
+  "limitations": [
+    "未直接播放影音；未觀察旋律、唱法、舞蹈或時碼。",
+    "PDF截圖失敗，僅使用文字與書目，未轉錄歌詞。",
+    "同一採集計畫的三件典藏非獨立田調互證；每曲獨立互證仍有缺口。",
+    "未修改其他研究或正式系統。"
+  ]
+}
