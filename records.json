@@ -2921,5 +2921,51 @@
     "year": "2016",
     "indigenous_term": "Pahirahiraw；Senay",
     "notes": "實讀國圖書目及摘要；372頁全文、曲譜、錄音均未取得。摘要拼寫temilratrilraw與關鍵詞temilatrilaw不一致，保留待核；不得據此將不同部落曲目及演唱資格統一。與巴代專書為不同部落及作者，僅可比較研究分類與方法。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TMI-M0907624",
+    "category": "songs",
+    "title": "Senay(9)",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/8a8b0dcc089f2997bebfa4c460ce09d5",
+    "source_identifier": "M0907624",
+    "record_type": "song_catalog_record",
+    "summary": "知本與建和歌舞採集計畫中，以襯詞演唱的傳統民歌典藏項目；館載馬榮俊、黃玉惠演唱，陀沅錄採譜。",
+    "tribes": [
+      "知本",
+      "建和"
+    ],
+    "year": null,
+    "indigenous_term": "Senay",
+    "notes": "已實讀典藏原頁；96年度計畫不直接等於錄音年份，採集地與演唱者語別分開。未取得錄音或樂譜，時長、節奏、唱法與授權未核。與同系列其它典藏非獨立田野互證。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TMI-M0907628",
+    "category": "songs",
+    "title": "Senay(13)",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/1bfb1af2b72f54715214433fb3a37b4d",
+    "source_identifier": "M0907628",
+    "record_type": "song_catalog_record",
+    "summary": "同計畫的另一筆襯詞民歌典藏；館載馬榮俊、黃玉惠、高仁智演唱，陀沅錄採譜、洪渟嵐翻譯。",
+    "tribes": [
+      "知本",
+      "建和"
+    ],
+    "year": null,
+    "indigenous_term": "Senay",
+    "notes": "已實讀典藏原頁。不同識別碼及演唱名單，不能認定是不同旋律或同曲異本；亦未核實個人部落或錄音日期。未播放，未下載原媒體；權利另審。"
   }
 ]
