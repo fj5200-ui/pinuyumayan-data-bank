@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "task": "language",
+  "research_date": "2026-12-05",
+  "batch_id": "100342-pyl05-06-07-08-13-19-20-learning-strength-classmates-487a1bba",
+  "pyl": [
+    "PYL05",
+    "PYL06",
+    "PYL07",
+    "PYL08",
+    "PYL13",
+    "PYL19",
+    "PYL20",
+    "PYL21",
+    "PYL22",
+    "PYL23",
+    "PYL25"
+  ],
+  "records": [
+    {
+      "id": "PYL-EP-DC-NANWANG-LEARNING-STRENGTH-CLASSMATES-20261205",
+      "category": "language",
+      "title": "南王卑南語：學習經歷、教育或體力相關語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Nanwang_Puyuma:S331,S814",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話；語言學習與教育或身體狀態",
+      "summary": "從幼年隨長輩學習的會話與時間詞條相互支持；不把教材內時間表達當作完整構詞分析。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創摘要；體力詞錄音 https://klokah.tw/extension/con_data/sound/38/word/38c28w15.mp3 未能存取，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Nanwang_Puyuma.xml",
+          "source_identifier": "S333,S820",
+          "notes": "既有舞蹈及體力索引，排除重複新增。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-ZHIBEN-LEARNING-STRENGTH-CLASSMATES-20261205",
+      "category": "language",
+      "title": "知本卑南語：學習經歷、教育或體力相關語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Zhiben_Puyuma:S467,S701,S732",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Zhiben",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話；語言學習與教育或身體狀態",
+      "summary": "獨立詞條區別大學生與大學；大學借詞在不同會話原文有拼寫變化。從小的時間詞與既有學習經歷句互證。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創摘要；大學詞錄音 https://klokah.tw/extension/con_data/sound/39/word/39c26w4.mp3 未能存取，未聽辨。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S112",
+          "notes": "前輪同學關係理解修正，不計新增。"
+        },
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+          "source_identifier": "S294",
+          "notes": "既有集體活動紀錄，不重複新增。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-JIANHE-LEARNING-STRENGTH-CLASSMATES-20261205",
+      "category": "language",
+      "title": "建和卑南語：學習經歷、教育或體力相關語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Jianhe_Puyuma:S459",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Jianhe",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話；語言學習與教育或身體狀態",
+      "summary": "大學獨立詞條補強相識於大學的會話。歌唱、停頓、體力及聲音沙啞已有前輪資料，本次重新查證並補充公開教學的健康語境，不重複新增。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創摘要；沙啞錄音 https://klokah.tw/extension/con_data/sound/41/word/41c28w17.mp3 未能存取，未聽辨。南王學術構詞不得直接套用建和。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+          "source_identifier": "S106,S278,S281,S282,S723,S724",
+          "notes": "既有索引命中，排除新增；S282為前輪理解修正。"
+        },
+        {
+          "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128302.php",
+          "source_identifier": "建和問候詞彙10–11",
+          "notes": "健康狀態及祝願的不同語境，文字可查；未聽錄音。"
+        },
+        {
+          "source_url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/content#page=183",
+          "source_identifier": "Teng 2008 §9.2.1.1",
+          "notes": "南王使動與非使動同形前綴的區分；僅作比較，不作建和直接構詞證據；截圖失敗。"
+        }
+      ]
+    },
+    {
+      "id": "PYL-EP-DC-XIQUN-LEARNING-STRENGTH-CLASSMATES-20261205",
+      "category": "language",
+      "title": "西群卑南語：學習經歷、教育或體力相關語境",
+      "institution": "FormosanBank／原住民族語言研究發展基金會",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "sheng_huo_hui_hua_pian_daily_conversation_Xiqun_Puyuma:S114,S488,S492,S745",
+      "record_type": "corpus_evidence_index",
+      "tribes": [],
+      "dialect": "Xiqun",
+      "period": "ePark引用2020；個別教材版次未標",
+      "context": "公開日常會話；語言學習與教育或身體狀態",
+      "summary": "大學與同學獨立詞條和會話互證，補充幼年開始學習的時間詞條；與建和相識於大學的翻譯不完全等義。",
+      "evidence_status": "source_verified",
+      "text_license": "CC BY-NC-SA 4.0（ePark README；商業AI須事先書面許可）",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "notes": "僅來源索引及原創摘要；同學詞錄音 https://klokah.tw/extension/con_data/sound/40/word/40c11w11.mp3 未能存取，未聽辨。未指定單一部落。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+          "source_identifier": "S303",
+          "notes": "前輪理解修正，並非新增主要識別碼。"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "dialect": "Zhiben",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Zhiben_Puyuma.xml",
+      "source_identifier": "S112",
+      "summary": "前輪理解為讀同一所大學；原教材強調同學關係，另核對大學獨立詞條，不能逕認同一學校的所有人均為同學。"
+    },
+    {
+      "dialect": "Jianhe",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Jianhe_Puyuma.xml",
+      "source_identifier": "S282",
+      "summary": "回讀體力及聲音沙啞獨立詞條，確認唱歌與停頓、維持體力及避免嗓音受損的語境；不自行確定各詞綴。"
+    },
+    {
+      "dialect": "Xiqun",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/487a1bba7d70ed8596be712076597b8a0af502dc/Corpora/ePark/XML/sheng_huo_hui_hua_pian_daily_conversation/Puyuma/Xiqun_Puyuma.xml",
+      "source_identifier": "S303",
+      "summary": "前輪漏辨幼年開始及跟隨學習語境，從小獨立詞條與原句互證；不公開擴展祭儀細節。"
+    }
+  ],
+  "open_questions": [
+    "基準main c5acd22543bc4d0351e7f0424e285755076a7a41；成功讀取80份既有研究JSON，72份族語共472筆，8份其他共69筆；根82筆，來源8筆，根SHA 1cf4db24489195605cac5e88d27f7a4af43344f3。分批族語計數36+203+113+72+48。以同語別、日常會話路徑、明示S號及常見範圍掃描records和corrections，候選9筆命中排除；10個新主要識別碼；不宣稱全庫語義唯一，未涵蓋全部裸數字識別碼及自由文字格式。",
+    "Kakarayan首頁及meta/languages/corpora靜態API皆存取失敗；API規格與ePark README成功，四份日常會話XML共3167個S層記錄（854/776/756/781），不是單詞數。新版E樂園、原語會詞表入口、認證教材、2024書寫公告、中文語法概論出版入口、西群教學索引取得；未重讀書寫附件、中文語法正文及2026詞表，整包ZIP開啟失敗。Teng 2008 §9.2.1.1正文取得，原頁截圖失敗。未聽辨真人錄音。",
+    "分階段自我複核：先回傳原文，另輪帶入初步理解及提取中文答案。南王S61辨方向及遊憩地點、漏十字路口；知本S72辨價格、誤判前半適合程度；建和S88核心語義吻合，漏幸好語氣；西群S97未辨不客氣。未做這四題全庫事前查重，非正式未見語料驗收。",
+    "下一輪優先補正適合程度、致謝回應、方向及路口，並檢查2026版詞表及音訊來源映射；不推測新版站音檔是否失效。"
+  ]
+}
