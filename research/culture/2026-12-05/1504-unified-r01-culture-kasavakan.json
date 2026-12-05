@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "task": "unified-cultural-research",
+  "research_date": "2026-12-05",
+  "batch_id": "1504-unified-r01-kasavakan",
+  "records": [
+    {
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "period": null,
+      "context": "部落遷徙及名稱",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "category": "history",
+      "id": "H-ALCD-11335",
+      "title": "Kasavakan射馬干部落",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=11335&race=0&search=Be&writer=",
+      "source_identifier": "11335",
+      "record_type": "encyclopedia_entry",
+      "summary": "記錄射馬干遷徙、建和語別及歷史名稱。概述與大事記分別將遷到現址記為1926及1929年，需另核原始史料。",
+      "notes": "不可任選其一年為確定遷村日期；保留兩段內部差異。"
+    },
+    {
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "context": "地名、地理及聚落沿革",
+      "evidence_status": "source_verified",
+      "text_license": null,
+      "media_license": "CC0（頁面數位物件標示）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "category": "history",
+      "id": "H-TCMB-272163",
+      "title": "射馬干部落（Kasavakan）",
+      "institution": "國立臺東生活美學館／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272163&indexCode=Culture_Object",
+      "source_identifier": "272163",
+      "record_type": "local_history_record",
+      "summary": "地方文史資料記載建和所在區域及舊社、新社地名脈絡；與事典的遷徙說明互參。",
+      "notes": "名稱語源保留為該來源說法；未獨立核對語言學證據。"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "1926/1929遷村日期待原始史料確認。"
+  ]
+}
