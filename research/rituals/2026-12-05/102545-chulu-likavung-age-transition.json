@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族祭儀文化深入研究",
+  "research_date": "2026-12-05",
+  "batch_id": "20261205-102545-chulu-likavung-age-transition",
+  "records": [
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "id": "R-CHULU-LIN-20160229",
+      "title": "記憶中的成年禮：當代初鹿部落青年kituvangsar族群記憶及部落認同",
+      "institution": "林頌恩／卑南學公開研究部落格",
+      "source_url": "https://pinuyumayian2013.pixnet.net/blog/posts/9444738725",
+      "source_identifier": "9444738725",
+      "record_type": "author_research_excerpt",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "period": "2016-02-29公開節錄；研究所述當時制度",
+      "year": "2016",
+      "indigenous_term": "kituvangsar; valisen; vangsaran; palakuwan; trakuvan; katupaydiyan",
+      "context": "初鹿青年會、身分轉換與服飾",
+      "summary": "作者依訪談與參與觀察區分少年、服役青少年及成年青年；藍圍布與成年服飾各有身分意涵，預備成年者另有夏季服飾標示。少年教育並不必然有獨立建築。",
+      "evidence_status": "source_verified_excerpt; historical terms corroborated by R-IOE-KASAHARA-2009-13; mentoring and social service independently supported by R-TITV-154615",
+      "notes": "原頁僅節錄，全文、頁碼與現行服飾影像未核。泰安sizung為作者比較主張，待泰安獨立來源。不得用於自動人物判級。"
+    },
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "id": "R-TITV-154615",
+      "title": "播撒文化種子！ 非原民青年通過初鹿成年禮",
+      "institution": "原住民族文化事業基金會／原視新聞",
+      "source_url": "https://news.ipcf.org.tw/154615",
+      "source_identifier": "154615",
+      "record_type": "news_report",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "period": "2025-02-04發布；所述成年禮2021年",
+      "year": "2025",
+      "indigenous_term": "palakuwan; ’ali’",
+      "context": "當代會所教育、成年禮與部落認可",
+      "summary": "公開訪談記錄三年服役、長期服務及教父引導；部落認可的非卑南族參與者亦可接受成年教育，並非僅換穿服飾。",
+      "evidence_status": "source_verified_text; mentoring corroborated by R-CHULU-LIN-20160229 and R-NTHU-Q25IR0hqjAY",
+      "notes": "只描述已報導案例，不推論其他部落、任意外人或法定族別資格。未播放影像，不保存受訪者個資。"
+    },
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "id": "R-NTHU-Q25IR0hqjAY",
+      "title": "第七季 原住民族傳統文化智慧講座－卑南族陳登財「初鹿部落年祭」",
+      "institution": "國立清華大學原住民族科學發展中心",
+      "source_url": "https://www.youtube.com/watch?v=Q25IR0hqjAY",
+      "source_identifier": "Q25IR0hqjAY",
+      "record_type": "video_catalog_record",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "period": "2026-04-20發布；年祭約12月中旬至翌年1月",
+      "year": "2026",
+      "indigenous_term": "'Amiyan; Kiyalutung; Kasangalan; Puviyaw; Palawus; Venasivas; Kituvangesar; Puwazangi",
+      "context": "初鹿歲末年祭、教父制度",
+      "summary": "主辦方公開說明列出地方年祭名稱與多項子祭儀，將成年教育與教父引導、群體責任相連。",
+      "evidence_status": "source_verified_metadata_only; mentoring corroborated by R-TITV-154615 and R-CHULU-LIN-20160229; local festival labels require further confirmation",
+      "notes": "影片頁開啟失敗；只依搜尋擷取的發布者說明，不聲稱播放、發音核對或時間碼。Kituvangesar與2016 kituvangsar並存，未判定詞形差異原因。"
+    },
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "id": "R-LIKAVUNG-ISBN9786269777921-CH15",
+      "title": "找回部落傳統文化：重建利嘉Likavung部落傳統聚會所巴拉冠parakuwan記事",
+      "institution": "臺東縣卑南族研究發展學會（林幸福、江堅壽）",
+      "source_url": "https://www.kingstone.com.tw/basic/freeread/2025360122108/",
+      "source_identifier": "ISBN 9786269777921；第15篇；第二節",
+      "record_type": "published_chapter_excerpt",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "period": "2026-01出版；引1960田調、1972文獻及歷史口述",
+      "year": "2026",
+      "indigenous_term": "parakuwan; Trakupakuvan; Valisen; Puvalisen; murawak",
+      "context": "歷史會所及少年升入青少年之祭儀",
+      "summary": "公開試閱描述歷史利嘉年齡組織與少年升入服役階段的禮俗，並將其與收穫祭或年祭相連；不能直接等同初鹿成年禮。",
+      "evidence_status": "source_verified_excerpt; publication identity confirmed by NCL ISBN catalog; historical ritual details single source chain",
+      "notes": "國圖書目https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780 。FindBook及金石堂同一書稿，非獨立田調。未取得全文、頁碼及現代活動核證；不公開具體儀程或服裝復原規格。"
+    },
+    {
+      "category": "rituals",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-05",
+      "id": "R-IHC-203",
+      "title": "卑南族南王部落傳統祭儀巡禮",
+      "institution": "原住民族委員會原住民族文獻會（陳韻如）",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/203",
+      "source_identifier": "203；第18期",
+      "record_type": "journal_article",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2014-12",
+      "year": "2014",
+      "indigenous_term": "mangamangayaw; mangayaw; muhamut; misa’ur; mulaliyaban",
+      "context": "南王歲時祭儀及公開名稱",
+      "summary": "文中區分少年年祭、大獵祭、婦女完工祭及海祭，記錄會所教育、性別分工及祭儀時節。",
+      "evidence_status": "source_verified_text; women festival context supported by R-BOCH-20121226000005 and R-TITV-159478",
+      "notes": "2014原文muhamut亦用於南王，不能把異寫限定為下賓朗。與既有mugamut並列，不指定當代標準拼法。原頁照片未逐一檢視；不保存祭文、操作或敏感位置。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "初鹿歷史與當代階級",
+      "source_ids": [
+        "R-IOE-KASAHARA-2009-13",
+        "R-CHULU-LIN-20160229",
+        "R-TITV-154615"
+      ],
+      "summary": "歷史表的年齡區間與現代青年會服役資格分開保存；初鹿valisen兼具身分及衣物指稱，不等同南王miyabetan。",
+      "status": "cross_supported_general; exact age and garment practice require current confirmation"
+    },
+    {
+      "topic": "Muhamut不只見於下賓朗",
+      "source_ids": [
+        "R-IHC-203",
+        "R-TITV-161553",
+        "R-BOCH-20121226000005"
+      ],
+      "summary": "2014南王祭儀文章也使用muhamut；原始詞形分開記錄，不以拼寫單獨推論部落。",
+      "status": "source_attested; standardized spelling unresolved"
+    }
+  ],
+  "cross_references": [
+    "R-IOE-KASAHARA-2009-13",
+    "R-NMP-BETAN-420",
+    "H-ALCD-11827",
+    "R-MOA-32251",
+    "R-BOCH-20121226000005",
+    "R-TITV-161553",
+    "C-TN-2004.080299.010"
+  ],
+  "open_questions": [
+    "初鹿2016服飾規則的現代實拍與可公開授權；Kituvangesar/kituvangsar詞形及羌祭等正式名稱待部落核實。",
+    "利嘉歷史會所及Puvalisen與當代制度差異；查喬健原著及重建後的部落公開紀錄。",
+    "泰安sizung現代實踐待獨立資料；原視Yawan影片原頁不可達，不收錄為已核新來源。",
+    "巴布麓史前館nid969原頁仍跳轉首頁；搜尋擷取含1973恢復說法但暫不列已核正式索引。",
+    "1977–1978初鹿田調PDF第21頁截圖再次失敗；未查照片或影片時間碼。"
+  ],
+  "deduplication": {
+    "new": 5,
+    "existing_reused": 7,
+    "excluded_candidates": 2
+  },
+  "limitations": "核讀兩份既有祭儀批次、根檔、最新兩份文化批次、歌謠及相關四語別社會組織批次；未逐份核讀其他全部族語批次及完整私人照片。未取得文化審核或影音與AI訓練授權。"
+}
