@@ -4162,5 +4162,69 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "institution": "原住民族文化事業基金會／原視新聞網",
+    "record_type": "news_report",
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "R-TITV-171816",
+    "category": "rituals",
+    "title": "花環實驗小學辦小米入倉祭 學習文化知識",
+    "source_identifier": "171816",
+    "source_url": "https://news.ipcf.org.tw/171816",
+    "tribes": [
+      "南王"
+    ],
+    "year": "2025-06-27",
+    "indigenous_term": null,
+    "summary": "花環實驗小學以小米入倉文化為民族教育主題，結合耕作、食物與土地教育及家長志工參與。",
+    "notes": "2025-06-27活動及刊登；校園教育活動不等於部落完整祭儀。僅讀公開報導文字，未觀看影音；不收錄受限儀式細節。",
+    "status": "source_verified"
+  },
+  {
+    "institution": "原住民族文化事業基金會／原視新聞網",
+    "record_type": "news_report",
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "R-TITV-156215",
+    "category": "rituals",
+    "title": "為抵禦土地開發案 下賓朗延遲小米播種",
+    "source_identifier": "156215",
+    "source_url": "https://news.ipcf.org.tw/156215",
+    "tribes": [
+      "下賓朗"
+    ],
+    "year": "2025-02-09",
+    "indigenous_term": null,
+    "summary": "報導記錄下賓朗2025年2月9日播種活動及土地開發爭議對農事時程與文化延續的影響。",
+    "notes": "2025-02-12刊登；延後原因為報導引述族人說法，並非本研究對開發案合法性的判斷。不將單次播種日期作為固定歲時曆。",
+    "status": "source_verified"
+  },
+  {
+    "institution": "原住民族文化事業基金會／原視新聞網",
+    "record_type": "news_report",
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-TITV-203843",
+    "category": "history",
+    "title": "卑南族小米培育展成果 傳承部落小米知識",
+    "source_identifier": "203843",
+    "source_url": "https://news.ipcf.org.tw/203843",
+    "tribes": [],
+    "year": "2026-06-06",
+    "indigenous_term": null,
+    "summary": "台東縣原住民主體文化發展協會的小米育種計畫成果展結合種原保全、農事知識傳承及產品研發。",
+    "notes": "2026-06-21刊登；歸入當代文化復振而非祭儀。部落歸屬未逐一確定；不將報導的全臺種原數視為卑南族數量。",
+    "status": "source_verified"
   }
 ]
