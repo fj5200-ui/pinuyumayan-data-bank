@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "task": "R30 建和等同比較詞彙互證與教學研究",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-1858-r30-kasavakan-equality",
+  "records": [
+    {
+      "id": "PYL-ILRDF2026-KASAVAKAN-24-03",
+      "category": "language",
+      "title": "2026年公告版建和卑南語學習詞表",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=43",
+      "source_identifier": "2026 建和 24-03, p.43",
+      "record_type": "lexical_entry_index",
+      "tribes": [],
+      "dialect": "建和",
+      "period": "2026",
+      "context": "等同比較詞彙",
+      "summary": "學習詞表第43頁24-03的索引文字顯示 maresan，對應相同或一樣。與已收錄2024年建和比較句研究的摘要相符，僅互證詞義，不驗證句法。",
+      "evidence_status": "indexed_pdf_text_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-06",
+      "notes": "原始PDF直讀及圖版擷取未成功，搜尋索引表格欄位錯位，不據以確認完整列或授權。未取得真人發音。"
+    }
+  ],
+  "corrections": [
+    "R01 已收錄洪艷玉2024年建和比較句論文，本輪不重複新增。清華大學112學年度畢業論文頁確認書目：https://gitll.site.nthu.edu.tw/p/406-1137-292857,r11465.php?Lang=zh-tw 。論文摘要可從索引讀到，直接開啟遇驗證碼，不繞過。",
+    "詞表的詞義對照與研究摘要中的構句分析分開；其他語別未核實，不自動套用。"
+  ],
+  "open_questions": [
+    "取得合法可讀全文，核對第三章及格位表；取得建和2026詞表原始圖版與真人音文；西群2026詞表尚未取得。"
+  ]
+}
