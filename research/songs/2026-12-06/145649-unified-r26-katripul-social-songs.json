@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "task": "知本兒童遊戲、告別及祝賀歌謠",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-145649-r26-songs",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "知本"
+      ],
+      "year": "1993（出版）",
+      "indigenous_term": "baizan kanadu ayah",
+      "id": "S-TMI-M0000080",
+      "category": "songs",
+      "title": "遊戲歌（老鷹抓小雞）",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/2085c485d44023b021ac2366231cca03",
+      "source_identifier": "M0000080",
+      "record_type": "audio_catalog",
+      "summary": "館載知本兒童遊戲歌，運用少量音級及接續詞語的語言遊戲結構。",
+      "notes": "吳榮順錄製、風潮出版；館方記LA、SOL、MI及以十六分音符為主，僅為文字證據，未聽辨、無完整歌詞或樂譜、權利未核。",
+      "dialect": null,
+      "evidence_status": "source_catalog_text_verified_audio_pending"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "知本"
+      ],
+      "year": null,
+      "indigenous_term": null,
+      "id": "S-TMI-M0904330",
+      "category": "songs",
+      "title": "知本卑南族再見歌",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/203ac0b63050248d3f72876917b845f8",
+      "source_identifier": "M0904330",
+      "record_type": "audio_catalog",
+      "summary": "館載朋友離別時演唱的告別歌。",
+      "notes": "呂炳川錄音；採錄日期、族語曲名、實際旋律及語別未核；不可直接與南王或其他採錄的再見歌合併。",
+      "dialect": null,
+      "evidence_status": "source_catalog_text_verified_audio_pending"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "知本"
+      ],
+      "year": null,
+      "indigenous_term": null,
+      "id": "S-TMI-M0904327",
+      "category": "songs",
+      "title": "知本卑南族讚祝歌謠",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/2d16ea47ecbd5566059f6fd0747645f4",
+      "source_identifier": "M0904327",
+      "record_type": "audio_catalog",
+      "summary": "館方記載女性於婚禮、生育與滿月等場合演唱的祝賀歌謠。",
+      "notes": "呂炳川錄音；限女性演唱為該館記述，文化許可與具體情境須另核，未取得原音及授權，不作演唱教學。",
+      "dialect": null,
+      "evidence_status": "source_catalog_text_verified_audio_pending"
+    }
+  ],
+  "corrections": [
+    "採集部落、語別、演唱資格、場合及曲目版本獨立。M0000077已存在，不重複收錄。"
+  ],
+  "open_questions": [
+    "錄音、樂譜、語別、實際演唱及文化/使用權利未核。"
+  ]
+}
