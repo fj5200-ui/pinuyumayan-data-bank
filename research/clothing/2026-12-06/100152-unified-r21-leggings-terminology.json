@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE PVC/PYL 女子護腿布與族語名稱查證",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-r21-clothing",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-NMP-20010200021",
+      "category": "clothing",
+      "title": "女子護腿布",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/20f92a674c417b03d34ce683b58aeeb6",
+      "source_identifier": "20010200021",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "year": "2001",
+      "indigenous_term": "katring dra babayan",
+      "summary": "南王曾修花製作、2001年入藏的女子護腿布。館方指出織繡護腿布兼具腿部保護、裝飾與身分標識用途。",
+      "text_license": null,
+      "media_license": null,
+      "notes": "已讀開放博物館單件原頁；史前館統合頁與iCloud單件頁無法開啟，未直接目視。與20010200022分屬不同館藏編號，不將同製作者當獨立田野互證。館方所述穿著資格不泛化至當代所有部落。",
+      "dialect": "南王",
+      "period": "2001入藏",
+      "context": "女子腿部服飾",
+      "evidence_status": "source_page_read"
+    }
+  ],
+  "evidence": [
+    {
+      "record_id": "C-IOE-FM29-01",
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?CN=PCID&CNV=PDF&MSID=1&Menuid=530404247153600426&Pname=FM29-01.pdf&Siteid=530164240637641451&TB=PeriodicalsContent&fd=Periodicals_PDF",
+      "pages": [
+        4,
+        5,
+        35,
+        38,
+        61,
+        62
+      ],
+      "status": "text_layer_only",
+      "observations": [
+        "表1及第38、62頁所述女性護腿布名稱含katring/karting dra babayan；知本為tatavu。男性褲片另列katring dra mainayan，不能以共用詞根等同物件。",
+        "第38頁40068為1958年南王收藏，黑布綁帶及浮織；第62頁40112為2003年南王收藏，寶藍及斷緯浮織。",
+        "第35頁40059與第38頁40068均標CL-0029464；第61頁小節標40099而第62頁標40112。保留疑義，不自行更正或計作新館藏根索引。"
+      ],
+      "image_review": "三次PDF截圖失敗，未目視圖版"
+    },
+    {
+      "record_id": "C-NTM-AT000155-002-CANDIDATE",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MAMI04MG",
+      "status": "classification_conflict_persists",
+      "notes": "重讀仍為族群欄排灣族、描述知本群，沿用R08排除。圖片僅限公開瀏覽。"
+    }
+  ],
+  "corrections": [
+    "護腿布、後敞褲、臀鈴、踝飾皆獨立構件；館藏拼寫差異待人工核對。",
+    "論文物件記號歧義不另計新增索引。"
+  ],
+  "open_questions": [
+    "40068與40112直接館藏及編號核對",
+    "真人實穿及南王／知本語音確認",
+    "圖版取得與授權"
+  ]
+}
