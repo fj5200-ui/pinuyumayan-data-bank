@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "task": "2024核定正字圖版補證",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-110424-r22-orthography",
+  "pyl": [
+    "PYL01",
+    "PYL02",
+    "PYL20",
+    "PYL24"
+  ],
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-CIP-11300502531-R22-P46-47",
+      "category": "language",
+      "title": "113年核定卑南語書寫系統圖版複驗",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/964B9BFAAA44B32A/B2B42DBDE795CEE4F1902311059684DE-info.html",
+      "source_identifier": "原民教字第11300502531號；核定附件印刷頁46–47",
+      "record_type": "orthography_evidence_supplement",
+      "tribes": [],
+      "dialect": null,
+      "period": "2024-10-21生效",
+      "context": "PYL01/02/20/24",
+      "summary": "核定表確認南王ll對應[l]，其餘三語別lr對應[ɮ]，四語別l均表示[ɭ]；建和保留tr與c，南王h及南王/知本/西群c仍可用於借詞。公告有三年緩衝期。",
+      "evidence_status": "official_pdf_pages_visually_verified",
+      "notes": "已目視公告第1頁及核定附件第46、47頁。原公告已存在歷史研究，僅補證，不計新來源。原文與現行正字欄分開，禁止跨語別全域字串置換；未直接聽辨。"
+    }
+  ],
+  "corrections": [
+    "南王lr改ll僅適用南王，不修改知本、西群、建和lr；原始引文及異拼保留。建和tr/c均有核定依據；借詞例外不可一律拒收。三年緩衝期內可保留舊制。"
+  ],
+  "open_questions": [
+    "逐詞正字、語音對照及人工確認；不得將書寫表當錄音驗證。"
+  ],
+  "coverage": {
+    "orthography": "official_pages_verified",
+    "audio": "not_observed"
+  }
+}
