@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "task": "PVC 歷史織腰帶及繫法差異",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-145649-r26-pvc",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "CC BY（頁面圖檔）",
+      "tribes": [],
+      "year": "1950–1960（館載）",
+      "indigenous_term": null,
+      "id": "C-NMH-88-00189",
+      "category": "clothing",
+      "title": "卑南族男子腰帶",
+      "institution": "國立歷史博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxODk%3D&SYSUID=14",
+      "source_identifier": "88-00189",
+      "record_type": "museum_object",
+      "summary": "長324、寬18公分；平紋夾織，兩端兼有本體經線與另縫毛線流蘇。",
+      "notes": "1999購藏。部落、個別穿著資格不詳；原始圖未取得，不作實穿證據。",
+      "dialect": null,
+      "evidence_status": "source_text_verified_visual_pending"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "CC BY（頁面圖檔）",
+      "tribes": [],
+      "year": "1950–1960（館載）",
+      "indigenous_term": null,
+      "id": "C-NMH-88-00191",
+      "category": "clothing",
+      "title": "卑南族男子腰帶",
+      "institution": "國立歷史博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTE%3D&SYSUID=14",
+      "source_identifier": "88-00191",
+      "record_type": "museum_object",
+      "summary": "長307、寬16公分；館載以織布本身線材編結兩端流蘇。",
+      "notes": "材質欄棉，描述稱麻線，保留不一致；未目視原圖。部落及資格不詳。",
+      "dialect": null,
+      "evidence_status": "source_text_verified_visual_pending"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "CC BY（頁面圖檔）",
+      "tribes": [],
+      "year": "1950–1960（館載）",
+      "indigenous_term": null,
+      "id": "C-NMH-88-00192",
+      "category": "clothing",
+      "title": "卑南族男子腰帶",
+      "institution": "國立歷史博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTI%3D&SYSUID=14",
+      "source_identifier": "88-00192",
+      "record_type": "museum_object",
+      "summary": "長191、寬10公分；館載平紋夾織及兩種線材形成的端穗。",
+      "notes": "1999購藏，與同批館藏分別保存，不計為獨立田野互證；部落不詳、原圖未辨讀。",
+      "dialect": null,
+      "evidence_status": "source_text_verified_visual_pending"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "僅限公開瀏覽",
+      "tribes": [],
+      "year": null,
+      "indigenous_term": "paretr",
+      "id": "C-TCF-20170010632",
+      "category": "clothing",
+      "title": "腰帶",
+      "institution": "臺中市纖維工藝博物館",
+      "source_url": "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=MWMBMKMD",
+      "source_identifier": "20170010632",
+      "record_type": "museum_object",
+      "summary": "長229、寬9.5公分，織帶及兩端流蘇；館方另記男女不同繫法及未成年男性使用情況。",
+      "notes": "目視館方兩張200px圖，見深紅細長帶與端穗；不能從平放照片確定繫法。部落與語別未定，不套用南王階級規則。",
+      "dialect": null,
+      "evidence_status": "source_text_and_two_thumbnail_images_observed"
+    }
+  ],
+  "corrections": [
+    "2003.012.0078既有館藏補證：臺史博原頁另列palert，與AT003700名稱一致；新館藏20170010632列paretr，保留異拼，未確認語別。",
+    "腰帶實物與少年階級綁腰不能直接互換，使用者核定的南王規則不被未定部落館藏覆寫。"
+  ],
+  "open_questions": [
+    "各件確切部落、語別、實穿、資格及權利；原語會2026詞表單語別下載需取得實際檔案，未核西群新版。"
+  ],
+  "supplemental_sources": [
+    {
+      "source_identifier": "2003.012.0078",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMy4wMTIuMDA3OA&SYSUID=11",
+      "root_id": "C-NMTH-2003.012.0078",
+      "evidence_status": "source_text_verified",
+      "notes": "既有記錄補證，不增加根索引。"
+    }
+  ],
+  "visual_sources": [
+    "https://collections.culture.tw/cabtcg_collectionsweb/File/101/JPG200/20170010632_A001.jpg",
+    "https://collections.culture.tw/cabtcg_collectionsweb/File/101/JPG200/20170010632_A002.jpg"
+  ]
+}
