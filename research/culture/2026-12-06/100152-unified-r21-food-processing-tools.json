@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE 南王與知本傳統食物加工器具研究",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-r21-craft",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "CRAFT-NMP-20040100116",
+      "category": "craft",
+      "title": "木杵",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MEM1M7MW",
+      "source_identifier": "20040100116",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "農作及食物加工",
+      "summary": "南王採集的整木單杵，長約一公尺，平底槌端；館方推測為脫穗用途。",
+      "text_license": "CC BY",
+      "media_license": "CC BY-NC",
+      "evidence_status": "source_page_read",
+      "notes": "圖連結轉址，未目視；用途為館方推測。"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "CRAFT-NMP-19940200170",
+      "category": "craft",
+      "title": "木杵",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MWMRMCMD",
+      "source_identifier": "19940200170",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "農作及食物加工",
+      "summary": "南王採集的平底單杵，槌端以上有圓形至方柱的結構變化；館方推測與穀類脫穗相關。",
+      "text_license": "CC BY",
+      "media_license": "CC BY-NC",
+      "evidence_status": "source_page_read",
+      "notes": "另一件實物，非獨立田野互證；未目視。"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "CRAFT-NMTH-2003.012.0081",
+      "category": "craft",
+      "title": "卑南族石杵與木臼",
+      "institution": "國立臺灣歷史博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMy4wMTIuMDA4MQ%3D%3D&SYSUID=11",
+      "source_identifier": "2003.012.0081",
+      "record_type": "museum_object_group",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "館載1895–1965兩歷史分期；實際製作年未知",
+      "context": "穀類加工與麻糬",
+      "summary": "知本採集的一組石杵和木臼；杵由竹柄、石質槌端及藤縛組成，木臼較淺並帶側耳。館載用於穀類加工及製作avai。",
+      "text_license": null,
+      "media_license": "view_only",
+      "evidence_status": "source_page_read",
+      "notes": "一組兩件不拆成兩個來源；avai為原頁拼寫，語別及發音待確認；未目視。"
+    }
+  ],
+  "corrections": [
+    "單杵不等同雙杵；知本複合材質杵與南王整木杵分開建檔。",
+    "craft不在現行根schema四類內，獨立研究索引保存，不硬塞history。"
+  ],
+  "open_questions": [
+    "器具原圖、材質及實際使用動作待補",
+    "avai語別及語音確認",
+    "跨部落工藝來源及權利"
+  ]
+}
