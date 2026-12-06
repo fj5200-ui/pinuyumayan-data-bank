@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "task": "CULTURE/PYL 搖籃歌版本與南王兒歌分類",
+  "research_date": "2026-12-07",
+  "batch_id": "20261207-0358-r39-songs",
+  "records": [
+    {
+      "category": "songs",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "song_record",
+      "year": "1993",
+      "indigenous_term": "bailan",
+      "text_license": null,
+      "media_license": "錄音 m0000082_sr01.mp3：CC BY-NC-SA 3.0 TW（館頁標示）；歌詞圖件：著作權利所有",
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0000082",
+      "title": "搖籃歌（二）",
+      "source_identifier": "M0000082",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/cbfb137760be73ee6f3b2158af4074c3",
+      "tribes": [
+        "初鹿"
+      ],
+      "summary": "林秀玉演唱的生活童謠。館方分析其曲調呈日本陰旋法特徵；殖民時期影響僅為待考解釋。",
+      "notes": "1993為出版年，非確定錄音年。錄製吳榮順，出版風潮有聲出版。僅讀館方文字與權利標示，未聽音訊；語別未核定。",
+      "dialect": null,
+      "period": "1993出版",
+      "context": "非祭儀童謠",
+      "evidence_status": "source_text_read",
+      "audio_observed": false
+    },
+    {
+      "category": "songs",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "song_record",
+      "year": "1993",
+      "indigenous_term": "bailan",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0000083",
+      "title": "搖籃歌（三）",
+      "source_identifier": "M0000083",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/551d5d20845761ca7428def2aa87a633",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "南王婦女演唱的非祭儀童謠；館方記錄三段結構，後兩段相同，整體反覆四次。",
+      "notes": "1993為出版年，錄製吳榮順，出版風潮有聲出版。未直接聽辨，音訊及歌詞權利未核。",
+      "dialect": null,
+      "period": "1993出版",
+      "context": "非祭儀童謠",
+      "evidence_status": "source_text_read",
+      "audio_observed": false
+    },
+    {
+      "category": "songs",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "song_record",
+      "year": "1993",
+      "indigenous_term": "bailan",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0000084",
+      "title": "搖籃歌（四）",
+      "source_identifier": "M0000084",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/9f74c2ce604cf2a7e4db90390cefb31a",
+      "tribes": [],
+      "summary": "賓朗村婦女演唱的生活童謠；館方分析為兩樂句基本曲調，含半音級進，整體仍屬五聲音階範圍。",
+      "notes": "採集地原載賓朗村；不據此逕定上、下賓朗或語別。1993為出版年，錄製吳榮順，出版風潮有聲出版。未直接聽辨，媒體權利未核。",
+      "dialect": null,
+      "period": "1993出版",
+      "context": "非祭儀童謠",
+      "evidence_status": "source_text_read",
+      "audio_observed": false
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "R-IHC-186",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/186",
+      "source_identifier": "第16期，2014-08，印刷頁21",
+      "dialect": "南王（文獻語境）",
+      "finding": "林志興將南王兒歌分成 maenen（哄小孩的歌）、snay Da lalak（兒歌）和 snay Da takubakuban（少年祭儀歌）。保留文獻拼寫，區分祭儀與非祭儀。館藏三件另名 bailan，不足以認定與 maenen 可在所有語境互換。",
+      "evidence_status": "source_text_read",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "既有來源不再計數。PDF第23頁（印刷21頁）擷取失敗；未聽辨、未核現行正字。"
+    }
+  ],
+  "open_questions": [
+    "bailan與maenen詞義及語別、使用語境",
+    "賓朗村採集地細分",
+    "各館藏實際錄音年代與分段時間碼",
+    "音訊與歌詞權利分開核定、部落同意",
+    "PDF圖版補證"
+  ]
+}
