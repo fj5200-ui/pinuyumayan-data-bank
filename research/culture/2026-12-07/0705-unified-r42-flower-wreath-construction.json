@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "task": "CULTURE/PVC/PYL 花環構造、工藝及詞形補證",
+  "research_date": "2026-12-07",
+  "batch_id": "20261207-0705-r42-flower-wreath",
+  "records": [
+    {
+      "id": "C-SHUNYI-M131900",
+      "category": "clothing",
+      "title": "花環",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=1649&lang=zh-tw",
+      "record_type": "artifact_catalog",
+      "summary": "館藏直徑方向27×27公分、高7公分，以綠色尼龍編繩連接十一朵人造菊花。原始館照可見彩色花葉與後方繩結。",
+      "tribes": [],
+      "source_identifier": "M131900",
+      "year": null,
+      "indigenous_term": "apurnainupidran",
+      "text_license": null,
+      "media_license": null,
+      "notes": "館方未載來源地或社名。尺寸與花數只適用本件；原圖可瀏覽但重製權未核定。詞形原樣保存，語別與正字未核實。",
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "context": "耐久花環實物",
+      "evidence_status": "source_text_and_photo_read",
+      "visual_observed": true,
+      "image_url": "https://www.museum.org.tw/uploads/collections_files/202211060351562579.jpg",
+      "observations": "彩色人工花葉環繞，後方可見綠色編繩及繫結；沒有實穿照，不能認定繩結的完整操作順序。"
+    },
+    {
+      "id": "ART-TCMB-270486",
+      "category": "craft",
+      "title": "卑南族的花環",
+      "institution": "國立臺東生活美學館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=270486&indexCode=Culture_Object",
+      "source_identifier": "270486",
+      "record_type": "art_publication_catalog",
+      "tribes": [],
+      "dialect": null,
+      "period": "1995-06出版",
+      "context": "花環編製文化與藝術記錄",
+      "summary": "林建成彩墨展相關畫集條目，吳光婷撰寫之描述記錄婦女合作編製花環及慶典使用。屬文化藝術記錄，非實物或實穿照片。",
+      "evidence_status": "source_text_read",
+      "text_license": "CC0（描述文字）",
+      "media_license": "CC BY-NC-ND 3.0 TW+（數位物件）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-07",
+      "notes": "僅來源索引與原創摘要；中文音譯哈布不作正式正字。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "C-NMP-20010200033",
+      "source_url": "https://plaza.openmuseum.tw/muse/digi_object/d77ecdac61f3d005a3b4ea78386068b7",
+      "evidence_status": "additional_catalog_metadata",
+      "finding": "相同典藏編號的開放博物館條目補載社名Puyuma、2001入藏及詞形aputr na inupidran；社名與採集地不等同，不另計物件。與順益館apurnainupidran並列，語別與現行正字未確認。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "related_id": "C-NMP-20010200035",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMzU&SYSUID=16",
+      "evidence_status": "source_text_read",
+      "finding": "與順益M131900相互補充繩端固定及頭巾、方帽外加花環的層次；非相同物件。史前館圖片未能直接取得，且佩戴資格不能跨部落套用。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "M131900圖像及衍生設計權利",
+    "花環詞形之語別、官方正字、真人錄音",
+    "20010200033社名與實物採集地關係",
+    "花環各階級實穿與繩結操作"
+  ]
+}
