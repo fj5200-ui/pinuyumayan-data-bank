@@ -4617,5 +4617,49 @@
     "tribes": [],
     "summary": "賓朗村婦女演唱的生活童謠；館方分析為兩樂句基本曲調，含半音級進，整體仍屬五聲音階範圍。",
     "notes": "採集地原載賓朗村；不據此逕定上、下賓朗或語別。1993為出版年，錄製吳榮順，出版風潮有聲出版。未直接聽辨，媒體權利未核。"
+  },
+  {
+    "category": "songs",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "record_type": "song_record",
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TMI-M0000081",
+    "title": "搖籃歌（一）",
+    "source_identifier": "M0000081",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/b88e50c56ce30a324a39ecfd7446ee67",
+    "tribes": [
+      "知本"
+    ],
+    "year": "1993",
+    "indigenous_term": "bailan",
+    "summary": "知本採集的哄睡童謠；與同系列初鹿、南王及賓朗村三筆典藏分開保存。",
+    "notes": "1993為出版年，非確定錄音年；錄製吳榮順。未直接聽辨，媒體權利未核。與M0904318是否同曲或同錄音待辨。"
+  },
+  {
+    "category": "songs",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "record_type": "song_record",
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TMI-M0000398",
+    "title": "祝福生小孩之歌",
+    "source_identifier": "M0000398",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/9e8e2c117c4b30905adc190b9abe3e43",
+    "tribes": [
+      "南王"
+    ],
+    "year": "1994",
+    "indigenous_term": null,
+    "summary": "南王採集的出生祝賀生活歌謠；館方分類為非儀式音樂，與哄睡童謠分開。",
+    "notes": "異名祝賀生小孩歌、祝賀生女孩歌。鄭愛枝主唱，陸秀蘭、吳大妹演唱；許常惠錄製。1994為出版年，非確定錄音年。未聽辨，媒體權利未核。"
   }
 ]
