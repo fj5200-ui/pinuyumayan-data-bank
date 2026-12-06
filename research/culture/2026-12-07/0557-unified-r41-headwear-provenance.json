@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "task": "CULTURE/PVC/PYL 花環館藏、身分轉換與歸屬查核",
+  "research_date": "2026-12-07",
+  "batch_id": "20261207-0557-r41-headwear",
+  "records": [
+    {
+      "category": "clothing",
+      "institution": "國立臺灣史前文化博物館",
+      "record_type": "museum_object",
+      "tribes": [],
+      "year": null,
+      "indigenous_term": null,
+      "text_license": null,
+      "media_license": "首張CC BY-NC；第二張未核定",
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-NMP-20010200033",
+      "title": "花環",
+      "source_identifier": "20010200033",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMzM%3D&SYSUID=16",
+      "summary": "塑料花葉與黑色尼龍繩製作的花環；館方將花環與少年高階及成年身分轉換相聯繫。",
+      "notes": "原始圖未取得；實物採集地未確認。館方記述自然花材與現代替代材料，不應混用為歷史復原。",
+      "dialect": null,
+      "period": null,
+      "context": "花環及身分轉換",
+      "evidence_status": "source_text_read",
+      "visual_observed": false
+    },
+    {
+      "category": "clothing",
+      "institution": "國立臺灣史前文化博物館",
+      "record_type": "museum_object",
+      "tribes": [],
+      "year": null,
+      "indigenous_term": "aputr",
+      "text_license": "CC BY 3.0 TW+（文化記憶庫轉載說明）",
+      "media_license": "CC BY-NC（典藏網兩張）",
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-NMP-20010200034",
+      "title": "花環",
+      "source_identifier": "20010200034",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMzQ%3D&SYSUID=16",
+      "summary": "館方記載知本花環稱aputr，並敘述贈戴花環的生命禮俗及節慶情境。",
+      "notes": "知本為詞彙語境，非確定採集地。館方對Miabutan階段佩戴花環的說法與南王使用者規範及其他來源存在差異，不作跨部落服飾規則；未直接辨讀原圖。",
+      "dialect": "知本（館載詞彙）",
+      "period": null,
+      "context": "花環贈戴",
+      "evidence_status": "source_text_read",
+      "visual_observed": false
+    },
+    {
+      "id": "Q-NTM-AT001584",
+      "category": "clothing",
+      "title": "草編飾頭環",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDE1ODQ%3D&SYSUID=13",
+      "source_identifier": "AT001584",
+      "record_type": "conflicting_museum_record",
+      "tribes": [],
+      "dialect": null,
+      "period": "1907入藏",
+      "context": "館藏歸屬查核",
+      "summary": "族群欄及描述之一標記排灣族，描述另稱卑南族頭環並記採自卑南社。歸屬未釐清，不能作為卑南族服飾構造證據。",
+      "evidence_status": "conflicting_source_fields",
+      "text_license": null,
+      "media_license": "首張僅限公開瀏覽，部分細節圖CC BY-NC，其餘未核定",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-07",
+      "notes": "不納入卑南族根索引；未取得原圖。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "C-NMP-20010200033",
+      "source_url": "https://www.cip.gov.tw/data/news/202204/T-79584891.pdf?c=8E452EEB2CC35601598CE850278EB323&fn=6650D72E0C9712246CDFA148C160D0E2F094967F2A004A0459EF89125CCA535C5CC357C3C76F1AED472A5A4B57FEB4883B91B9DF71659F0C&s=6E8A326CD12598B4D0636733C6861689#page=88",
+      "evidence_status": "cross_source_comparison",
+      "finding": "原民會祭儀撰述PDF第88頁搜尋文字與館藏20010200033均記少年最高階有贈戴花環的情境；原民會文獻另記三年服役後過渡階段的草環。館藏20010200035一般性成年前草環說法不可套用全部階級。PDF圖版擷取失敗；不改既有南王已核定苦行期服飾。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "related_id": "C-NMP-20010200034",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS",
+      "evidence_status": "source_text_read",
+      "finding": "文化記憶庫轉載同件館藏而非獨立互證。aputr保留知本館載形式，現行正字、發音及其他語別待查。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "AT001584族群歸屬需館方釐清",
+    "花環兩件原圖與採集地",
+    "知本aputr官方詞表與音文對照",
+    "部落及時期的少年花環、過渡草環及服役期限制"
+  ]
+}
