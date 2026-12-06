@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-125635-r24-songs",
+  "task": "知本家庭育兒歌謠研究",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": null,
+      "year": null,
+      "indigenous_term": null,
+      "evidence_status": "catalog_text_verified",
+      "id": "S-TMI-M0904318",
+      "category": "songs",
+      "title": "知本卑南族搖籃曲",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/21e858b9c90f7a0fb8506ce20e9d3756",
+      "source_identifier": "M0904318",
+      "record_type": "audio_catalog",
+      "context": "家庭育兒歌謠；非祭儀",
+      "summary": "館載知本部落用於哄孩童睡眠的卑南語歌謠，內容涉及家人工作與照顧。",
+      "notes": "呂炳川錄音；未取得原音、歌詞全文、採錄年代或獨立語別、旋律、節奏及權利驗證。"
+    }
+  ],
+  "corrections": [
+    "M0904322 已存在根索引S005，直接回讀來源確認是阿美族創作曲調的卑南語改唱，不新增、不列原生曲調。"
+  ],
+  "open_questions": [
+    "原音、採錄年代、歌者、語別與錄音權利。"
+  ]
+}
