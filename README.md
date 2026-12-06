@@ -4,7 +4,8 @@
 
 ## 目前內容
 
-- records.json：21 筆來源索引（歷史 7、祭儀 5、服飾 4、歌謠 5）。
+- records.json：178 筆來源索引（歷史 43、祭儀 32、服飾 65、歌謠 38）；2026-12-06 R25 查核快照，後續以 records.json 實數為準。
+- research/：另有依批次保存的族語、工藝及文化補證 JSON；未納入四分類根索引的獨立研究不計入上述數量。
 - sources.json：7 項官方開放資料集及 1 項 API 服務。
 - schema.sql：SQLite 結構。
 - build_db.py：從版本管理的 JSON 重建 SQLite 並檢查資料完整性。
