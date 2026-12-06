@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "task": "clothing",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-080054-r19-clothing",
+  "records": [
+    {
+      "text_license": "CC BY（館藏檢索文字標示）",
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-NMP-20043100005",
+      "category": "clothing",
+      "title": "男子無袖長衣",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MYMBMQMA",
+      "source_identifier": "20043100005",
+      "record_type": "artifact_catalog",
+      "summary": "紅色麻布長衣，館載藍色內襯、無扣繫帶、領袖局部條帶裝飾，背面無織繡裝飾；館方推測為年長男性服裝。",
+      "tribes": [],
+      "year": null,
+      "indigenous_term": null,
+      "notes": "館藏原頁已讀，兩張原始200px縮圖已目視：正面紅色長方形主體、中央開襟、領緣細長彩色條帶；背面大幅素紅，中央可見小片深色痕跡但不能確定成因，不當作紋樣。內襯材質與用途為館載文字，非縮圖實測。部落、身分資格與實穿待證，圖像授權待核。原圖：https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20043100005_0001.JPG 及 https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20043100005_0002.jpg 。",
+      "dialect": null,
+      "period": null,
+      "context": "館藏實物；非實穿",
+      "evidence_status": "source_verified_and_thumbnail_observed"
+    }
+  ],
+  "supplementary_evidence": [
+    {
+      "source_identifier": "2003.012.0048",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMy4wMTIuMDA0OA&SYSUID=11",
+      "institution": "國立臺灣歷史博物館",
+      "record_type": "parent_group_catalog",
+      "evidence_status": "source_text_verified",
+      "summary": "南王採集的成套男子短衣及短褲，父層館藏原頁證實右襟片、五個扣件及背中繡線等構造；短褲已有獨立根索引，父層僅作補證，子項2003.012.0048.0001原頁仍不可讀、照片未辨讀。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    "20043100005的素紅背面與20043100002連續菱紋長衣必須分款，不能將全部長老背心統一為滿版菱紋。",
+    "R17右襟候選2003.012.0048.0001已有同組父層文字補證，但仍不重複計為新增子件；20043100006原頁轉址未解決。"
+  ],
+  "coverage": [
+    {
+      "domain": "PVC",
+      "component": "長衣正背面",
+      "state": "兩張原始縮圖目視；實穿和部落待核"
+    },
+    {
+      "domain": "PVC",
+      "component": "右襟及背中刺繡",
+      "state": "成套館藏原文補證；獨立子件頁未讀"
+    }
+  ],
+  "open_questions": [
+    "確認素紅長衣實際部落、階級、裁片細節及圖像權利。",
+    "取得右襟短衣子件原頁及實穿證據。"
+  ]
+}
