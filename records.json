@@ -4403,5 +4403,71 @@
     "indigenous_term": null,
     "summary": "南王帶鈴腰帶，24×7.5公分；棉麻布件以多色布條拼縫，下緣皮條串七個銅鈴，兩側另有繫帶。",
     "notes": "李亦園1957年3月蒐藏；七鈴僅此件館藏紀錄，不是全族固定數量；原圖與實穿未驗證。"
+  },
+  {
+    "institution": "中央研究院民族學研究所博物館",
+    "category": "clothing",
+    "record_type": "museum_object",
+    "tribes": [
+      "南王"
+    ],
+    "year": "1957-03",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-IOE-2819",
+    "title": "男上衣",
+    "source_identifier": "2819",
+    "source_url": "https://irp.openmuseum.tw/muse/digi_object/8f68be39b38b7c2f3decc945f9dbdef8",
+    "summary": "黑色有袖上衣，右衽、藍色襟袖收邊，側面開衩；館載長37、寬41.5、袖長42.5公分。",
+    "notes": "李亦園1957年3月蒐藏；館載六處穿鼻扣，背中及前襟有繡線。原圖、穿著資格與階級未核，不當成當代少年藍衣。"
+  },
+  {
+    "institution": "中央研究院民族學研究所博物館",
+    "category": "clothing",
+    "record_type": "museum_object",
+    "tribes": [
+      "南王"
+    ],
+    "year": "1957-03",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-IOE-2820",
+    "title": "男用吊褲",
+    "source_identifier": "2820",
+    "source_url": "https://irp.openmuseum.tw/muse/digi_object/c2ed88daad98d04446c30665cf100d3f",
+    "summary": "紅色裝飾為主的男子吊褲，白麻腰帶、每腿兩對白色綁帶；館載長80、腰寬70、腿寬34.2公分。",
+    "notes": "李亦園1957年3月蒐藏；尺寸屬館藏個件。繫帶位置、實際前後遮覆與穿戴資格需實物及實穿核對。"
+  },
+  {
+    "institution": "中央研究院民族學研究所博物館",
+    "category": "clothing",
+    "record_type": "museum_object",
+    "tribes": [
+      "南王"
+    ],
+    "year": "1957-03",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-IOE-2825",
+    "title": "男用短褲",
+    "source_identifier": "2825",
+    "source_url": "https://irp.openmuseum.tw/muse/digi_object/5a125c5aef1c438a3a5400826ab1ffa6",
+    "summary": "黑棉布短褲，褲口及臀部中央有彩色刺繡；館載長45.6、腰圍116、腿寬29公分。",
+    "notes": "李亦園1957年3月蒐藏；不與後敞褲合為同一件。原圖、紋樣權利及穿戴身分待核。"
   }
 ]
