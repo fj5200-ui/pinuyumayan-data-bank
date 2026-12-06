@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "task": "CULTURE 木匙器物與知本杵臼詞彙補證",
+  "research_date": "2026-12-07",
+  "batch_id": "20261207-0204-r37",
+  "records": [
+    {
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "period": "1957-03蒐藏",
+      "dialect": null,
+      "id": "CRAFT-AS-2815",
+      "category": "craft",
+      "title": "木匙",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/7e6a4437e501e7688e410433f0c4a25f",
+      "source_identifier": "2815",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "context": "日用飲食器具",
+      "summary": "1957年南王採集紅漆木匙，匙部與柄為葉狀，柄端有孔。",
+      "media_license": null,
+      "evidence_status": "source_text_read",
+      "notes": "匙部9.3×4.45cm，柄9×2.3cm；製作年、木種及使用情境未知，原圖未核。不得僅以紅漆推定為嫁妝。"
+    },
+    {
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "period": null,
+      "dialect": null,
+      "id": "CRAFT-NMP-19940200052",
+      "category": "craft",
+      "title": "木匙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAwNTI&SYSUID=16",
+      "source_identifier": "19940200052",
+      "record_type": "museum_object",
+      "tribes": [],
+      "context": "個人食具",
+      "summary": "館載深色整木匙，柄端帶繫孔及刻飾；刻飾意涵未明。",
+      "media_license": "CC BY-NC（兩張圖）",
+      "evidence_status": "source_text_read",
+      "notes": "原始頁irus；不推定語別與部落。兩個原圖入口存取失敗，未辨讀、未重製。"
+    },
+    {
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "period": "2020-12",
+      "dialect": "知本",
+      "id": "PYL-KATATIPUL-202012-09-17-09-31",
+      "category": "language",
+      "title": "知本卑南語木杵及木臼詞項補證",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=9",
+      "source_identifier": "109年12月版 p9; 09-17; 09-31",
+      "record_type": "lexical_evidence",
+      "tribes": [],
+      "context": "農事及食物加工詞彙",
+      "summary": "官方知本詞表第9頁：木杵 karesukan（09-17，中級）；木臼 dukelan（09-31，高級）。",
+      "media_license": null,
+      "evidence_status": "source_text_and_page_image_read",
+      "notes": "直接核對PDF第9頁。另09-51湯匙karayup，已見R25，不新增為獨立詞項。未聽辨、未驗證詞根詞綴與2026詞表。館藏石杵詞形不得直接等同木杵。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "CRAFT-NMTH-2003.012.0081",
+      "finding": "原組件頁已核：石杵子件0001 73.7×5×6.6cm、2.31kg；木臼子件0002 52.4×44×19.8cm、13.41kg。石杵頁記'ules/resuk，語別未明。維持一組兩件，不重複新增來源數。圖片僅限瀏覽。",
+      "source_urls": [
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0081.0001",
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0081.0002"
+      ]
+    },
+    {
+      "related_id": "R-CIP-1090805000007",
+      "finding": "已目視官方公告第1頁，確認2022-05-23公告、權利人卑南族建和部落、證書卑IJ000083；內容公開不等同自由重製。原紀錄不重複新增。",
+      "source_url": "https://www.titic.cip.gov.tw/public/order/1090805000007/text/%E8%AD%89%E6%9B%B8.pdf"
+    },
+    {
+      "related_id": "CRAFT-NTM-AT003997",
+      "finding": "R23/R24已記iros/idrus館藏異拼，本輪另見官方南王中高級指南PDF第57頁文字層idrus，karayup古語註記；圖版擷取失敗。知本2020詞表karayup，不能據採集地判定idrus為知本現行正字。",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/113_3_12.pdf#page=57"
+    }
+  ],
+  "open_questions": [
+    "兩件新木匙原圖與實際用途、文化權利未核",
+    "石杵與木杵詞形的語義、構詞及四語別差異待查",
+    "真人音訊對照與2026詞表未核",
+    "根索引schema不含craft/language，保持獨立研究；搜尋去重非全庫保證"
+  ]
+}
