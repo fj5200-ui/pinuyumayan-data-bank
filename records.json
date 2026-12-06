@@ -3593,5 +3593,27 @@
     "text_license": null,
     "media_license": null,
     "notes": "文化資產紀錄、行政院公報第32卷第83期公告及臺東縣文化處原頁交叉核對；審議與正式公告日期分開。公報文字可讀，兩頁圖版取得失敗。工藝記載包含建築與日用器物，具跨文化交流歷史，不以風格相似等同族群歸屬。保存者認定不等於素材授權。"
+  },
+  {
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-NMP-20010200021",
+    "category": "clothing",
+    "title": "女子護腿布",
+    "institution": "國立臺灣史前文化博物館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/20f92a674c417b03d34ce683b58aeeb6",
+    "source_identifier": "20010200021",
+    "record_type": "museum_object",
+    "tribes": [
+      "南王"
+    ],
+    "year": "2001",
+    "indigenous_term": "katring dra babayan",
+    "summary": "南王曾修花製作、2001年入藏的女子護腿布。館方指出織繡護腿布兼具腿部保護、裝飾與身分標識用途。",
+    "text_license": null,
+    "media_license": null,
+    "notes": "已讀開放博物館單件原頁；史前館統合頁與iCloud單件頁無法開啟，未直接目視。與20010200022分屬不同館藏編號，不將同製作者當獨立田野互證。館方所述穿著資格不泛化至當代所有部落。"
   }
 ]
