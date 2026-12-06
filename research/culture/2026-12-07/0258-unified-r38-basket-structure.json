@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "task": "CULTURE 傳統背籃構造與背負方式",
+  "research_date": "2026-12-07",
+  "batch_id": "20261207-0258-r38-culture",
+  "records": [
+    {
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "國家文化記憶庫同件描述 CC BY 3.0 TW+",
+      "media_license": "CC BY-NC（館藏三張圖片）",
+      "tribes": [],
+      "period": null,
+      "context": "傳統搬運器具及配件",
+      "dialect": "南王（館載名稱）",
+      "id": "CRAFT-NMP-19930200209",
+      "category": "craft",
+      "title": "背簍",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAyMDk%3D&SYSUID=16",
+      "source_identifier": "19930200209",
+      "record_type": "museum_object",
+      "summary": "密編方柱形籃身與獨立背帶相連，固定支柱和繫耳構成承重結構。館載可額負或單肩背負，並記農用與裝載細緻物品的不同形制。",
+      "evidence_status": "source_text_read",
+      "notes": "館載patrekan與patrakan兩種拼寫；採集地、尺寸、製作年未核；館載五柱、外側三耳靠下、貼身側二耳靠上；原始照片未成功取得。不得推定全族通用、未進行重製。",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000002044&indexCode=MOCCOLLECTIONS"
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "K-NMP-19940200130",
+      "finding": "R11已有同件單耳方底圓錐背簍；新件為方柱多耳背簍，保持獨立構造分類，不重複新增。",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAxMzA%3D&SYSUID=16"
+    },
+    {
+      "related_id": "K-TCMP-121000000993",
+      "finding": "R11已收錄開孔方身竹藤背簍；新件密編、背帶與籃身分離，不共用模型。",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000993&indexCode=MOCCOLLECTIONS"
+    }
+  ],
+  "open_questions": [
+    "原始照片、採集地、尺寸與部落實際背負方式",
+    "五柱及繫耳的真實結構與不同用途型制",
+    "文化與圖像重製權利",
+    "全量研究目錄去重尚未完成；根SQLite schema不含craft/language"
+  ]
+}
