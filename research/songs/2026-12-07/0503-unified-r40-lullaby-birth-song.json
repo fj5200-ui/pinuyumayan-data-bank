@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "task": "CULTURE/PYL 知本搖籃歌、南王出生祝賀歌及兒歌分類",
+  "research_date": "2026-12-07",
+  "batch_id": "20261207-0503-r40-songs",
+  "records": [
+    {
+      "category": "songs",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "song_record",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0000081",
+      "title": "搖籃歌（一）",
+      "source_identifier": "M0000081",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/b88e50c56ce30a324a39ecfd7446ee67",
+      "tribes": [
+        "知本"
+      ],
+      "year": "1993",
+      "indigenous_term": "bailan",
+      "summary": "知本採集的哄睡童謠；與同系列初鹿、南王及賓朗村三筆典藏分開保存。",
+      "notes": "1993為出版年，非確定錄音年；錄製吳榮順。未直接聽辨，媒體權利未核。與M0904318是否同曲或同錄音待辨。",
+      "dialect": null,
+      "period": "1993出版",
+      "context": "非祭儀童謠",
+      "evidence_status": "source_text_read",
+      "audio_observed": false
+    },
+    {
+      "category": "songs",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "song_record",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0000398",
+      "title": "祝福生小孩之歌",
+      "source_identifier": "M0000398",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/9e8e2c117c4b30905adc190b9abe3e43",
+      "tribes": [
+        "南王"
+      ],
+      "year": "1994",
+      "indigenous_term": null,
+      "summary": "南王採集的出生祝賀生活歌謠；館方分類為非儀式音樂，與哄睡童謠分開。",
+      "notes": "異名祝賀生小孩歌、祝賀生女孩歌。鄭愛枝主唱，陸秀蘭、吳大妹演唱；許常惠錄製。1994為出版年，非確定錄音年。未聽辨，媒體權利未核。",
+      "dialect": null,
+      "period": "1994出版",
+      "context": "非儀式生活歌謠",
+      "evidence_status": "source_text_read",
+      "audio_observed": false
+    },
+    {
+      "id": "L-PAR-D99EPH3OOJ",
+      "category": "language",
+      "title": "卑南族兒歌 從搖籃唱起的文化之流",
+      "institution": "PAR 表演藝術雜誌",
+      "source_url": "https://par.npac-ntch.org/tw/article/doc/D99EPH3OOJ",
+      "source_identifier": "D99EPH3OOJ",
+      "record_type": "cultural_linguistic_article",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2010-02出版",
+      "context": "建和採集搖籃歌及兒歌文化分類",
+      "summary": "Lengc Ruvudun於第206期記錄建和哄睡歌名稱maanen；文章另區分Senay da lalakan（日常兒歌、遊戲歌）與Senay da takuvaluvan（少年祭儀歌謠）。與南王林志興2014文獻的maenen、snay Da lalak及snay Da takubakuban對照，保留各來源形式，不逕定現行正字或相同語別。",
+      "evidence_status": "source_text_read",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-07",
+      "notes": "建和為搖籃歌採集地；其他分類詞語的精確語別仍待核。僅保存書目、短摘要與術語，不轉載歌詞、祭文或樂譜。未聽辨。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "R-IHC-186",
+      "finding": "南王文獻的maenen與建和採集文章的maanen均指哄睡相關歌謠；與館藏bailan的語義及正字關係未確定。兩份文獻的兒歌分類觀點有差異，均保留。",
+      "source_url": "https://par.npac-ntch.org/tw/article/doc/D99EPH3OOJ",
+      "evidence_status": "cross_source_comparison",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "M0000081與M0904318的曲目及錄音關係",
+    "四語別正字及真人發音",
+    "分項媒體權利及文化許可",
+    "出生祝賀歌的具體表演情境及旋律"
+  ]
+}
