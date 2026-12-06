@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "task": "culture",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-085814-r20-woodcraft",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-BOCH-20260522000001",
+      "category": "history",
+      "title": "卑南族tu'tu'木雕",
+      "institution": "文化部文化資產局",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20260522000001&indexCode=BOCH_CountryCulture_42",
+      "source_identifier": "20260522000001；文授資局傳字第11530048321號",
+      "record_type": "traditional_craft_registration",
+      "summary": "建和部落持續傳承的卑南族木雕工藝，2026年5月8日公告登錄為重要傳統工藝，認定Haku哈古（陳文生）為保存者。",
+      "tribes": [
+        "建和"
+      ],
+      "year": "2026-05-08",
+      "indigenous_term": "tu'tu'",
+      "text_license": null,
+      "media_license": null,
+      "notes": "文化資產紀錄、行政院公報第32卷第83期公告及臺東縣文化處原頁交叉核對；審議與正式公告日期分開。公報文字可讀，兩頁圖版取得失敗。工藝記載包含建築與日用器物，具跨文化交流歷史，不以風格相似等同族群歸屬。保存者認定不等於素材授權。"
+    }
+  ],
+  "evidence": [
+    {
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032083/ch05/type3/gov46/num12/Eg.pdf",
+      "identifier": "第032卷第083期，2026-05-11，文授資局傳字第11530048321號",
+      "text_observed": true,
+      "page_images_observed": false
+    },
+    {
+      "url": "https://culture.taitung.gov.tw/voice/%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2%E2%94%80%E5%8D%91%E5%8D%97%E6%97%8F%E5%BB%BA%E5%92%8C%E9%83%A8%E8%90%BD%EF%BC%88kasavakan%EF%BC%89%E6%9C%A8%E9%9B%95",
+      "text_observed": true,
+      "video_observed": false
+    },
+    {
+      "url": "https://www.cna.com.tw/news/acul/202605190300.aspx",
+      "text_observed": true
+    }
+  ],
+  "coverage": [
+    {
+      "topic": "工藝登錄與當代傳承",
+      "status": "registration_verified"
+    },
+    {
+      "topic": "PYL文化專詞",
+      "status": "text_only",
+      "dialect": "建和",
+      "source": "行政院公報公告表",
+      "term": "tu’etu’ da kawi na Pinuyumayan",
+      "audio_observed": false
+    },
+    {
+      "topic": "歌謠既有索引複查",
+      "status": "no_new_record",
+      "source_identifiers": [
+        "M0904304",
+        "dacm201401_sr08"
+      ]
+    }
+  ],
+  "corrections": [
+    "2023地方保存者認定、2025-12-17審議、2026-05-08公告與2026-05-11公報分開；公開工藝登錄不授權重製作品。"
+  ],
+  "open_questions": [
+    "公告PDF圖版未能取得，木雕原物、工藝動作、文化資格與素材權利仍待核。既有歌謠未聽辨，不另增索引。"
+  ]
+}
