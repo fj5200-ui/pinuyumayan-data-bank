@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "task": "songs",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-080054-r19-songs",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0904302",
+      "category": "songs",
+      "title": "南王卑南族休閒歌謠",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/2ce293d98809946a230d8091e2822c05",
+      "source_identifier": "M0904302",
+      "record_type": "recording_catalog",
+      "summary": "南王採集的休閒歌謠錄音目錄，館載演唱者高月英，呂炳川錄音，使用情境為一般休閒而非據演唱者身分推定的祭儀歌。",
+      "tribes": [
+        "南王"
+      ],
+      "year": null,
+      "indigenous_term": null,
+      "notes": "原頁已讀，呂炳川教授音像資料數位化計畫第一期。未取得錄音、未聽辨，不推定旋律、演唱方式或年代；原音、文字及文化利用權利未知。",
+      "dialect": null,
+      "period": null,
+      "context": "一般休閒歌謠",
+      "evidence_status": "source_text_verified"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0904316",
+      "category": "songs",
+      "title": "南王卑南族漢人旋律童謠",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/0fa813a77b4873d548b47b3afc7283a9",
+      "source_identifier": "M0904316",
+      "record_type": "cross_cultural_game_song_catalog",
+      "summary": "南王採集之卑南語遊戲童謠目錄，館方指出曲調源自漢族歌謠，與猜拳及手指遊戲相伴。",
+      "tribes": [
+        "南王"
+      ],
+      "year": null,
+      "indigenous_term": null,
+      "notes": "原頁已讀，呂炳川錄音。僅作跨文化交流與語言遊戲索引，不列入原生卑南族傳統曲調清單或祭儀歌謠；未聽辨旋律，未取得文化或錄音授權。館載相對時間不能轉為確定採錄年。",
+      "dialect": null,
+      "period": null,
+      "context": "跨文化遊戲童謠",
+      "evidence_status": "source_text_verified"
+    }
+  ],
+  "corrections": [
+    "演唱者的身分不能單獨作為祭儀歌曲分類依據。",
+    "語言、採集地與旋律來源分開，M0904316不列為原生傳統曲調。"
+  ],
+  "coverage": [
+    {
+      "domain": "songs",
+      "component": "南王休閒與遊戲歌謠",
+      "state": "兩筆目錄原頁已讀，音訊未取得"
+    }
+  ],
+  "open_questions": [
+    "核實實際採錄年、語別、歌曲名稱、時間碼、旋律及錄音權利；尚無直接聽辨。"
+  ]
+}
