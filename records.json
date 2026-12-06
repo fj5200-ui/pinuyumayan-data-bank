@@ -4553,5 +4553,69 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "category": "songs",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "record_type": "song_record",
+    "year": "1993",
+    "indigenous_term": "bailan",
+    "text_license": null,
+    "media_license": "錄音 m0000082_sr01.mp3：CC BY-NC-SA 3.0 TW（館頁標示）；歌詞圖件：著作權利所有",
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TMI-M0000082",
+    "title": "搖籃歌（二）",
+    "source_identifier": "M0000082",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/cbfb137760be73ee6f3b2158af4074c3",
+    "tribes": [
+      "初鹿"
+    ],
+    "summary": "林秀玉演唱的生活童謠。館方分析其曲調呈日本陰旋法特徵；殖民時期影響僅為待考解釋。",
+    "notes": "1993為出版年，非確定錄音年。錄製吳榮順，出版風潮有聲出版。僅讀館方文字與權利標示，未聽音訊；語別未核定。"
+  },
+  {
+    "category": "songs",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "record_type": "song_record",
+    "year": "1993",
+    "indigenous_term": "bailan",
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TMI-M0000083",
+    "title": "搖籃歌（三）",
+    "source_identifier": "M0000083",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/551d5d20845761ca7428def2aa87a633",
+    "tribes": [
+      "南王"
+    ],
+    "summary": "南王婦女演唱的非祭儀童謠；館方記錄三段結構，後兩段相同，整體反覆四次。",
+    "notes": "1993為出版年，錄製吳榮順，出版風潮有聲出版。未直接聽辨，音訊及歌詞權利未核。"
+  },
+  {
+    "category": "songs",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "record_type": "song_record",
+    "year": "1993",
+    "indigenous_term": "bailan",
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TMI-M0000084",
+    "title": "搖籃歌（四）",
+    "source_identifier": "M0000084",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/9f74c2ce604cf2a7e4db90390cefb31a",
+    "tribes": [],
+    "summary": "賓朗村婦女演唱的生活童謠；館方分析為兩樂句基本曲調，含半音級進，整體仍屬五聲音階範圍。",
+    "notes": "採集地原載賓朗村；不據此逕定上、下賓朗或語別。1993為出版年，錄製吳榮順，出版風潮有聲出版。未直接聽辨，媒體權利未核。"
   }
 ]
