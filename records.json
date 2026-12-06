@@ -4049,5 +4049,51 @@
     "source_identifier": "20170010633",
     "summary": "長368、寬15.3公分；平織毛線長帶，端部以經線搓成流蘇。",
     "notes": "與20170010632為不同館藏，描述相近，非獨立田野互證。部落、語別未定，未目視原圖。"
+  },
+  {
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "category": "songs",
+    "record_type": "audio_catalog",
+    "tribes": [
+      "知本",
+      "建和"
+    ],
+    "year": "2007年度採集計畫；錄音日期未載",
+    "indigenous_term": "Senay",
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TMI-M0907617",
+    "title": "Senay(2)",
+    "source_identifier": "M0907617",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/41a14add272d9b045ae9b7b66ee1a5c6",
+    "summary": "館方分析一般慶典題材的填詞歌謠，歌與舞形成語義呼應，並有句中及句間聲韻設計。",
+    "notes": "建和部落老人會演唱；陀沅錄採譜、洪渟嵐翻譯。知本及建和為採集地標引，不等於兩部落皆演唱。未取得原音、樂譜或再利用許可。"
+  },
+  {
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "category": "songs",
+    "record_type": "audio_catalog",
+    "tribes": [
+      "知本",
+      "建和"
+    ],
+    "year": "2007年度採集計畫；錄音日期未載",
+    "indigenous_term": "Senay",
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TMI-M0907618",
+    "title": "Senay(3)",
+    "source_identifier": "M0907618",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/d09afdd5cfabc14339847dedd3a042b3",
+    "summary": "館方描述以建和部落為題的對句歌謠，透過相配形容詞加強讚美。",
+    "notes": "建和老人會演唱；陀沅錄採譜、洪渟嵐翻譯。採集地與演唱群分列。未取得原音、樂譜或再利用許可。"
   }
 ]
