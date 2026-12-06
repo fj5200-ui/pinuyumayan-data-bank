@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "task": "PVC/PYL 披肩用法與織布傳承影音",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-2104-r32",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-IOE-OPENMUSEUM-8476",
+      "category": "clothing",
+      "title": "男子披肩",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/74bf6c4941a9e2c5fee09c45dae6289c",
+      "source_identifier": "8476",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "year": "2003-12",
+      "indigenous_term": null,
+      "summary": "南王採集的男子披肩，採織與縫合構成，中央幾何紋帶、兩側貼布及上端兩條固定帶。館載91×132公分，綁帶約33×2公分。",
+      "notes": "2004年2月入藏；館載作者高春月。僅讀文字，尚未目視原圖或實穿。文獻另列40105男子披肩，同採集地與月份但識別碼不同，待館方確認對應；不等同少年畢業披肩。",
+      "status": "source_verified",
+      "dialect": null,
+      "period": "2003-12",
+      "context": "男子披肩實物目錄",
+      "evidence_status": "source_text_read"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TTCULT-LOOM-LhDBdx76SV0",
+      "category": "history",
+      "title": "臺東縣文化資產─卑南族傳統織布技藝（tenun）",
+      "institution": "臺東縣政府文化處",
+      "source_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "source_identifier": "LhDBdx76SV0",
+      "record_type": "public_video_index",
+      "tribes": [
+        "下賓朗",
+        "南王"
+      ],
+      "year": null,
+      "indigenous_term": "tenun",
+      "summary": "官方影音簡介記錄下賓朗織藝傳承及工具改良，包含織紋組織圖、垂腿式地織機和高織機的當代應用。",
+      "notes": "2024年地方保存者認定及2025年中央登錄已有獨立文化資產索引；此筆是不同影音資料。官方簡介已讀；影片公開播放器運作及60秒定位通過，未直接辨識影像或音聲，未保存媒體。現代改良不當作歷史原型。",
+      "status": "source_verified",
+      "dialect": null,
+      "period": null,
+      "context": "當代織藝傳承與工具改良",
+      "evidence_status": "source_text_and_playback_verified_no_media_observed",
+      "playback": {
+        "metadata_access": true,
+        "browser_access": true,
+        "playback_verified": true,
+        "timestamp_verified": true,
+        "requested_timestamp_s": 60,
+        "observed_player_times_s": [
+          64.866322,
+          68.766403
+        ],
+        "decoded_frames": [
+          300,
+          417
+        ],
+        "visual_observed": false,
+        "audio_observed": false,
+        "frame_capture": false,
+        "media_saved": false,
+        "checked_at": "2026-12-06T21:05:53+08:00"
+      }
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-06",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-IOE-FM29-01-P59-SHOULDER-CONTEXT",
+      "category": "language",
+      "title": "披肩與外裙的部落用法補證",
+      "institution": "中央研究院民族學研究所",
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?CN=PCID&CNV=PDF&MSID=1&Menuid=530404247153600426&Pname=FM29-01.pdf&Siteid=530164240637641451&TB=PeriodicalsContent&fd=Periodicals_PDF#page=59",
+      "source_identifier": "FM29-01:印刷頁59",
+      "record_type": "literature_evidence_index",
+      "tribes": [
+        "南王",
+        "知本",
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2023出版",
+      "context": "余明旂《卑南族的織布技藝：從過去到當代》",
+      "summary": "文獻區分男子披肩與女性外裙或包覆長衣的使用情境，記錄南王及知本、建和的不同穿著方式。",
+      "terms": [
+        {
+          "form": "irabit dra mainayan",
+          "meaning": "男子披肩",
+          "context": "文獻所列南王採集品"
+        },
+        {
+          "form": "pinaliwsan",
+          "meaning": "包覆長衣",
+          "context": "文獻記載知本與建和少女及新婚女性"
+        }
+      ],
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "不視為四語別完整正字；不將文獻40105與館藏8476直接合併，未完成原圖或真人發音核對。"
+    }
+  ],
+  "corrections": [
+    {
+      "finding": "地織機及高織機當代改良與歷史器物分開；不把播放器解碼當作視聽辨讀。"
+    },
+    {
+      "finding": "既有R21已涵蓋tatavu等護腿布術語及文獻館藏編號疑義；本輪不重複計入。史前館20040100105仍轉址，暫不新增。"
+    },
+    {
+      "finding": "男子披肩8476與論文40105可能相關，未確認標本編號映射；不重複計算為兩件新實物。"
+    }
+  ],
+  "open_questions": [
+    "館藏8476圖像授權、原始圖版與人體穿著方式。",
+    "核對40105與8476編號關聯；女用護腿5234與文獻40068之關聯待確認。",
+    "PDF第5與62頁原始圖版擷取失敗；披肩語詞正字與真人發音待確認。",
+    "織布影音尚未確認影格擷取或再利用權，僅保存公開索引及文字摘要。"
+  ]
+}
