@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "task": "PVC 歷史南王女裝與披肩影像補證；建和木雕地方登錄",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-2159-r33",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "C-IOE-2823",
+      "category": "clothing",
+      "title": "女用上衣",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/7cf5ee2efd836f9bd638fafe18278734",
+      "source_identifier": "2823",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "year": "1957-03",
+      "indigenous_term": null,
+      "summary": "1957年3月南王蒐藏的藍色女上衣，館載右衽、五個帶形穿鼻扣、領襟袖端裝飾及衣脅開衩；長26、寬39、袖長40公分。",
+      "notes": "李亦園蒐藏；館載麻質、織繡。僅文字證據，未核對原圖、實穿、年齡與婚姻資格。",
+      "dialect": null,
+      "period": "1957-03",
+      "context": "歷史服飾典藏",
+      "evidence_status": "source_text_read"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "C-IOE-2822",
+      "category": "clothing",
+      "title": "女用外裙",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/ca49928f069d5547f276545fdc2696c9",
+      "source_identifier": "2822",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "year": "1957-03",
+      "indigenous_term": null,
+      "summary": "1957年3月南王蒐藏外裙，藍底格紋白花布，兩側各接17公分藍布；館載73×120公分、棉麻材質。",
+      "notes": "李亦園蒐藏；未見原圖、實穿或婚姻身分證據。與19930200025不同典藏件。",
+      "dialect": null,
+      "period": "1957-03",
+      "context": "歷史服飾典藏",
+      "evidence_status": "source_text_read"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "OGDL 1.0（內容描述）",
+      "media_license": "僅限該平台有限度公開瀏覽",
+      "id": "H-BOCH-20240112000001",
+      "category": "history",
+      "title": "卑南族建和部落(Kasavakan)木雕",
+      "institution": "文化部文化資產局／臺東縣政府",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20240112000001&indexCode=BOCH_CountryCulture_42",
+      "source_identifier": "20240112000001",
+      "record_type": "traditional_craft_registration",
+      "tribes": [
+        "建和"
+      ],
+      "year": "2023-01-12",
+      "indigenous_term": null,
+      "summary": "建和木雕地方登錄資料記錄會所立柱、日用器物的線形裝飾與當代傳承；2023年1月12日登錄，11月29日變更紀錄。",
+      "notes": "與2026年中央重要傳統工藝登錄為不同行政紀錄，非兩種獨立工藝；原始媒體不轉載。地方公告文號依平台原載，待核原件。",
+      "dialect": null,
+      "period": "2023-01-12",
+      "context": "地方文化資產登錄",
+      "evidence_status": "source_text_read"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "C-NMP-19930300021",
+      "finding": "館方原始正反兩張縮圖實際目視：正面紅底中央多彩紋帶、左右深色花點布邊、下方紅布邊，反面印花布及中央縫線，上角彩色繫帶；館載左右織片分別製作再接縫，紋樣可能不完全相接。非人體實穿；不當少年畢業披肩直接正例。",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MRMSMLMD",
+      "image_urls": [
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930300021_0001.JPG",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930300021_0002.jpg"
+      ],
+      "text_license": "CC BY",
+      "media_license": "CC BY-NC",
+      "images_observed": 2
+    },
+    {
+      "related_id": "C007",
+      "finding": "19930200025 原始館藏另載 lrabit dra babayan，南王方布的男女用途區分；為既有來源補證，不重複新增物件。",
+      "source_url": "https://plaza.openmuseum.tw/muse/digi_object/8e22e27064f047ae0ceac6287ea65bcd"
+    },
+    {
+      "related_id": "H-BOCH-20260522000001",
+      "finding": "既有R20已收錄中央公告及建和語名稱；本輪新增地方登錄，中央公告不重複。"
+    }
+  ],
+  "open_questions": [
+    "1957年兩件女裝原始圖像及穿著者資格待核；不由顏色推定婚姻。",
+    "披肩實穿及8476與40105對應仍待核；PDF原始圖版取用失敗。",
+    "地方登錄原公告與變更內容待核；文化及圖像利用權另審。"
+  ]
+}
