@@ -4226,5 +4226,50 @@
     "summary": "台東縣原住民主體文化發展協會的小米育種計畫成果展結合種原保全、農事知識傳承及產品研發。",
     "notes": "2026-06-21刊登；歸入當代文化復振而非祭儀。部落歸屬未逐一確定；不將報導的全臺種原數視為卑南族數量。",
     "status": "source_verified"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-IOE-OPENMUSEUM-8476",
+    "category": "clothing",
+    "title": "男子披肩",
+    "institution": "中央研究院民族學研究所博物館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/74bf6c4941a9e2c5fee09c45dae6289c",
+    "source_identifier": "8476",
+    "record_type": "museum_object",
+    "tribes": [
+      "南王"
+    ],
+    "year": "2003-12",
+    "indigenous_term": null,
+    "summary": "南王採集的男子披肩，採織與縫合構成，中央幾何紋帶、兩側貼布及上端兩條固定帶。館載91×132公分，綁帶約33×2公分。",
+    "notes": "2004年2月入藏；館載作者高春月。僅讀文字，尚未目視原圖或實穿。文獻另列40105男子披肩，同採集地與月份但識別碼不同，待館方確認對應；不等同少年畢業披肩。",
+    "status": "source_verified"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-TTCULT-LOOM-LhDBdx76SV0",
+    "category": "history",
+    "title": "臺東縣文化資產─卑南族傳統織布技藝（tenun）",
+    "institution": "臺東縣政府文化處",
+    "source_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+    "source_identifier": "LhDBdx76SV0",
+    "record_type": "public_video_index",
+    "tribes": [
+      "下賓朗",
+      "南王"
+    ],
+    "year": null,
+    "indigenous_term": "tenun",
+    "summary": "官方影音簡介記錄下賓朗織藝傳承及工具改良，包含織紋組織圖、垂腿式地織機和高織機的當代應用。",
+    "notes": "2024年地方保存者認定及2025年中央登錄已有獨立文化資產索引；此筆是不同影音資料。官方簡介已讀；影片公開播放器運作及60秒定位通過，未直接辨識影像或音聲，未保存媒體。現代改良不當作歷史原型。",
+    "status": "source_verified"
   }
 ]
