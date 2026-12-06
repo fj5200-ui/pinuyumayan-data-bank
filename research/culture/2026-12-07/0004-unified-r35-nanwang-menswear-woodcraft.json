@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "task": "PVC 南王歷史男子服飾與文化木工藝；既有西群教材及木杵補證",
+  "research_date": "2026-12-07",
+  "batch_id": "20261207-0004-r35",
+  "records": [
+    {
+      "institution": "中央研究院民族學研究所博物館",
+      "category": "clothing",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "year": "1957-03",
+      "indigenous_term": null,
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-IOE-2819",
+      "title": "男上衣",
+      "source_identifier": "2819",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/8f68be39b38b7c2f3decc945f9dbdef8",
+      "summary": "黑色有袖上衣，右衽、藍色襟袖收邊，側面開衩；館載長37、寬41.5、袖長42.5公分。",
+      "notes": "李亦園1957年3月蒐藏；館載六處穿鼻扣，背中及前襟有繡線。原圖、穿著資格與階級未核，不當成當代少年藍衣。",
+      "dialect": null,
+      "period": "1957-03（蒐藏）",
+      "context": "歷史服飾",
+      "evidence_status": "source_text_read"
+    },
+    {
+      "institution": "中央研究院民族學研究所博物館",
+      "category": "clothing",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "year": "1957-03",
+      "indigenous_term": null,
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-IOE-2820",
+      "title": "男用吊褲",
+      "source_identifier": "2820",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/c2ed88daad98d04446c30665cf100d3f",
+      "summary": "紅色裝飾為主的男子吊褲，白麻腰帶、每腿兩對白色綁帶；館載長80、腰寬70、腿寬34.2公分。",
+      "notes": "李亦園1957年3月蒐藏；尺寸屬館藏個件。繫帶位置、實際前後遮覆與穿戴資格需實物及實穿核對。",
+      "dialect": null,
+      "period": "1957-03（蒐藏）",
+      "context": "歷史服飾",
+      "evidence_status": "source_text_read"
+    },
+    {
+      "institution": "中央研究院民族學研究所博物館",
+      "category": "clothing",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "year": "1957-03",
+      "indigenous_term": null,
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-IOE-2825",
+      "title": "男用短褲",
+      "source_identifier": "2825",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/5a125c5aef1c438a3a5400826ab1ffa6",
+      "summary": "黑棉布短褲，褲口及臀部中央有彩色刺繡；館載長45.6、腰圍116、腿寬29公分。",
+      "notes": "李亦園1957年3月蒐藏；不與後敞褲合為同一件。原圖、紋樣權利及穿戴身分待核。",
+      "dialect": null,
+      "period": "1957-03（蒐藏）",
+      "context": "歷史服飾",
+      "evidence_status": "source_text_read"
+    },
+    {
+      "id": "CRAFT-NMP-19970400022",
+      "category": "craft",
+      "title": "警鈴",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "19970400022",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MEMIM7ME",
+      "record_type": "museum_object",
+      "tribes": [
+        "下建和（館載採集地）"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "會所器物與木雕",
+      "summary": "木雕、皮革與鐵組合的會所警鈴；與服飾臀鈴不同類。",
+      "evidence_status": "source_text_read",
+      "text_license": "CC BY",
+      "media_license": "CC BY-NC",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-07",
+      "notes": "館藏尺寸欄木雕長13公分，描述欄插柄長21公分；保留差異，不自行確定尺寸，未目視原圖；不推廣為全族制度。"
+    },
+    {
+      "id": "CRAFT-KMFA-02992",
+      "category": "craft",
+      "title": "卑南族鞦韆祭",
+      "institution": "高雄市立美術館",
+      "source_identifier": "02992",
+      "source_url": "https://collections.culture.tw/kmfa_collectionsweb/collection.aspx?GID=M4MRM7ME",
+      "record_type": "artwork_catalog",
+      "tribes": [],
+      "dialect": null,
+      "period": "1997",
+      "context": "當代文化藝術表現",
+      "summary": "初光復1997年以南洋冰片木製作的祭典題材浮雕，館載60×163×5.5公分。",
+      "evidence_status": "source_text_read",
+      "text_license": null,
+      "media_license": "view_only",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-07",
+      "notes": "藝術詮釋與實際祭儀田野記錄分開；未目視原圖，未確認特定部落及年代的儀式程序。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "CRAFT-NMP-20040100116",
+      "finding": "R21原圖未目視缺口：本輪直接辨讀館方三張縮圖；細長握柄、較粗槌端與平底面可辨，槌端使用痕跡與脫穗用途仍依館方推測。",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MEM1M7MW",
+      "image_urls": [
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20040100116_0001.JPG",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20040100116_0002.jpg",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20040100116_0003.jpg"
+      ],
+      "images_observed": 3
+    },
+    {
+      "related_id": "PYL-EP-DC-XIQUN-POLITENESS-FIT-DIRECTION-20261205",
+      "finding": "既有2014西群高中版新增第3頁原圖複核。人稱表區別兩種第一人稱複數並列不同所有形式；不能由教材的中文標籤直接裁定完整格位及依附語法，需例句與2024正字複核。",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/40_senior_book.pdf#page=3",
+      "dialect": "西群",
+      "evidence_status": "original_pdf_page_observed",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "歷史男裝原圖、階級、穿戴及紋樣權利未確認。",
+    "警鈴兩個尺寸欄位差異待館方核對。",
+    "西群2026詞表未取得；未聽辨真人音訊。"
+  ],
+  "coverage": {
+    "clothing": "source_text_read",
+    "craft": "source_text_read_and_existing_object_thumbnails",
+    "language": "existing_source_new_page_observed",
+    "audio": "not_observed"
+  }
+}
