@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-125635-r24-pvc",
+  "task": "PVC 男子後敞褲、腰帶及南王藝術作品補證",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY",
+      "media_license": "CC BY-NC",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "year": null,
+      "indigenous_term": null,
+      "evidence_status": "catalog_text_and_original_image_verified",
+      "id": "C-NMP-19930200032",
+      "category": "clothing",
+      "title": "男子後敞褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MDM1MKM2",
+      "source_identifier": "19930200032",
+      "record_type": "museum_object",
+      "context": "男子後敞褲；採集地不詳",
+      "summary": "館載藍棉底、膝踝雙處繫帶與腰帶。五張原始縮圖呈現兩片前側紅色裝飾、背側藍底及腰帶末端織紋和流蘇。",
+      "notes": "所屬族群為卑南族；部落與階級不詳。平放實物非真人穿著，不據此定為特定階級或推定所有褲片顏色。",
+      "image_source_urls": [
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930200032_0001.jpg",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930200032_0002.jpg",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930200032_0003.jpg",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930200032_0004.jpg",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930200032_0005.jpg"
+      ],
+      "visual_observation": "第一圖兩片分腿、紅色長裝飾帶及多彩邊條；第二圖藍色背布、黑白點布邊；第三圖織紋局部；第四、五圖腰帶末端正反及流蘇。"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "部分圖 CC BY-NC；其他未知",
+      "tribes": [],
+      "dialect": null,
+      "period": "1996（購藏）",
+      "year": "1996（館載購藏）",
+      "indigenous_term": "palert",
+      "evidence_status": "catalog_text_verified",
+      "id": "C-NTM-AT003700",
+      "category": "clothing",
+      "title": "男子腰帶",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDM3MDA&SYSUID=13",
+      "source_identifier": "AT003700",
+      "record_type": "museum_object",
+      "context": "男子腰帶，非臀鈴或少年綁腰",
+      "summary": "館載麻質長條腰帶，113×11公分、160克，兩端流蘇，腰間纏繞後左前相繫。",
+      "notes": "部落、語別、正字與真人穿戴待確認。部分館圖標CC BY-NC，其他未見標示，不統一授權；原圖開啟失敗。"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY",
+      "media_license": "CC BY-NC",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "1993（創作）",
+      "year": "1993（創作）",
+      "indigenous_term": null,
+      "evidence_status": "catalog_text_and_original_artwork_image_verified",
+      "id": "C-NMP-19930600004",
+      "category": "clothing",
+      "title": "圖畫（卑南族少女）",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MYMGMLMD",
+      "source_identifier": "19930600004",
+      "record_type": "artwork_catalog",
+      "context": "南王藝術家陳冠年作品；不是實穿照片",
+      "summary": "館方說明南王舊式胸兜內穿，後來亦見外穿。畫中白衣外罩深色胸兜、左腰垂飾及紅裙；衣飾組合與題名不可直接推定婚姻身分。",
+      "notes": "作品原圖已目視；館載作者及作畫地南王，畫中人物具體部落、年代情境及身分未獨立核定。藝術表現非田野影像，背面及繫帶不可由圖推定。",
+      "image_source_url": "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930600004_0001.JPG"
+    }
+  ],
+  "corrections": [
+    "19930200116 館方族群欄為阿美族、採集地花蓮富里，不納入卑南族服飾正例：https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MEM1MPM2",
+    "AT003135-029 館方族群欄為卑南族或阿美族，僅待查，不納入根索引：https://collections.culture.tw/Object?RNO=QVQwMDMxMzUtMDI5&SYSUID=13",
+    "19930200029 臀飾原頁描述涉及卑南族與阿美族，未獲明確族群欄，不當作臀鈴或正例：https://collections.culture.tw/Object?RNO=MTk5MzAyMDAwMjk&SYSUID=16",
+    "繪畫、平放藏品、真人穿戴是不同證據類別；不得以畫作題名或顏色判斷婚姻身分。"
+  ],
+  "open_questions": [
+    "男子後敞褲的實穿、部落與階級；palert語別和正字；南王胸兜內外穿時期、裙裝與文化核定。"
+  ],
+  "coverage": {
+    "catalogs_read": 3,
+    "original_images_observed": 6,
+    "live_wearing_observed": 0
+  }
+}
