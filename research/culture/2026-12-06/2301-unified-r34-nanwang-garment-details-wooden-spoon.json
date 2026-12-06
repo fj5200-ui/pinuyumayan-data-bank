@@ -103,8 +103,13 @@
       "period": null,
       "context": "日用木工藝",
       "summary": "南王採集的未塗漆木匙，匙部葉形，柄部與匙部長度近似；館方以山柑、柚子樹說明一般製匙選材，本件樹種未定。",
-      "notes": "未使用為館方推測。原圖連結轉址，未目視。",
-      "evidence_status": "source_text_read"
+      "notes": "館方推測未使用，並非確定事實。兩張原始館藏縮圖目視：自然淺木色、葉形匙部、較窄柄身與柄端小孔；反面可見匙背弧度。未驗證實際樹種或使用歷史。",
+      "evidence_status": "source_text_and_original_thumbnails_observed",
+      "image_urls": [
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20040100058_0001.JPG",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20040100058_0002.jpg"
+      ],
+      "images_observed": 2
     }
   ],
   "corrections": [
@@ -121,7 +126,7 @@
   ],
   "open_questions": [
     "三件服飾原圖、實穿、身分與現代使用差異待核。",
-    "木匙原圖、樹種與工具使用痕跡待核；不由一般材料推定個件。",
+    "木匙實際樹種與使用歷史待核；原始縮圖已目視，不由一般材料推定個件。",
     "所有素材文化權利、正式公開及AI訓練另審。"
   ],
   "coverage": {
