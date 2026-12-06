@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "task": "R29 南王小米播種復振與婦女除草完工慶來源比較",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-1811-r29-rituals",
+  "records": [
+    {
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-06",
+      "evidence_status": "source_text_read",
+      "id": "R-TITV-194861",
+      "category": "rituals",
+      "title": "Puyuma媽媽小姐參與播種 延續部落小米文化",
+      "institution": "原住民族文化事業基金會／原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/194861",
+      "source_identifier": "194861",
+      "record_type": "news_report",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2026-02-01",
+      "context": "小米播種與文化復振",
+      "summary": "南王婦女於2026年2月1日參與Pubini播種活動，兼具原生種保存與世代傳承目的。報導引述族人指出2004年恢復舉辦。",
+      "notes": "2026-02-04刊登；活動日與刊登日分列。復辦年份仍須獨立來源核實。僅讀文字，不收錄儀式禁忌、原始影音或全文。",
+      "indigenous_term": "Pubini"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-06",
+      "evidence_status": "source_text_read",
+      "id": "R-TITV-10459",
+      "category": "rituals",
+      "title": "卑南族-除草完工祭",
+      "institution": "原住民族文化事業基金會／原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/program/aiyalaeho/10459",
+      "source_identifier": "10459",
+      "record_type": "program_index",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2021-04-12",
+      "context": "婦女除草完工慶教育節目",
+      "summary": "節目簡介以南王婦女農事與文化角色為主，記載不同年齡女性共同參與活動。",
+      "notes": "節目索引非實際觀看；年齡描述不可直接當作個別祭儀正式資格。與臺史博辭條比較，保留參與和正式資格差異。",
+      "indigenous_term": "mugamut"
+    },
+    {
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-06",
+      "evidence_status": "source_text_read",
+      "id": "R-NMTH-WOMEN-1944",
+      "category": "rituals",
+      "title": "卑南族婦女節",
+      "institution": "國立臺灣歷史博物館／臺灣女人",
+      "source_url": "https://women.nmth.gov.tw/?p=1944",
+      "source_identifier": "1944",
+      "record_type": "educational_article",
+      "tribes": [
+        "南王",
+        "下賓朗"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "婦女除草完工慶及母系社會",
+      "summary": "辭條介紹婦女農事合作與代間傳承，並以南王、下賓朗為例。",
+      "notes": "參考2006年出版物；原文並列Musamuda與Mugamut，正式正字、具體部落歸屬及參與資格仍需核對。不將辭條歷史性敘述當作當代全族通則。",
+      "indigenous_term": null
+    }
+  ],
+  "corrections": [
+    "節目記載的活動參與年齡與文化辭條的正式參加資格不得混同；均需依部落、活動與年代另行核定。",
+    "原視2025年既有來源159478、161553作部落及年代比對，不重複計數。"
+  ],
+  "open_questions": [
+    "2004年復辦年份需獨立佐證；播種、除草及收穫的實際歷年時間不可套用全族。",
+    "Musamuda、mugamut、Muhamut拼寫及語別、各部落正式資格需核定；未播放節目或取得媒體授權。"
+  ]
+}
