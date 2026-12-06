@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "task": "PVC 南王1957年綁腰、臀鈴與內裙繡片；木匙工藝及正字交叉查核",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-2301-r34",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "C-IOE-2806",
+      "category": "clothing",
+      "title": "花邊（女用內裙之花邊）",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/321caed0074f7864ed5e5670d7d086fd",
+      "source_identifier": "2806",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "year": "1957-03",
+      "indigenous_term": null,
+      "summary": "南王採集的棉質內裙繡片，43.5×25公分；黑底多色繡紋包含幾何、蛇形及人形構圖。",
+      "notes": "李亦園1957年3月蒐藏。此為獨立花邊，不等於完整內裙，未確認穿戴位置及紋樣文化權利；原圖未目視。",
+      "dialect": null,
+      "period": "1957-03",
+      "context": "歷史服飾典藏",
+      "evidence_status": "source_text_read"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "C-IOE-2821",
+      "category": "clothing",
+      "title": "腰帶",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/b5e6a33c01d0dbf4f1d4bf36c05fd217",
+      "source_identifier": "2821",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "year": "1957-03",
+      "indigenous_term": null,
+      "summary": "南王綠綢腰帶，328×9.2公分，兩條布縫接，兩端以硬紙為芯、包布刺繡並綴彩色流蘇。",
+      "notes": "李亦園1957年3月蒐藏；與順益M103700（1990製、賓朗採集）為不同物件，構造相近而非同一階級或部落穿法證據；原圖未目視。",
+      "dialect": null,
+      "period": "1957-03",
+      "context": "歷史服飾典藏",
+      "evidence_status": "source_text_read"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "C-IOE-2824",
+      "category": "clothing",
+      "title": "帶鈴腰帶",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/4e8a97594a50900abed3c8cec37e5156",
+      "source_identifier": "2824",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "year": "1957-03",
+      "indigenous_term": null,
+      "summary": "南王帶鈴腰帶，24×7.5公分；棉麻布件以多色布條拼縫，下緣皮條串七個銅鈴，兩側另有繫帶。",
+      "notes": "李亦園1957年3月蒐藏；七鈴僅此件館藏紀錄，不是全族固定數量；原圖與實穿未驗證。",
+      "dialect": null,
+      "period": "1957-03",
+      "context": "歷史服飾典藏",
+      "evidence_status": "source_text_read"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY",
+      "media_license": "CC BY-NC",
+      "id": "CRAFT-NMP-20040100058",
+      "category": "craft",
+      "title": "木匙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M2MBMCMW",
+      "source_identifier": "20040100058",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "日用木工藝",
+      "summary": "南王採集的未塗漆木匙，匙部葉形，柄部與匙部長度近似；館方以山柑、柚子樹說明一般製匙選材，本件樹種未定。",
+      "notes": "未使用為館方推測。原圖連結轉址，未目視。",
+      "evidence_status": "source_text_read"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "C008",
+      "finding": "重讀2805館藏：頸帶與綁帶、雙口袋、棉質；與現代胸兜不可直接等同，原圖未目視。",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/92cc0342b7c66e0a8e264750f0a24709"
+    },
+    {
+      "related_id": "PYL-CIP-11300502531-R22-P46-47",
+      "finding": "已重讀2024核定附件第46、47頁原圖；南王lr改ll，其餘三語別lr保留。2020共識建議lh與2021決議及2024核定不同；以核定為準。lrabit僅在確認南王舊制且詞形核實後可提出llabit候選；不改原始記錄，不從irabit直接推定。",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/964B9BFAAA44B32A/B2B42DBDE795CEE4F1902311059684DE-info.html"
+    }
+  ],
+  "open_questions": [
+    "三件服飾原圖、實穿、身分與現代使用差異待核。",
+    "木匙原圖、樹種與工具使用痕跡待核；不由一般材料推定個件。",
+    "所有素材文化權利、正式公開及AI訓練另審。"
+  ],
+  "coverage": {
+    "clothing": "historical_source_text_read",
+    "orthography": "official_pages_46_47_rechecked_existing_R22",
+    "audio": "not_observed"
+  }
+}
