@@ -4271,5 +4271,71 @@
     "summary": "官方影音簡介記錄下賓朗織藝傳承及工具改良，包含織紋組織圖、垂腿式地織機和高織機的當代應用。",
     "notes": "2024年地方保存者認定及2025年中央登錄已有獨立文化資產索引；此筆是不同影音資料。官方簡介已讀；影片公開播放器運作及60秒定位通過，未直接辨識影像或音聲，未保存媒體。現代改良不當作歷史原型。",
     "status": "source_verified"
+  },
+  {
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": null,
+    "media_license": null,
+    "id": "C-IOE-2823",
+    "category": "clothing",
+    "title": "女用上衣",
+    "institution": "中央研究院民族學研究所博物館",
+    "source_url": "https://irp.openmuseum.tw/muse/digi_object/7cf5ee2efd836f9bd638fafe18278734",
+    "source_identifier": "2823",
+    "record_type": "museum_object",
+    "tribes": [
+      "南王"
+    ],
+    "year": "1957-03",
+    "indigenous_term": null,
+    "summary": "1957年3月南王蒐藏的藍色女上衣，館載右衽、五個帶形穿鼻扣、領襟袖端裝飾及衣脅開衩；長26、寬39、袖長40公分。",
+    "notes": "李亦園蒐藏；館載麻質、織繡。僅文字證據，未核對原圖、實穿、年齡與婚姻資格。"
+  },
+  {
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": null,
+    "media_license": null,
+    "id": "C-IOE-2822",
+    "category": "clothing",
+    "title": "女用外裙",
+    "institution": "中央研究院民族學研究所博物館",
+    "source_url": "https://irp.openmuseum.tw/muse/digi_object/ca49928f069d5547f276545fdc2696c9",
+    "source_identifier": "2822",
+    "record_type": "museum_object",
+    "tribes": [
+      "南王"
+    ],
+    "year": "1957-03",
+    "indigenous_term": null,
+    "summary": "1957年3月南王蒐藏外裙，藍底格紋白花布，兩側各接17公分藍布；館載73×120公分、棉麻材質。",
+    "notes": "李亦園蒐藏；未見原圖、實穿或婚姻身分證據。與19930200025不同典藏件。"
+  },
+  {
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": "OGDL 1.0（內容描述）",
+    "media_license": "僅限該平台有限度公開瀏覽",
+    "id": "H-BOCH-20240112000001",
+    "category": "history",
+    "title": "卑南族建和部落(Kasavakan)木雕",
+    "institution": "文化部文化資產局／臺東縣政府",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20240112000001&indexCode=BOCH_CountryCulture_42",
+    "source_identifier": "20240112000001",
+    "record_type": "traditional_craft_registration",
+    "tribes": [
+      "建和"
+    ],
+    "year": "2023-01-12",
+    "indigenous_term": null,
+    "summary": "建和木雕地方登錄資料記錄會所立柱、日用器物的線形裝飾與當代傳承；2023年1月12日登錄，11月29日變更紀錄。",
+    "notes": "與2026年中央重要傳統工藝登錄為不同行政紀錄，非兩種獨立工藝；原始媒體不轉載。地方公告文號依平台原載，待核原件。"
   }
 ]
