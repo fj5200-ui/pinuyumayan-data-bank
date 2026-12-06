@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "task": "PVC後敞褲來源衝突與部落文化活動",
+  "research_date": "2026-12-07",
+  "batch_id": "20261207-0104-r36",
+  "records": [
+    {
+      "source_checked_on": "2026-12-07",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "CC BY-NC（館載四張圖）",
+      "dialect": null,
+      "evidence_status": "source_text_read",
+      "id": "C-TACP-1995.090207.003",
+      "category": "clothing",
+      "title": "後敞褲",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_identifier": "1995.090207.003",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NS4wOTAyMDcuMDAz&SYSUID=121",
+      "record_type": "museum_object",
+      "tribes": [],
+      "period": null,
+      "year": null,
+      "context": "歷史服飾構件",
+      "indigenous_term": null,
+      "summary": "館載133×100公分，深色棉底搭配挑織布、彩色布緣及獨立白麻腰帶。",
+      "notes": "購藏；不以編號推定製作年代。部落、穿著資格、實際前後覆蓋及原圖未核。"
+    },
+    {
+      "source_checked_on": "2026-12-07",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "evidence_status": "source_text_read",
+      "id": "R-TITV-151868",
+      "category": "rituals",
+      "title": "初鹿部落palraus歌舞不間斷 迎接2025新年到來",
+      "institution": "原住民族電視台",
+      "source_identifier": "151868",
+      "source_url": "https://news.ipcf.org.tw/151868",
+      "record_type": "news_report",
+      "tribes": [
+        "初鹿"
+      ],
+      "period": "2024-12-31至2025-01-01",
+      "year": "2025-01-01",
+      "context": "年祭與跨年團聚",
+      "indigenous_term": "palraus",
+      "summary": "報導初鹿跨年歌舞及族人團聚，並記錄部落長者對當地傳承特色的說明。",
+      "notes": "報導文字已讀；未聽辨、未觀看影片。僅保存公開活動索引，不整理限制性程序。"
+    },
+    {
+      "source_checked_on": "2026-12-07",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "evidence_status": "source_text_read",
+      "id": "H-TITV-134260",
+      "category": "history",
+      "title": "建立文化教育場域 卑南龍過脈聚會所落成",
+      "institution": "原住民族電視台",
+      "source_identifier": "134260",
+      "source_url": "https://news.ipcf.org.tw/134260",
+      "record_type": "news_report",
+      "tribes": [
+        "龍過脈"
+      ],
+      "period": "2024-08-03（落成）",
+      "year": "2024-08-06",
+      "context": "會所復振與部落教育",
+      "indigenous_term": null,
+      "summary": "2024年8月3日男子聚會所落成，族人期望藉此延續文化教育。",
+      "notes": "與既有H-IPCF-24072220235992560興建報導屬不同事件階段；未核建築尺寸或影像。"
+    },
+    {
+      "source_checked_on": "2026-12-07",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "evidence_status": "source_text_read",
+      "id": "H-TITV-214863",
+      "category": "history",
+      "title": "新北卑南歲時祭儀登場 桃族人交流展文化",
+      "institution": "原住民族電視台",
+      "source_identifier": "214863",
+      "source_url": "https://news.ipcf.org.tw/214863",
+      "record_type": "news_report",
+      "tribes": [],
+      "period": "2026-11-08",
+      "year": "2026-11-08",
+      "context": "都市族人文化教育與交流",
+      "indigenous_term": null,
+      "summary": "新北樹林卑南族歲時文化活動有桃園族人參與，並展示不同部落的文化元素。",
+      "notes": "都市跨部落展演，不當作單一原鄉祭儀程序或全族統一建築樣式；未觀看影片。"
+    },
+    {
+      "source_checked_on": "2026-12-07",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "部分CC BY-NC、部分僅公開瀏覽，逐圖確認",
+      "dialect": null,
+      "evidence_status": "conflicting_source_fields",
+      "id": "PVC-NTM-AT001670-CONFLICT",
+      "category": "clothing",
+      "title": "男子後敞褲（館藏族群欄位衝突）",
+      "institution": "國立臺灣博物館",
+      "source_identifier": "AT001670",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDE2NzA&SYSUID=13",
+      "record_type": "provenance_review",
+      "tribes": [],
+      "period": null,
+      "context": "族群與採集地查核",
+      "summary": "族群欄及備註列排灣族，描述則指呂家社採集及卑南族知本群，須由館方釐清。",
+      "notes": "不列入卑南族正式根索引，不供人物製圖或文化歸屬推論；館藏描述katring不當獨立語別驗證。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "H-IPCF-24072220235992560",
+      "finding": "新增2024-08-03落成報導，區分興建預期及落成事實。",
+      "source_url": "https://news.ipcf.org.tw/134260"
+    },
+    {
+      "related_id": "C-NTM-AT004226",
+      "finding": "已重讀南王館藏文字；AT001670族群欄位衝突，禁止當成知本群服飾驗收證據。",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDQyMjY&SYSUID=13"
+    }
+  ],
+  "open_questions": [
+    "AT001670館方族群、採集地與描述關係待釐清。",
+    "四張後敞褲原圖入口無法讀取，未完成視覺查驗。",
+    "初鹿活動口述詞彙待官方詞表與真人語音互證。",
+    "全庫去重及文化權利未完成。"
+  ]
+}
