@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "task": "clothing",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-085814-r20-clothing",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-NMP-20043000054",
+      "category": "clothing",
+      "title": "女子胸兜",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MSMZMHMA",
+      "source_identifier": "20043000054",
+      "record_type": "artifact_catalog",
+      "summary": "南王採集的黑底扇形胸兜，具下部口袋、格紋襯布與四角繫帶。",
+      "tribes": [
+        "南王"
+      ],
+      "year": null,
+      "indigenous_term": null,
+      "text_license": "CC BY（館藏頁標示）",
+      "media_license": "CC BY-NC（館藏頁標示）",
+      "notes": "原頁與館方正背兩張200px原始縮圖已讀；前面深色及邊緣、後面格紋襯布、頸部及兩側繩帶可見。細繡線與口袋結構依文字而非縮圖實測。館載歷史穿法含後方交叉繫帶，不能當作所有當代款式或實穿證據；不得據平放照片推斷繫結。圖像未複製。"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-NMTH-2003.012.0079",
+      "category": "clothing",
+      "title": "卑南族女子胸兜",
+      "institution": "國立臺灣歷史博物館",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0079",
+      "source_identifier": "2003.012.0079",
+      "record_type": "artifact_catalog",
+      "summary": "南王採集的白棉底胸兜，黑色緄邊，下方有大小兩層口袋；有頸部與腰部繫帶。",
+      "tribes": [
+        "南王"
+      ],
+      "year": "1895–1965（館方歷史分期，非確切製作年）",
+      "indigenous_term": null,
+      "text_license": null,
+      "media_license": "CC0（館藏圖片標示）",
+      "notes": "原頁文字已讀，未目視原圖。館載尺寸119.6×72.3×1.7cm、48.1g，量測含哪些繫帶未說明，不當作衣身裁片尺寸。館載穿法含背後交叉；現代穿法與部落差異待實穿驗證。CC0不等於文化利用許可。"
+    }
+  ],
+  "evidence": [
+    {
+      "source_identifier": "20043000054",
+      "image_urls": [
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20043000054_0001.jpg",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20043000054_0002.jpg"
+      ],
+      "visual_observed": true,
+      "image_resolution": "200px thumbnail",
+      "observations": "兩面布色不同，頸部及兩側各有繩帶；非實穿照片。"
+    }
+  ],
+  "coverage": [
+    {
+      "topic": "胸兜裁片、正背面及繫帶",
+      "status": "partial_evidence",
+      "verified_artifacts": 2,
+      "visual_observed_artifacts": 1,
+      "worn_observed": false
+    }
+  ],
+  "corrections": [
+    "館藏記述之交叉繫帶不能泛化成所有部落及當代穿法；分開保存構件與實穿證據。"
+  ],
+  "open_questions": [
+    "2003.012.0052 原頁直接讀取失敗，未收錄；兩件已收錄胸兜之實穿、裁片尺度、文化身分及年代待補。"
+  ]
+}
