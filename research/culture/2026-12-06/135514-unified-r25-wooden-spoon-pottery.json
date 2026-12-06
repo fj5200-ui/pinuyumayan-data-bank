@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-135514-r25-craft",
+  "task": "日用木匙與陶壺來源研究",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY",
+      "media_license": "CC BY-NC",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "year": null,
+      "indigenous_term": "idrus / karayup",
+      "id": "CRAFT-NMP-19930100138",
+      "category": "craft",
+      "title": "木匙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRMGMHM2",
+      "source_identifier": "19930100138",
+      "record_type": "museum_object",
+      "context": "日用個人食具；採集地臺東卑南",
+      "summary": "整木製作，紅漆表面，葉形匙部、柄端懸孔與背面中脊；館載名稱idrus或karayup。",
+      "evidence_status": "catalog_text_and_original_image_verified",
+      "notes": "兩張200px原始縮圖目視，確認紅色匙部與柄部輪廓及背面。未實測角度、材料樹種或語別；不把館藏一般角度說明當本件實測值。",
+      "image_source_urls": [
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930100138_0001.JPG",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19930100138_0002.jpg"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": null,
+      "period": "2008-02（目錄記載）",
+      "year": null,
+      "indigenous_term": null,
+      "id": "CRAFT-TELDAP-6670",
+      "category": "craft",
+      "title": "陶壺（家家靈屋）",
+      "institution": "行政院原住民族委員會文化園區管理局",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/43/42/bb.html",
+      "source_identifier": "6670",
+      "record_type": "aggregated_catalog",
+      "context": "公開典藏目錄的生活器物索引",
+      "summary": "目錄將此陶壺歸於卑南族生活盛水器具，具體部落與製作年代不詳。",
+      "evidence_status": "aggregated_catalog_text_verified",
+      "notes": "目錄描述混有排灣、魯凱族陶壺背景；不可移用為卑南族規範。僅保存公開最小索引，原始館方物件頁、圖像及權利未核。與考古學卑南文化不可直接等同。"
+    }
+  ],
+  "corrections": [
+    "木匙館藏名稱與官方各語別詞表分開；陶壺目錄的其他族群敘述不可套用。"
+  ],
+  "open_questions": [
+    "陶壺原始機構來源/部落及權利；木匙語別與真人音文。"
+  ]
+}
