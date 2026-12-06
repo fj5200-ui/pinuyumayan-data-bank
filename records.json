@@ -4337,5 +4337,71 @@
     "indigenous_term": null,
     "summary": "建和木雕地方登錄資料記錄會所立柱、日用器物的線形裝飾與當代傳承；2023年1月12日登錄，11月29日變更紀錄。",
     "notes": "與2026年中央重要傳統工藝登錄為不同行政紀錄，非兩種獨立工藝；原始媒體不轉載。地方公告文號依平台原載，待核原件。"
+  },
+  {
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": null,
+    "media_license": null,
+    "id": "C-IOE-2806",
+    "category": "clothing",
+    "title": "花邊（女用內裙之花邊）",
+    "institution": "中央研究院民族學研究所博物館",
+    "source_url": "https://irp.openmuseum.tw/muse/digi_object/321caed0074f7864ed5e5670d7d086fd",
+    "source_identifier": "2806",
+    "record_type": "museum_object",
+    "tribes": [
+      "南王"
+    ],
+    "year": "1957-03",
+    "indigenous_term": null,
+    "summary": "南王採集的棉質內裙繡片，43.5×25公分；黑底多色繡紋包含幾何、蛇形及人形構圖。",
+    "notes": "李亦園1957年3月蒐藏。此為獨立花邊，不等於完整內裙，未確認穿戴位置及紋樣文化權利；原圖未目視。"
+  },
+  {
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": null,
+    "media_license": null,
+    "id": "C-IOE-2821",
+    "category": "clothing",
+    "title": "腰帶",
+    "institution": "中央研究院民族學研究所博物館",
+    "source_url": "https://irp.openmuseum.tw/muse/digi_object/b5e6a33c01d0dbf4f1d4bf36c05fd217",
+    "source_identifier": "2821",
+    "record_type": "museum_object",
+    "tribes": [
+      "南王"
+    ],
+    "year": "1957-03",
+    "indigenous_term": null,
+    "summary": "南王綠綢腰帶，328×9.2公分，兩條布縫接，兩端以硬紙為芯、包布刺繡並綴彩色流蘇。",
+    "notes": "李亦園1957年3月蒐藏；與順益M103700（1990製、賓朗採集）為不同物件，構造相近而非同一階級或部落穿法證據；原圖未目視。"
+  },
+  {
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": null,
+    "media_license": null,
+    "id": "C-IOE-2824",
+    "category": "clothing",
+    "title": "帶鈴腰帶",
+    "institution": "中央研究院民族學研究所博物館",
+    "source_url": "https://irp.openmuseum.tw/muse/digi_object/4e8a97594a50900abed3c8cec37e5156",
+    "source_identifier": "2824",
+    "record_type": "museum_object",
+    "tribes": [
+      "南王"
+    ],
+    "year": "1957-03",
+    "indigenous_term": null,
+    "summary": "南王帶鈴腰帶，24×7.5公分；棉麻布件以多色布條拼縫，下緣皮條串七個銅鈴，兩側另有繫帶。",
+    "notes": "李亦園1957年3月蒐藏；七鈴僅此件館藏紀錄，不是全族固定數量；原圖與實穿未驗證。"
   }
 ]
