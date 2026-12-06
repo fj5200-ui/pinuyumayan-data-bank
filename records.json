@@ -3527,5 +3527,71 @@
     "year": null,
     "indigenous_term": null,
     "notes": "原頁已讀，呂炳川錄音。僅作跨文化交流與語言遊戲索引，不列入原生卑南族傳統曲調清單或祭儀歌謠；未聽辨旋律，未取得文化或錄音授權。館載相對時間不能轉為確定採錄年。"
+  },
+  {
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-NMP-20043000054",
+    "category": "clothing",
+    "title": "女子胸兜",
+    "institution": "國立臺灣史前文化博物館",
+    "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MSMZMHMA",
+    "source_identifier": "20043000054",
+    "record_type": "artifact_catalog",
+    "summary": "南王採集的黑底扇形胸兜，具下部口袋、格紋襯布與四角繫帶。",
+    "tribes": [
+      "南王"
+    ],
+    "year": null,
+    "indigenous_term": null,
+    "text_license": "CC BY（館藏頁標示）",
+    "media_license": "CC BY-NC（館藏頁標示）",
+    "notes": "原頁與館方正背兩張200px原始縮圖已讀；前面深色及邊緣、後面格紋襯布、頸部及兩側繩帶可見。細繡線與口袋結構依文字而非縮圖實測。館載歷史穿法含後方交叉繫帶，不能當作所有當代款式或實穿證據；不得據平放照片推斷繫結。圖像未複製。"
+  },
+  {
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-NMTH-2003.012.0079",
+    "category": "clothing",
+    "title": "卑南族女子胸兜",
+    "institution": "國立臺灣歷史博物館",
+    "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0079",
+    "source_identifier": "2003.012.0079",
+    "record_type": "artifact_catalog",
+    "summary": "南王採集的白棉底胸兜，黑色緄邊，下方有大小兩層口袋；有頸部與腰部繫帶。",
+    "tribes": [
+      "南王"
+    ],
+    "year": "1895–1965（館方歷史分期，非確切製作年）",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": "CC0（館藏圖片標示）",
+    "notes": "原頁文字已讀，未目視原圖。館載尺寸119.6×72.3×1.7cm、48.1g，量測含哪些繫帶未說明，不當作衣身裁片尺寸。館載穿法含背後交叉；現代穿法與部落差異待實穿驗證。CC0不等於文化利用許可。"
+  },
+  {
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-BOCH-20260522000001",
+    "category": "history",
+    "title": "卑南族tu'tu'木雕",
+    "institution": "文化部文化資產局",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20260522000001&indexCode=BOCH_CountryCulture_42",
+    "source_identifier": "20260522000001；文授資局傳字第11530048321號",
+    "record_type": "traditional_craft_registration",
+    "summary": "建和部落持續傳承的卑南族木雕工藝，2026年5月8日公告登錄為重要傳統工藝，認定Haku哈古（陳文生）為保存者。",
+    "tribes": [
+      "建和"
+    ],
+    "year": "2026-05-08",
+    "indigenous_term": "tu'tu'",
+    "text_license": null,
+    "media_license": null,
+    "notes": "文化資產紀錄、行政院公報第32卷第83期公告及臺東縣文化處原頁交叉核對；審議與正式公告日期分開。公報文字可讀，兩頁圖版取得失敗。工藝記載包含建築與日用器物，具跨文化交流歷史，不以風格相似等同族群歸屬。保存者認定不等於素材授權。"
   }
 ]
