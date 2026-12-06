@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-135514-r25-pvc",
+  "task": "PVC 歷史貼布後敞褲與夾織褲片",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "CC BY-NC",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "year": null,
+      "indigenous_term": null,
+      "id": "C-NMP-19930200031",
+      "category": "clothing",
+      "title": "後敞褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAwMzE&SYSUID=16",
+      "source_identifier": "19930200031",
+      "record_type": "museum_object",
+      "context": "較早式貼布後敞褲館藏",
+      "summary": "館載白棉布裁成雙腿長片與褲頭，彩色貼布、流蘇及褲面銅鈴，腰後打結並在膝下、踝部固定。",
+      "evidence_status": "catalog_text_verified",
+      "notes": "館方族群欄卑南族；部落、年代、資格不詳。褲面銅鈴是本件歷史構件，非當代後腰臀鈴通則；同類貼布形式亦見於阿美族。原圖未能取得，不作實穿或當代製圖模板。"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "CC BY-NC",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "year": null,
+      "indigenous_term": null,
+      "id": "C-NMP-19920100246",
+      "category": "clothing",
+      "title": "後敞褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAxMDAyNDY&SYSUID=16",
+      "source_identifier": "19920100246",
+      "record_type": "museum_object",
+      "context": "夾織褲片與腰帶的歷史館藏",
+      "summary": "館載兩側織紋長條各87.5×11公分，腰帶131×5公分，固定帶約42公分；褲身為對稱構件。",
+      "evidence_status": "catalog_text_verified",
+      "notes": "館載為卑南族男子服飾，部落、年代與資格未定。部分織線脫落、流蘇缺失並有修補車縫；現存缺損不是原始款式。原圖未取得。"
+    }
+  ],
+  "corrections": [
+    "館藏19930200031褲面綴鈴不等於當代臀鈴配戴位置；不同年代/部落/構件不可混套。",
+    "19920500307館方描述形制近阿美族，無明確族群欄，僅保留待查，不納入正例。"
+  ],
+  "open_questions": [
+    "原始圖像、實穿與部落/資格、年代核定"
+  ],
+  "candidates": [
+    {
+      "source_identifier": "19920500307",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjA1MDAzMDc&SYSUID=16",
+      "status": "review_required",
+      "notes": "族群及歷史款式待核，原頁文字已讀，不能作當代服飾正例。"
+    }
+  ]
+}
