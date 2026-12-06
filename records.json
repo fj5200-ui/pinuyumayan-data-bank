@@ -3615,5 +3615,25 @@
     "text_license": null,
     "media_license": null,
     "notes": "已讀開放博物館單件原頁；史前館統合頁與iCloud單件頁無法開啟，未直接目視。與20010200022分屬不同館藏編號，不將同製作者當獨立田野互證。館方所述穿著資格不泛化至當代所有部落。"
+  },
+  {
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": null,
+    "media_license": null,
+    "id": "C-SY-M104001",
+    "category": "clothing",
+    "title": "綁腿",
+    "institution": "順益台灣原住民博物館",
+    "source_url": "https://www.museum.org.tw/collection_detail.php?id=1616&lang=zh-tw",
+    "source_identifier": "M104001",
+    "record_type": "museum_object",
+    "tribes": [],
+    "year": "1990（製作）；1995（收藏）",
+    "indigenous_term": "katring",
+    "summary": "賓朗村採集的女子護腿布，30×29公分。中央刺繡區與兩側彩色貼布相接，四角繫帶；背面為花布。館方記載配對件M104002。",
+    "notes": "已讀原頁並目視館方原始正背面合圖；採集地不等同部落或語別，待確認。館載開口朝後，未直接驗證真人實穿；原圖再利用權未核定。"
   }
 ]
