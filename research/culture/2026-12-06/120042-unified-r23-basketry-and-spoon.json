@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-120042-r23-120042-unified-r23-basketry-and-spoon",
+  "task": "日用編器及知本木匙",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY（館載文字）",
+      "media_license": "CC BY-NC（館載圖檔）",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": null,
+      "year": null,
+      "indigenous_term": null,
+      "id": "K-NMP-19940200178",
+      "category": "crafts",
+      "title": "藤籃",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MAMSMCMD",
+      "source_identifier": "19940200178",
+      "record_type": "artifact_catalog",
+      "context": "日用編器",
+      "summary": "南王採集的淺圓藤籃，籃口加固並設四個提耳，館方記載供搬運或吊掛。",
+      "notes": "兩張原始縮圖目視；上視圖可見四個提耳與密編底面。正面見低矮籃壁。未量測尺寸或驗證實際用途。",
+      "evidence_status": "catalog_text_and_original_image_verified",
+      "image_source_urls": [
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19940200178_0001.JPG",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/19940200178_0002.jpg"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "第一圖CC BY-NC；第二至四圖僅限公開瀏覽",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": null,
+      "year": null,
+      "indigenous_term": null,
+      "id": "K-NTM-AT003997",
+      "category": "crafts",
+      "title": "木匙",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MDMR0BM6",
+      "source_identifier": "AT003997",
+      "record_type": "artifact_catalog",
+      "context": "個人飲食用具",
+      "summary": "知本採集的素面木匙，長150毫米，以整木削製，柄與匙部成一體。",
+      "notes": "原頁名稱欄iros、敘述欄idrus，保留兩種來源拼寫，不自行正字化。原圖讀取失敗。",
+      "evidence_status": "catalog_text_verified",
+      "indigenous_term_variants": [
+        "iros",
+        "idrus"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "僅限公開瀏覽",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "year": null,
+      "indigenous_term": null,
+      "id": "K-TCFM-20170010383",
+      "category": "crafts",
+      "title": "藤編籠",
+      "institution": "臺中市纖維工藝博物館",
+      "source_url": "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=MEM6MHMD",
+      "source_identifier": "20170010383",
+      "record_type": "artifact_catalog",
+      "context": "有蓋收納編器",
+      "summary": "館載18公分立方尺寸的有蓋藤編器，器身與蓋均採螺旋密編，口緣編成辮狀，紅褐色與植物染處理有關。",
+      "notes": "館載卑南族；未提供部落，原圖未目視。用途為館方一般性說明，不確認此件實際收藏物。",
+      "evidence_status": "catalog_text_verified"
+    }
+  ],
+  "corrections": [
+    "日用工藝獨立研究，不擴充現有四分類根schema；木匙館方同頁兩種族語寫法待核。"
+  ],
+  "open_questions": [
+    "木匙語別與正字、器具實穿/使用情境、原始圖片及文化利用"
+  ],
+  "coverage": {
+    "source_pages_read": 3,
+    "original_images_observed": 2
+  }
+}
