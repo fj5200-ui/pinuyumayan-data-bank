@@ -4701,5 +4701,25 @@
     "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMzQ%3D&SYSUID=16",
     "summary": "館方記載知本花環稱aputr，並敘述贈戴花環的生命禮俗及節慶情境。",
     "notes": "知本為詞彙語境，非確定採集地。館方對Miabutan階段佩戴花環的說法與南王使用者規範及其他來源存在差異，不作跨部落服飾規則；未直接辨讀原圖。"
+  },
+  {
+    "id": "C-SHUNYI-M131900",
+    "category": "clothing",
+    "title": "花環",
+    "institution": "順益台灣原住民博物館",
+    "source_url": "https://www.museum.org.tw/collection_detail.php?id=1649&lang=zh-tw",
+    "record_type": "artifact_catalog",
+    "summary": "館藏直徑方向27×27公分、高7公分，以綠色尼龍編繩連接十一朵人造菊花。原始館照可見彩色花葉與後方繩結。",
+    "tribes": [],
+    "source_identifier": "M131900",
+    "year": null,
+    "indigenous_term": "apurnainupidran",
+    "text_license": null,
+    "media_license": null,
+    "notes": "館方未載來源地或社名。尺寸與花數只適用本件；原圖可瀏覽但重製權未核定。詞形原樣保存，語別與正字未核實。",
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
