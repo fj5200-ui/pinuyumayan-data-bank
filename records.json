@@ -3463,5 +3463,69 @@
     "year": "2019-01-22",
     "indigenous_term": null,
     "notes": "原頁文字已讀，公民報導不是部落官方公告或全族規範；未開啟內嵌影音，不記歌詞、限制傳承程序或具體服飾。不同時期的祭期仍須由部落核定。"
+  },
+  {
+    "text_license": "CC BY（館藏檢索文字標示）",
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "C-NMP-20043100005",
+    "category": "clothing",
+    "title": "男子無袖長衣",
+    "institution": "國立臺灣史前文化博物館",
+    "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MYMBMQMA",
+    "source_identifier": "20043100005",
+    "record_type": "artifact_catalog",
+    "summary": "紅色麻布長衣，館載藍色內襯、無扣繫帶、領袖局部條帶裝飾，背面無織繡裝飾；館方推測為年長男性服裝。",
+    "tribes": [],
+    "year": null,
+    "indigenous_term": null,
+    "notes": "館藏原頁已讀，兩張原始200px縮圖已目視：正面紅色長方形主體、中央開襟、領緣細長彩色條帶；背面大幅素紅，中央可見小片深色痕跡但不能確定成因，不當作紋樣。內襯材質與用途為館載文字，非縮圖實測。部落、身分資格與實穿待證，圖像授權待核。原圖：https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20043100005_0001.JPG 及 https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20043100005_0002.jpg 。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TMI-M0904302",
+    "category": "songs",
+    "title": "南王卑南族休閒歌謠",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://tmi.openmuseum.tw/muse/digi_object/2ce293d98809946a230d8091e2822c05",
+    "source_identifier": "M0904302",
+    "record_type": "recording_catalog",
+    "summary": "南王採集的休閒歌謠錄音目錄，館載演唱者高月英，呂炳川錄音，使用情境為一般休閒而非據演唱者身分推定的祭儀歌。",
+    "tribes": [
+      "南王"
+    ],
+    "year": null,
+    "indigenous_term": null,
+    "notes": "原頁已讀，呂炳川教授音像資料數位化計畫第一期。未取得錄音、未聽辨，不推定旋律、演唱方式或年代；原音、文字及文化利用權利未知。"
+  },
+  {
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-06",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "S-TMI-M0904316",
+    "category": "songs",
+    "title": "南王卑南族漢人旋律童謠",
+    "institution": "國立傳統藝術中心臺灣音樂館",
+    "source_url": "https://openmuseum.tw/muse/digi_object/0fa813a77b4873d548b47b3afc7283a9",
+    "source_identifier": "M0904316",
+    "record_type": "cross_cultural_game_song_catalog",
+    "summary": "南王採集之卑南語遊戲童謠目錄，館方指出曲調源自漢族歌謠，與猜拳及手指遊戲相伴。",
+    "tribes": [
+      "南王"
+    ],
+    "year": null,
+    "indigenous_term": null,
+    "notes": "原頁已讀，呂炳川錄音。僅作跨文化交流與語言遊戲索引，不列入原生卑南族傳統曲調清單或祭儀歌謠；未聽辨旋律，未取得文化或錄音授權。館載相對時間不能轉為確定採錄年。"
   }
 ]
