@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "task": "PVC/PYL 織具構件與專詞比較",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-1958-r31",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "period": null,
+      "tribes": [],
+      "id": "CRAFT-SY-M047000",
+      "category": "craft",
+      "title": "織布機",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=486&lang=zh-tw",
+      "source_identifier": "M047000",
+      "record_type": "museum_object",
+      "context": "水平背帶式織機",
+      "indigenous_term": "tatenunan",
+      "summary": "館載木竹織具組79×69公分。原始合圖可見木板、數支棒、寬刃狀木板、兩支叉端棒、布帶與繩。",
+      "evidence_status": "source_text_and_original_image_observed",
+      "notes": "未見入藏社名；館方說明中的通用操作方式不得直接當作各部落實穿/實作證據。圖像未重新上傳，利用權待核。",
+      "visual_source": "https://www.museum.org.tw/uploads/collections_files/202209050313303737.jpg"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "period": "2017訪談／2023出版",
+      "tribes": [],
+      "id": "PYL-IOE-FM29-01-P14-TOOLS",
+      "category": "language",
+      "title": "織具術語與用途：2017訪談紀錄",
+      "institution": "中央研究院民族學研究所",
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?CN=PCID&CNV=PDF&MSID=1&Menuid=530404247153600426&Pname=FM29-01.pdf&Siteid=530164240637641451&TB=PeriodicalsContent&fd=Periodicals_PDF#page=14",
+      "source_identifier": "FM29-01:印刷頁14，第五節",
+      "record_type": "literature_evidence_index",
+      "context": "余明旂《卑南族的織布技藝：從過去到當代》",
+      "summary": "文獻將織機後腰帶、捲布棒、打緯刀、梭子、隔棒分列；不與服飾腰帶、分經棒或固定板自動合併。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "僅少量術語索引與原創研究註記；圖6、7尚未目視，語別及現行正字未核、無錄音。",
+      "terms": [
+        {
+          "form": "pa’udr",
+          "meaning": "織機腰帶"
+        },
+        {
+          "form": "antip",
+          "meaning": "捲布棒"
+        },
+        {
+          "form": "tratra",
+          "meaning": "打緯刀"
+        },
+        {
+          "form": "liualiuan",
+          "meaning": "梭子"
+        },
+        {
+          "form": "aledangan",
+          "meaning": "隔棒"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "finding": "區分服飾腰帶 paretr 與文獻所列織機腰帶 pa’udr；功能不同，不以中文同名自動合併。隔棒 aladangern／aledangan、打緯板 dada／tratra 保留來源差異，不能據此推定同一語別或同義變體。",
+      "references": [
+        "CRAFT-NMP-20040100104",
+        "CRAFT-NTM-AT003114-001",
+        "C-SY-M103700"
+      ]
+    },
+    {
+      "finding": "2025中央重要傳統工藝登錄已見R02，20043100002長衣已見R14/R19，不重複增加根索引。",
+      "references": [
+        "H-BOCH-20250912000001",
+        "20043100002"
+      ]
+    }
+  ],
+  "open_questions": [
+    "史前館20040100105檢索結果可見但直接頁面轉址，待原始館藏回讀，不新增正式索引。",
+    "核實各語別的工具名稱、織機實際操作影像、館藏圖片利用權。",
+    "PDF第14、15頁圖版擷取失敗；不以文字代替目視。"
+  ],
+  "coverage_delta": [
+    {
+      "area": "PVC 織具",
+      "status": "一件新館藏文字與原圖；未驗證組裝、使用方式或實穿"
+    },
+    {
+      "area": "PYL 文化專詞",
+      "status": "五項來源形式，語別、正字與錄音待核"
+    }
+  ]
+}
