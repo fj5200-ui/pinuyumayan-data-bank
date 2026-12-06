@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "task": "PVC 女子護腿布",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-110424-r22-legging",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "C-SY-M104001",
+      "category": "clothing",
+      "title": "綁腿",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=1616&lang=zh-tw",
+      "source_identifier": "M104001",
+      "record_type": "museum_object",
+      "tribes": [],
+      "year": "1990（製作）；1995（收藏）",
+      "indigenous_term": "katring",
+      "summary": "賓朗村採集的女子護腿布，30×29公分。中央刺繡區與兩側彩色貼布相接，四角繫帶；背面為花布。館方記載配對件M104002。",
+      "notes": "已讀原頁並目視館方原始正背面合圖；採集地不等同部落或語別，待確認。館載開口朝後，未直接驗證真人實穿；原圖再利用權未核定。",
+      "dialect": null,
+      "period": "1990（製作）；1995（收藏）",
+      "context": "女子護腿布；賓朗村採集",
+      "evidence_status": "catalog_text_and_original_image_verified",
+      "image_source_url": "https://www.museum.org.tw/uploads/collections_files/202211060218172660.jpg",
+      "visual_observation": "原圖上方正面中央深底幾何繡帶、兩側紅黃綠條布及深色白點布緣；下方背面橘紅花布。每面見四角桃紅繩。原圖不證明實穿或階級。"
+    }
+  ],
+  "corrections": [
+    "M104001與M104002館方列為一對；本輪僅讀M104001原頁，不另計M104002。賓朗村為採集地，部落/語別未知。"
+  ],
+  "open_questions": [
+    "配對件原頁、真人實穿、個別圖片與文化利用權"
+  ],
+  "coverage": {
+    "clothing": "partial",
+    "visual": "museum_object_only"
+  }
+}
