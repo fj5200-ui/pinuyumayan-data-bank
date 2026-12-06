@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "task": "竹編農具研究",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-110424-r22-crafts",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "CC BY-NC（館方圖檔標示）",
+      "id": "K-NMP-19970600006",
+      "category": "crafts",
+      "title": "竹籃",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NzA2MDAwMDY%3D&SYSUID=16",
+      "source_identifier": "19970600006",
+      "record_type": "artifact_catalog",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "農用編器候選",
+      "summary": "雙竹圈與不規則竹篾網構成碗形籃。館方依形制推測為秧苗搬運器具，可能源自漢人農業交流。",
+      "evidence_status": "catalog_text_verified",
+      "notes": "原始館頁已讀，圖片連結及縮圖存取失敗；用途與文化交流為館方推測，未確認部落、年代及實際使用。"
+    }
+  ],
+  "corrections": [
+    "19940200130背簍已收錄R11，不重複新增。農用竹籃的來源及用途屬館方推測，不作確定事實。"
+  ],
+  "open_questions": [
+    "竹籃原始圖版、採集地、年代、田野互證及文字授權"
+  ],
+  "coverage": {
+    "crafts": "partial"
+  }
+}
