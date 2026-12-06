@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "task": "PYL 人稱與旁語形式的比較",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-165830-r28",
+  "records": [
+    {
+      "id": "PYL-JIANG-2023-P23",
+      "category": "language",
+      "title": "卑南語的人稱標記",
+      "institution": "《語言學論叢》",
+      "source_url": "https://ccj.pku.edu.cn/Article/DownLoad?id=520145026719813&type=ArticleFile",
+      "source_identifier": "江豪文2023年第4期，印刷頁23–25",
+      "record_type": "linguistic_article",
+      "tribes": [
+        "利嘉",
+        "南王",
+        "泰安",
+        "知本"
+      ],
+      "dialect": null,
+      "period": "2023",
+      "context": "比較語法；主事焦點句",
+      "summary": "利嘉田野研究與南王、泰安、知本文獻比較顯示，獨立旁語人稱形式存在長短形差異。知本兩份文獻記錄不完全一致，不應將其壓平為唯一標準。",
+      "evidence_status": "pdf_text_read_p23_image_verified_p24_image_unavailable",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-06",
+      "notes": "表(6)(7)位於印刷頁23，原圖核對成功；頁24圖版失敗，頁25相關文字可讀。知本A引Teng 2015，知本B引鄧芳青2016；利嘉田野不代表所有西群，建和未在表內。原文採語言學轉寫，不直接轉成2024正字。無錄音聽辨。"
+    }
+  ],
+  "corrections": [
+    "將語別與部落層級、語法功能、文獻版本、長短式分欄；不以短式自動取代長式。"
+  ],
+  "open_questions": [
+    "核對Teng 2015與鄧芳青2016原表、四語別教材、真人發音及語境；研究文獻授權未核。"
+  ]
+}
