@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "task": "PVC 腰帶實物與傳統織具",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-155752-r27",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "year": "1990（製作）",
+      "indigenous_term": "paretr",
+      "record_type": "museum_object",
+      "dialect": null,
+      "id": "C-SY-M103700",
+      "category": "clothing",
+      "title": "腰帶",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=886",
+      "source_identifier": "M103700",
+      "summary": "館載1990年王初妹製作、1995年賓朗村收藏；長268寬10公分，綠色折疊布條與端部刺繡、彩穗構成。",
+      "notes": "兩張原圖皆實見綠色長帶、紅底繡片及深色花布端面和彩穗；圖面不是實穿。館載流蘇不超過短褲或圍布。採集地不等於部落、語別；不覆寫各階級文化核定。尺寸欄268cm與描述267.3cm分別保存。圖檔再利用未核。",
+      "evidence_status": "source_text_and_two_original_images_observed"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "僅限公開瀏覽",
+      "tribes": [],
+      "year": null,
+      "indigenous_term": "paretr",
+      "record_type": "museum_object",
+      "dialect": null,
+      "id": "C-TCF-20170010633",
+      "category": "clothing",
+      "title": "腰帶",
+      "institution": "臺中市纖維工藝博物館",
+      "source_url": "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=M4MBMKMD",
+      "source_identifier": "20170010633",
+      "summary": "長368、寬15.3公分；平織毛線長帶，端部以經線搓成流蘇。",
+      "notes": "與20170010632為不同館藏，描述相近，非獨立田野互證。部落、語別未定，未目視原圖。",
+      "evidence_status": "source_text_verified_visual_pending"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "CC BY-NC（頁面圖檔）",
+      "tribes": [
+        "南王"
+      ],
+      "year": null,
+      "indigenous_term": "aladangern",
+      "record_type": "museum_object",
+      "dialect": null,
+      "id": "CRAFT-NMP-20040100104",
+      "category": "craft",
+      "title": "隔棒",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZM7MW",
+      "source_identifier": "20040100104",
+      "summary": "南王採集竹製隔棒，長46.3公分，供分隔織機經紗。",
+      "notes": "僅公開器物構造摘要；原圖未目視，語別及正字待核。",
+      "evidence_status": "source_text_verified_visual_pending"
+    },
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "year": null,
+      "indigenous_term": "dada",
+      "record_type": "museum_object",
+      "dialect": null,
+      "id": "CRAFT-NTM-AT003114-001",
+      "category": "craft",
+      "title": "打緯板",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=M4M6MXM2",
+      "source_identifier": "AT003114-001",
+      "summary": "木製打緯板，671×92×17毫米；織作時用以收緊緯線。",
+      "notes": "館方詞名標南王，標本採集地未詳；不因紋飾描述判定族群圖紋通用。原圖及授權未核。",
+      "evidence_status": "source_text_verified_visual_pending"
+    }
+  ],
+  "corrections": [
+    "綠布腰帶具獨立端部繡片及花布面，與歷史整條織腰帶分開；館方述端穗長度不超過短褲或圍布，不等於已驗證南王階級穿法。",
+    "余明旂2023年《卑南族的織布技藝：從過去到當代》表1印刷第4頁，欄標南王／知本，腰帶列paretr／lunain；PDF文字可讀，圖版擷取失敗，作待複驗語別線索；palert異拼尚不定論。"
+  ],
+  "open_questions": [
+    "實穿、部落歸屬、腰帶不同端面、四語別正字、原圖利用權及真人發音。",
+    "工藝分類不符合現有四類根schema，保留獨立批次。"
+  ],
+  "supplemental_sources": [
+    {
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?CN=PCID&CNV=PDF&MSID=1&Menuid=530404247153600426&Pname=FM29-01.pdf&Siteid=530164240637641451&TB=PeriodicalsContent&fd=Periodicals_PDF#page=4",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "2023年表1，南王／知本腰帶詞名待核。"
+    }
+  ],
+  "visual_sources": [
+    "https://museum.org.tw/uploads/collections_files/202506010141413167.jpg",
+    "https://museum.org.tw/uploads/collections_files/202506010141414173.jpg"
+  ]
+}
