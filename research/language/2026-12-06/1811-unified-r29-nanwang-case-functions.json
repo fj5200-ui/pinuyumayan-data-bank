@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "task": "PYL04–06 南王格位功能與所有者人稱標記補證",
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-1811-r29-case-functions",
+  "records": [
+    {
+      "category": "language",
+      "title": "A reference grammar of Puyuma, an Austronesian language of Taiwan",
+      "institution": "Australian National University / Pacific Linguistics",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+      "record_type": "linguistic_article_section",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": "南王",
+      "period": "2008",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-06",
+      "id": "PYL-TENG2008-P48-50-CASE-FUNCTIONS",
+      "source_identifier": "Teng 2008 pp.48–50, Tables 4.1–4.2",
+      "context": "格位、名詞片語標記與附著式人稱",
+      "summary": "南王語法區分主格、屬格、旁格。附著式人稱與獨立代詞及名詞片語標記的格位分布不同；名詞片語標記亦反映名詞類別、定指性或數。",
+      "notes": "ISBN 9780858835870。PDF文字層已讀，圖版截取失敗；分析體系依作者，不直接視作四語別教材。"
+    },
+    {
+      "category": "language",
+      "title": "A reference grammar of Puyuma, an Austronesian language of Taiwan",
+      "institution": "Australian National University / Pacific Linguistics",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+      "record_type": "linguistic_article_section",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": "南王",
+      "period": "2008",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-06",
+      "id": "PYL-TENG2008-P62-63-POSSESSOR-FUNCTIONS",
+      "source_identifier": "Teng 2008 pp.62–63, example 64 and Table 4.5",
+      "context": "所有者與非主語施事的同形前附著詞",
+      "summary": "同形人稱形式可依附動詞或名詞而分別承擔非主語施事及所有者功能。原文例64顯示兩個ku=不能僅因拼寫相同而賦予相同語法標記。獨立旁格形式須區分一般非主語與所有者。",
+      "notes": "既有2026-12-04舞蹈難易批次已引用相關表；本批為功能補證，不計新增獨立文獻或語料。保留原轉寫，不作現行正字或真人發音認證。"
+    }
+  ],
+  "corrections": [
+    "語法資料應區分宿主詞類、句法功能、格位、所有者與定指性；不得只用表面形式查表標註。"
+  ],
+  "open_questions": [
+    "補查知本、建和、西群對應語法證據；針對未見來源例句進行測試；確認正式正字及真人音文。"
+  ]
+}
