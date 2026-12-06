@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-06",
+  "batch_id": "20261206-125635-r24-craft",
+  "task": "工藝與族語木匙異拼補證",
+  "records": [
+    {
+      "source_checked_on": "2026-12-06",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "CC BY-NC",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "year": null,
+      "indigenous_term": "irus",
+      "evidence_status": "catalog_text_verified",
+      "id": "CRAFT-NMP-19920500334",
+      "category": "craft",
+      "title": "木匙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjA1MDAzMzQ&SYSUID=16",
+      "source_identifier": "19920500334",
+      "record_type": "museum_object",
+      "context": "日用飲食器物",
+      "summary": "館載以整木雕製匙部與柄部，柄端有懸掛孔；可作個人食具。",
+      "notes": "原圖連結存取失敗；部落與語別未核定。與臺博館AT003997同頁iros/idrus異拼並列，不能視為同一方言的自由變體。僅獨立工藝研究，不入四分類根索引。"
+    }
+  ],
+  "corrections": [
+    "臺博館AT003997（R23）iros/idrus與史前館19920500334 irus分別保存，不直接統一。"
+  ],
+  "open_questions": [
+    "確認四語別詞典、語音及採集地；原圖未辨讀。"
+  ]
+}
