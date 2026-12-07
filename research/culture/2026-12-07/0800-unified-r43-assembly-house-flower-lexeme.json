@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "task": "CULTURE/PYL 會所建築差異及花環詞義",
+  "research_date": "2026-12-07",
+  "batch_id": "20261207-r43-assembly-house-flower-lexeme",
+  "records": [
+    {
+      "category": "history",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "record_type": "architecture_catalog",
+      "year": null,
+      "text_license": "OGDL 1.0（描述文字）",
+      "media_license": "CC BY-NC 3.0 TW+（數位物件）",
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-288648",
+      "title": "卑南族少年會所",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=288648&indexCode=Culture_Object",
+      "summary": "依南王形制重建的少年會所資料，竹構高架、圓形平台與茅頂。",
+      "tribes": [
+        "南王"
+      ],
+      "source_identifier": "288648",
+      "indigenous_term": "Trakavan",
+      "notes": "陳叔倬撰述；重建案例非歷史原建築；館載時間欄與重建日期不可混同；未直接取得圖像。詞形照錄，不作現行正字。",
+      "dialect": null,
+      "period": null,
+      "context": "傳統建築形制研究",
+      "evidence_status": "source_text_read",
+      "visual_observed": false
+    },
+    {
+      "category": "history",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "record_type": "architecture_catalog",
+      "year": null,
+      "text_license": "OGDL 1.0（描述文字）",
+      "media_license": "CC BY-NC 3.0 TW+（數位物件）",
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-288657",
+      "title": "卑南族成年會所",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=288657&indexCode=Culture_Object",
+      "summary": "平地矩形單室、雙坡茅頂及竹牆；描述另記當代南王、初鹿部分改用水泥磚牆。",
+      "tribes": [],
+      "source_identifier": "288657",
+      "indigenous_term": "Palakuwan",
+      "notes": "陳叔倬撰述；南王與初鹿為文中比較例，不代表此件物件採集地；未直接取得圖像。",
+      "dialect": null,
+      "period": null,
+      "context": "傳統建築形制研究",
+      "evidence_status": "source_text_read",
+      "visual_observed": false
+    },
+    {
+      "id": "PYL-ILRDF-2026-NW-08-09",
+      "category": "language",
+      "title": "南王卑南語2026公告詞表：花朵",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=19",
+      "source_identifier": "2026:38:08-09",
+      "record_type": "lexical_reference",
+      "tribes": [],
+      "dialect": "南王",
+      "period": "2026公告版",
+      "context": "植物詞彙，高級",
+      "summary": "aputr 對應花朵，詞項260／08-09。與知本館藏花環詞義分開；不得自動當作南王花環譯名。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-07",
+      "notes": "PDF第19頁；文字擷取可讀，原始圖版未取得，未聽辨。另見高級應考指南印刷頁81詞項46。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "H-ALCD-10041",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=26&id=10041&race=0&search=&writer=",
+      "finding": "許勝發撰述：南王、知本少年會所的高干欄構造與其他部落不同；南王例平台外徑約11公尺、室內直徑約7公尺，竹柱及斜撐；青年會所多為平地矩形。尺寸不可套用全族。圖3、4原圖擷取未成功。",
+      "evidence_status": "source_text_read",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "related_id": "C-NMP-20010200034",
+      "source_url": "https://www.cip.gov.tw/zh-tw/tribe/grid-list/913F9B9D35D49AC3D0636733C6861689/info.html?cumid=FF8E0A73EBC8DFA2A698DC8F96468B9E",
+      "finding": "原民會服飾概述記載成年會所服役期男子戴草環，成年儀式後戴花環。與史前館Miabutan說明存在情境差異，保留兩者，不推翻已核定南王規則。",
+      "evidence_status": "conflicting_source_context",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "各部落會所形制、重建日期及語別正字",
+    "花朵與花環的詞義分布及真人發音",
+    "會所圖像重製及文化許可",
+    "原始圖像及PDF圖版待查"
+  ]
+}
