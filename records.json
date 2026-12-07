@@ -4721,5 +4721,47 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "category": "history",
+    "institution": "原住民族委員會原住民族文化發展中心",
+    "record_type": "architecture_catalog",
+    "year": null,
+    "text_license": "OGDL 1.0（描述文字）",
+    "media_license": "CC BY-NC 3.0 TW+（數位物件）",
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-TCMB-288648",
+    "title": "卑南族少年會所",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=288648&indexCode=Culture_Object",
+    "summary": "依南王形制重建的少年會所資料，竹構高架、圓形平台與茅頂。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "288648",
+    "indigenous_term": "Trakavan",
+    "notes": "陳叔倬撰述；重建案例非歷史原建築；館載時間欄與重建日期不可混同；未直接取得圖像。詞形照錄，不作現行正字。"
+  },
+  {
+    "category": "history",
+    "institution": "原住民族委員會原住民族文化發展中心",
+    "record_type": "architecture_catalog",
+    "year": null,
+    "text_license": "OGDL 1.0（描述文字）",
+    "media_license": "CC BY-NC 3.0 TW+（數位物件）",
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-TCMB-288657",
+    "title": "卑南族成年會所",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=288657&indexCode=Culture_Object",
+    "summary": "平地矩形單室、雙坡茅頂及竹牆；描述另記當代南王、初鹿部分改用水泥磚牆。",
+    "tribes": [],
+    "source_identifier": "288657",
+    "indigenous_term": "Palakuwan",
+    "notes": "陳叔倬撰述；南王與初鹿為文中比較例，不代表此件物件採集地；未直接取得圖像。"
   }
 ]
