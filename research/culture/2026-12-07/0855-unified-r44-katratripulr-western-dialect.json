@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "task": "CULTURE/PYL 會所歷史及西群語別名稱治理",
+  "research_date": "2026-12-07",
+  "batch_id": "20261207-r44-katratripulr-western-dialect",
+  "records": [
+    {
+      "category": "history",
+      "institution": "臺灣原住民族事典",
+      "record_type": "encyclopedia_entry",
+      "year": null,
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-ALCD-11334",
+      "title": "Katratripulr卡大地布部落",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=11334&race=0&search=&writer=",
+      "summary": "部落年表分列1993年成年會所重建、1998年傳統與水泥會所調整、2002年少年會所興建及2024年名稱變更記載。",
+      "tribes": [
+        "卡大地布"
+      ],
+      "source_identifier": "11334",
+      "indigenous_term": "Katratripulr",
+      "notes": "編輯部撰；事典年表並非各事件原始公告；1993與2002不可混稱同一建築；正式更名日期與復祭年代仍待原始文件核實。",
+      "dialect": null,
+      "period": null,
+      "context": "社會制度及部落歷史",
+      "evidence_status": "source_text_read",
+      "visual_observed": false
+    },
+    {
+      "category": "history",
+      "institution": "臺灣原住民族事典",
+      "record_type": "encyclopedia_entry",
+      "year": null,
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-07",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-ALCD-11731",
+      "title": "卑南族",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=32&id=11731&race=0&search=&writer=",
+      "summary": "陳玉苹撰述卑南族社會組織與部落差異，說明成年會所、祖靈屋與2020年西群語別名稱調整背景。",
+      "tribes": [],
+      "source_identifier": "11731",
+      "indigenous_term": "Pinuyumayan",
+      "notes": "屬概述來源，個別部落制度與語音仍需獨立查證；不採用未核實的其他歷史日期。",
+      "dialect": null,
+      "period": null,
+      "context": "社會制度及部落歷史",
+      "evidence_status": "source_text_read",
+      "visual_observed": false
+    },
+    {
+      "id": "PYL-NTTU-2020-1090000006-WESTERN",
+      "category": "language",
+      "title": "初鹿卑南語語別更名西群卑南語",
+      "institution": "國立臺東大學原住民族教育及社會發展研究中心",
+      "source_url": "https://rise.nttu.edu.tw/p/406-1050-99930,r1430.php?Lang=zh-tw",
+      "source_identifier": "1090000006",
+      "record_type": "administrative_notice_index",
+      "tribes": [],
+      "dialect": "西群",
+      "period": "2020",
+      "context": "語別名稱版本治理",
+      "summary": "2020年3月5日更名共識會議，6月1日民族議會函，6月24日光復鄉公所轉知；語別族語名稱 piningaiyan Za Pinuyumayan i makazaya 依東大及光復公告保留原形。",
+      "evidence_status": "crosschecked_public_notice_text",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-07",
+      "notes": "原函及語言名稱表下載未成功；不得將語別更名等同初鹿部落更名，或抹除六部落內部語音差異。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "H-IHC-721",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+      "finding": "附註3記載南王trakuban、知本及西群trakuvan、建和cakuvan，已於R03保存；本輪補充原刊PDF文字擷取在附註出現trakuwan，與HTML及電子書文字trakuvan不符，原圖未取得，不判為實際異拼。附註所載南王高二冬祭、知本小六夏祭的結業差異僅限文獻情境。",
+      "evidence_status": "text_extraction_discrepancy",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "related_id": "PYL-NTTU-2020-1090000006-WESTERN",
+      "source_url": "https://www.guangfu.gov.tw/News_Content.aspx?n=3329&s=67968",
+      "finding": "2020-06-24轉知語別更名，與東大轉知一致。",
+      "evidence_status": "source_text_read"
+    },
+    {
+      "related_id": "PYL-NTTU-2020-1090000006-WESTERN",
+      "source_url": "https://sites.google.com/view/pinuyumayan-ngaiyan/%E6%97%8F%E8%AA%9E%E5%85%B1%E8%AD%98%E6%9C%83%E8%AD%B0",
+      "finding": "語推組織列2020-03-05更名共識會議，2022年曾討論書寫系統單一化可能性，不代表已採用單一正字。",
+      "evidence_status": "source_text_read"
+    }
+  ],
+  "open_questions": [
+    "原函PDF與會議紀錄原件",
+    "會所各期重建原圖、部落核定及現行名稱",
+    "附註3原圖與四語別詞形核對",
+    "原音與發音驗證"
+  ]
+}
