@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "task": "CULTURE R66 / CULTURE-YT R10 初鹿龍過脈節目版本與知本書寫教材",
+  "research_date": "2026-12-08",
+  "batch_id": "20261208-r66-chulu-danadanaw-pts-rights",
+  "root_baseline_sha": "9f0a94585f13bbc492a39773a462ff96df103222",
+  "root_count": 226,
+  "records": [
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "context": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-gYmtHiOGWCw",
+      "video_id": "gYmtHiOGWCw",
+      "source_identifier": "gYmtHiOGWCw",
+      "source_url": "https://www.youtube.com/watch?v=gYmtHiOGWCw",
+      "canonical_url": "https://www.youtube.com/watch?v=gYmtHiOGWCw",
+      "title": "卑南族最北端的部落 | 行走TIT 第52集",
+      "summary": "初鹿部落歷史及夏季收穫文化的節目索引；發布說明將地理範圍限定於八社。",
+      "category": "history",
+      "record_type": "youtube_video_index_candidate",
+      "institution": "公視新聞網",
+      "channel_name": "公視新聞網",
+      "channel_url": "https://www.youtube.com/@PNNPTS",
+      "channel_id": null,
+      "published_on": "2023-05-13",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "初鹿",
+        "龍過脈",
+        "行走TIT",
+        "卑南族"
+      ],
+      "playlist_id": null,
+      "source_institution_page": null,
+      "tribes": [
+        "初鹿"
+      ],
+      "evidence_status": "direct_metadata_oembed",
+      "metadata_access": true,
+      "browser_access": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "availability": "oembed_http_200_playback_unverified",
+      "embeddable": null,
+      "embed_candidate": "technical_oembed_candidate_only",
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "pending",
+      "portrait_rights": "pending",
+      "traditional_cultural_rights": "pending",
+      "community_permission": "pending",
+      "permitted_scope": {
+        "link": "public_source_reference_candidate",
+        "embed": "pending",
+        "reproduction": "not_cleared",
+        "adaptation": "not_cleared",
+        "commercial": "not_cleared",
+        "publish": "review_required",
+        "training": "not_cleared"
+      },
+      "license_evidence": "2026-12-08T06:59:01.434892+08:00 oEmbed HTTP 200，無license欄位；網站條款非YouTube個別授權。",
+      "notes": "未辨識影片實際語別；不保存原始影音或完整描述。"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "context": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-pGy2nMGEIeQ",
+      "video_id": "pGy2nMGEIeQ",
+      "source_identifier": "pGy2nMGEIeQ",
+      "source_url": "https://www.youtube.com/watch?v=pGy2nMGEIeQ",
+      "canonical_url": "https://www.youtube.com/watch?v=pGy2nMGEIeQ",
+      "title": "行走TIT第五十二集 –卑南族最北端的部落",
+      "summary": "與另一上傳同為第52集，節目描述相符，未核實影音是否同檔。",
+      "category": "history",
+      "record_type": "youtube_video_index_candidate",
+      "institution": "公視戲劇 PTS Drama",
+      "channel_name": "公視戲劇 PTS Drama",
+      "channel_url": "https://www.youtube.com/@ptsdrama",
+      "channel_id": null,
+      "published_on": "2016-09-05",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "初鹿",
+        "龍過脈",
+        "行走TIT",
+        "卑南族"
+      ],
+      "playlist_id": null,
+      "source_institution_page": null,
+      "tribes": [
+        "初鹿"
+      ],
+      "evidence_status": "direct_metadata_oembed",
+      "metadata_access": true,
+      "browser_access": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "availability": "oembed_http_200_playback_unverified",
+      "embeddable": null,
+      "embed_candidate": "technical_oembed_candidate_only",
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "pending",
+      "portrait_rights": "pending",
+      "traditional_cultural_rights": "pending",
+      "community_permission": "pending",
+      "permitted_scope": {
+        "link": "public_source_reference_candidate",
+        "embed": "pending",
+        "reproduction": "not_cleared",
+        "adaptation": "not_cleared",
+        "commercial": "not_cleared",
+        "publish": "review_required",
+        "training": "not_cleared"
+      },
+      "license_evidence": "2026-12-08T06:59:01.663275+08:00 oEmbed HTTP 200，無license欄位；網站條款非YouTube個別授權。",
+      "notes": "未辨識影片實際語別；不保存原始影音或完整描述。"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "context": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-N5XayQyJeA4",
+      "video_id": "N5XayQyJeA4",
+      "source_identifier": "N5XayQyJeA4",
+      "source_url": "https://www.youtube.com/watch?v=N5XayQyJeA4",
+      "canonical_url": "https://www.youtube.com/watch?v=N5XayQyJeA4",
+      "title": "時光深處的頭目之眼 | 行走TIT 第354集",
+      "summary": "龍過脈聚落歷史與水源地名文化之節目；公視原頁提供此影片嵌入連結，但第三方嵌入未驗證。",
+      "category": "history",
+      "record_type": "youtube_video_index_candidate",
+      "institution": "公視新聞網",
+      "channel_name": "公視新聞網",
+      "channel_url": "https://www.youtube.com/@PNNPTS",
+      "channel_id": null,
+      "published_on": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "初鹿",
+        "龍過脈",
+        "行走TIT",
+        "卑南族"
+      ],
+      "playlist_id": null,
+      "source_institution_page": "https://news.pts.org.tw/video/9860",
+      "tribes": [
+        "龍過脈"
+      ],
+      "evidence_status": "direct_metadata_oembed",
+      "metadata_access": true,
+      "browser_access": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "availability": "oembed_http_200_playback_unverified",
+      "embeddable": null,
+      "embed_candidate": "technical_oembed_candidate_only",
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "pending",
+      "portrait_rights": "pending",
+      "traditional_cultural_rights": "pending",
+      "community_permission": "pending",
+      "permitted_scope": {
+        "link": "public_source_reference_candidate",
+        "embed": "pending",
+        "reproduction": "not_cleared",
+        "adaptation": "not_cleared",
+        "commercial": "not_cleared",
+        "publish": "review_required",
+        "training": "not_cleared"
+      },
+      "license_evidence": "2026-12-08T06:59:20.228750+08:00 oEmbed HTTP 200，無license欄位；網站條款非YouTube個別授權。",
+      "notes": "未辨識影片實際語別；不保存原始影音或完整描述。公視原頁索引日期2025-05-03（搜尋索引），不是YouTube發布日期。"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "知本",
+      "period": "2020",
+      "context": "書寫與發音教材",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-HRD-10044747",
+      "category": "language",
+      "title": "族語書寫符號教材-知本卑南語",
+      "institution": "行政院人事行政總處公務人力發展學院／原住民族委員會",
+      "source_url": "https://elearn.hrd.gov.tw/info/10044747",
+      "source_identifier": "10044747",
+      "record_type": "institutional_course_index",
+      "tribes": [],
+      "summary": "原民會提供2020年製作的知本書寫符號課程，官方列50分鐘及2026年度課程期間；課程介紹涵蓋母子音、發音方式與部位及記音區辨。",
+      "evidence_status": "direct_public_course_page",
+      "course_code": "PAPC115100188",
+      "duration_minutes": 50,
+      "video_id": null,
+      "notes": "未登入、未取得原教材、未核2024正字、未取得重製授權。"
+    }
+  ],
+  "work_relationships": [
+    {
+      "video_ids": [
+        "gYmtHiOGWCw",
+        "pGy2nMGEIeQ"
+      ],
+      "relation": "possible_same_episode_upload",
+      "evidence": "節目第52集、發布說明一致；不同頻道與上傳日期，未比對原片。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "id": "RIGHTS-PTS-SITE-20250729-4",
+      "asset_scope": "公視新聞網刊載內容及網站條款；非個別YT授權",
+      "source_url": "https://news.pts.org.tw/service/2025-07-29",
+      "raw_license": null,
+      "license_status": "restricted_site_terms",
+      "rights_holder": "公視基金會或其他權利人",
+      "evidence_location": "第四條智慧財產權聲明",
+      "summary": "網站條款限制擅自重製、改作及散布等利用，非商業合理利用亦須留意其條款與同意要求；不據此推定YouTube授權類型。",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "id": "RIGHTS-HRD-10044747",
+      "asset_scope": "知本書寫課程原始教材",
+      "source_url": "https://elearn.hrd.gov.tw/info/10044747",
+      "license_status": "pending",
+      "raw_license": null,
+      "summary": "公開課程介紹及可報名不構成重製、發布或訓練授權。",
+      "checked_on": "2026-12-08"
+    }
+  ],
+  "corrections": [
+    {
+      "related_ids": [
+        "YT-gYmtHiOGWCw",
+        "YT-pGy2nMGEIeQ",
+        "YT-N5XayQyJeA4"
+      ],
+      "finding": "第52集發布說明是八社範圍中的初鹿，第354集稱龍過脈為最北端部落；需分開歷史八社及當代十部落，不將節目題名直接用作無範圍的地理斷言。",
+      "source_urls": [
+        "https://news.pts.org.tw/video/9860",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/618"
+      ]
+    },
+    {
+      "finding": "發布說明中的初鹿 Ulivelivek 與原住民族文獻 Mulivulivuk、龍過脈 Danadanaw 與公視內文 Dananaw 的形式分開保存；未核語別及現行正字，不作自動更正。",
+      "source_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/618",
+        "https://news.pts.org.tw/video/9860",
+        "https://www.youtube.com/watch?v=gYmtHiOGWCw"
+      ]
+    },
+    {
+      "related_id": "R-CIP-1050511000021",
+      "finding": "既有R50紀錄初鹿鞦韆 tiyakelruwan，卑IJ000020、2018-11-22；本輪總表文字再查，原圖擷取失敗，非新增登記。個案現行權利狀態待查。",
+      "source_url": "https://www.titic.cip.gov.tw/resources/e872bf1b/document/variousTable/%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E5%82%B3%E7%B5%B1%E6%99%BA%E6%85%A7%E5%89%B5%E4%BD%9C%E5%B0%88%E7%94%A8%E6%AC%8A%E7%99%BB%E8%A8%98%E7%B8%BD%E8%A1%A8-1111231.pdf#page=5"
+    },
+    {
+      "related_id": "R-CIP-1090805000007",
+      "finding": "本輪再讀建和tikelruwan證書第1頁圖版，卑IJ000083、2022-05-23、專用權人建和部落、內容公開；與初鹿獨立登記，不當作新權利紀錄或自由利用許可。",
+      "source_url": "https://www.titic.cip.gov.tw/public/order/1090805000007/text/%E8%AD%89%E6%9B%B8.pdf"
+    }
+  ],
+  "checkpoint": {
+    "keywords": [
+      "初鹿部落 年祭 鞦韆",
+      "知本卑南語 書寫符號",
+      "行走TIT 龍過脈"
+    ],
+    "existing_duplicate_ids": [
+      "Q25IR0hqjAY"
+    ],
+    "new_video_ids": [
+      "gYmtHiOGWCw",
+      "pGy2nMGEIeQ",
+      "N5XayQyJeA4"
+    ],
+    "prior_unified_unique": 54,
+    "prior_expanded_unique": 62,
+    "unified_unique_after": 57,
+    "expanded_unique_after": 65,
+    "scope": "R57–R65實讀九份JSON、根索引、歷史平行歌謠JSON、個別ID搜尋；非全庫。",
+    "api_used": false
+  },
+  "open_questions": [
+    "核對三片個別YouTube license、embeddable、播放及語別；第52集內容版本比較",
+    "初鹿專用權現行權利人與範圍；建和與初鹿不得混用",
+    "知本2020教材與2024書寫系統逐項比對",
+    "核對公視原頁發布日期與YouTube日期"
+  ]
+}
