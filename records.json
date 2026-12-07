@@ -4763,5 +4763,47 @@
     "source_identifier": "288657",
     "indigenous_term": "Palakuwan",
     "notes": "陳叔倬撰述；南王與初鹿為文中比較例，不代表此件物件採集地；未直接取得圖像。"
+  },
+  {
+    "category": "history",
+    "institution": "臺灣原住民族事典",
+    "record_type": "encyclopedia_entry",
+    "year": null,
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-ALCD-11334",
+    "title": "Katratripulr卡大地布部落",
+    "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=11334&race=0&search=&writer=",
+    "summary": "部落年表分列1993年成年會所重建、1998年傳統與水泥會所調整、2002年少年會所興建及2024年名稱變更記載。",
+    "tribes": [
+      "卡大地布"
+    ],
+    "source_identifier": "11334",
+    "indigenous_term": "Katratripulr",
+    "notes": "編輯部撰；事典年表並非各事件原始公告；1993與2002不可混稱同一建築；正式更名日期與復祭年代仍待原始文件核實。"
+  },
+  {
+    "category": "history",
+    "institution": "臺灣原住民族事典",
+    "record_type": "encyclopedia_entry",
+    "year": null,
+    "text_license": null,
+    "media_license": null,
+    "source_checked_on": "2026-12-07",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-ALCD-11731",
+    "title": "卑南族",
+    "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=32&id=11731&race=0&search=&writer=",
+    "summary": "陳玉苹撰述卑南族社會組織與部落差異，說明成年會所、祖靈屋與2020年西群語別名稱調整背景。",
+    "tribes": [],
+    "source_identifier": "11731",
+    "indigenous_term": "Pinuyumayan",
+    "notes": "屬概述來源，個別部落制度與語音仍需獨立查證；不採用未核實的其他歷史日期。"
   }
 ]
