@@ -1,0 +1,1056 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE-YT reference inventory",
+  "research_date": "2026-12-09",
+  "source_commit": "7d0a65b6d7d8773e5c85c432fb456c6a3c6a139c",
+  "scope": "208 research JSON and records.json; reference inventory only, not verified catalogue; excludes non-JSON and bare IDs outside video_id fields",
+  "file_index_base": 0,
+  "files": [
+    "research/clothing/2026-12-05/1504-unified-r01-clothing-kasavakan.json",
+    "research/clothing/2026-12-05/1802-unified-r04-garment-construction.json",
+    "research/clothing/2026-12-05/1958-unified-r06-sinilretrav-M119500.json",
+    "research/clothing/2026-12-05/2101-unified-r07-pakelrep-artifacts.json",
+    "research/clothing/2026-12-05/2110-unified-r08-womens-leggings.json",
+    "research/clothing/2026-12-05/2203-unified-r09-chulu-leggings-and-bells.json",
+    "research/clothing/2026-12-05/2300-unified-r10-headwear-evidence.json",
+    "research/clothing/2026-12-06/030454-unified-r14-elder-vest-structure.json",
+    "research/clothing/2026-12-06/0358-unified-r15-metal-jewelry-crossbody-bag.json",
+    "research/clothing/2026-12-06/060430-unified-r17-short-shirt-visual-recheck.json",
+    "research/clothing/2026-12-06/070250-unified-r18-nanwang-blue-short-shirt.json",
+    "research/clothing/2026-12-06/080054-unified-r19-plain-red-long-vest.json",
+    "research/clothing/2026-12-06/085814-unified-r20-apron-front-back.json",
+    "research/clothing/2026-12-06/100152-unified-r21-leggings-terminology.json",
+    "research/culture/2026-12-03/083353-nanwang-garment-structure-tribal-index.json",
+    "research/culture/2026-12-04/081349-garment-construction-evidence.json",
+    "research/culture/2026-12-05/080448-garment-identity-and-tribal-variants.json",
+    "research/culture/2026-12-05/0816-pinaski-danadanaw-crosscheck.json",
+    "research/culture/2026-12-05/1504-unified-r01-culture-kasavakan.json",
+    "research/culture/2026-12-05/1604-unified-r02-tenun-heritage.json",
+    "research/culture/2026-12-05/1704-unified-r03-youth-education.json",
+    "research/culture/2026-12-05/1958-unified-r06-kasavakan-agriculture.json",
+    "research/culture/2026-12-05/2101-unified-r07-mens-house-architecture.json",
+    "research/culture/2026-12-05/2203-unified-r09-likavung-history.json",
+    "research/culture/2026-12-05/2300-unified-r10-tamalakaw-history.json",
+    "research/culture/2026-12-06/0000-unified-r11-bamboo-rattan-crafts.json",
+    "research/culture/2026-12-06/020406-unified-r13-katatipul-architecture-tikelruwan-rights.json",
+    "research/culture/2026-12-06/030454-unified-r14-community-building-historical-classification.json",
+    "research/culture/2026-12-06/0358-unified-r15-ulivelivek-history.json",
+    "research/culture/2026-12-06/050544-unified-r16-papulu-history-ritual-revival.json",
+    "research/culture/2026-12-06/060430-unified-r17-katipol-art-ancestral-memory.json",
+    "research/culture/2026-12-06/070250-unified-r18-tamalakaw-year-gathering.json",
+    "research/culture/2026-12-06/085814-unified-r20-woodcarving-registration.json",
+    "research/culture/2026-12-06/100152-unified-r21-food-processing-tools.json",
+    "research/culture/2026-12-06/110424-unified-r22-bamboo-basket.json",
+    "research/culture/2026-12-06/110424-unified-r22-binlang-legging.json",
+    "research/culture/2026-12-06/120042-unified-r23-basketry-and-spoon.json",
+    "research/culture/2026-12-06/120042-unified-r23-paired-leggings.json",
+    "research/culture/2026-12-06/125635-unified-r24-trousers-waistband-artwork.json",
+    "research/culture/2026-12-06/125635-unified-r24-wooden-spoon-irus.json",
+    "research/culture/2026-12-06/135514-unified-r25-historical-trousers.json",
+    "research/culture/2026-12-06/135514-unified-r25-wooden-spoon-pottery.json",
+    "research/culture/2026-12-06/145649-unified-r26-woven-waistbands.json",
+    "research/culture/2026-12-06/155752-unified-r27-waistband-weaving-tools.json",
+    "research/culture/2026-12-06/1958-unified-r31-loom-tool-terms.json",
+    "research/culture/2026-12-06/2104-unified-r32-loom-revival-shoulder-cloth.json",
+    "research/culture/2026-12-06/2159-unified-r33-historical-womens-clothing-woodcraft.json",
+    "research/culture/2026-12-06/2301-unified-r34-nanwang-garment-details-wooden-spoon.json",
+    "research/culture/2026-12-07/0004-unified-r35-nanwang-menswear-woodcraft.json",
+    "research/culture/2026-12-07/0104-unified-r36-katring-provenance-and-community.json",
+    "research/culture/2026-12-07/0204-unified-r37-spoons-and-mortar-lexicon.json",
+    "research/culture/2026-12-07/0258-unified-r38-basket-structure.json",
+    "research/culture/2026-12-07/0557-unified-r41-headwear-provenance.json",
+    "research/culture/2026-12-07/0705-unified-r42-flower-wreath-construction.json",
+    "research/culture/2026-12-07/0800-unified-r43-assembly-house-flower-lexeme.json",
+    "research/culture/2026-12-07/0855-unified-r44-katratripulr-western-dialect.json",
+    "research/culture/2026-12-07/0957-unified-r45-house-shrine-lexicon.json",
+    "research/culture/2026-12-07/1101-unified-r46-rights-flower.json",
+    "research/culture/2026-12-07/1203-unified-r47-cc0-western-flower.json",
+    "research/culture/2026-12-07/1258-unified-r48-architecture-rights-predication.json",
+    "research/culture/2026-12-07/1357-unified-r49-nmh-rights-possession.json",
+    "research/culture/2026-12-07/1501-unified-r50-nmp-rights-titic.json",
+    "research/culture/2026-12-07/1556-unified-r51-clothing-rights-belt.json",
+    "research/culture/2026-12-07/1655-unified-r52-apron-shawl-song-rights.json",
+    "research/culture/2026-12-07/1802-unified-r53-headwear-bib-rights.json",
+    "research/culture/2026-12-07/1858-unified-r54-hip-bell-song-rights.json",
+    "research/culture/2026-12-07/2004-unified-r55-trousers-embroidery-rights.json",
+    "research/culture/2026-12-07/2104-unified-r56-elder-vest-rights.json",
+    "research/culture/2026-12-07/2158-unified-r57-youtube-index.json",
+    "research/culture/2026-12-07/2256-unified-r58-youtube-zhihben-rights.json",
+    "research/culture/2026-12-08/0001-unified-r59-millet-youtube-rights.json",
+    "research/culture/2026-12-08/0056-unified-r60-western-language-tenun.json",
+    "research/culture/2026-12-08/0205-unified-r61-architecture-song-rights.json",
+    "research/culture/2026-12-08/0302-unified-r62-flower-garment-rights.json",
+    "research/culture/2026-12-08/0406-unified-r63-woodcraft-oral-history-rights.json",
+    "research/culture/2026-12-08/0501-unified-r64-kite-bib-rights.json",
+    "research/culture/2026-12-08/0600-unified-r65-oral-history-waistband-rights.json",
+    "research/culture/2026-12-08/0659-unified-r66-chulu-danadanaw-pts-rights.json",
+    "research/culture/2026-12-08/0804-unified-r67-likavung-song-grammar-rights.json",
+    "research/culture/2026-12-08/0905-unified-r68-papulu-media-cc0.json",
+    "research/culture/2026-12-08/0958-unified-r69-nanwang-curriculum-food-rights.json",
+    "research/culture/2026-12-08/1104-unified-r70-animation-tamalrakaw-food-rights.json",
+    "research/culture/2026-12-08/1201-unified-r71-harvest-revival-food-rights.json",
+    "research/culture/2026-12-08/1304-unified-r72-basket-craft-language-rights.json",
+    "research/culture/2026-12-08/1405-unified-r73-western-language-woodcraft-award.json",
+    "research/culture/2026-12-08/1457-unified-r74-jianhe-language-wooden-spoon-rights.json",
+    "research/culture/2026-12-08/1603-unified-r75-klokah-migration-1967-rights.json",
+    "research/culture/2026-12-08/1700-unified-r76-likavung-waistbells-mixed-rights.json",
+    "research/culture/2026-12-08/1803-unified-r77-song-source-provenance-rights.json",
+    "research/culture/2026-12-08/1859-unified-r78-revival-chulu-bib-rights.json",
+    "research/culture/2026-12-08/2002-unified-r79-revival-timeline-meetinghouse-rights.json",
+    "research/culture/2026-12-08/2100-unified-r80-pinaski-heritage-meetinghouse-terms.json",
+    "research/culture/2026-12-08/2157-unified-r81-pinaski-rice-song-paketu-rights.json",
+    "research/culture/2026-12-08/2304-unified-r82-inner-skirt-uncertain-garment-song.json",
+    "research/culture/2026-12-08/2358-unified-r83-skirt-layering-likavung-numerals.json",
+    "research/culture/2026-12-09/0105-unified-r84-papulu-song-skirt-rights.json",
+    "research/culture/2026-12-09/0200-unified-r85-papulu-song-leggings-conflict.json",
+    "research/language/2026-12-02/110126-pyl08-12-20-ep-returns-487a1bba.json",
+    "research/language/2026-12-02/120433-pyl09-10-12-ep-introductions-487a1bba.json",
+    "research/language/2026-12-02/125629-pyl14-19-ep-environment-487a1bba.json",
+    "research/language/2026-12-02/140533-pyl05-06-09-10-ep-negation-487a1bba.json",
+    "research/language/2026-12-02/145843-pyl04-05-06-ep-junior-pronouns-487a1bba.json",
+    "research/language/2026-12-02/160031-pyl07-11-ep-senior-numerals-487a1bba.json",
+    "research/language/2026-12-02/165821-pyl05-07-13-ep-nine-kinship-case-487a1bba.json",
+    "research/language/2026-12-02/180333-pyl05-06-18-ep-interviews-kasavakan-2025.json",
+    "research/language/2026-12-02/190355-pyl06-07-11-22-transfer-audio-487a1bba.json",
+    "research/language/2026-12-02/195648-pyl08-12-14-ep-food-tam-487a1bba.json",
+    "research/language/2026-12-02/210315-pyl01-02-19-orthography-weather-487a1bba.json",
+    "research/language/2026-12-02/215554-pyl02-03-16-age-phonology-487a1bba.json",
+    "research/language/2026-12-02/225556-pyl07-15-16-clothing-shopping-487a1bba.json",
+    "research/language/2026-12-03/000456-pyl01-02-07-12-wear-orthography-qc-487a1bba.json",
+    "research/language/2026-12-03/010456-pyl02-04-12-19-greeting-semantics-487a1bba.json",
+    "research/language/2026-12-03/015658-pyl06-07-19-work-nominalization-487a1bba.json",
+    "research/language/2026-12-03/030316-pyl04-05-12-13-20-24-coordination-487a1bba.json",
+    "research/language/2026-12-03/035531-pyl06-07-12-17-19-newyear-reciprocal-salary-487a1bba.json",
+    "research/language/2026-12-03/040114-pyl04-05-06-10-14-reflexive-self-487a1bba.json",
+    "research/language/2026-12-03/045618-pyl05-06-07-12-20-transfer-causatives-487a1bba.json",
+    "research/language/2026-12-03/060224-pyl06-07-10-14-body-state-voice-487a1bba.json",
+    "research/language/2026-12-03/070417-pyl04-05-13-19-grandparents-possession-487a1bba.json",
+    "research/language/2026-12-03/080353-pyl05-06-07-12-20-trade-rest-487a1bba.json",
+    "research/language/2026-12-03/085547-pyl04-10-11-13-17-20-human-count-487a1bba.json",
+    "research/language/2026-12-03/095633-pyl07-16-17-20-festival-lexical-conflict-487a1bba.json",
+    "research/language/2026-12-03/105529-pyl07-11-16-20-age-ordinal-487a1bba.json",
+    "research/language/2026-12-03/120432-pyl01-05-06-07-14-20-crop-487a1bba.json",
+    "research/language/2026-12-03/125623-pyl06-07-14-20-harvest-gathering-487a1bba.json",
+    "research/language/2026-12-03/135635-pyl06-11-14-19-20-food-price-swim-487a1bba.json",
+    "research/language/2026-12-03/145642-pyl01-02-05-06-08-10-20-location-direction-487a1bba.json",
+    "research/language/2026-12-03/155610-pyl08-10-11-20-time-duration-487a1bba.json",
+    "research/language/2026-12-03/170326-pyl05-06-09-20-negative-possession-487a1bba.json",
+    "research/language/2026-12-03/180443-pyl05-06-07-10-12-20-visit-ask-487a1bba.json",
+    "research/language/2026-12-03/185517-pyl04-05-06-07-09-20-cognition-teaching-487a1bba.json",
+    "research/language/2026-12-03/195602-pyl04-05-06-10-12-20-school-ownership-487a1bba.json",
+    "research/language/2026-12-03/205632-pyl04-05-12-13-20-farewell-siblings-487a1bba.json",
+    "research/language/2026-12-03/220313-pyl05-06-08-14-20-seasons-search-487a1bba.json",
+    "research/language/2026-12-03/225507-pyl06-07-12-14-20-fruit-taste-487a1bba.json",
+    "research/language/2026-12-04/000410-pyl06-07-10-12-14-20-hospitality-cooking-487a1bba.json",
+    "research/language/2026-12-04/010442-pyl05-06-08-12-20-politeness-guiding-487a1bba.json",
+    "research/language/2026-12-04/020602-pyl05-06-12-14-20-river-insects-487a1bba.json",
+    "research/language/2026-12-04/025543-pyl05-06-09-12-19-20-movement-safety-487a1bba.json",
+    "research/language/2026-12-04/040323-pyl05-06-08-10-14-20-weekdays-fishing-487a1bba.json",
+    "research/language/2026-12-04/050307-pyl06-08-11-12-20-price-ball-487a1bba.json",
+    "research/language/2026-12-04/060355-pyl07-10-11-12-20-bargaining-numerals-487a1bba.json",
+    "research/language/2026-12-04/070327-pyl04-05-06-07-12-20-loan-return-487a1bba.json",
+    "research/language/2026-12-04/080444-pyl05-06-07-12-15-20-clothing-care-modification-487a1bba.json",
+    "research/language/2026-12-04/085549-pyl01-06-07-08-12-14-20-phone-health-seasons-487a1bba.json",
+    "research/language/2026-12-04/095607-pyl06-07-12-19-20-photography-487a1bba.json",
+    "research/language/2026-12-04/105627-pyl05-06-08-12-14-20-season-state-487a1bba.json",
+    "research/language/2026-12-04/120435-pyl05-06-12-20-speech-report-487a1bba.json",
+    "research/language/2026-12-04/130404-pyl05-06-09-12-19-20-meeting-gift-standard-487a1bba.json",
+    "research/language/2026-12-04/140328-pyl05-07-12-13-14-20-food-family-learning-487a1bba.json",
+    "research/language/2026-12-04/150110-pyl04-06-10-18-20-dance-difficulty-487a1bba.json",
+    "research/language/2026-12-04/160312-pyl06-07-08-18-20-collective-actions-487a1bba.json",
+    "research/language/2026-12-04/165609-pyl06-07-08-17-18-20-special-voice-state-487a1bba.json",
+    "research/language/2026-12-04/175612-pyl05-13-16-20-social-organization-487a1bba.json",
+    "research/language/2026-12-04/190346-pyl05-10-16-17-20-cohesion-welcome-487a1bba.json",
+    "research/language/2026-12-04/200309-pyl06-09-18-20-song-learning-487a1bba.json",
+    "research/language/2026-12-04/205603-pyl01-06-07-12-19-20-transport-comparison-487a1bba.json",
+    "research/language/2026-12-04/220435-pyl05-08-10-13-14-20-health-duration-487a1bba.json",
+    "research/language/2026-12-04/230424-pyl04-05-06-08-20-transport-care-roles-487a1bba.json",
+    "research/language/2026-12-04/235655-pyl04-10-11-13-14-20-invitation-winter-487a1bba.json",
+    "research/language/2026-12-05/010406-pyl05-07-15-20-textile-terminology-487a1bba.json",
+    "research/language/2026-12-05/020345-pyl01-06-07-15-20-accessories-wear-487a1bba.json",
+    "research/language/2026-12-05/025626-pyl05-06-14-19-20-granary-agricultural-tools-487a1bba.json",
+    "research/language/2026-12-05/035556-pyl01-04-05-13-14-20-kinship-address-rice-487a1bba.json",
+    "research/language/2026-12-05/050500-pyl04-05-13-20-maternal-kinship-487a1bba.json",
+    "research/language/2026-12-05/060434-pyl04-05-07-13-20-affinal-kinship-487a1bba.json",
+    "research/language/2026-12-05/070323-pyl05-06-07-13-20-child-possession-487a1bba.json",
+    "research/language/2026-12-05/080323-pyl06-07-08-09-20-pride-temporal-487a1bba.json",
+    "research/language/2026-12-05/090058-pyl05-06-11-12-14-20-restaurant-distribution-487a1bba.json",
+    "research/language/2026-12-05/100342-pyl05-06-07-08-13-19-20-learning-strength-classmates-487a1bba.json",
+    "research/language/2026-12-05/110501-pyl05-06-10-12-20-politeness-fit-direction-487a1bba.json",
+    "research/language/2026-12-05/125625-pyl04-05-06-07-12-20-interest-nominalization-audio-487a1bba.json",
+    "research/language/2026-12-05/140423-pyl05-06-07-09-20-fear-existential-487a1bba.json",
+    "research/language/2026-12-05/1504-unified-r01-language-kasavakan.json",
+    "research/language/2026-12-05/1604-unified-r02-xiqun-case.json",
+    "research/language/2026-12-05/1704-unified-r03-possession.json",
+    "research/language/2026-12-06/0000-unified-r11-likavung-person-markers.json",
+    "research/language/2026-12-06/005853-unified-r12-katripulr-negation-versions.json",
+    "research/language/2026-12-06/050544-unified-r16-katripul-possession-figures.json",
+    "research/language/2026-12-06/110424-unified-r22-orthography-p46-p47.json",
+    "research/language/2026-12-06/135514-unified-r25-spoon-four-dialects.json",
+    "research/language/2026-12-06/165830-unified-r28-person-markers.json",
+    "research/language/2026-12-06/1811-unified-r29-nanwang-case-functions.json",
+    "research/language/2026-12-06/1858-unified-r30-kasavakan-equality.json",
+    "research/language/2026-12-07/0258-unified-r38-four-dialect-basket-lexicon.json",
+    "research/rituals/2026-12-03/105216-mf06-09-nanwang-katipul-context.json",
+    "research/rituals/2026-12-04/104341-mugamut-millet-age-grade.json",
+    "research/rituals/2026-12-05/102545-chulu-likavung-age-transition.json",
+    "research/rituals/2026-12-05/1504-unified-r01-rituals-kasavakan.json",
+    "research/rituals/2026-12-05/1958-unified-r06-kasavakan-millet.json",
+    "research/rituals/2026-12-06/1811-unified-r29-pubini-mugamut.json",
+    "research/rituals/2026-12-06/1858-unified-r30-millet-education.json",
+    "research/songs/2026-12-03/103812-annual-festival-tmi-batch01.json",
+    "research/songs/2026-12-04/104358-senay-improvisation-batch02.json",
+    "research/songs/2026-12-05/104913-saraipan-takuvakuvan-kemay-batch03.json",
+    "research/songs/2026-12-05/1704-unified-r03-guard-songs.json",
+    "research/songs/2026-12-05/1802-unified-r04-song-variants.json",
+    "research/songs/2026-12-05/2110-unified-r08-music-movement-oral-history.json",
+    "research/songs/2026-12-06/0000-unified-r11-pinaski-tamalakaw-bibliography.json",
+    "research/songs/2026-12-06/005853-unified-r12-senay-catalog-versions.json",
+    "research/songs/2026-12-06/080054-unified-r19-nanwang-leisure-game-song.json",
+    "research/songs/2026-12-06/120042-unified-r23-chulu-pinaski-songs.json",
+    "research/songs/2026-12-06/125635-unified-r24-katripul-lullaby.json",
+    "research/songs/2026-12-06/145649-unified-r26-katripul-social-songs.json",
+    "research/songs/2026-12-06/165830-unified-r28-kasavakan-senay.json",
+    "research/songs/2026-12-07/0358-unified-r39-lullaby-variants.json",
+    "research/songs/2026-12-07/0503-unified-r40-lullaby-birth-song.json",
+    "research/songs/2026-12-07/2159-culture-yt-source-index.json",
+    "records.json"
+  ],
+  "video_references": {
+    "0876FHXao9o": [
+      71
+    ],
+    "0XrGs14BFBk": [
+      83
+    ],
+    "0c5suwtHQes": [
+      95
+    ],
+    "2H4s6ZOrXfE": [
+      88
+    ],
+    "3nDb0EbHVyA": [
+      207
+    ],
+    "50SNFGSk7DQ": [
+      72
+    ],
+    "5qt1Y5Qjng8": [
+      79
+    ],
+    "6iQiKtBKx9g": [
+      89
+    ],
+    "7-Cb9gERNWQ": [
+      74
+    ],
+    "7EcOfEw-gz8": [
+      185,
+      208
+    ],
+    "7IwFb_0Rvvg": [
+      80
+    ],
+    "7SMdCPupFjg": [
+      91
+    ],
+    "8XRPdtynyHY": [
+      70,
+      186,
+      208
+    ],
+    "8x4Ydg0Nwvk": [
+      81
+    ],
+    "9Kvf43zBfNE": [
+      74
+    ],
+    "9UAHmP-B8JA": [
+      71
+    ],
+    "AOBnA24er1M": [
+      81
+    ],
+    "B_HALG16cOo": [
+      81
+    ],
+    "CYQ2QAbBVmY": [
+      81
+    ],
+    "CfzFcHV9hkQ": [
+      81
+    ],
+    "CuJbS92psQc": [
+      68,
+      207
+    ],
+    "D6rUljsFzmo": [
+      81
+    ],
+    "DR18FcaISC0": [
+      80
+    ],
+    "EPxudzKMgLE": [
+      78
+    ],
+    "EXpbdzG3xnM": [
+      84
+    ],
+    "Es9nX9TFttM": [
+      71
+    ],
+    "Ewz0n2UUdbE": [
+      94
+    ],
+    "FWo-Ji_kGJc": [
+      83,
+      114
+    ],
+    "FgYKlF1N7i8": [
+      15
+    ],
+    "FiO4Hq6HnHY": [
+      70
+    ],
+    "GHPoJmOG8qY": [
+      81
+    ],
+    "GRB2Lc6PSII": [
+      80
+    ],
+    "GYEvv22Qcyc": [
+      68
+    ],
+    "Ggf1IbUbpw4": [
+      80
+    ],
+    "H7AaCb4DhRY": [
+      81
+    ],
+    "HTjqL6hOXD0": [
+      81
+    ],
+    "HoHXZPAyM6E": [
+      72
+    ],
+    "I-EeyQBGLXc": [
+      68
+    ],
+    "ICAGzRlMZ2M": [
+      87
+    ],
+    "Ic3sK3ya9ZM": [
+      76
+    ],
+    "J8pO6pNlKzM": [
+      72
+    ],
+    "JXhzF0mKEzk": [
+      72
+    ],
+    "Kuay9xM6ADg": [
+      81
+    ],
+    "L1ohz2UMXP0": [
+      71
+    ],
+    "LhDBdx76SV0": [
+      45,
+      208
+    ],
+    "MeAj1Sg7lnY": [
+      73
+    ],
+    "MrHhHJluRRw": [
+      68,
+      81
+    ],
+    "N5XayQyJeA4": [
+      77
+    ],
+    "NXJRf6WtseM": [
+      71
+    ],
+    "O1MYUmrgGJg": [
+      112
+    ],
+    "OI0MnC9ZytY": [
+      80
+    ],
+    "OIaj13H4pLk": [
+      188,
+      208
+    ],
+    "ONYWRNz6xlo": [
+      96
+    ],
+    "OxoMSIANUko": [
+      75
+    ],
+    "Pn6I0sLXMV0": [
+      76
+    ],
+    "PoaikqoSrMU": [
+      81
+    ],
+    "Q25IR0hqjAY": [
+      88,
+      187,
+      208
+    ],
+    "Q9Xjv4n6vqk": [
+      79
+    ],
+    "QE7BXghlsLY": [
+      90
+    ],
+    "QmNM79MaDo4": [
+      86
+    ],
+    "QmcZK1rjLFQ": [
+      68
+    ],
+    "R6NHek7pkik": [
+      29
+    ],
+    "ROBkZbfuZsY": [
+      68
+    ],
+    "Rd46nwrzErQ": [
+      80
+    ],
+    "RkBkNOFsinU": [
+      72
+    ],
+    "SW8-7C_dn1s": [
+      80
+    ],
+    "TDM1VL1EhcE": [
+      72
+    ],
+    "U-LI9uv2bTI": [
+      80
+    ],
+    "UgzwGQQsDTY": [
+      82
+    ],
+    "VQ8Vw1rEC8w": [
+      80
+    ],
+    "WIfX46vcS9A": [
+      70
+    ],
+    "WuFNEwUh7Oc": [
+      76
+    ],
+    "XUy8owxts9c": [
+      69
+    ],
+    "XajqPXdNIuA": [
+      207
+    ],
+    "YEi8Y06UEUE": [
+      93
+    ],
+    "ZDeEe6uLTGc": [
+      71
+    ],
+    "ZXQVNzHrb74": [
+      78
+    ],
+    "ZXu7o0JNz2w": [
+      96
+    ],
+    "_Gp1Aqv8y2Q": [
+      70
+    ],
+    "_bDP3HR16t4": [
+      68
+    ],
+    "abwUWOXdLyA": [
+      81
+    ],
+    "aguWkuvG7BM": [
+      76
+    ],
+    "amXlFskG9M0": [
+      80
+    ],
+    "b06BAZKJFKw": [
+      80
+    ],
+    "bKHYUNC1fmY": [
+      80
+    ],
+    "bZXlN8OHN1o": [
+      71
+    ],
+    "cGOYZTHHDGw": [
+      80
+    ],
+    "ctkDMZNoJhY": [
+      69
+    ],
+    "d6fV3eFiQjQ": [
+      194
+    ],
+    "eIVvywSU9_c": [
+      68
+    ],
+    "eQFQTa7rB0g": [
+      76
+    ],
+    "eYUkLy09hyo": [
+      82
+    ],
+    "fCpSxLdcqHQ": [
+      81
+    ],
+    "fS35EWShzSk": [
+      75
+    ],
+    "gKQELG5EJjo": [
+      74
+    ],
+    "gYmtHiOGWCw": [
+      77
+    ],
+    "gaHbHezZTyc": [
+      194
+    ],
+    "gceo4wBHIn8": [
+      207
+    ],
+    "hHYndV9K9Lk": [
+      81
+    ],
+    "hyR07c62Wp4": [
+      68
+    ],
+    "iI5jHyn5MYk": [
+      81
+    ],
+    "iy5QGGipJKM": [
+      82
+    ],
+    "jvxS-t394BU": [
+      73
+    ],
+    "k2I0rI6DBp0": [
+      68
+    ],
+    "kEYCIZqPke0": [
+      71
+    ],
+    "kQJSnGwTCpc": [
+      69
+    ],
+    "mBo3XjWt_WA": [
+      79
+    ],
+    "mCv-R-RIcWw": [
+      80
+    ],
+    "mhQorQiUPUU": [
+      68
+    ],
+    "moQylUg2zfg": [
+      75
+    ],
+    "mpqYkjT1-tE": [
+      80
+    ],
+    "mt3mNGu6ZXA": [
+      85
+    ],
+    "nmIhFRuBngw": [
+      70
+    ],
+    "oi2vb_1KXGQ": [
+      69
+    ],
+    "pGy2nMGEIeQ": [
+      77
+    ],
+    "pHCOXm70fCw": [
+      82,
+      194
+    ],
+    "q4ZWh0C4Z4I": [
+      90
+    ],
+    "qtvyMIyQdPA": [
+      79
+    ],
+    "rDwYq6YWh4Y": [
+      81
+    ],
+    "rVPuAJnnK-M": [
+      68
+    ],
+    "riTplPA3TOs": [
+      78
+    ],
+    "s3yY9uWmLdc": [
+      81
+    ],
+    "sHmKVkdxDeo": [
+      84
+    ],
+    "sLxFXvt-nqU": [
+      80
+    ],
+    "u9YH-wUJH9s": [
+      73
+    ],
+    "uHO7rGz4_uo": [
+      80
+    ],
+    "vc9NkOo2WDs": [
+      79
+    ],
+    "vlZn4OqAfoc": [
+      89
+    ],
+    "vwg_m2MTHR0": [
+      68
+    ],
+    "wQFx9B3Ut8w": [
+      87
+    ],
+    "wnXVBApTJes": [
+      71
+    ],
+    "x-Exs9ITzOs": [
+      68,
+      82
+    ],
+    "xA6RnsI2yzE": [
+      92
+    ],
+    "xX6w4wxW6Hs": [
+      81
+    ],
+    "y0rg3ADu5Q0": [
+      80
+    ],
+    "yIh-U6qj8V0": [
+      15
+    ],
+    "y_IvAhuZRuk": [
+      70
+    ],
+    "yhYu779JN4g": [
+      85
+    ],
+    "zKxHBLXsXzE": [
+      71
+    ],
+    "zSAiCa1-57U": [
+      81
+    ],
+    "zqEiVusoWOE": [
+      69
+    ]
+  },
+  "explicit_video_id_fields": {
+    "0876FHXao9o": [
+      71
+    ],
+    "0XrGs14BFBk": [
+      83
+    ],
+    "0c5suwtHQes": [
+      95
+    ],
+    "2H4s6ZOrXfE": [
+      88
+    ],
+    "3nDb0EbHVyA": [
+      207
+    ],
+    "50SNFGSk7DQ": [
+      72
+    ],
+    "5qt1Y5Qjng8": [
+      79
+    ],
+    "6iQiKtBKx9g": [
+      89
+    ],
+    "7-Cb9gERNWQ": [
+      74
+    ],
+    "7IwFb_0Rvvg": [
+      80
+    ],
+    "7SMdCPupFjg": [
+      91
+    ],
+    "8x4Ydg0Nwvk": [
+      81
+    ],
+    "9Kvf43zBfNE": [
+      74
+    ],
+    "9UAHmP-B8JA": [
+      71
+    ],
+    "AOBnA24er1M": [
+      81
+    ],
+    "B_HALG16cOo": [
+      81
+    ],
+    "CYQ2QAbBVmY": [
+      81
+    ],
+    "CfzFcHV9hkQ": [
+      81
+    ],
+    "CuJbS92psQc": [
+      68,
+      207
+    ],
+    "D6rUljsFzmo": [
+      81
+    ],
+    "DR18FcaISC0": [
+      80
+    ],
+    "EPxudzKMgLE": [
+      78
+    ],
+    "EXpbdzG3xnM": [
+      84
+    ],
+    "Es9nX9TFttM": [
+      71
+    ],
+    "Ewz0n2UUdbE": [
+      94
+    ],
+    "FWo-Ji_kGJc": [
+      83
+    ],
+    "FiO4Hq6HnHY": [
+      70
+    ],
+    "GHPoJmOG8qY": [
+      81
+    ],
+    "GRB2Lc6PSII": [
+      80
+    ],
+    "GYEvv22Qcyc": [
+      68
+    ],
+    "Ggf1IbUbpw4": [
+      80
+    ],
+    "H7AaCb4DhRY": [
+      81
+    ],
+    "HTjqL6hOXD0": [
+      81
+    ],
+    "HoHXZPAyM6E": [
+      72
+    ],
+    "I-EeyQBGLXc": [
+      68
+    ],
+    "ICAGzRlMZ2M": [
+      87
+    ],
+    "Ic3sK3ya9ZM": [
+      76
+    ],
+    "J8pO6pNlKzM": [
+      72
+    ],
+    "JXhzF0mKEzk": [
+      72
+    ],
+    "Kuay9xM6ADg": [
+      81
+    ],
+    "L1ohz2UMXP0": [
+      71
+    ],
+    "MeAj1Sg7lnY": [
+      73
+    ],
+    "MrHhHJluRRw": [
+      68,
+      81
+    ],
+    "N5XayQyJeA4": [
+      77
+    ],
+    "NXJRf6WtseM": [
+      71
+    ],
+    "OI0MnC9ZytY": [
+      80
+    ],
+    "ONYWRNz6xlo": [
+      96
+    ],
+    "OxoMSIANUko": [
+      75
+    ],
+    "Pn6I0sLXMV0": [
+      76
+    ],
+    "PoaikqoSrMU": [
+      81
+    ],
+    "Q9Xjv4n6vqk": [
+      79
+    ],
+    "QE7BXghlsLY": [
+      90
+    ],
+    "QmNM79MaDo4": [
+      86
+    ],
+    "QmcZK1rjLFQ": [
+      68
+    ],
+    "ROBkZbfuZsY": [
+      68
+    ],
+    "Rd46nwrzErQ": [
+      80
+    ],
+    "RkBkNOFsinU": [
+      72
+    ],
+    "SW8-7C_dn1s": [
+      80
+    ],
+    "TDM1VL1EhcE": [
+      72
+    ],
+    "U-LI9uv2bTI": [
+      80
+    ],
+    "UgzwGQQsDTY": [
+      82
+    ],
+    "VQ8Vw1rEC8w": [
+      80
+    ],
+    "WIfX46vcS9A": [
+      70
+    ],
+    "WuFNEwUh7Oc": [
+      76
+    ],
+    "XUy8owxts9c": [
+      69
+    ],
+    "XajqPXdNIuA": [
+      207
+    ],
+    "YEi8Y06UEUE": [
+      93
+    ],
+    "ZDeEe6uLTGc": [
+      71
+    ],
+    "ZXQVNzHrb74": [
+      78
+    ],
+    "ZXu7o0JNz2w": [
+      96
+    ],
+    "_Gp1Aqv8y2Q": [
+      70
+    ],
+    "_bDP3HR16t4": [
+      68
+    ],
+    "abwUWOXdLyA": [
+      81
+    ],
+    "aguWkuvG7BM": [
+      76
+    ],
+    "amXlFskG9M0": [
+      80
+    ],
+    "b06BAZKJFKw": [
+      80
+    ],
+    "bKHYUNC1fmY": [
+      80
+    ],
+    "bZXlN8OHN1o": [
+      71
+    ],
+    "cGOYZTHHDGw": [
+      80
+    ],
+    "ctkDMZNoJhY": [
+      69
+    ],
+    "eIVvywSU9_c": [
+      68
+    ],
+    "eQFQTa7rB0g": [
+      76
+    ],
+    "eYUkLy09hyo": [
+      82
+    ],
+    "fCpSxLdcqHQ": [
+      81
+    ],
+    "fS35EWShzSk": [
+      75
+    ],
+    "gKQELG5EJjo": [
+      74
+    ],
+    "gYmtHiOGWCw": [
+      77
+    ],
+    "gceo4wBHIn8": [
+      207
+    ],
+    "hHYndV9K9Lk": [
+      81
+    ],
+    "hyR07c62Wp4": [
+      68
+    ],
+    "iI5jHyn5MYk": [
+      81
+    ],
+    "iy5QGGipJKM": [
+      82
+    ],
+    "jvxS-t394BU": [
+      73
+    ],
+    "k2I0rI6DBp0": [
+      68
+    ],
+    "kEYCIZqPke0": [
+      71
+    ],
+    "kQJSnGwTCpc": [
+      69
+    ],
+    "mBo3XjWt_WA": [
+      79
+    ],
+    "mCv-R-RIcWw": [
+      80
+    ],
+    "mhQorQiUPUU": [
+      68
+    ],
+    "moQylUg2zfg": [
+      75
+    ],
+    "mpqYkjT1-tE": [
+      80
+    ],
+    "mt3mNGu6ZXA": [
+      85
+    ],
+    "nmIhFRuBngw": [
+      70
+    ],
+    "oi2vb_1KXGQ": [
+      69
+    ],
+    "pGy2nMGEIeQ": [
+      77
+    ],
+    "q4ZWh0C4Z4I": [
+      90
+    ],
+    "qtvyMIyQdPA": [
+      79
+    ],
+    "rDwYq6YWh4Y": [
+      81
+    ],
+    "rVPuAJnnK-M": [
+      68
+    ],
+    "riTplPA3TOs": [
+      78
+    ],
+    "s3yY9uWmLdc": [
+      81
+    ],
+    "sHmKVkdxDeo": [
+      84
+    ],
+    "sLxFXvt-nqU": [
+      80
+    ],
+    "u9YH-wUJH9s": [
+      73
+    ],
+    "uHO7rGz4_uo": [
+      80
+    ],
+    "vc9NkOo2WDs": [
+      79
+    ],
+    "vlZn4OqAfoc": [
+      89
+    ],
+    "vwg_m2MTHR0": [
+      68
+    ],
+    "wQFx9B3Ut8w": [
+      87
+    ],
+    "wnXVBApTJes": [
+      71
+    ],
+    "x-Exs9ITzOs": [
+      68
+    ],
+    "xA6RnsI2yzE": [
+      92
+    ],
+    "xX6w4wxW6Hs": [
+      81
+    ],
+    "y0rg3ADu5Q0": [
+      80
+    ],
+    "y_IvAhuZRuk": [
+      70
+    ],
+    "yhYu779JN4g": [
+      85
+    ],
+    "zKxHBLXsXzE": [
+      71
+    ],
+    "zSAiCa1-57U": [
+      81
+    ],
+    "zqEiVusoWOE": [
+      69
+    ]
+  },
+  "counts": {
+    "files": 209,
+    "unique_references": 141,
+    "explicit_ids": 129,
+    "multi_file_ids": 10
+  },
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared",
+  "notes": "Same ID references may be discovery, dedup, correction, or verified metadata. Do not infer licensing or availability. Future scanner should exclude generated reference indexes and compare source blob SHAs. No media stored."
+}
