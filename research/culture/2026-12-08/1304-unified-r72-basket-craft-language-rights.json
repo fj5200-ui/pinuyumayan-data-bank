@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT R16",
+  "research_date": "2026-12-08",
+  "batch_id": "R72",
+  "root_baseline_sha": "3279a17a0cef3dd37dac8890091fb63d23ca417e",
+  "root_count": 234,
+  "records": [
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "id": "K-TCMP-121000000992",
+      "category": "crafts",
+      "title": "籐揹簍、藤簍",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000992&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "121000000992",
+      "original_accession": "1990.090403.002",
+      "original_source_url": "https://collections.culture.tw/Object?RNO=MTk5MC4wOTA0MDMuMDAy&SYSUID=121",
+      "record_type": "artifact_index",
+      "summary": "館藏記載為六角開孔編織的搬運容器，底部較窄，上緣較寬，支柱兼具支腳功能；33×67×54公分。",
+      "evidence_status": "catalog_and_original_metadata_verified",
+      "text_license": "OGDL 1.0",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "rights_evidence": [
+        {
+          "asset": "description",
+          "raw_license": "OGDL 1.0",
+          "license_uri": "https://data.gov.tw/license",
+          "badge_source_uri": null,
+          "attribution": "文化部典藏網",
+          "evidence_location": "國家文化記憶庫／內容描述引用資訊"
+        },
+        {
+          "asset": "digital_object",
+          "raw_license": "CC BY-NC 3.0 TW +",
+          "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+          "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+          "attribution": "文化部典藏網",
+          "rights_holder": null,
+          "evidence_location": "國家文化記憶庫數位物件引用資訊；原館藏頁4張圖檔列CC BY-NC（原頁未列版本）"
+        }
+      ],
+      "notes": "未查看實物影像像素；部落、年代及文化使用限制待核。NC不作商用通過，不複製原圖。"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "id": "K-TCMP-16000003679",
+      "category": "crafts",
+      "title": "竹籃",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000003679&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "16000003679",
+      "original_accession": "19970600008",
+      "original_source_url": "https://collections.culture.tw/Object?RNO=MTk5NzA2MDAwMDg%3D&SYSUID=16",
+      "record_type": "artifact_index",
+      "summary": "環形竹圈支撐疏編碗形籃；館方依形制推測農用及跨族技術交流，不能視為已確定的起源。",
+      "evidence_status": "catalog_and_original_metadata_verified",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "rights_evidence": [
+        {
+          "asset": "description",
+          "raw_license": "CC BY 3.0 TW +",
+          "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+          "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+          "attribution": "文化部典藏網",
+          "evidence_location": "國家文化記憶庫／內容描述引用資訊"
+        },
+        {
+          "asset": "digital_object",
+          "raw_license": "CC BY-NC 3.0 TW +",
+          "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+          "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+          "attribution": "文化部典藏網",
+          "rights_holder": null,
+          "evidence_location": "國家文化記憶庫數位物件引用資訊；原館藏頁2張圖檔列CC BY-NC（原頁未列版本）"
+        }
+      ],
+      "notes": "未查看實物影像像素；部落、年代及文化使用限制待核。NC不作商用通過，不複製原圖。"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "id": "YT-0XrGs14BFBk",
+      "category": "history",
+      "record_type": "youtube_source_index",
+      "video_id": "0XrGs14BFBk",
+      "canonical_url": "https://www.youtube.com/watch?v=0XrGs14BFBk",
+      "source_url": "https://www.youtube.com/watch?v=0XrGs14BFBk",
+      "source_identifier": "0XrGs14BFBk",
+      "title": "113社造-聯合型二年期：卑南族の狩獵記事工作坊-傳統獸夾-竹製陷阱DIY",
+      "institution": "美哉Pinuyumayan",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_on": "2025-10-30",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "工藝",
+        "竹",
+        "姆姆"
+      ],
+      "playlist_url": null,
+      "institution_source_url": null,
+      "summary": "社區營造工作坊公開影音索引，涉及南王工藝師與狩獵文化傳承。只保存來源索引，不記錄製作步驟。",
+      "context": "說明列南王部落講師，不推定影片全體部落或語別",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-08T13:03:55.826678+08:00",
+      "http_status": 200,
+      "availability_status": "oembed_http_200_playback_unverified",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "evidence_status": "direct_oembed_and_publisher_description",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending_individual_license",
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "美哉Pinuyumayan；說明列阿藜漾文創工作室後製",
+      "rights_evidence_location": "https://www.youtube.com/watch?v=0XrGs14BFBk",
+      "rights_evidence_checked_on": "2026-12-08",
+      "rights_evidence": "發布說明沒有明確授權；oEmbed不等於可嵌入或標準授權證據。",
+      "third_party_rights": "音樂、影像、肖像、傳統智慧創作及部落同意待查",
+      "allowed_uses": {
+        "research_public_index": true,
+        "official_link_candidate": true,
+        "embed": null,
+        "reproduce": false,
+        "adapt": false,
+        "commercial": false,
+        "publish": false,
+        "ai_training": false
+      }
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "K-TCMP-121000000993",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000993&indexCode=MOCCOLLECTIONS",
+      "finding": "R11已有索引，本輪重查描述OGDL 1.0與媒體CC BY-NC 3.0 TW +，不再入庫。兩個背簍館藏形制不同。"
+    }
+  ],
+  "language_evidence": [
+    {
+      "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128334.php",
+      "finding": "重查南王問候與用餐問答。第1項仍標音檔待上傳，不能作發音驗證。與R13已有來源一致。",
+      "dialect": "南王"
+    },
+    {
+      "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128328.php",
+      "finding": "知本教材問候及致謝與南王有拼寫與詞彙差異。",
+      "dialect": "知本"
+    },
+    {
+      "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128302.php",
+      "finding": "建和教材與南王第二人稱、肯定詞差異。",
+      "dialect": "建和"
+    },
+    {
+      "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128336.php",
+      "finding": "西群教材致謝及用餐問答不直接套南王。",
+      "dialect": "西群"
+    }
+  ],
+  "checkpoint": {
+    "query_groups": [
+      "卑南語 建和 西群 教學",
+      "卑南族 歌謠 知本",
+      "卑南族 竹藤編 工藝 月桃",
+      "西群卑南語 族語短片"
+    ],
+    "duplicate_video_ids": [
+      "MrHhHJluRRw",
+      "FWo-Ji_kGJc",
+      "kEYCIZqPke0",
+      "J8pO6pNlKzM"
+    ],
+    "recheck": [
+      {
+        "video_id": "FWo-Ji_kGJc",
+        "metadata_access": false,
+        "metadata_error": "HTTP 401",
+        "playback_verified": false,
+        "visual_observed": false,
+        "audio_observed": false
+      }
+    ],
+    "new_video_ids": [
+      "0XrGs14BFBk"
+    ],
+    "full_channel_scan": false
+  },
+  "open_questions": [
+    "未核實YouTube API授權及嵌入狀態",
+    "部落文化權利與館藏圖像實際內容待核",
+    "不把語言文字核對當真人音文驗證"
+  ]
+}
