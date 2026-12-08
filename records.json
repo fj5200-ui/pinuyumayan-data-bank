@@ -5373,5 +5373,47 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "C-NMP-19940900071",
+    "category": "clothing",
+    "title": "男短褲",
+    "institution": "國立臺灣史前文化博物館",
+    "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRMGMQMD",
+    "record_type": "museum_object_index",
+    "summary": "南王採集的黑棉布男子短褲；館方記述早期腰部以另繩及腰帶固定、後方接縫與褲管下緣有繡飾。日本影響僅為館方推測。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "19940900071",
+    "year": null,
+    "indigenous_term": null,
+    "text_license": "CC BY（版本未確認）",
+    "media_license": "CC BY-NC（版本未確認）",
+    "notes": "兩張圖檔分列；原圖未目視；不可將短褲與護腿褲片合併。聯合典藏頁 https://collections.culture.tw/Object?RNO=MTk5NDA5MDAwNzE%3D&SYSUID=16",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "C-NMP-20010200013",
+    "category": "clothing",
+    "title": "男子短褲",
+    "institution": "國立臺灣史前文化博物館",
+    "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTM%3D&SYSUID=16",
+    "record_type": "museum_object_index",
+    "summary": "館方記載 paketu 的臀部及褲口刺繡與腰部固定方式由繫繩演變至鬆緊帶；青年短褲與護腿褲片分列。",
+    "tribes": [],
+    "source_identifier": "20010200013",
+    "year": null,
+    "indigenous_term": "paketu",
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "精確授權來源為國家文化記憶庫同件紀錄 https://tcmb.culture.tw/zh-tw/detail?id=16000004121&indexCode=MOCCOLLECTIONS，原始連結回讀確認編號。授權人文化部典藏網；圖檔署名及文化限制待核；不將版本外推至其他藏品。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
