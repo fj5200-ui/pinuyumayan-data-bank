@@ -5517,5 +5517,71 @@
     "text_license": null,
     "media_license": null,
     "notes": "歷史組織索引；照片、曲集及現行活動未核驗。"
+  },
+  {
+    "id": "H-TITV-153868-R87",
+    "category": "history",
+    "title": "卑南族聯合年聚2/1登場 10部落齊聚宣傳",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/153868",
+    "record_type": "event_report",
+    "summary": "2025年1月18日部落音樂會提供跨部落歌謠交流及族語主持的當代紀錄；2月1日是報導預告日期。",
+    "tribes": [
+      "利嘉"
+    ],
+    "source_identifier": "153868",
+    "year": "2025",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "文字版2025-01-19發布；與T87suEVWfWI關聯。個別開放授權未見。",
+    "source_checked_on": "2026-12-09",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TITV-198169-R87",
+    "category": "history",
+    "title": "串聯部落工藝師、族人 台東辦傳統刺繡課程",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/198169",
+    "record_type": "craft_education_report",
+    "summary": "2026年3月22日下賓朗刺繡課程以八角花跨族比較為題；各族針法、材質、色彩與用途須獨立研究。",
+    "tribes": [
+      "下賓朗"
+    ],
+    "source_identifier": "198169",
+    "year": "2026",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "2026-03-26發布，原視頁尾版權所有；不作圖紋共用授權。",
+    "source_checked_on": "2026-12-09",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "C-NMP-20040100114-R87",
+    "category": "clothing",
+    "title": "銅鈴",
+    "institution": "國立臺灣史前文化博物館",
+    "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4M1M7MW",
+    "record_type": "museum_object",
+    "summary": "南王採集的單顆雕花圓形銅鈴，上端有供穿繫的小孔；只能作單件材料與結構證據，非完整臀鈴或固定鈴數證據。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "20040100114",
+    "year": null,
+    "indigenous_term": null,
+    "text_license": "CC BY（版本未確認）",
+    "media_license": "CC BY-NC（版本未確認）",
+    "notes": "原頁分列文字及圖像授權；未讀取原圖，檔名、版本、署名及文化限制待核。",
+    "source_checked_on": "2026-12-09",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
