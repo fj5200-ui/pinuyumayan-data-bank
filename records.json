@@ -4885,5 +4885,69 @@
     "record_type": "encyclopedia_entry",
     "summary": "許勝發區分部落、家族、巫師及個人性祖靈屋，並比較傳統竹木構造與知本石板構造。",
     "notes": "標題詞形karumaan，正文Karumahan；不同功能不能共用單一文化分類。圖片未取得；不收錄限制性細節。"
+  },
+  {
+    "id": "H-TCMB-568093",
+    "category": "history",
+    "title": "Kasavakan部落傳統食材_珠蔥(kenaw)、蕗蕎(rakk)",
+    "institution": "國家文化記憶庫",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568093&indexCode=Culture_Invisible",
+    "record_type": "culture_source_candidate",
+    "summary": "建和飲食來源記錄珠蔥及蕗蕎的名稱與不同料理保存方式。",
+    "tribes": [
+      "建和"
+    ],
+    "source_identifier": "568093",
+    "year": null,
+    "indigenous_term": "kenaw；rakk",
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "未取得原始媒體；文化及個別第三方權利待核；建檔機構不直接推定為權利人。 分項權利及來源證據：research/culture/2026-12-08/0958-unified-r69-nanwang-curriculum-food-rights.json；原始收存頁無正文。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-568170",
+    "category": "history",
+    "title": "Kasavakan部落傳統食材_小萊豆、樹豆",
+    "institution": "國家文化記憶庫",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568170&indexCode=Culture_Invisible",
+    "record_type": "culture_source_candidate",
+    "summary": "建和部落來源記錄豆類與小米田的共植及乾燥、冷凍等不同時代保存方式。",
+    "tribes": [
+      "建和"
+    ],
+    "source_identifier": "568170",
+    "year": null,
+    "indigenous_term": null,
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "未取得原始媒體；文化及個別第三方權利待核；建檔機構不直接推定為權利人。 分項權利及來源證據：research/culture/2026-12-08/0958-unified-r69-nanwang-curriculum-food-rights.json；原始收存頁無正文。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-268646",
+    "category": "history",
+    "title": "卑南族的歸耕",
+    "institution": "國家文化記憶庫",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=268646&indexCode=Culture_Object",
+    "record_type": "culture_source_candidate",
+    "summary": "1931年出版寫真集中的農耕生活史料索引；敘述含殖民時期觀點，不作當代族群評價或拍攝日期認定。",
+    "tribes": [],
+    "source_identifier": "268646",
+    "year": "1931-06-28（出版）",
+    "indigenous_term": null,
+    "text_license": "CC0",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "未取得原始媒體；文化及個別第三方權利待核；建檔機構不直接推定為權利人。 分項權利及來源證據：research/culture/2026-12-08/0958-unified-r69-nanwang-curriculum-food-rights.json；原始收存頁無正文。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
