@@ -4949,5 +4949,71 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-630050",
+    "category": "history",
+    "title": "Kasavakan部落傳統飲食記憶_小米搖搖飯ciniyuciyur",
+    "institution": "國家文化記憶庫",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=630050&indexCode=Culture_Object",
+    "record_type": "culture_source_candidate",
+    "summary": "建和家庭共同食用小米與野菜料理的當代再現記錄。",
+    "tribes": [
+      "建和"
+    ],
+    "source_identifier": "630050",
+    "year": "2021-01-23",
+    "indigenous_term": "ciniyuciyur",
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "分項權利與來源：research/culture/2026-12-08/1104-unified-r70-animation-tamalrakaw-food-rights.json；原始收存頁無正文，文化及個別權利待審。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-568157",
+    "category": "history",
+    "title": "Kasavakan部落傳統食譜_小米搖搖飯ciniyuciyur",
+    "institution": "國家文化記憶庫",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568157&indexCode=Culture_Invisible",
+    "record_type": "culture_source_candidate",
+    "summary": "建和家傳飲食再現與小米、稻米、野菜、器具相關族語詞彙入口；與630050為同主題不同資產。",
+    "tribes": [
+      "建和"
+    ],
+    "source_identifier": "568157",
+    "year": null,
+    "indigenous_term": "ciniyuciyur",
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "分項權利與來源：research/culture/2026-12-08/1104-unified-r70-animation-tamalrakaw-food-rights.json；原始收存頁無正文，文化及個別權利待審。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-TCMB-568172",
+    "category": "rituals",
+    "title": "Kasavakan部落傳統飲食相關祭儀_Kemaderunan(夏祭)",
+    "institution": "國家文化記憶庫",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568172&indexCode=Culture_Invisible",
+    "record_type": "culture_source_candidate",
+    "summary": "建和夏祭與小米收穫文化的來源索引；歷史與當代做法、公開規範仍待部落確認。",
+    "tribes": [
+      "建和"
+    ],
+    "source_identifier": "568172",
+    "year": null,
+    "indigenous_term": "Kemaderunan",
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "分項權利與來源：research/culture/2026-12-08/1104-unified-r70-animation-tamalrakaw-food-rights.json；原始收存頁無正文，文化及個別權利待審。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
