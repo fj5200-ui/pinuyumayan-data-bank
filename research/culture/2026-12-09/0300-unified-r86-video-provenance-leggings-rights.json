@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE PVC / CULTURE-YT R86",
+  "research_date": "2026-12-09",
+  "batch_id": "20261209-r86-provenance",
+  "source_commit": "7d0a65b6d7d8773e5c85c432fb456c6a3c6a139c",
+  "reference_inventory": {
+    "commit": "82aeaed9aaf65fab4b11856860def14af277da33",
+    "path": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json"
+  },
+  "records": [
+    {
+      "id": "YT-YQgOouGPUFA",
+      "category": "songs",
+      "title": "2014寶桑年祭tremilratilraw晉級：kitubangsar晉升歌舞",
+      "institution": "原住民族文獻（引用來源）",
+      "source_url": "https://www.youtube.com/watch?v=YQgOouGPUFA",
+      "source_identifier": "YQgOouGPUFA",
+      "record_type": "video_discovery_candidate",
+      "tribes": [
+        "寶桑"
+      ],
+      "dialect": null,
+      "period": "題名所載2014年",
+      "context": "年祭歌舞",
+      "summary": "文獻書目列出2014年寶桑年祭晉升歌舞影片，與國科會講座發布者列出的引用片段題名一致；直接影片不可讀，不能確認實際內容。",
+      "evidence_status": "citation_verified_video_unavailable_to_tools",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "YQgOouGPUFA",
+      "canonical_url": "https://www.youtube.com/watch?v=YQgOouGPUFA",
+      "channel_id": null,
+      "channel_name": null,
+      "channel_url": null,
+      "published_at": null,
+      "duration": null,
+      "discovery_keywords": [
+        "寶桑",
+        "tremilratilraw",
+        "晉級"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/799",
+      "metadata_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timestamps": [],
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "license_status": "pending",
+      "rights_evidence": [
+        {
+          "url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/799",
+          "location": "引用書目：陳俊斌2014；另載2025-08-01上線，實際發布日期未知"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3nDb0EbHVyA",
+          "location": "發布描述26:41列同名素材及對講座的來源授權；不移轉至平台"
+        }
+      ],
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "research_reference_link_only"
+      ],
+      "notes": "Z1 V0.1 2026-12-09 02:58:29 +08:00 metadata HTTP 401；正常觀看頁不可讀；固定快照未見該ID；禁止推定影片已下架或可嵌入。"
+    },
+    {
+      "id": "C-NMP-19930200063-R86-RIGHTS",
+      "category": "clothing",
+      "title": "護腳布：跨典藏權利補證",
+      "institution": "國立臺灣史前文化博物館／文化部典藏網",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000001866&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "19930200063",
+      "record_type": "rights_evidence_supplement",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "女子護腳布",
+      "summary": "記憶庫原始資料連結回到19930200063，確認與20010200022不同件；記憶庫文字及數位物件各有3.0臺灣及其後版本標示。",
+      "evidence_status": "original_link_identity_verified",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW + (記憶庫數位物件層級)",
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "rights": [
+        {
+          "asset": "TCMB 16000001866 description",
+          "license": "CC BY 3.0 TW +",
+          "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+          "licensor": "文化部典藏網"
+        },
+        {
+          "asset": "TCMB 16000001866 digital object",
+          "license": "CC BY-NC 3.0 TW +",
+          "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+          "licensor": "文化部典藏網"
+        }
+      ],
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "未能確認記憶庫四個圖像與聯合典藏各檔名的一對一映射；不得將版本移植至其他館藏。署名及文化限制待核。"
+    },
+    {
+      "id": "C-NMP-20010200022-R86",
+      "category": "clothing",
+      "title": "南王女子護腳布：逐圖權利與詞形複核",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "source_identifier": "20010200022",
+      "record_type": "rights_evidence_supplement",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2001",
+      "context": "女子護腳布",
+      "summary": "館方記載成對護腳布、後開口及上下繫帶；katring在此館藏指女子護腳布，與男子褲片應按物件區分。",
+      "evidence_status": "catalogue_text_read",
+      "text_license": null,
+      "media_license": "CC BY-NC（版本未核）",
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "既有R08及R21，非新增實物。未目視原圖；不得將TCMB 16000001866授權套用此件。"
+    }
+  ],
+  "asset_rights": [
+    {
+      "asset_id": "19930200063_0001.JPG",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAwNjM&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "notes": "記憶庫物件層級版本另證，未核個別圖像對應。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19930200063_0002.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAwNjM&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "notes": "記憶庫物件層級版本另證，未核個別圖像對應。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19930200063_0003.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAwNjM&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "notes": "記憶庫物件層級版本另證，未核個別圖像對應。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19930200063_0004.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAwNjM&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "notes": "記憶庫物件層級版本另證，未核個別圖像對應。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "20010200022_0001.JPG",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "20010200022_0002.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "20010200022_0003.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "20010200022_0004.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "20010200022_0005.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "20010200022_0006.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    "TCMB 16000001866實際對應19930200063，不能因搜尋命中而移植至20010200022。",
+    "文獻將tremilratilraw描述為歌聲與身體動作呼應的表演，泰安書寫demaladilaw；依既有文獻補證，不主張所有部落同詞形或實際影音已辨讀。",
+    "講座對引用素材的授權證據不等於網站再利用授權。"
+  ],
+  "open_questions": [
+    "影片直接中繼資料與權利",
+    "記憶庫圖像一對一映射",
+    "S3合法樣本取得與聽辨",
+    "研究索引增量更新及排除自我引用"
+  ]
+}
