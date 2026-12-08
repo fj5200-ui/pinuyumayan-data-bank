@@ -5015,5 +5015,49 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-568133",
+    "category": "history",
+    "title": "Kasavakan部落傳統食譜_山豬肉vavuy",
+    "institution": "國家文化記憶庫",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568133&indexCode=Culture_Invisible",
+    "record_type": "culture_source_candidate",
+    "summary": "建和家傳飲食記憶與山林食材詞彙的來源索引。",
+    "tribes": [
+      "建和"
+    ],
+    "source_identifier": "568133",
+    "year": null,
+    "indigenous_term": "vavuy",
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "分項權利證據：research/culture/2026-12-08/1201-unified-r71-harvest-revival-food-rights.json；原始收存頁無正文，個別圖像與文化權利待審。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-568109",
+    "category": "history",
+    "title": "Kasavakan部落傳統食譜_烤鵪鶉kinelang a dademeng",
+    "institution": "國家文化記憶庫",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568109&indexCode=Culture_Invisible",
+    "record_type": "culture_source_candidate",
+    "summary": "建和家傳飲食記憶及鳥類、器具相關族語詞彙入口。",
+    "tribes": [
+      "建和"
+    ],
+    "source_identifier": "568109",
+    "year": null,
+    "indigenous_term": "kinelang a dademeng",
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "分項權利證據：research/culture/2026-12-08/1201-unified-r71-harvest-revival-food-rights.json；原始收存頁無正文，個別圖像與文化權利待審。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
