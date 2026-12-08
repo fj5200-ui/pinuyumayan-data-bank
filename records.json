@@ -5627,5 +5627,25 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-273170-R89",
+    "category": "history",
+    "title": "卑南族青春歌謠隊",
+    "institution": "國立臺東生活美學館",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=273170&indexCode=Culture_Event",
+    "record_type": "group_event_index",
+    "summary": "跨部落歌謠團隊以長輩傳習及展演延續歌謠文化；2018年花東原創生活節資料記錄其參與。活動總期間不等於該團實際演出日期。",
+    "tribes": [],
+    "source_identifier": "273170",
+    "year": "2018",
+    "indigenous_term": null,
+    "text_license": "CC0",
+    "media_license": "CC BY-NC 3.0 TW +（來源數位物件引用標示）",
+    "notes": "描述文字撰寫者劉莒安；代表圖像一張，原頁標CC BY-NC，搜尋索引引用標示3.0 TW及後續版本；原始收存頁未能開啟，媒體作者及個別檔名待查。",
+    "source_checked_on": "2026-12-09",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
