@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE R90 / CULTURE-YT R34",
+  "research_date": "2026-12-09",
+  "batch_id": "R90-20261209-0657",
+  "root_baseline_sha": "5b998e89df7841bdf502068ddd582250d0e3432a",
+  "root_count": 261,
+  "records": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "period": null,
+      "context": null,
+      "id": "YT-5R6EPhgK58Q",
+      "video_id": "5R6EPhgK58Q",
+      "source_identifier": "5R6EPhgK58Q",
+      "source_url": "https://www.youtube.com/watch?v=5R6EPhgK58Q",
+      "canonical_url": "https://www.youtube.com/watch?v=5R6EPhgK58Q",
+      "title": "110原村-歌謠採集：【Kasavakan 建和】nangku dekalr 我的故鄉",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "institution": "美哉Pinuyumayan",
+      "published_on": "2021-09-02",
+      "duration_seconds": null,
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "Jianhe",
+      "dialect_evidence": "關聯典藏頁列中文／建和卑南語；非實際聽辨",
+      "category": "songs",
+      "summary": "1997年為部落文化成長班族語教學創作的當代歌曲；典藏描述記錄2021年錄唱，與YouTube發布題名及創作者資訊相符。兩個發布物件的授權不互相移植。",
+      "record_type": "youtube_video_index_candidate",
+      "discovery_keywords": [
+        "Kasavakan",
+        "建和",
+        "卑南族歌謠"
+      ],
+      "playlist_id": null,
+      "source_institution_page": "https://tcmb.culture.tw/zh-tw/detail?id=696663&indexCode=Culture_Media",
+      "evidence_status": "direct_metadata_oembed_and_related_catalog",
+      "metadata_access": true,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "availability": "oembed_http_200_playback_unverified",
+      "embeddable": null,
+      "embed_candidate": "technical_oembed_candidate_only",
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "rights_holder": null,
+      "attribution": {
+        "lyrics": "洪渟嵐",
+        "music": "洪鈦琛",
+        "credits_source": "YouTube發布說明及TCMB 696663"
+      },
+      "third_party_rights": "pending",
+      "portrait_rights": "pending",
+      "traditional_cultural_rights": "pending",
+      "community_permission": "pending",
+      "permitted_scope": {
+        "link": "public_source_reference_candidate",
+        "embed": "pending",
+        "reproduction": "not_cleared",
+        "adaptation": "not_cleared",
+        "commercial": "not_cleared",
+        "publish": "review_required",
+        "training": "not_cleared"
+      },
+      "license_evidence": "2026-12-09T06:56:57.462528+08:00 oEmbed HTTP 200；無license及embeddable證據。TCMB相關紀錄不代表YouTube授權。",
+      "notes": "不將當代創作分類為無名古謠；不同發布物件是否同一錄音仍待查。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "period": null,
+      "context": null,
+      "id": "PYL-R90-NUMERAL-COMPARISON",
+      "category": "language",
+      "title": "南王數詞分類與西群2022詞表之證據界線",
+      "institution": "中央研究院語言學研究所／原住民族語言研究發展基金會",
+      "source_url": "https://newsletter.sinica.edu.tw/reviews/file/file/60/6048.pdf",
+      "source_identifier": "sinica-newsletter-1340-7-11",
+      "record_type": "grammar_comparison_evidence",
+      "tribes": [],
+      "dialect": null,
+      "summary": "鄧芳青研究區分南王數數、人、非人及次數；人數前綴mi-、非人後綴-a，次數詞可作謂語。西群2022詞表第1頁列多個同義數詞形式，但無法單靠該表確認利嘉三類計數的語用對應。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "歷史拼寫不可直接當現行正字。西群詞表https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf；兩份PDF圖版請求均失敗。未直接聽辨。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "source_identifier": "696663",
+      "related_record": "SONG-TCMB-696663",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=696663&indexCode=Culture_Media",
+      "asset_type": "description",
+      "license_raw": "CC BY-NC-ND 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-nd/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "source_label_confirmed",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "696663",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=696663&indexCode=Culture_Media",
+      "asset_type": "cataloged_digital_object",
+      "license_raw": "CC BY-NC-ND 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-nd/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "source_label_confirmed_object_mapping_pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原始收存頁無正文；不轉授權YouTube，不發布改作。"
+    }
+  ],
+  "corrections": [],
+  "checkpoint": {
+    "source_commit": "0afb760c435d2b178cad8fd49c01dadba1b0dad2",
+    "parsed_json": 213,
+    "unique_video_references_before": 146,
+    "added_video_ids": [
+      "5R6EPhgK58Q"
+    ],
+    "excluded_existing_catalog_ids": [
+      "696663",
+      "2260673"
+    ],
+    "excluded_existing_video_ids": [
+      "Ewz0n2UUdbE"
+    ],
+    "inventory_excluded": true
+  },
+  "open_questions": [
+    "YouTube個別授權與嵌入狀態",
+    "記憶庫原始物件與YouTube版本對應",
+    "西群三類數詞實際語用及真人音文對照",
+    "PDF圖版與最新正字核對"
+  ]
+}
