@@ -5171,5 +5171,47 @@
     "ai_training_status": "not_cleared",
     "text_license": null,
     "media_license": null
+  },
+  {
+    "source_checked_on": "2026-12-08",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": null,
+    "media_license": null,
+    "id": "S-TITV-195350",
+    "category": "songs",
+    "title": "「卑南族凱旋歌」MV 榮獲國際音樂影片大獎",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/195350",
+    "source_identifier": "titv:195350",
+    "record_type": "contemporary_music_event_index",
+    "summary": "2026-02-10原視報導現代凱旋歌MV獲獎及跨部落製作，與原曲、錄音及歷史事件分開。中央社2026-02-03亦有獲獎報導；不推定確切頒獎日。",
+    "tribes": [],
+    "year": "2026",
+    "indigenous_term": null,
+    "notes": "原視標示涉己新聞；另參中央社 https://www.cna.com.tw/news/acul/202602030224.aspx 。僅原創摘要及來源索引，未確認新聞或MV開放授權；不把新聞報導當歷史原始證據。",
+    "status": "source_verified"
+  },
+  {
+    "source_checked_on": "2026-12-08",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": null,
+    "media_license": null,
+    "id": "S-NSTC-SALON097",
+    "category": "songs",
+    "title": "《人文沙龍系列》對偶歌之—卑南族南王部落傳統歌謠之旅",
+    "institution": "國家科學及技術委員會",
+    "source_url": "https://www.nstc.gov.tw/folksonomy/detail/d6d0bea3-85b7-40a8-8f13-3008782030f9?l=ch",
+    "source_identifier": "nstc:d6d0bea3-85b7-40a8-8f13-3008782030f9",
+    "record_type": "institutional_lecture_index",
+    "summary": "2025-08-20官方公告南王歌謠對偶結構講座，連結修辭、領答唱及社會關係；公告預定8月22日首播，與影片中繼資料發布日期8月21日分列。",
+    "tribes": [
+      "南王"
+    ],
+    "year": "2025",
+    "indigenous_term": null,
+    "notes": "國科會網站一般OGDL 1.0宣告含特別聲明例外，個別文章及第三方影音仍需核對。既有YT-3nDb0EbHVyA不重複新增；此筆為機構原始公告。",
+    "status": "source_verified"
   }
 ]
