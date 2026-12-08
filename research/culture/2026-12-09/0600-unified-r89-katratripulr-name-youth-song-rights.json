@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-09",
+  "batch_id": "R89",
+  "source_commit": "a2f6b9df80e50bbd8a6ef6a7f0fc714ded59655d",
+  "records": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "context": null,
+      "id": "YT-SzTzpOhtCec-R89",
+      "category": "history",
+      "title": "卡地布正名 稱 卡大地布 以符傳統 2014-02-08",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=SzTzpOhtCec",
+      "source_identifier": "SzTzpOhtCec",
+      "record_type": "video_metadata_evidence",
+      "tribes": [
+        "卡大地布"
+      ],
+      "summary": "發布說明記錄2013年12月6日部落會議決定正名；Katripulr及Katratripulr保留為不同時期名稱。",
+      "evidence_status": "public_metadata_verified",
+      "video_id": "SzTzpOhtCec",
+      "canonical_url": "https://www.youtube.com/watch?v=SzTzpOhtCec",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2014-02-08",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "卡大地布",
+        "西群卑南語",
+        "利嘉"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timestamps": [],
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "license_status": "pending",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "research_reference_link_only"
+      ],
+      "notes": "2026-12-09 06:00:18+08:00 公開中繼資料HTTP200。公開觀看頁不可讀；授權及嵌入未確認。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "context": null,
+      "id": "H-ALILIN-856602130359092ac4f5-P324-R89",
+      "category": "history",
+      "title": "國內原住民族重要判決之編輯及解析（第二輯）第324頁",
+      "institution": "原住民族委員會原住民族文獻館",
+      "source_url": "https://alilin.cip.gov.tw/ebook/856602130359092ac4f5/files/basic-html/page324.html",
+      "source_identifier": "856602130359092ac4f5:p324",
+      "record_type": "historical_name_evidence",
+      "tribes": [
+        "卡大地布"
+      ],
+      "summary": "第324頁記載2013年12月6日部落會議決議更名，與2014年新聞說明互證。只保存名稱史，不收錄個人證詞及殯葬細節。",
+      "evidence_status": "source_page_read",
+      "notes": "原始會議紀錄及中研院函件未取得，出版品開放授權未確認。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": "CC0",
+      "media_license": "CC BY-NC 3.0 TW +（來源數位物件引用標示）",
+      "context": null,
+      "id": "H-TCMB-273170-R89",
+      "category": "history",
+      "title": "卑南族青春歌謠隊",
+      "institution": "國立臺東生活美學館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=273170&indexCode=Culture_Event",
+      "source_identifier": "273170",
+      "record_type": "group_event_index",
+      "tribes": [],
+      "year": "2018",
+      "summary": "跨部落歌謠團隊以長輩傳習及展演延續歌謠文化；2018年花東原創生活節資料記錄其參與。活動總期間不等於該團實際演出日期。",
+      "evidence_status": "repository_record_read",
+      "notes": "描述文字撰寫者劉莒安；代表圖像一張，原頁標CC BY-NC，搜尋索引引用標示3.0 TW及後續版本；原始收存頁未能開啟，媒體作者及個別檔名待查。",
+      "rights": [
+        {
+          "asset": "description",
+          "original_license": "CC0",
+          "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+          "attribution": "劉莒安／國立臺東生活美學館",
+          "evidence": "內容描述引用資訊"
+        },
+        {
+          "asset": "representative_image_1",
+          "original_license": "CC BY-NC 3.0 TW +",
+          "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+          "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+          "attribution": null,
+          "evidence": "數位物件引用資訊搜尋索引；直接頁標CC BY-NC",
+          "cultural_restrictions": null
+        }
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "西群卑南語（發布者標示利嘉用語）",
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "context": null,
+      "id": "YT-Ewz0n2UUdbE-R89",
+      "category": "language",
+      "title": "族語微影片-【Likavung利嘉部落】數數篇",
+      "institution": "美哉Pinuyumayan",
+      "source_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "source_identifier": "Ewz0n2UUdbE",
+      "record_type": "video_metadata_recheck",
+      "tribes": [
+        "利嘉"
+      ],
+      "summary": "發布者區分一般算數、物品計數及人數計數；未聽辨具體詞形。",
+      "evidence_status": "public_metadata_verified",
+      "video_id": "Ewz0n2UUdbE",
+      "canonical_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "channel_id": null,
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_at": "2022-10-17",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "卡大地布",
+        "西群卑南語",
+        "利嘉"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timestamps": [],
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "license_status": "pending",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "research_reference_link_only"
+      ],
+      "notes": "2026-12-09 06:00:19+08:00 HTTP200；既有R83影片複驗，非新增唯一ID。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": "CC BY-NC（版本未確認）",
+      "context": null,
+      "id": "C-NMP-20040100115-R89-RECHECK",
+      "category": "clothing",
+      "title": "銅鈴",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwNDAxMDAxMTU%3D&SYSUID=16",
+      "source_identifier": "20040100115",
+      "record_type": "rights_recheck",
+      "tribes": [],
+      "summary": "搜尋索引記載圓形雕花銅鈴及上端穿繫孔；個別族群、採集地仍未直接核實。",
+      "evidence_status": "search_index_only",
+      "notes": "原頁開啟失敗；圖檔20040100115_0001.JPG，與20040100114分開，不新增根索引。"
+    }
+  ],
+  "checkpoint": {
+    "baseline_json_files": 212,
+    "baseline_unique_video_references": 145,
+    "new_video_ids": [
+      "SzTzpOhtCec"
+    ],
+    "rechecked_video_ids": [
+      "Ewz0n2UUdbE"
+    ],
+    "queries": [
+      "卑南族 知本 卡大地布 刺繡 服飾 族語",
+      "西群卑南語 數詞 利嘉",
+      "卑南族 歌謠 文化記憶庫",
+      "卡大地布 正名 2013"
+    ]
+  },
+  "corrections": [
+    "歷史名稱與現行名稱分開，不把部落名稱當語別。",
+    "群體活動索引不計為單曲；代表圖像授權不延伸至歌謠錄音。"
+  ],
+  "open_questions": [
+    "YouTube個別授權及嵌入",
+    "歌謠隊原始收存頁、代表圖像作者及文化權利",
+    "銅鈴直接館藏頁、族群及精確版本"
+  ]
+}
