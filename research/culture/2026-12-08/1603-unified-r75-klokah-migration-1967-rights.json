@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT R19",
+  "research_date": "2026-12-08",
+  "batch_id": "R75",
+  "root_baseline_sha": "ac51aae16064c1bfd379860c37a4c4d4553b876e",
+  "root_baseline_count": 236,
+  "records": [
+    {
+      "id": "S-NTNU-1967-VOL8",
+      "category": "songs",
+      "title": "第一次民歌採集運動─聲音資料解析 Vol.8 聽見1967：卑南族─巴布麓、南王、初鹿、知本、下賓朗",
+      "institution": "國立臺灣師範大學民族音樂研究所",
+      "source_url": "https://www.giem.ntnu.edu.tw/web/news/news_in.jsp?dm_no=DM1646625863639&lang=tw&np_no=NP1739155615773",
+      "record_type": "bibliographic_record",
+      "summary": "2024年4月30日出版資訊記載1967年五部落採集資料共119首，出版整理涉及41位歌者。與既有S002盤帶索引分層；不將書目數或曲目數當已取得原音。",
+      "tribes": [
+        "巴布麓",
+        "南王",
+        "初鹿",
+        "知本",
+        "下賓朗"
+      ],
+      "source_identifier": "ntnu:NP1739155615773",
+      "year": "2024",
+      "indigenous_term": null,
+      "text_license": null,
+      "media_license": null,
+      "notes": "未取得逐曲清單或原音授權；非販售出版品不等於CC。來源機構頁已讀；與當代音樂會開場影片分開。",
+      "source_checked_on": "2026-12-08",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-08",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-QmNM79MaDo4",
+      "category": "songs",
+      "record_type": "youtube_source_index",
+      "video_id": "QmNM79MaDo4",
+      "canonical_url": "https://www.youtube.com/watch?v=QmNM79MaDo4",
+      "source_url": "https://www.youtube.com/watch?v=QmNM79MaDo4",
+      "title": "【聽見1967音樂會】知本部落展演(開場影片)",
+      "institution": "美哉Pinuyumayan（發布頻道）",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_on": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "知本部落",
+        "聽見1967",
+        "卑南族歌謠"
+      ],
+      "playlist_url": null,
+      "institution_source_url": null,
+      "context_source_url": "https://www.giem.ntnu.edu.tw/web/news/news_in.jsp?dm_no=DM1646625863639&lang=tw&np_no=NP1739155615773",
+      "discovery_source_url": "https://pinuyumayan.tw/collections/song-youtube-qmnm79mado4",
+      "cultural_categories": [
+        "音樂會",
+        "歌謠復振"
+      ],
+      "summary": "公開片名指向知本部落音樂會開場；不是1967原始錄音。未播放或辨讀，語別與曲目待查。",
+      "evidence_status": "secondary_index_and_direct_oembed",
+      "metadata_checked_at": "2026-12-08T16:02:57.170077+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability_status": "oembed_http_200_playback_unverified",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "美哉Pinuyumayan（發布頻道；不等同權利人）",
+      "rights_evidence_location": "原YouTube網頁工具未能讀取；公開二手索引權利人未提供，oEmbed不含授權。",
+      "rights_evidence_checked_on": "2026-12-08",
+      "license_status": "unknown",
+      "third_party_rights": "歌謠、表演、錄音、影像、肖像、傳統智慧創作與部落限制待查",
+      "allowed_uses": {
+        "research_public_index": true,
+        "official_link_candidate": true,
+        "embed": null,
+        "reproduce": false,
+        "adapt": false,
+        "commercial": false,
+        "publish": false,
+        "ai_training": false
+      }
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-08",
+      "tribes": [],
+      "dialect": "知本卑南語",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-HRD-10044750",
+      "category": "language",
+      "title": "族語基礎學習與認證輔導中級1導論-知本卑南語",
+      "institution": "原住民族委員會／e等公務園+",
+      "source_url": "https://elearn.hrd.gov.tw/info/10044750",
+      "source_identifier": "10044750",
+      "record_type": "course_index",
+      "period": "2020製作；2026開課",
+      "summary": "認證教材設計與範例題導論，課程頁列50分鐘。",
+      "evidence_status": "institution_course_page_read",
+      "license_status": "unknown",
+      "notes": "僅索引，非取得課程檔或權利。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-08",
+      "tribes": [],
+      "dialect": "知本卑南語",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-HRD-10044751",
+      "category": "language",
+      "title": "族語基礎學習與認證輔導中級2-知本卑南語",
+      "institution": "原住民族委員會／e等公務園+",
+      "source_url": "https://elearn.hrd.gov.tw/info/10044751",
+      "source_identifier": "10044751",
+      "record_type": "course_index",
+      "period": "2020製作；2026開課",
+      "summary": "高中句型教材看圖識字練習，課程頁列50分鐘。",
+      "evidence_status": "institution_course_page_read",
+      "license_status": "unknown",
+      "notes": "僅索引，非取得課程檔或權利。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-08",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-KLOKAH-20261208-MIGRATION",
+      "category": "language",
+      "title": "族語E樂園新舊站遷移及授權例外",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://klokah.iformosa.com.tw/cc",
+      "source_identifier": "klokah:20261208:migration-rights",
+      "record_type": "source_governance_update",
+      "summary": "12月2日公告舊站12月7日18:00關閉、12月8日新站更新。新站授權說明第九條仍排除影音中心、自編教材、語推組織資訊、十二年國教教材與共學教材。",
+      "evidence_status": "official_new_site_and_policy_read",
+      "related_sources": [
+        "https://web.klokah.tw/news/?nid=296",
+        "https://klokah.iformosa.com.tw/",
+        "https://web.klokah.tw/creativeCommons/"
+      ],
+      "rights_policy": {
+        "general_license": "CC BY-NC-SA 4.0",
+        "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+        "scope": "一般網站內容；第九條例外不得套用",
+        "exceptions": [
+          "語推組織資訊平台",
+          "自編教材",
+          "影音中心",
+          "十二年國教課程原住民族語文教材",
+          "共學教材"
+        ]
+      },
+      "license_status": "site_policy_verified_asset_specific_review_required"
+    }
+  ],
+  "checkpoint": {
+    "queries": [
+      "知本卑南語 教學",
+      "南王卑南語 教學",
+      "知本部落 歌謠",
+      "聽見1967",
+      "族語E樂園 新版",
+      "卑南族 臀鈴 腰帶",
+      "卑南族 石杵 木臼"
+    ],
+    "video_candidates": 5,
+    "duplicate_ids": [
+      "moQylUg2zfg",
+      "kQJSnGwTCpc",
+      "CYQ2QAbBVmY"
+    ],
+    "new_ids": [
+      "QmNM79MaDo4"
+    ],
+    "unverified_candidates": [
+      "4D5xKLloVjc"
+    ],
+    "note": "五個精確ID去重檢查；另發現多個未進入查核佇列的影片，不計正式候選。",
+    "metadata_checked_ids": [
+      "moQylUg2zfg",
+      "kQJSnGwTCpc",
+      "QmNM79MaDo4"
+    ],
+    "metadata_success": 3,
+    "visual_observed": 0,
+    "audio_observed": 0,
+    "dedup_method": "GitHub exact ID search, root index check; not exhaustive history scan"
+  },
+  "corrections": [
+    {
+      "scope": "族語影音",
+      "note": "新舊族語E樂園政策均不允許以整站CC推定影音中心個別影片授權；新站逐筆映射保留舊URL。"
+    }
+  ],
+  "open_questions": [
+    "YouTube API授權及embeddable未核實",
+    "新站舊ID逐筆映射",
+    "1967逐曲與當代演出權利",
+    "S3真人音文實際解碼與權利",
+    "全庫唯一影片數尚未掃描"
+  ]
+}
