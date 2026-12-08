@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE PVC / CULTURE-YT R87",
+  "research_date": "2026-12-09",
+  "batch_id": "20261209-r87-likavung-concert-bell-embroidery",
+  "source_commit": "dddd510c1733742f17862ea7192fd62f548a4834",
+  "records": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-T87suEVWfWI-R87",
+      "category": "songs",
+      "title": "卑南族聯合年聚2/1登場 10部落齊聚宣傳",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=T87suEVWfWI",
+      "source_identifier": "T87suEVWfWI",
+      "record_type": "video_metadata_evidence",
+      "tribes": [
+        "利嘉"
+      ],
+      "summary": "報導2025年1月18日利嘉部落音樂會與十部落交流，並預告2月1日聯合年聚；不等於年聚實際舉行證據。",
+      "evidence_status": "source_page_verified",
+      "video_id": "T87suEVWfWI",
+      "canonical_url": "https://www.youtube.com/watch?v=T87suEVWfWI",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2025-01-18",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "文化",
+        "族語",
+        "歌謠"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/153868",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timestamps": [],
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "license_status": "pending",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "research_reference_link_only"
+      ],
+      "notes": "2026-12-09 03:57:52 +08:00 Z1正常公開metadata HTTP 200；影片描述及機構新聞相符；權利與可嵌入未核。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-LhDBdx76SV0-R87",
+      "category": "history",
+      "title": "臺東縣文化資產─卑南族傳統織布技藝(tenun)",
+      "institution": "東縣文化處文資科",
+      "source_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "source_identifier": "LhDBdx76SV0",
+      "record_type": "video_rights_recheck",
+      "tribes": [
+        "下賓朗"
+      ],
+      "summary": "既有影片再查；發布說明介紹織布技藝傳承與工具調整。",
+      "evidence_status": "source_page_verified",
+      "video_id": "LhDBdx76SV0",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "channel_id": null,
+      "channel_name": "東縣文化處文資科",
+      "channel_url": "https://www.youtube.com/@%E6%9D%B1%E7%B8%A3%E6%96%87%E5%8C%96%E8%99%95%E6%96%87%E8%B3%87%E7%A7%91",
+      "published_at": "2025-12-17",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "文化",
+        "族語",
+        "歌謠"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timestamps": [],
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "license_status": "pending",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "research_reference_link_only"
+      ],
+      "notes": "R32及根索引已存在。03:57:53 metadata HTTP 200；描述列主辦及影像製作，未明示可重用許可。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "南王",
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-moQylUg2zfg-R87",
+      "category": "language",
+      "title": "空中族語教室-12卑南族南王卑南語-01基礎入門篇-01 書寫符號",
+      "institution": "空中族語教室",
+      "source_url": "https://www.youtube.com/watch?v=moQylUg2zfg",
+      "source_identifier": "moQylUg2zfg",
+      "record_type": "video_rights_recheck",
+      "tribes": [],
+      "summary": "既有南王書寫教材。發布者明列版權所有與製作單位；未取得開放授權。",
+      "evidence_status": "source_page_verified",
+      "video_id": "moQylUg2zfg",
+      "canonical_url": "https://www.youtube.com/watch?v=moQylUg2zfg",
+      "channel_id": null,
+      "channel_name": "空中族語教室",
+      "channel_url": "https://www.youtube.com/@%E7%A9%BA%E4%B8%AD%E6%97%8F%E8%AA%9E%E6%95%99%E5%AE%A4",
+      "published_at": "2017-01-24",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "文化",
+        "族語",
+        "歌謠"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timestamps": [],
+      "available": null,
+      "embeddable": null,
+      "original_license": "版權所有: 原住民族委員會",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "原住民族委員會（發布者所列版權聲明）；族語數位中心（設計製作）",
+      "license_status": "pending_platform_license_copyright_notice",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "research_reference_link_only"
+      ],
+      "rights_evidence": [
+        {
+          "url": "https://www.youtube.com/watch?v=moQylUg2zfg",
+          "location": "公開搜尋所見影片描述：版權所有及製作單位；2026-12-09"
+        }
+      ],
+      "notes": "03:57:53 metadata HTTP 200，平台standard/CC、嵌入仍未知；不可將教材當作2024修訂後正字。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": "2025-01-18",
+      "text_license": null,
+      "media_license": null,
+      "id": "H-TITV-153868-R87",
+      "category": "history",
+      "title": "卑南族聯合年聚2/1登場 10部落齊聚宣傳",
+      "institution": "原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/153868",
+      "source_identifier": "153868",
+      "record_type": "event_report",
+      "tribes": [
+        "利嘉"
+      ],
+      "summary": "2025年1月18日部落音樂會提供跨部落歌謠交流及族語主持的當代紀錄；2月1日是報導預告日期。",
+      "evidence_status": "source_page_verified",
+      "notes": "文字版2025-01-19發布；與T87suEVWfWI關聯。個別開放授權未見。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": "2026-03-22",
+      "text_license": null,
+      "media_license": null,
+      "id": "H-TITV-198169-R87",
+      "category": "history",
+      "title": "串聯部落工藝師、族人 台東辦傳統刺繡課程",
+      "institution": "原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/198169",
+      "source_identifier": "198169",
+      "record_type": "craft_education_report",
+      "tribes": [
+        "下賓朗"
+      ],
+      "summary": "2026年3月22日下賓朗刺繡課程以八角花跨族比較為題；各族針法、材質、色彩與用途須獨立研究。",
+      "evidence_status": "source_page_verified",
+      "notes": "2026-03-26發布，原視頁尾版權所有；不作圖紋共用授權。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": "CC BY（版本未確認）",
+      "media_license": "CC BY-NC（版本未確認）",
+      "id": "C-NMP-20040100114-R87",
+      "category": "clothing",
+      "title": "銅鈴",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4M1M7MW",
+      "source_identifier": "20040100114",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "南王採集的單顆雕花圓形銅鈴，上端有供穿繫的小孔；只能作單件材料與結構證據，非完整臀鈴或固定鈴數證據。",
+      "evidence_status": "source_page_verified",
+      "rights": [
+        {
+          "asset": "藏品描述",
+          "original_license": "CC BY",
+          "license_version": null,
+          "license_uri": null
+        },
+        {
+          "asset": "第1張藏品圖",
+          "original_license": "CC BY-NC",
+          "license_version": null,
+          "license_uri": null
+        }
+      ],
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "原頁分列文字及圖像授權；未讀取原圖，檔名、版本、署名及文化限制待核。"
+    }
+  ],
+  "reference_inventory_delta": {
+    "baseline_commit": "7d0a65b6d7d8773e5c85c432fb456c6a3c6a139c",
+    "baseline_inventory_blob": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "target_before_this_batch": "dddd510c1733742f17862ea7192fd62f548a4834",
+    "changed_research_files": [
+      "research/culture/2026-12-09/0300-unified-r86-video-provenance-leggings-rights.json"
+    ],
+    "excluded_generated_inventory": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json",
+    "r86_refs": [
+      "3nDb0EbHVyA",
+      "YQgOouGPUFA"
+    ],
+    "r87_refs": [
+      "LhDBdx76SV0",
+      "T87suEVWfWI",
+      "moQylUg2zfg"
+    ],
+    "unique_before_batch": 142,
+    "unique_after_batch": 143,
+    "new_ids": [
+      "T87suEVWfWI"
+    ],
+    "scope": "參照清冊加變更檔；非已授權影片；本次新增檔案核對，尚未測試一般修改或刪除事件。"
+  },
+  "corrections": [
+    "既有影片明列版權聲明不等於平台standard license；保留待查。",
+    "不得將單顆銅鈴當成完整臀鈴或統一鈴數。"
+  ],
+  "open_questions": [
+    "YouTube API與個別嵌入權限",
+    "銅鈴個別圖像與文字精確CC版本",
+    "原音合法取得",
+    "全面增量修改/刪除機制"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
