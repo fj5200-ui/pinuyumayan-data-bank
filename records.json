@@ -5255,5 +5255,79 @@
     "indigenous_term": null,
     "notes": "館方原頁及聯合典藏頁均標示四張圖片CC BY-NC，文字OGDL；精確版本、作者與文化權利待查。未目視原圖。",
     "status": "source_verified"
+  },
+  {
+    "id": "S-TITV-173109",
+    "category": "songs",
+    "title": "卑南族歌謠復振傳習計畫 邀台東5部落合作",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/173109",
+    "record_type": "news_event_index",
+    "summary": "計畫啟動階段新聞，記錄五部落合作及歷史錄音的傳習用途；館藏330首非已取得音檔。",
+    "tribes": [
+      "南王",
+      "利嘉",
+      "建和",
+      "知本",
+      "下賓朗"
+    ],
+    "source_identifier": "titv:173109",
+    "year": "2025",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "原視頁尾版權所有；僅書目及原創摘要，影片另列。發布日與影片日期分開。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TITV-184259",
+    "category": "songs",
+    "title": "傳藝中心復振歌謠 卑南五部落加入傳唱計畫",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/184259",
+    "record_type": "news_event_index",
+    "summary": "成果展前的計畫進度報導，當時預告10月26日展演；不是已完成展演的證據。",
+    "tribes": [
+      "南王",
+      "利嘉",
+      "建和",
+      "知本",
+      "下賓朗"
+    ],
+    "source_identifier": "titv:184259",
+    "year": "2025",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "原視頁尾版權所有；僅書目及原創摘要，影片另列。發布日與影片日期分開。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-NTM-AT003245-028",
+    "category": "history",
+    "title": "卑南族少年會所",
+    "institution": "國立臺灣博物館",
+    "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME",
+    "record_type": "historical_photo_index",
+    "summary": "南王歷史會所影像館藏索引。館方描述高架圓形建築、錐形茅草屋頂及竹材，並指出1915年《台灣蕃族圖譜》圖版66的對應。拍攝年代未核，館方登錄紀年敘述有差異；不直接作現代建築規範。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "AT003245-028",
+    "year": null,
+    "indigenous_term": "parakoan",
+    "text_license": null,
+    "media_license": null,
+    "notes": "館方描述稱1951年補登，備註稱48年覆查補登；兩者未調和。未目視圖像及原始圖版，parakoan為歷史引文轉寫，非已驗證當代正字。五張數位圖中2張CC BY-NC版本未明，3張僅限公開瀏覽。文字授權未確認。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
