@@ -5101,5 +5101,31 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-NTNU-1967-VOL8",
+    "category": "songs",
+    "title": "第一次民歌採集運動─聲音資料解析 Vol.8 聽見1967：卑南族─巴布麓、南王、初鹿、知本、下賓朗",
+    "institution": "國立臺灣師範大學民族音樂研究所",
+    "source_url": "https://www.giem.ntnu.edu.tw/web/news/news_in.jsp?dm_no=DM1646625863639&lang=tw&np_no=NP1739155615773",
+    "record_type": "bibliographic_record",
+    "summary": "2024年4月30日出版資訊記載1967年五部落採集資料共119首，出版整理涉及41位歌者。與既有S002盤帶索引分層；不將書目數或曲目數當已取得原音。",
+    "tribes": [
+      "巴布麓",
+      "南王",
+      "初鹿",
+      "知本",
+      "下賓朗"
+    ],
+    "source_identifier": "ntnu:NP1739155615773",
+    "year": "2024",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "未取得逐曲清單或原音授權；非販售出版品不等於CC。來源機構頁已讀；與當代音樂會開場影片分開。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
