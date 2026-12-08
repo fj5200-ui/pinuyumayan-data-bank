@@ -1,0 +1,294 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE R83 / CULTURE-YT R27",
+  "research_date": "2026-12-08",
+  "batch_id": "20261208-2358-r83-skirt-layering-likavung-numerals",
+  "root_baseline_sha": "0eb5bf6464017bf54835529a4e0df0dbb377f842",
+  "root_baseline_count": 252,
+  "records": [
+    {
+      "source_checked_on": "2026-12-08",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-SHUNYE-M104600",
+      "category": "clothing",
+      "title": "外裙",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1622",
+      "record_type": "museum_object_index",
+      "summary": "館載1990年製作的女子外裙，中央兩片黑布接縫，兩側水藍布與點紋布；原頁實物圖可見中縫、對稱側條及下半部繡飾。館方記載內外裙反向包覆。",
+      "tribes": [],
+      "source_identifier": "M104600",
+      "year": "1990",
+      "indigenous_term": "lrabitdrababayan",
+      "text_license": null,
+      "media_license": null,
+      "notes": "製作者伍貴枝，收藏來源賓朗村，1995入藏；不可由行政地名推定部落或語別。館方詮釋為南王系統比較，不等同全族規範。原圖僅觀察，未保存、未重製、未核准實穿或授權。",
+      "dialect": null,
+      "evidence_status": "catalogue_and_single_object_photo_observed",
+      "period": "1990",
+      "context": "外裙平鋪結構，非實穿"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-TACP-2008090207002",
+      "category": "clothing",
+      "title": "女子外裙、女子內裙",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_url": "https://collections.culture.tw/tacp_collectionsweb/Collection?GID=MYMSMLM2",
+      "record_type": "museum_object_index",
+      "summary": "館藏標題並列內外裙，描述則辨為女子內裙；尺寸141×41公分，黑棉裙身、下緣繡片及兩角繫帶，紋飾置右。",
+      "tribes": [],
+      "source_identifier": "2008.090207.002",
+      "year": null,
+      "indigenous_term": null,
+      "text_license": "OGDL（頁面替代文字，版本與標章衝突待核）",
+      "media_license": "CC BY-NC（版本未確認）",
+      "notes": "四圖逐張標CC BY-NC；圖像讀取未成功。文字授權標示為OGDL但連結圖片實際為CC BY標章，須向館方釐清，不據圖示推定CC BY或OGDL版本。保留文化審核。",
+      "dialect": null,
+      "evidence_status": "catalogue_text_read_badge_conflict",
+      "period": null,
+      "context": "內裙館藏分類及授權矛盾"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-TELDAP-9209",
+      "category": "language",
+      "title": "卑南族(知本部落)曾建次-卑南的知本語",
+      "institution": "數位典藏與數位學習聯合目錄",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/45/bc/5a.html",
+      "source_identifier": "9209",
+      "record_type": "oral_history_catalogue_index",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": "知本",
+      "period": "2009",
+      "year": "2009",
+      "context": "口述語言保存史",
+      "summary": "2009年口述訪談目錄記載受訪者對知本語發音保存及青年學習的觀察；屬個人歷史陳述，不用來確立現代正字或音系。",
+      "evidence_status": "catalogue_text_read_not_audio",
+      "text_license": null,
+      "media_license": null,
+      "rights_holder": "行政院原住民族委員會文化園區管理局（目錄所載管理權）",
+      "attribution": "張素玢及行政院原住民族委員會文化園區管理局（目錄所載著作者）",
+      "notes": "目錄列2009/11/28及2009/10/30兩日期、中文及卑南語；日期角色與實際語音未核，須向館方確認授權。"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-Ewz0n2UUdbE",
+      "category": "language",
+      "title": "族語微影片-【Likavung利嘉部落】數數篇",
+      "institution": "美哉Pinuyumayan",
+      "source_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "source_identifier": "Ewz0n2UUdbE",
+      "record_type": "youtube_video_index",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": "西群",
+      "year": "2022",
+      "period": "2022",
+      "context": "數詞教學；利嘉用語",
+      "summary": "發布者說明由利嘉族語傳習教室提供，明列西群卑南語利嘉用語；區分算數、物品計數及人數計數的教學方向，尚未驗證具體詞形或句法。",
+      "evidence_status": "publisher_description_and_metadata_verified",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "Ewz0n2UUdbE",
+      "canonical_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_at": "2022-10-17",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南語",
+        "知本",
+        "會話",
+        "利嘉部落",
+        "數數篇"
+      ],
+      "playlist": null,
+      "institutional_source_url": null,
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-08T23:57:23.897883+08:00",
+      "video_availability": "metadata_access_only",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": null,
+      "timestamp_samples_seconds": [],
+      "embeddable": null,
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "發布者標示利嘉族語傳習教室投稿、族語指導高幸男；非確認的權利人或正式授權署名。",
+      "rights_evidence": "發布說明未見明確影片授權；正常觀看頁讀取失敗，Z1公開中繼資料HTTP 200不等同嵌入或授權。",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "rights_evidence_checked_on": "2026-12-08",
+      "third_party_rights": null,
+      "cultural_restrictions": "學生肖像、教學內容及部落使用許可另核。",
+      "license_status": "unknown",
+      "allowed_uses": {
+        "link": "research_index_candidate",
+        "embed": null,
+        "reproduction": null,
+        "adaptation": null,
+        "commercial": null,
+        "publication": null,
+        "ai_training": "not_cleared"
+      },
+      "related_uploads": [],
+      "open_questions": [
+        "片長、個別影片權利與肖像、實際語音及三類計數詞形、嵌入狀態"
+      ]
+    }
+  ],
+  "asset_rights": [
+    {
+      "asset_id": "M104600-202211060225311141.jpg",
+      "parent_id": "C-SHUNYE-M104600",
+      "source_url": "https://museum.org.tw/uploads/collections_files/202211060225311141.jpg",
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "館方原圖已目視；授權未知；不保存或重製。"
+    },
+    {
+      "asset_id": "2008.090207.002-image-1",
+      "parent_id": "C-TACP-2008090207002",
+      "source_url": "https://collections.culture.tw/tacp_collectionsweb/Collection?GID=MYMSMLM2",
+      "raw_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor": null,
+      "checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原頁圖片序號；原檔名未確認，未目視。"
+    },
+    {
+      "asset_id": "2008.090207.002-image-2",
+      "parent_id": "C-TACP-2008090207002",
+      "source_url": "https://collections.culture.tw/tacp_collectionsweb/Collection?GID=MYMSMLM2",
+      "raw_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor": null,
+      "checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原頁圖片序號；原檔名未確認，未目視。"
+    },
+    {
+      "asset_id": "2008.090207.002-image-3",
+      "parent_id": "C-TACP-2008090207002",
+      "source_url": "https://collections.culture.tw/tacp_collectionsweb/Collection?GID=MYMSMLM2",
+      "raw_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor": null,
+      "checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原頁圖片序號；原檔名未確認，未目視。"
+    },
+    {
+      "asset_id": "2008.090207.002-image-4",
+      "parent_id": "C-TACP-2008090207002",
+      "source_url": "https://collections.culture.tw/tacp_collectionsweb/Collection?GID=MYMSMLM2",
+      "raw_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor": null,
+      "checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原頁圖片序號；原檔名未確認，未目視。"
+    },
+    {
+      "asset_id": "2008.090207.002-description",
+      "parent_id": "C-TACP-2008090207002",
+      "source_url": "https://collections.culture.tw/tacp_collectionsweb/Collection?GID=MYMSMLM2",
+      "raw_license": "OGDL(政府資料開放授權條款)",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "第51行文字與 icon_OGDL.png 實際CC BY圖示不一致，禁止自動套標，待館方確認。"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "C-TCFM-20170010423",
+      "action": "M104600順益館文字獨立支持內外裙反向包覆；原圖只證明平鋪結構，部落與實穿仍待核。"
+    },
+    {
+      "target": "C-TACP-2008090207002",
+      "action": "標章圖實際為CC BY，替代文字OGDL；保持未知精確版本，禁止自動標示。"
+    }
+  ],
+  "source_rechecks": [
+    {
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2259772&indexCode=Culture_Media",
+      "finding": "R59既有日語版；來源明示另有卑南語版本，文字CC BY 3.0 TW +、數位物件CC BY-NC 3.0 TW +，不移轉至YouTube。"
+    },
+    {
+      "source_url": "https://catalog.digitalarchives.tw/item/00/45/bd/60.html",
+      "finding": "R63既有9471；2009受訪者三群說法與現行四語別分類分開，不改現行分類。"
+    }
+  ],
+  "youtube_checkpoint": {
+    "queries": [
+      "卑南族 下賓朗 日治時期 歌謠",
+      "卑南語 知本 會話",
+      "卑南族 西群 小米除草歌"
+    ],
+    "candidate_ids": [
+      "xA6RnsI2yzE",
+      "Ewz0n2UUdbE"
+    ],
+    "known_duplicates": [
+      "xA6RnsI2yzE"
+    ],
+    "new_ids": [
+      "Ewz0n2UUdbE"
+    ],
+    "unresolved_title_candidates": [
+      "小米除草歌(西群卑南語版）",
+      "2025 卑南族歌謠復振傳習計畫(傳習記錄)"
+    ],
+    "dedup_scope": "精確GitHub搜尋及根索引；非全庫掃描",
+    "source_channel": "https://www.youtube.com/channel/UCF3wvarnOsMGaPW1TCaRH2w"
+  },
+  "open_questions": [
+    "S3合法真人音文樣本",
+    "精確授權、實穿、部落歸屬",
+    "YouTube逐片授權與嵌入、歷史全庫去重"
+  ]
+}
