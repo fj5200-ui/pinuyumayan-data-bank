@@ -5583,5 +5583,49 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-TITV-197511-R88",
+    "category": "rituals",
+    "title": "卑南族卡大地布部落祭祖 齊聚發祥地追思",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/197511",
+    "record_type": "event_report",
+    "summary": "2026年3月14日的卡大地布祭祖活動報導，記錄與旭海部落的家族歷史連結；起源敘述屬受訪者口述傳承。",
+    "tribes": [
+      "卡大地布"
+    ],
+    "source_identifier": "197511",
+    "year": "2026",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "2026-03-16發布。頁尾版權所有，僅存來源索引及原創摘要；不公開敏感地景座標。",
+    "source_checked_on": "2026-12-09",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "R-TITV-68317-R88",
+    "category": "rituals",
+    "title": "卡大地布部落小米播種祭 移師知本溼地辦",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/68317",
+    "record_type": "event_report",
+    "summary": "2023年2月12日卡大地布小米播種活動，來源記錄部落恢復傳統領域農耕與跨世代學習。",
+    "tribes": [
+      "卡大地布"
+    ],
+    "source_identifier": "68317",
+    "year": "2023",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "2023-02-13發布；個別開放授權未確認；不推廣為其他部落通用祭儀。",
+    "source_checked_on": "2026-12-09",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
