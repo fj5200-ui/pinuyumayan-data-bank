@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE R80 / CULTURE-YT R24",
+  "research_date": "2026-12-08",
+  "batch_id": "20261208-2100-r80-pinaski-heritage-meetinghouse-terms",
+  "root_baseline_sha": "140281bbc6a5e4001012c91ae260912fe08d146b",
+  "root_baseline_count": 246,
+  "records": [
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "H-TITV-212988",
+      "category": "history",
+      "title": "下賓朗傳領地名調查 耆老領青年踏查部落",
+      "institution": "原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/212988",
+      "source_identifier": "titv:212988",
+      "record_type": "news_event_index",
+      "summary": "2026年10月報導下賓朗與青年組織合作的跨世代地名調查及文化教育計畫。僅記公開計畫層級，不錄入敏感地點或坐標。",
+      "tribes": [
+        "下賓朗"
+      ],
+      "year": "2026",
+      "indigenous_term": null,
+      "period": "2026-10-13",
+      "status": "source_verified",
+      "evidence_status": "institutional_news_text_read",
+      "notes": "原視頁尾版權所有；僅來源索引及原創摘要。報導是計畫啟動證據，不代表完成調查或取得公開地景許可。",
+      "rights_evidence": "頁尾 All Rights Reserved",
+      "rights_evidence_url": "https://news.ipcf.org.tw/212988"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "H-TITV-159269",
+      "category": "history",
+      "title": "Mahalinga好好講 第44集",
+      "institution": "原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/program/mahalinga%E5%A5%BD%E5%A5%BD%E8%AC%9B/159269",
+      "source_identifier": "titv:159269",
+      "record_type": "program_index",
+      "summary": "2025年節目討論下賓朗土地開發與文化傳承、部落集體權之關係。保留為當時公共議題來源，不推定最新法律或環評結果。",
+      "tribes": [
+        "下賓朗"
+      ],
+      "year": "2025",
+      "indigenous_term": null,
+      "period": "2025-02-27",
+      "status": "source_verified",
+      "evidence_status": "institutional_program_description_read",
+      "notes": "原視頁尾版權所有；節目頁日期與YouTube上傳日期分列；影音另行稽核。",
+      "rights_evidence": "頁尾 All Rights Reserved",
+      "rights_evidence_url": "https://news.ipcf.org.tw/program/mahalinga%E5%A5%BD%E5%A5%BD%E8%AC%9B/159269",
+      "related_video_id": "7SMdCPupFjg"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-7SMdCPupFjg",
+      "category": "history",
+      "title": "【Mahalinga好好講】完整節目 第44集｜下賓朗私有地開發渡假村 部落喊退回環評禁止開發｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=7SMdCPupFjg",
+      "source_identifier": "7SMdCPupFjg",
+      "record_type": "youtube_video_index",
+      "summary": "公共議題訪談節目，涉及下賓朗文化地景及文化傳承。僅節目索引，不採用敏感地點或主張為已核定事實。",
+      "tribes": [
+        "下賓朗"
+      ],
+      "year": "2025",
+      "video_id": "7SMdCPupFjg",
+      "canonical_url": "https://www.youtube.com/watch?v=7SMdCPupFjg",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2025-03-09",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "下賓朗",
+        "會所",
+        "文化"
+      ],
+      "playlist": null,
+      "institutional_source_url": "https://news.ipcf.org.tw/program/mahalinga%E5%A5%BD%E5%A5%BD%E8%AC%9B/159269",
+      "evidence_status": "public_description_and_metadata_verified",
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-08T20:59:20.117713+08:00",
+      "video_availability": "metadata_access_only",
+      "browser_access": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": null,
+      "timestamp_samples_seconds": [],
+      "embeddable": null,
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "rights_evidence": "節目頁版權所有，不是個別影片平台授權；中繼資料HTTP 200不能證明嵌入權限",
+      "rights_evidence_url": "https://news.ipcf.org.tw/program/mahalinga%E5%A5%BD%E5%A5%BD%E8%AC%9B/159269",
+      "rights_evidence_checked_on": "2026-12-08",
+      "third_party_rights": null,
+      "cultural_restrictions": "文化地景敏感性待核；不記錄敏感地點坐標",
+      "license_status": "unknown",
+      "allowed_uses": {
+        "link": "research_index_candidate",
+        "embed": null,
+        "reproduction": null,
+        "adaptation": null,
+        "commercial": null,
+        "publication": null,
+        "ai_training": "not_cleared"
+      },
+      "related_uploads": [],
+      "open_questions": [
+        "片長、channel_id、status.license、status.embeddable、第三方權利、文化公開限制"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": "南王卑南語",
+      "id": "PYL-R80-MEETINGHOUSE-P40",
+      "category": "language",
+      "title": "南王卑南語建築詞表第40頁：會所名稱補證",
+      "institution": "原住民族語言研究發展基金會網站",
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=40",
+      "source_identifier": "lan5_1.pdf:p40:12-20-21",
+      "record_type": "lexical_evidence_crosscheck",
+      "summary": "實際核讀PDF第40頁圖版，南王集會所與少年會所分列為palakuwan及trakuban，兩者均列高級詞彙；與AT003245-028歷史引文詞形parakoan不可直接等同。",
+      "tribes": [],
+      "period": null,
+      "context": "PYL16、PYL20；R79歷史詞形補證，非新發現兩詞",
+      "evidence_status": "pdf_page_image_verified",
+      "notes": "PDF授權未核，僅保存兩詞的研究證據、頁碼及原創說明。既有R45/R61已有相關詞義；另依原住民族文獻第58期既有四語別研究，知本/西群trakuvan、建和cakuvan，非本輪新詞。未聽音。",
+      "related_sources": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+        "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME",
+        "https://tcmb.culture.tw/zh-tw/detail?id=288648&indexCode=Culture_Object"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族 下賓朗 會所",
+      "卑南語 南王 教學",
+      "西群卑南語 教學",
+      "卑南族 祖靈的腳步"
+    ],
+    "candidate_ids": [
+      "50SNFGSk7DQ",
+      "7SMdCPupFjg",
+      "EXpbdzG3xnM",
+      "sHmKVkdxDeo",
+      "9Kvf43zBfNE",
+      "-vyA9FmKSaw"
+    ],
+    "prior_id_search_matches": [
+      "50SNFGSk7DQ",
+      "EXpbdzG3xnM",
+      "sHmKVkdxDeo",
+      "9Kvf43zBfNE"
+    ],
+    "deferred_id_search_ambiguous": [
+      "-vyA9FmKSaw"
+    ],
+    "new_ids": [
+      "7SMdCPupFjg"
+    ],
+    "history_scan_complete": false,
+    "channel_url": "https://www.youtube.com/@TITVNews16"
+  },
+  "corrections": [
+    {
+      "target": "H-NTM-AT003245-028",
+      "prior_value": "parakoan",
+      "action": "保留歷史引文，不作當代少年會所標準拼寫。南王詞表第40頁明列trakuban（少年會所）、palakuwan（集會所）；1915原圖版未目視。重建會所與歷史照片須分列。"
+    }
+  ],
+  "open_questions": [
+    "YouTube API授權欄位及嵌入未核",
+    "四語別真人發音未核",
+    "PDF個別授權未核",
+    "全庫影片去重尚未完成",
+    "下賓朗文化地景公開範圍須部落審核"
+  ]
+}
