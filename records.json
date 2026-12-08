@@ -5127,5 +5127,49 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TITV-146728",
+    "category": "history",
+    "title": "卑南族聯合年聚2/1登場 利嘉部落忙宣傳",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/146728",
+    "record_type": "contemporary_cultural_event_index",
+    "summary": "2024年11月16日利嘉部落舉辦2025聯合年聚宣傳記者會，以臀鈴召喚為主題；預告2025年2月1日活動，不能將預告當成舉辦完成證據。",
+    "tribes": [
+      "利嘉"
+    ],
+    "source_identifier": "titv:146728",
+    "year": "2024",
+    "indigenous_term": "naruniruni na tawlriyulr",
+    "notes": "原視文字及影音未獲開放授權，僅保留公開索引與原創摘要。主題拼寫依來源，不推定語別。",
+    "status": "source_verified",
+    "source_checked_on": "2026-12-08",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": null,
+    "media_license": null
+  },
+  {
+    "id": "H-TITV-147064",
+    "category": "history",
+    "title": "傳統方式部落報訊 利嘉號召返鄉歡度年聚",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/147064",
+    "record_type": "contemporary_cultural_event_index",
+    "summary": "2024年11月19日報導利嘉青年以臀鈴與傳訊鈴進行跨部落報訊，屬2025聯合年聚前的文化復振活動；不推定全族各年代報訊方式相同。",
+    "tribes": [
+      "利嘉"
+    ],
+    "source_identifier": "titv:147064",
+    "year": "2024",
+    "indigenous_term": "naruniruni na tawlriyulr",
+    "notes": "原視文字及影音未獲開放授權，僅保留公開索引與原創摘要。主題拼寫依來源，不推定語別。",
+    "status": "source_verified",
+    "source_checked_on": "2026-12-08",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": null,
+    "media_license": null
   }
 ]
