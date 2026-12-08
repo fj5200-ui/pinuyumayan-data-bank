@@ -5213,5 +5213,47 @@
     "indigenous_term": null,
     "notes": "國科會網站一般OGDL 1.0宣告含特別聲明例外，個別文章及第三方影音仍需核對。既有YT-3nDb0EbHVyA不重複新增；此筆為機構原始公告。",
     "status": "source_verified"
+  },
+  {
+    "source_checked_on": "2026-12-08",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": null,
+    "media_license": null,
+    "id": "R-TITV-151696",
+    "category": "rituals",
+    "title": "初鹿部落大獵祭 不畏低溫傳承文化精神",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/151696",
+    "source_identifier": "titv:151696",
+    "record_type": "news_event_index",
+    "summary": "2024年12月30日報導初鹿部落前一日大獵祭，記錄報訊、返村及當代祭儀傳承；只作初鹿當代事件證據，歷史及地名異寫另待核。",
+    "tribes": [
+      "初鹿"
+    ],
+    "year": "2024",
+    "indigenous_term": null,
+    "notes": "文字及影音權利未確認。與影片vlZn4OqAfoc分為兩資產；不公開限制性祭儀內容。",
+    "status": "source_verified"
+  },
+  {
+    "source_checked_on": "2026-12-08",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "text_license": "OGDL（版本待核）",
+    "media_license": "CC BY-NC（版本待核）",
+    "id": "C-TACP-1995090207002",
+    "category": "clothing",
+    "title": "女子圍兜、女子胸兜",
+    "institution": "原住民族委員會原住民族文化發展中心",
+    "source_url": "https://collections.culture.tw/tacp_collectionsweb/Collection?GID=M6MRMLM2",
+    "source_identifier": "1995.090207.002",
+    "record_type": "museum_object",
+    "summary": "館方描述菱形印花布、十字繡、前袋及兩側繫帶；尺寸標示282×49公分，是否包含繫帶待館方核實。部落未載，不推廣穿法。",
+    "tribes": [],
+    "year": null,
+    "indigenous_term": null,
+    "notes": "館方原頁及聯合典藏頁均標示四張圖片CC BY-NC，文字OGDL；精確版本、作者與文化權利待查。未目視原圖。",
+    "status": "source_verified"
   }
 ]
