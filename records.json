@@ -5495,5 +5495,27 @@
     "text_license": "OGDL（頁面替代文字，版本與標章衝突待核）",
     "media_license": "CC BY-NC（版本未確認）",
     "notes": "四圖逐張標CC BY-NC；圖像讀取未成功。文字授權標示為OGDL但連結圖片實際為CC BY標章，須向館方釐清，不據圖示推定CC BY或OGDL版本。保留文化審核。"
+  },
+  {
+    "source_checked_on": "2026-12-09",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "id": "H-TTICC-ORG45",
+    "category": "history",
+    "title": "巴布麓歌謠傳唱隊",
+    "institution": "臺東縣政府文化處文創平台",
+    "source_url": "https://tticc.taitung.gov.tw/zh-tw/cci/organization/45",
+    "record_type": "organization_index",
+    "summary": "縣府文創平台2020年更新的團隊介紹，記錄2007年成立、2012年聯合年祭時製作歌謠曲集，以及婦女與青年參與古謠傳習。曲集及現行團隊狀態待另證。",
+    "tribes": [
+      "巴布麓"
+    ],
+    "source_identifier": "organization/45",
+    "year": "2007成立（來源記載）",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "歷史組織索引；照片、曲集及現行活動未核驗。"
   }
 ]
