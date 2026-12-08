@@ -5329,5 +5329,49 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TITV-212988",
+    "category": "history",
+    "title": "下賓朗傳領地名調查 耆老領青年踏查部落",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/212988",
+    "record_type": "news_event_index",
+    "summary": "2026年10月報導下賓朗與青年組織合作的跨世代地名調查及文化教育計畫。僅記公開計畫層級，不錄入敏感地點或坐標。",
+    "tribes": [
+      "下賓朗"
+    ],
+    "source_identifier": "titv:212988",
+    "year": "2026",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "原視頁尾版權所有；僅來源索引及原創摘要。報導是計畫啟動證據，不代表完成調查或取得公開地景許可。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TITV-159269",
+    "category": "history",
+    "title": "Mahalinga好好講 第44集",
+    "institution": "原視新聞網",
+    "source_url": "https://news.ipcf.org.tw/program/mahalinga%E5%A5%BD%E5%A5%BD%E8%AC%9B/159269",
+    "record_type": "program_index",
+    "summary": "2025年節目討論下賓朗土地開發與文化傳承、部落集體權之關係。保留為當時公共議題來源，不推定最新法律或環評結果。",
+    "tribes": [
+      "下賓朗"
+    ],
+    "source_identifier": "titv:159269",
+    "year": "2025",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "原視頁尾版權所有；節目頁日期與YouTube上傳日期分列；影音另行稽核。",
+    "source_checked_on": "2026-12-08",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
