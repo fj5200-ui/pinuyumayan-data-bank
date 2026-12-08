@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE R81 / CULTURE-YT R25",
+  "research_date": "2026-12-08",
+  "batch_id": "20261208-2157-r81-pinaski-rice-song-paketu-rights",
+  "root_baseline_sha": "74709474780ed0c25cdf2945d6f78acb44f38958",
+  "root_baseline_count": 248,
+  "records": [
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "status": "source_verified",
+      "id": "C-NMP-19940900071",
+      "category": "clothing",
+      "title": "男短褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRMGMQMD",
+      "record_type": "museum_object_index",
+      "summary": "南王採集的黑棉布男子短褲；館方記述早期腰部以另繩及腰帶固定、後方接縫與褲管下緣有繡飾。日本影響僅為館方推測。",
+      "tribes": [
+        "南王"
+      ],
+      "source_identifier": "19940900071",
+      "year": null,
+      "indigenous_term": null,
+      "text_license": "CC BY（版本未確認）",
+      "media_license": "CC BY-NC（版本未確認）",
+      "notes": "兩張圖檔分列；原圖未目視；不可將短褲與護腿褲片合併。聯合典藏頁 https://collections.culture.tw/Object?RNO=MTk5NDA5MDAwNzE%3D&SYSUID=16",
+      "dialect": null,
+      "evidence_status": "museum_catalogue_text_read",
+      "period": null,
+      "context": "服飾實物索引，尚未目視原圖"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "status": "source_verified",
+      "id": "C-NMP-20010200013",
+      "category": "clothing",
+      "title": "男子短褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTM%3D&SYSUID=16",
+      "record_type": "museum_object_index",
+      "summary": "館方記載 paketu 的臀部及褲口刺繡與腰部固定方式由繫繩演變至鬆緊帶；青年短褲與護腿褲片分列。",
+      "tribes": [],
+      "source_identifier": "20010200013",
+      "year": null,
+      "indigenous_term": "paketu",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "notes": "精確授權來源為國家文化記憶庫同件紀錄 https://tcmb.culture.tw/zh-tw/detail?id=16000004121&indexCode=MOCCOLLECTIONS，原始連結回讀確認編號。授權人文化部典藏網；圖檔署名及文化限制待核；不將版本外推至其他藏品。",
+      "dialect": null,
+      "evidence_status": "museum_catalogue_text_read",
+      "period": null,
+      "context": "服飾實物索引，尚未目視原圖"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "status": "source_verified",
+      "id": "YT-xA6RnsI2yzE",
+      "category": "songs",
+      "title": "114原村：日治時期歌謠採集-插秧歌",
+      "institution": "美哉Pinuyumayan",
+      "source_url": "https://www.youtube.com/watch?v=xA6RnsI2yzE",
+      "source_identifier": "xA6RnsI2yzE",
+      "record_type": "youtube_video_index",
+      "summary": "2025年採集活化計畫記錄下賓朗農作歌謠；發布說明呈現日語歌詞與農耕脈絡，不能視為日治時期原始錄音或整首西群卑南語演唱。",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "year": "2025",
+      "period": "2025-09-01",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "public_description_and_metadata_verified",
+      "video_id": "xA6RnsI2yzE",
+      "canonical_url": "https://www.youtube.com/watch?v=xA6RnsI2yzE",
+      "channel_id": null,
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_at": "2025-09-01",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "下賓朗",
+        "Pinaski",
+        "歌謠",
+        "插秧歌",
+        "kulukulungaw"
+      ],
+      "playlist": null,
+      "institutional_source_url": null,
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-08T21:56:47.571531+08:00",
+      "video_availability": "metadata_access_only",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": null,
+      "timestamp_samples_seconds": [],
+      "embeddable": null,
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "rights_evidence": "發布者說明列演唱及校對工作，未確認個別授權；公開中繼資料不能證明授權。",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=xA6RnsI2yzE",
+      "rights_evidence_checked_on": "2026-12-08",
+      "third_party_rights": null,
+      "cultural_restrictions": "歌謠版本、傳統權利及部落許可待核",
+      "license_status": "unknown",
+      "allowed_uses": {
+        "link": "research_index_candidate",
+        "embed": null,
+        "reproduction": null,
+        "adaptation": null,
+        "commercial": null,
+        "publication": null,
+        "ai_training": "not_cleared"
+      },
+      "related_uploads": [],
+      "open_questions": [
+        "曲調來源、實際語言、時間碼、原始採集年代、個別授權及嵌入權限",
+        "發布說明所載西群卑南語校對職責非整首歌的語別證據",
+        "kulukulungaw 為發布者所載農具相關詞形，未找到獨立詞典證據"
+      ],
+      "notes": "僅存公開索引及原創摘要；不保存完整歌詞或音訊。"
+    }
+  ],
+  "asset_rights": [
+    {
+      "asset_id": "19940900071:19940900071_0001.JPG",
+      "file_name": "19940900071_0001.JPG",
+      "raw_license": "CC BY-NC",
+      "license_version": null,
+      "licensor": null,
+      "attribution": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_url": "https://collections.culture.tw/Object?RNO=MTk5NDA5MDAwNzE%3D&SYSUID=16",
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19940900071:19940900071_0002.jpg",
+      "file_name": "19940900071_0002.jpg",
+      "raw_license": "CC BY-NC",
+      "license_version": null,
+      "licensor": null,
+      "attribution": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_url": "https://collections.culture.tw/Object?RNO=MTk5NDA5MDAwNzE%3D&SYSUID=16",
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "20010200013:20010200013_0001.JPG",
+      "file_name": "20010200013_0001.JPG",
+      "raw_license": "CC BY-NC 3.0 TW +",
+      "license_version": "3.0 TW +",
+      "licensor": "文化部典藏網",
+      "attribution": null,
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004121&indexCode=MOCCOLLECTIONS",
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "20010200013:20010200013_0002.jpg",
+      "file_name": "20010200013_0002.jpg",
+      "raw_license": "CC BY-NC 3.0 TW +",
+      "license_version": "3.0 TW +",
+      "licensor": "文化部典藏網",
+      "attribution": null,
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004121&indexCode=MOCCOLLECTIONS",
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "20010200013:20010200013_0003.jpg",
+      "file_name": "20010200013_0003.jpg",
+      "raw_license": "CC BY-NC 3.0 TW +",
+      "license_version": "3.0 TW +",
+      "licensor": "文化部典藏網",
+      "attribution": null,
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004121&indexCode=MOCCOLLECTIONS",
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "text_rights": [
+    {
+      "asset_id": "19940900071:description",
+      "raw_license": "CC BY",
+      "license_version": null,
+      "evidence_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRMGMQMD"
+    },
+    {
+      "asset_id": "20010200013:description",
+      "raw_license": "CC BY 3.0 TW +",
+      "license_version": "3.0 TW +",
+      "licensor": "文化部典藏網",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004121&indexCode=MOCCOLLECTIONS"
+    }
+  ],
+  "checkpoint": {
+    "candidate_ids": [
+      "CYQ2QAbBVmY",
+      "zSAiCa1-57U",
+      "xA6RnsI2yzE"
+    ],
+    "duplicate_ids": [
+      "CYQ2QAbBVmY",
+      "zSAiCa1-57U"
+    ],
+    "new_ids": [
+      "xA6RnsI2yzE"
+    ],
+    "search_scope": "GitHub exact ID search and latest root, not full historical inventory",
+    "queries": [
+      "卑南族 下賓朗 族語 文化 歌謠 YouTube Pinaski",
+      "卑南族 大巴六九 歌謠",
+      "下賓朗 插秧歌 kulukulungaw"
+    ],
+    "channels": [
+      "https://www.youtube.com/@Pinuyumayan",
+      "https://www.youtube.com/@TITVNews16"
+    ]
+  },
+  "corrections": [
+    {
+      "scope": "R80 meetinghouse terms",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=26&id=11827&race=0&search=&writer=",
+      "existing_id": "H-ALCD-11827",
+      "summary": "原事典支持 trakuban 少年會所、palakuwan 成年男子會所；南王表格屬理想生命歷程，非當代各部落固定年齡門檻；文化園區將 parakoan 指為青年會所，與 R79 歷史館藏描述不同，保留來源矛盾。",
+      "additional_source": "https://www.tacp.gov.tw/cultural-park/introduction/17"
+    }
+  ],
+  "open_questions": [
+    "19940900071 精確授權版本及圖像目視",
+    "20010200013 各圖署名與文化許可",
+    "插秧歌個別權利及實際聽辨",
+    "歷史會所名異寫及當代語境"
+  ]
+}
