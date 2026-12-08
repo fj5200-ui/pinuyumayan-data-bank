@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT R15",
+  "research_date": "2026-12-08",
+  "batch_id": "R71",
+  "root_baseline_sha": "a060388d5bb92018104d35b260b8ee5846040729",
+  "root_count": 232,
+  "records": [
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-eYUkLy09hyo",
+      "video_id": "eYUkLy09hyo",
+      "source_identifier": "eYUkLy09hyo",
+      "source_url": "https://www.youtube.com/watch?v=eYUkLy09hyo",
+      "canonical_url": "https://www.youtube.com/watch?v=eYUkLy09hyo",
+      "title": "卡大地布 大獵祭",
+      "institution": "臺東縣政府原住民族行政處",
+      "channel_name": "臺東縣政府原住民族行政處",
+      "channel_url": "https://www.youtube.com/@%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%94%BF%E5%BA%9C%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E8%A1%8C",
+      "channel_id": null,
+      "published_on": "2023-10-19",
+      "duration_seconds": null,
+      "category": "rituals",
+      "record_type": "youtube_source_index",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "2023",
+      "context": "當代祭典報導",
+      "summary": "卡大地布祭典迎接與花環文化的機構影音索引。",
+      "discovery_keywords": [
+        "卑南族",
+        "卡大地布",
+        "大獵祭",
+        "文化復振"
+      ],
+      "playlist_url": null,
+      "institution_source_url": null,
+      "secondary_index_url": null,
+      "evidence_status": "direct_oembed_and_publisher_description",
+      "metadata_access": true,
+      "http_status": 200,
+      "metadata_checked_at": "2026-12-08T12:01:44.855041+08:00",
+      "availability_status": "oembed_http_200_playback_unverified",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending_individual_license",
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "臺東縣政府；卡大地布文健站（影片製作）",
+      "rights_evidence_location": "https://www.youtube.com/watch?v=eYUkLy09hyo",
+      "rights_evidence_checked_on": "2026-12-08",
+      "rights_evidence": "發布說明列製作單位，未列個別授權；不能以政府上傳推定OGDL或CC。",
+      "third_party_rights": "音樂、影像、肖像、傳統智慧創作、部落限制均待核",
+      "allowed_uses": {
+        "research_public_index": true,
+        "official_link_candidate": true,
+        "embed": null,
+        "reproduce": false,
+        "adapt": false,
+        "commercial": false,
+        "publish": false,
+        "ai_training": false
+      }
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-UgzwGQQsDTY",
+      "video_id": "UgzwGQQsDTY",
+      "source_identifier": "UgzwGQQsDTY",
+      "source_url": "https://www.youtube.com/watch?v=UgzwGQQsDTY",
+      "canonical_url": "https://www.youtube.com/watch?v=UgzwGQQsDTY",
+      "title": "zalan見識南島S5 EP7-2｜卑南族大獵祭",
+      "institution": "原視 TITV+",
+      "channel_name": "原視 TITV+",
+      "channel_url": null,
+      "channel_id": null,
+      "published_on": "2022-11-27",
+      "duration_seconds": null,
+      "category": "rituals",
+      "record_type": "youtube_source_index",
+      "tribes": [],
+      "dialect": null,
+      "period": "2022",
+      "context": "文史講座／比較歷史觀點",
+      "summary": "巴代講述大獵祭歷史意義；僅索引節目介紹，不將節目問題式標題當作全族歷史定論。",
+      "discovery_keywords": [
+        "卑南族",
+        "卡大地布",
+        "大獵祭",
+        "文化復振"
+      ],
+      "playlist_url": null,
+      "institution_source_url": null,
+      "secondary_index_url": null,
+      "evidence_status": "publisher_search_index_only",
+      "metadata_access": false,
+      "http_status": null,
+      "metadata_checked_at": null,
+      "availability_status": "unknown",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending_individual_license",
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視 TITV+",
+      "rights_evidence_location": "https://www.youtube.com/watch?v=UgzwGQQsDTY",
+      "rights_evidence_checked_on": "2026-12-08",
+      "rights_evidence": "無個別授權證據，尚未讀取原始觀看頁及oEmbed。",
+      "third_party_rights": "音樂、影像、肖像、傳統智慧創作、部落限制均待核",
+      "allowed_uses": {
+        "research_public_index": true,
+        "official_link_candidate": true,
+        "embed": null,
+        "reproduce": false,
+        "adapt": false,
+        "commercial": false,
+        "publish": false,
+        "ai_training": false
+      }
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-iy5QGGipJKM",
+      "video_id": "iy5QGGipJKM",
+      "source_identifier": "iy5QGGipJKM",
+      "source_url": "https://www.youtube.com/watch?v=iy5QGGipJKM",
+      "canonical_url": "https://www.youtube.com/watch?v=iy5QGGipJKM",
+      "title": "卡大地布辦追思祭祖大典",
+      "institution": "原住民族文化事業基金會（次級索引所載）",
+      "channel_name": "原住民族文化事業基金會（次級索引所載）",
+      "channel_url": null,
+      "channel_id": null,
+      "published_on": null,
+      "duration_seconds": null,
+      "category": "rituals",
+      "record_type": "youtube_source_index",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "2019-03-23新聞報導日期（非已驗證上傳日期）",
+      "summary": "知本部落公開追思祭祖活動的次級來源線索。",
+      "discovery_keywords": [
+        "卑南族",
+        "卡大地布",
+        "大獵祭",
+        "文化復振"
+      ],
+      "playlist_url": null,
+      "institution_source_url": null,
+      "secondary_index_url": "https://pinuyumayan.tw/collections/song-youtube-iy5qggipjkm",
+      "evidence_status": "secondary_catalog_index_only",
+      "metadata_access": false,
+      "http_status": null,
+      "metadata_checked_at": null,
+      "availability_status": "unknown",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending_individual_license",
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原住民族文化事業基金會（次級索引所載）",
+      "rights_evidence_location": "https://pinuyumayan.tw/collections/song-youtube-iy5qggipjkm",
+      "rights_evidence_checked_on": "2026-12-08",
+      "rights_evidence": "次級索引明列權利人及使用範圍未提供；原始YouTube授權待查。",
+      "third_party_rights": "音樂、影像、肖像、傳統智慧創作、部落限制均待核",
+      "allowed_uses": {
+        "research_public_index": true,
+        "official_link_candidate": true,
+        "embed": null,
+        "reproduce": false,
+        "adapt": false,
+        "commercial": false,
+        "publish": false,
+        "ai_training": false
+      }
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-568133",
+      "category": "history",
+      "title": "Kasavakan部落傳統食譜_山豬肉vavuy",
+      "institution": "國家文化記憶庫／財團法人東台灣研究會文化藝術基金會",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568133&indexCode=Culture_Invisible",
+      "source_identifier": "568133",
+      "record_type": "culture_source_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "period": null,
+      "context": "家傳飲食再現",
+      "indigenous_term": "vavuy",
+      "summary": "建和家傳飲食記憶與山林食材詞彙的來源索引。",
+      "evidence_status": "primary_catalog_text_and_credit_verified_original_repository_unreadable",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "rights_evidence": [
+        {
+          "asset": "description",
+          "raw_license": "CC BY 3.0 TW +",
+          "license_version": "3.0 TW +",
+          "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+          "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+          "attribution": "卓幸君／財團法人東台灣研究會文化藝術基金會",
+          "rights_holder": null,
+          "evidence_location": "原頁內容描述引用資訊"
+        },
+        {
+          "asset": "digital_object",
+          "raw_license": "CC BY-NC 3.0 TW +",
+          "license_version": "3.0 TW +",
+          "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+          "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+          "attribution": "財團法人東台灣研究會文化藝術基金會",
+          "rights_holder": null,
+          "evidence_location": "原頁數位物件引用資訊"
+        }
+      ],
+      "original_repository_url": "https://cmsdb.culture.tw/invisible/E5F3F62A-9487-4ECD-ACB4-1D44DD13F1C9",
+      "knowledge_holder": "謝鴻章",
+      "notes": "原始收存頁無正文；個別照片、文化權利與精確署名仍待核；不提供採獵或料理操作指引。"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-568109",
+      "category": "history",
+      "title": "Kasavakan部落傳統食譜_烤鵪鶉kinelang a dademeng",
+      "institution": "國家文化記憶庫／財團法人東台灣研究會文化藝術基金會",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568109&indexCode=Culture_Invisible",
+      "source_identifier": "568109",
+      "record_type": "culture_source_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "period": null,
+      "context": "家傳飲食再現",
+      "indigenous_term": "kinelang a dademeng",
+      "summary": "建和家傳飲食記憶與鳥類、器具相關族語詞彙來源。",
+      "evidence_status": "primary_catalog_text_and_credit_verified_original_repository_unreadable",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "rights_evidence": [
+        {
+          "asset": "description",
+          "raw_license": "CC BY 3.0 TW +",
+          "license_version": "3.0 TW +",
+          "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+          "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+          "attribution": "卓幸君／財團法人東台灣研究會文化藝術基金會",
+          "rights_holder": null,
+          "evidence_location": "原頁內容描述引用資訊"
+        },
+        {
+          "asset": "digital_object",
+          "raw_license": "CC BY-NC 3.0 TW +",
+          "license_version": "3.0 TW +",
+          "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+          "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+          "attribution": "財團法人東台灣研究會文化藝術基金會",
+          "rights_holder": null,
+          "evidence_location": "原頁數位物件引用資訊"
+        }
+      ],
+      "original_repository_url": "https://cmsdb.culture.tw/invisible/9D479A6A-84B6-4ED8-9C65-0D188488D34A",
+      "knowledge_holder": "陳正明",
+      "notes": "原始收存頁無正文；個別照片、文化權利與精確署名仍待核；不提供採獵或料理操作指引。"
+    },
+    {
+      "source_checked_on": "2026-12-08",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TH-8901-KATRATRIPULR",
+      "category": "history",
+      "title": "原住民族專題系列講座：文化資產與文化再造：知本卑南族的文化復振",
+      "institution": "國史館臺灣文獻館",
+      "source_url": "https://www.th.gov.tw/Epaper_Content/240/8901/",
+      "source_identifier": "8901",
+      "record_type": "institutional_lecture_report",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "當代文化復振",
+      "context": "講座報導",
+      "summary": "講座報導記載知本會所、少年祭及大獵祭於1990年代先後復振；與建和2013年復振資料分開。",
+      "evidence_status": "institution_search_index_read",
+      "text_license": null,
+      "media_license": null,
+      "notes": "1993會所、1995少年猴祭、1997大獵祭為講座報導所載；尚待原始田野文獻互證。"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "YT-pHCOXm70fCw",
+      "type": "existing_source_reverification",
+      "source_url": "https://www.youtube.com/watch?v=pHCOXm70fCw",
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-08T12:01:45.076003+08:00",
+      "prior_record": "research/songs/2026-12-05/104913-saraipan-takuvakuvan-kemay-batch03.json",
+      "summary": "2021製作說明明載原曲創作者洪渟嵐、洪鈦琛對MV製作提供音樂授權；該授權不是本平台取得的轉授權。MV混用2021拍攝與疫情前既有年祭畫面，不作單一年代祭儀紀錄。",
+      "license_status": "pending_platform_reuse",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "id": "YT-x-Exs9ITzOs",
+      "type": "existing_source_reverification",
+      "source_url": "https://www.youtube.com/watch?v=x-Exs9ITzOs",
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-08T12:01:45.327874+08:00",
+      "summary": "原語會教學法發布者提醒字幕可能修正，故不將字幕直接當作核定語料；語別與個別授權未確定。",
+      "license_status": "pending"
+    },
+    {
+      "id": "R-TCMB-568146",
+      "type": "existing_source_reverification",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568146&indexCode=Culture_Invisible",
+      "summary": "本輪重核建和大獵祭2013復振為館載說法，文字CC BY 3.0 TW +、數位物件CC BY-NC 3.0 TW +已存在，不重計。"
+    }
+  ],
+  "observations": {
+    "language": {
+      "dialect": "建和",
+      "terms": [
+        [
+          "vavuy",
+          "山豬肉"
+        ],
+        [
+          "tana’",
+          "刺蔥葉"
+        ],
+        [
+          "kamusur",
+          "紫背菜"
+        ],
+        [
+          "lramlram",
+          "薑"
+        ],
+        [
+          "dademeng",
+          "鵪鶉"
+        ],
+        [
+          "’aracip",
+          "夾子"
+        ]
+      ],
+      "status": "館載詞形，未驗正字或真人語音"
+    },
+    "rights_policy": {
+      "url": "https://web.klokah.tw/creativeCommons/",
+      "note": "第九條列語推組織、自編教材與影音中心、十二年國教教材及共學教材為例外，須依權利單位確認。"
+    }
+  },
+  "checkpoint": {
+    "queries": [
+      "卑南語 教學法 原語會",
+      "建和 大獵祭 mangayaw",
+      "卡大地布 大獵祭",
+      "Kasavakan 傳統食譜"
+    ],
+    "new_video_ids": [
+      "eYUkLy09hyo",
+      "UgzwGQQsDTY",
+      "iy5QGGipJKM"
+    ],
+    "duplicate_video_ids": [
+      "pHCOXm70fCw",
+      "x-Exs9ITzOs"
+    ],
+    "new_source_ids": [
+      "568133",
+      "568109",
+      "8901"
+    ],
+    "dedup_scope": "GitHub default branch exact identifier search; root records read; not exhaustive all historical JSONs",
+    "metadata_calls": 3,
+    "new_metadata_success": 1,
+    "existing_metadata_rechecks": 2
+  },
+  "open_questions": [
+    "個別YouTube授權與嵌入、視聽、語別待核",
+    "原始收存頁不可讀、個別圖像權利待核",
+    "歷史復振年份需獨立互證",
+    "全部歷史影音去重未完成"
+  ]
+}
