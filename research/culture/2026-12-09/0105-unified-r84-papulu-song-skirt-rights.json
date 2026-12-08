@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-09",
+  "batch_id": "R84-0105",
+  "root_baseline_sha": "5472c75a538ef998b2784e01b743660fca8239db",
+  "root_baseline_count": 254,
+  "records": [
+    {
+      "source_checked_on": "2026-12-09",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TTICC-ORG45",
+      "category": "history",
+      "title": "巴布麓歌謠傳唱隊",
+      "institution": "臺東縣政府文化處文創平台",
+      "source_url": "https://tticc.taitung.gov.tw/zh-tw/cci/organization/45",
+      "record_type": "organization_index",
+      "summary": "縣府文創平台2020年更新的團隊介紹，記錄2007年成立、2012年聯合年祭時製作歌謠曲集，以及婦女與青年參與古謠傳習。曲集及現行團隊狀態待另證。",
+      "tribes": [
+        "巴布麓"
+      ],
+      "source_identifier": "organization/45",
+      "year": "2007成立（來源記載）",
+      "indigenous_term": null,
+      "text_license": null,
+      "media_license": null,
+      "notes": "歷史組織索引；照片、曲集及現行活動未核驗。",
+      "dialect": null,
+      "period": "2007–2020",
+      "context": "當代歌謠傳承組織",
+      "evidence_status": "public_institution_page_read"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-0c5suwtHQes",
+      "category": "songs",
+      "title": "《聽見1967：卑南族》巴布麓部落",
+      "institution": "李志銘的音聲台灣（上傳頻道）",
+      "source_url": "https://www.youtube.com/watch?v=0c5suwtHQes",
+      "source_identifier": "0c5suwtHQes",
+      "record_type": "youtube_discovery_candidate",
+      "tribes": [
+        "巴布麓"
+      ],
+      "dialect": null,
+      "period": "1967採集／2024出版／2026上傳（分列）",
+      "context": "歷史錄音再上傳候選；非出版機構授權確認",
+      "summary": "公開搜尋結果列19個節目項目，包含連唱及跨族歌謠，不能當19首獨立卑南族歌謠。師大出版頁支持五部落採集與出版脈絡，不證明此上傳內容或權利。",
+      "evidence_status": "search_description_only_z1_http403",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "0c5suwtHQes",
+      "canonical_url": "https://www.youtube.com/watch?v=0c5suwtHQes",
+      "channel_id": null,
+      "channel_name": "李志銘的音聲台灣",
+      "channel_url": null,
+      "published_at": "2026-07-04",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "巴布麓",
+        "歌謠",
+        "1967"
+      ],
+      "playlist": null,
+      "institutional_source_url": "https://www.giem.ntnu.edu.tw/web/news/news_in.jsp?dm_no=DM1646625863639&lang=tw&np_no=NP1739155615773",
+      "metadata_access": false,
+      "metadata_checked_at": "2026-12-09T01:04:56.635285+08:00",
+      "metadata_http_status": 403,
+      "video_availability": "unknown",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": null,
+      "timestamp_samples_seconds": [],
+      "embeddable": null,
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "上傳頻道非確認權利人；採錄者與出版機構另列待核",
+      "rights_evidence": "公開搜尋描述無明確授權；Z1正常公開中繼資料403。",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=0c5suwtHQes",
+      "rights_evidence_checked_on": "2026-12-09",
+      "third_party_rights": "原始錄音、演唱、出版、上傳權利均未清除",
+      "cultural_restrictions": "曲目與文化公開權限另核",
+      "license_status": "unknown",
+      "allowed_uses": {
+        "link": "research_index_candidate",
+        "embed": null,
+        "reproduction": null,
+        "adaptation": null,
+        "commercial": null,
+        "publication": null,
+        "ai_training": "not_cleared"
+      },
+      "related_uploads": [],
+      "open_questions": [
+        "實際片長、頻道ID、播放、歷史音源對應、授權與嵌入"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "L-ILRDF-KITA-202605-03",
+      "category": "language",
+      "title": "Kita!說族語／2026年5月第3期",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://play.google.com/store/books/details?id=oG3gEQAAQBAJ",
+      "source_identifier": "oG3gEQAAQBAJ",
+      "record_type": "publication_index",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026-05",
+      "context": "多語刊物；南王篇由既有影片描述連結",
+      "summary": "發行者在電子書平台列2026年5月第3期、64頁且免費取得。既有原語會影片指向本期南王除草完工祭篇；未取得該篇內頁，不核定原文、發音或授權。",
+      "evidence_status": "publisher_distribution_listing_read",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "asset_rights": [
+    {
+      "asset_id": "M104500:text:tcmb",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001155&indexCode=MOCCOLLECTIONS",
+      "raw_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "licensor": "文化部典藏網",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "M104500_A001.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=TTEwNDUwMA%3D%3D&SYSUID=108",
+      "rights_evidence_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001155&indexCode=MOCCOLLECTIONS",
+      "raw_license": "僅限公開瀏覽；記憶庫數位物件亦限本平台有限度公開瀏覽",
+      "licensor": "文化部典藏網（記憶庫標示）",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "2008090207002_P001.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwOC4wOTAyMDcuMDAy&SYSUID=121",
+      "raw_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "version_unverified",
+      "checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "2008090207002_P002.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwOC4wOTAyMDcuMDAy&SYSUID=121",
+      "raw_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "version_unverified",
+      "checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "2008090207002_P003.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwOC4wOTAyMDcuMDAy&SYSUID=121",
+      "raw_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "version_unverified",
+      "checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "2008090207002_P004.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwOC4wOTAyMDcuMDAy&SYSUID=121",
+      "raw_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "version_unverified",
+      "checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "C-SY-M104500",
+      "summary": "記憶庫分別確認文字與數位物件限制公開瀏覽；館藏原頁及同製作者M104600不能互相移轉授權。內外裙穿法多館可能共引同一文獻，不當成獨立實穿驗證。"
+    },
+    {
+      "target": "C-TACP-2008090207002",
+      "summary": "聯合典藏頁補齊四圖原始檔名；R83 OGDL文字與CC BY圖示衝突維持待核。"
+    }
+  ],
+  "source_rechecks": [
+    {
+      "id": "8XRPdtynyHY",
+      "status": "existing",
+      "notes": "原語會影片發布說明重現；未播放，連結Kita第三期書目。"
+    },
+    {
+      "id": "Ewz0n2UUdbE",
+      "status": "existing"
+    },
+    {
+      "id": "gaHbHezZTyc",
+      "status": "existing"
+    },
+    {
+      "id": "MrHhHJluRRw",
+      "status": "existing"
+    },
+    {
+      "id": "QmcZK1rjLFQ",
+      "status": "existing"
+    },
+    {
+      "id": "k2I0rI6DBp0",
+      "status": "existing"
+    }
+  ],
+  "youtube_checkpoint": {
+    "queries": [
+      "利嘉 西群 數詞",
+      "南王 mugamut",
+      "卑南族 巴布麓 歌謠 1967",
+      "建和 發音 教學"
+    ],
+    "exact_id_candidates": 7,
+    "existing": 6,
+    "new_discovery_candidates": 1,
+    "metadata_verified": 0,
+    "metadata_failed": 1,
+    "full_history_scan_complete": false
+  },
+  "open_questions": [
+    "影片原始播放與授權未驗證",
+    "Kita第三期南王篇內頁未讀",
+    "館藏實穿與精確授權版本待查"
+  ]
+}
