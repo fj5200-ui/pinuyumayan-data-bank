@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-09",
+  "batch_id": "R106",
+  "source_commit": "96b39ff135f5e18787b68b66cf0c51c4eb867781",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "id": "YT-dS8aGgsSA-0",
+      "category": "history",
+      "title": "大王 卑南交流密切 祭儀文化相近 2018-05-27 Pinuyumayan IPCF-TITV 原文會 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_identifier": "dS8aGgsSA-0",
+      "source_url": "https://www.youtube.com/watch?v=dS8aGgsSA-0",
+      "canonical_url": "https://www.youtube.com/watch?v=dS8aGgsSA-0",
+      "video_id": "dS8aGgsSA-0",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2018-05-27",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "祭儀",
+        "知本",
+        "原視"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "described_tribes": [
+        "大王（排灣族）"
+      ],
+      "period": "2018",
+      "context": "跨族群交流比較，非卑南族部落正例",
+      "record_type": "video_reference",
+      "summary": "新聞探討大王排灣族部落與鄰近卑南族的文化交流；僅作跨族群比較索引，不收入卑南族祭儀或語料正例。",
+      "checked_at": "2026-12-09T23:04:01.001620+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "metadata_accessible",
+      "embeddable": null,
+      "browser_access": false,
+      "playback_verified": false,
+      "timestamp_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "media_saved": false,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "待查",
+      "cultural_restrictions": "祭儀與禱詞不收錄、不轉錄；部落文化許可待查",
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_verified",
+      "notes": "直接觀看頁開啟失敗；Z1公開中繼資料核驗成功；未播放。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "id": "TCMB-716057",
+      "category": "clothing",
+      "title": "桃園館－卑南族臀飾文物重製展示成果作品",
+      "institution": "桃園市政府原住民族行政局、桃園市原住民族文化會館",
+      "source_identifier": "716057",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=716057&indexCode=Culture_Object",
+      "period": "2019年計畫",
+      "record_type": "research_reference",
+      "context": "當代重製紀錄，非原始館藏",
+      "summary": "2019年度重製成果的書目索引；來源所列原標本編號尚待原館確認，不將重製形制當作全族通用規格。",
+      "text_license": "僅限來源平台有限度公開瀏覽",
+      "media_license": "僅限來源平台有限度公開瀏覽",
+      "license_status": "restricted",
+      "evidence_status": "source_page_read",
+      "notes": "僅最小書目索引及原創短摘要；未取得圖像、未核對原物或實穿。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "id": "TCMB-716068",
+      "category": "clothing",
+      "title": "桃園館－卑南族臀飾文物重製田野調查資料－文物材質與技法",
+      "institution": "桃園市政府原住民族行政局、桃園市原住民族文化會館",
+      "source_identifier": "716068",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=716068&indexCode=Culture_Object",
+      "period": "2019年計畫",
+      "record_type": "research_reference",
+      "context": "當代重製紀錄，非原始館藏",
+      "summary": "重製計畫記載現代替代材料，應與歷史原件材料分開研究。",
+      "text_license": "僅限來源平台有限度公開瀏覽",
+      "media_license": "僅限來源平台有限度公開瀏覽",
+      "license_status": "restricted",
+      "evidence_status": "source_page_read",
+      "notes": "僅最小書目索引及原創短摘要；未取得圖像、未核對原物或實穿。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "source_identifier": "dS8aGgsSA-0",
+      "asset_type": "video",
+      "license_status": "pending",
+      "source_url": "https://www.youtube.com/watch?v=dS8aGgsSA-0"
+    },
+    {
+      "source_identifier": "716057",
+      "asset_type": "text",
+      "original_license": "僅限來源平台有限度公開瀏覽",
+      "license_status": "restricted",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=716057&indexCode=Culture_Object",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-09"
+    },
+    {
+      "source_identifier": "716057",
+      "asset_type": "media",
+      "original_license": "僅限來源平台有限度公開瀏覽",
+      "license_status": "restricted",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=716057&indexCode=Culture_Object",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-09"
+    },
+    {
+      "source_identifier": "716068",
+      "asset_type": "text",
+      "original_license": "僅限來源平台有限度公開瀏覽",
+      "license_status": "restricted",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=716068&indexCode=Culture_Object",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-09"
+    },
+    {
+      "source_identifier": "716068",
+      "asset_type": "media",
+      "original_license": "僅限來源平台有限度公開瀏覽",
+      "license_status": "restricted",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=716068&indexCode=Culture_Object",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-09"
+    }
+  ],
+  "corrections": [
+    "重製品與原件、族群交流比較與族群正例分離；本批兩件重製來源不得被用作統一臀鈴數或材料規範。"
+  ],
+  "open_questions": [
+    "716057所載原標本編號199303020030需向原館核對；材料替代與原物差異待查。",
+    "影片實際語別、授權、嵌入、第三方及文化權利待查。"
+  ],
+  "checkpoint": {
+    "searched_video_ids": [
+      "dS8aGgsSA-0",
+      "HoHXZPAyM6E",
+      "GYEvv22Qcyc"
+    ],
+    "duplicate_video_ids": [
+      "HoHXZPAyM6E",
+      "GYEvv22Qcyc"
+    ],
+    "selected_new_video_ids": [
+      "dS8aGgsSA-0"
+    ],
+    "historical_scan_complete": false,
+    "root_updates": 0
+  }
+}
