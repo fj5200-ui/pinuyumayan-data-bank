@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/CULTURE-YT",
+  "research_date": "2026-12-09",
+  "batch_id": "R97",
+  "source_commit": "20e642ade686537ddb750da530b7d160c06518af",
+  "root_baseline_sha": "7ca6fff27202e25d3033ffdffdbf2cefc4b3008f",
+  "records": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-u9Fzk67bpRI",
+      "category": "history",
+      "record_type": "video_reference",
+      "source_identifier": "u9Fzk67bpRI",
+      "video_id": "u9Fzk67bpRI",
+      "source_url": "https://www.youtube.com/watch?v=u9Fzk67bpRI",
+      "canonical_url": "https://www.youtube.com/watch?v=u9Fzk67bpRI",
+      "title": "【Mahalinga好好講】 第88集｜保存傳承卑南織布技藝 孫菊花人間國寶｜預告｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2025-12-28",
+      "duration": null,
+      "playlist": null,
+      "summary": "節目預告介紹下賓朗織布傳承及工具改良；發布說明預告2026-01-01首播。與既有官方織布工藝紀錄及另一影片僅建立主題關聯；非完整節目。",
+      "institution_source_url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/",
+      "institution_source_relation": "related_heritage_record_not_video_host",
+      "discovery_keywords": [
+        "卑南族",
+        "傳統織布",
+        "tenun",
+        "Mahalinga"
+      ],
+      "checked_at": "2026-12-09T13:59:07.498228+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_verified",
+      "notes": "觀看頁直接讀取失敗；節目發布說明與官方文化資產索引日期用詞不同。行政公告、認定及新聞敘述須分開；不推定影音授權或語別。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "text_license": "記憶庫標示OGDL 1.0；館方舊頁標章衝突待核",
+      "media_license": "記憶庫標示CC BY-NC 3.0 TW +；原館藏各圖CC BY-NC",
+      "id": "C-TACP-2008090207002-R97-rights",
+      "category": "clothing",
+      "title": "女子外裙、女子內裙",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_identifier": "2008.090207.002",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwOC4wOTAyMDcuMDAy&SYSUID=121",
+      "related_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000001016&indexCode=MOCCOLLECTIONS",
+      "related_root_id": "C-TACP-2008090207002",
+      "record_type": "collection_rights_recheck",
+      "summary": "原始館藏頁與記憶庫可互相定位；館方描述內裙為141×41公分、黑棉裙身下緣另縫繡片、上角有繫帶，紋飾置右。記憶庫標示文字OGDL 1.0及四圖CC BY-NC 3.0 TW+，原始館藏頁列出四個具名圖片及CC BY-NC。",
+      "evidence_status": "catalogue_and_aggregator_text_read",
+      "notes": "R83既有根索引已收錄，禁止重複新增。原館藏舊頁文字標章衝突仍待釐清；記憶庫版本標示不能自動消除衝突。未目視、部落不詳。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_restrictions": null,
+      "third_party_rights": null,
+      "asset": "2008.090207.002:description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000001016&indexCode=MOCCOLLECTIONS",
+      "original_license": "政府資料開放授權條款-第1版(OGDL 1.0)",
+      "license_version": "1.0",
+      "license_uri": "https://data.gov.tw/license",
+      "badge_source_uri": null,
+      "rights_holder": "文化部典藏網（記憶庫授權人欄）",
+      "attribution": "女子外裙、女子內裙／授權人：文化部典藏網；原典藏：原住民族委員會原住民族文化發展中心",
+      "evidence_position": "記憶庫頁面內容描述引用資訊、標示；原館藏舊頁標章矛盾未解",
+      "notes": "保留來源差異，未解除R83審核。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_restrictions": null,
+      "third_party_rights": null,
+      "asset": "2008090207002_P001.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwOC4wOTAyMDcuMDAy&SYSUID=121",
+      "related_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000001016&indexCode=MOCCOLLECTIONS",
+      "original_license": "原館藏逐圖CC BY-NC；記憶庫逐圖CC BY-NC 3.0 TW +",
+      "license_version": "記憶庫3.0 TW及其後版本；原館藏未列精確版本",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": "文化部典藏網（記憶庫授權人欄）",
+      "attribution": null,
+      "evidence_position": "原館藏圖檔第1張，記憶庫四張圖各有授權標示",
+      "notes": "未逐檔比對位元組及攝影者；非商業性條件與文化權利待核，未取得原圖。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_restrictions": null,
+      "third_party_rights": null,
+      "asset": "2008090207002_P002.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwOC4wOTAyMDcuMDAy&SYSUID=121",
+      "related_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000001016&indexCode=MOCCOLLECTIONS",
+      "original_license": "原館藏逐圖CC BY-NC；記憶庫逐圖CC BY-NC 3.0 TW +",
+      "license_version": "記憶庫3.0 TW及其後版本；原館藏未列精確版本",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": "文化部典藏網（記憶庫授權人欄）",
+      "attribution": null,
+      "evidence_position": "原館藏圖檔第2張，記憶庫四張圖各有授權標示",
+      "notes": "未逐檔比對位元組及攝影者；非商業性條件與文化權利待核，未取得原圖。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_restrictions": null,
+      "third_party_rights": null,
+      "asset": "2008090207002_P003.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwOC4wOTAyMDcuMDAy&SYSUID=121",
+      "related_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000001016&indexCode=MOCCOLLECTIONS",
+      "original_license": "原館藏逐圖CC BY-NC；記憶庫逐圖CC BY-NC 3.0 TW +",
+      "license_version": "記憶庫3.0 TW及其後版本；原館藏未列精確版本",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": "文化部典藏網（記憶庫授權人欄）",
+      "attribution": null,
+      "evidence_position": "原館藏圖檔第3張，記憶庫四張圖各有授權標示",
+      "notes": "未逐檔比對位元組及攝影者；非商業性條件與文化權利待核，未取得原圖。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_restrictions": null,
+      "third_party_rights": null,
+      "asset": "2008090207002_P004.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwOC4wOTAyMDcuMDAy&SYSUID=121",
+      "related_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000001016&indexCode=MOCCOLLECTIONS",
+      "original_license": "原館藏逐圖CC BY-NC；記憶庫逐圖CC BY-NC 3.0 TW +",
+      "license_version": "記憶庫3.0 TW及其後版本；原館藏未列精確版本",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": "文化部典藏網（記憶庫授權人欄）",
+      "attribution": null,
+      "evidence_position": "原館藏圖檔第4張，記憶庫四張圖各有授權標示",
+      "notes": "未逐檔比對位元組及攝影者；非商業性條件與文化權利待核，未取得原圖。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "跨來源去重",
+      "notes": "原始登錄號2008.090207.002與既有R83根索引相同，記憶庫121000001016為關聯來源，不增加文化作品數。另見檳榔袋121000000926的描述跨族，不作卑南族獨有服飾證據。"
+    }
+  ],
+  "open_questions": [
+    "個別YouTube授權、嵌入與實際播放",
+    "四圖實際檔案對應及署名、文字授權衝突",
+    "部落歸屬與實穿",
+    "原始工藝公告與報導日期差異",
+    "真人語料映射及分析權利"
+  ],
+  "checkpoint": {
+    "discovery_keywords": [
+      "卑南族 傳統工藝 竹編 部落",
+      "卑南族 攜物袋 服飾",
+      "卑南族 織布 Mahalinga 88"
+    ],
+    "baseline_json_parsed": 219,
+    "baseline_unique_video_ids": 156,
+    "new_video_ids": [
+      "u9Fzk67bpRI"
+    ],
+    "dedup_existing_video_ids": [
+      "LhDBdx76SV0"
+    ],
+    "historical_scan_coverage": "公開搜尋本批，非完整頻道回溯",
+    "recheck_due": "依既有週期複驗"
+  }
+}
