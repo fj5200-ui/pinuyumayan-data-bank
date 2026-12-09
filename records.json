@@ -5711,5 +5711,25 @@
     "publication_status": "review_required",
     "ai_training_status": "not_cleared",
     "source_checked_on": "2026-12-09"
+  },
+  {
+    "source_checked_on": "2026-12-09",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "year": null,
+    "indigenous_term": null,
+    "text_license": "CC BY（版本未確認）",
+    "media_license": "CC BY-NC（版本未確認）",
+    "tribes": [],
+    "category": "clothing",
+    "institution": "國立臺灣史前文化博物館",
+    "record_type": "artifact_catalog",
+    "id": "C-NMP-19930200066",
+    "title": "攜物袋",
+    "source_identifier": "19930200066",
+    "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M6MBMKM2",
+    "summary": "館載倒梯形袋身、暗紅長帶及兩端毛線球，袋面與肩帶分別刺繡，右肩斜掛至左側。",
+    "notes": "原始採集地不詳；部落、年代、實穿及個別圖檔版本未核。三張館藏圖片各標CC BY-NC，描述標CC BY；不得把同類其他族群服飾視為本族證據。"
   }
 ]
