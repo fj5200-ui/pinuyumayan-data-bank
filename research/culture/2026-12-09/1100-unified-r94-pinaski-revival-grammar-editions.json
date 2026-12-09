@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT R94",
+  "research_date": "2026-12-09",
+  "batch_id": "20261209-r94-pinaski-revival-grammar-editions",
+  "source_commit": "7198504e4788b940245456c7b5491218999e6994",
+  "root_baseline_sha": "be13ca7a2534b3b6fe9de84729c474c37c146104",
+  "root_baseline_count": 264,
+  "records": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09",
+      "id": "YT-JS_G6Bwa48c",
+      "video_id": "JS_G6Bwa48c",
+      "source_identifier": "JS_G6Bwa48c",
+      "canonical_url": "https://www.youtube.com/watch?v=JS_G6Bwa48c",
+      "source_url": "https://www.youtube.com/watch?v=JS_G6Bwa48c",
+      "title": "原民古謠傳承 部落好聲音不墜｜大愛新聞",
+      "institution": "大愛新聞DaaiNews",
+      "channel_name": "大愛新聞DaaiNews",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@DaaiWorldNews",
+      "published_at": "2024-05-17",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "下賓朗",
+        "歌謠",
+        "知本"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://www.giem.ntnu.edu.tw/web/news/news_in.jsp?dm_no=DM1646625863639&lang=tw&np_no=NP1739155615773",
+      "tribes": [
+        "知本",
+        "下賓朗"
+      ],
+      "dialect": null,
+      "category": "songs",
+      "record_type": "video_reference",
+      "summary": "報導歷史歌謠錄音整理與部落合作出版；涉及卑南族及排灣族，非單一部落原始歌謠錄音。",
+      "context": "2024年出版報導，與1967採集事件分開",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "license_status": "pending",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_verified",
+      "checked_at": "2026-12-09T10:59:32.684243+08:00",
+      "notes": "出版機構資料支持復振脈絡，不證明新聞片段與原始錄音相同或授權相同。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09",
+      "id": "PYL-BOOK-9789860493177",
+      "category": "language",
+      "title": "卑南語語法概論",
+      "institution": "原住民族委員會",
+      "source_url": "https://ihc.cip.gov.tw/Publication/PubDetail/355",
+      "source_identifier": "9789860493177",
+      "record_type": "bibliographic_record",
+      "tribes": [],
+      "dialect": null,
+      "period": "2016-09",
+      "summary": "鄧芳青語法專書版本索引；以ISBN及GPN區分版本，頁碼不得跨版沿用。",
+      "author": "鄧芳青",
+      "gpn": "1010501878",
+      "evidence_status": "bibliographic_verified",
+      "text_license": null,
+      "media_license": null,
+      "notes": "2018二版書目另見國家圖書館引文索引；原書頁36/39未讀，不核定影片語法分析。官方電子書入口 https://alilin.cip.gov.tw/Book/417"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09",
+      "id": "PYL-BOOK-9789860556940",
+      "category": "language",
+      "title": "卑南語語法概論",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.govbooks.com.tw/books/117485",
+      "source_identifier": "9789860556940",
+      "record_type": "bibliographic_record",
+      "tribes": [],
+      "dialect": null,
+      "period": "2018-05",
+      "summary": "鄧芳青語法專書版本索引；以ISBN及GPN區分版本，頁碼不得跨版沿用。",
+      "author": "鄧芳青",
+      "gpn": "1010700468",
+      "evidence_status": "bibliographic_verified",
+      "text_license": null,
+      "media_license": null,
+      "notes": "2018二版書目另見國家圖書館引文索引；原書頁36/39未讀，不核定影片語法分析。官方電子書入口 https://alilin.cip.gov.tw/Book/417"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09",
+      "source_identifier": "2259772",
+      "asset": "description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2259772&indexCode=Culture_Media",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "原住民村落文化發展計畫（建檔單位；個別撰寫者待查）",
+      "notes": "R59/R82/R83既有，引用欄重現；不複製歌詞。",
+      "license_status": "source_label_verified"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09",
+      "source_identifier": "2259772",
+      "asset": "digital_object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2259772&indexCode=Culture_Media",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "原住民村落文化發展計畫（建檔單位）；原曲創作者不可考",
+      "notes": "原始收存頁 https://cmsdb.culture.tw/media/FF5B30A6-A0AC-493B-B8BA-B8DB4B956128 無可讀正文；2025計畫錄製與日治時期曲目分開；日文版非卑南語語料；不延伸至YouTube FiO4Hq6HnHY。",
+      "license_status": "source_label_verified"
+    }
+  ],
+  "video_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09",
+      "video_id": "GHPoJmOG8qY",
+      "canonical_url": "https://www.youtube.com/watch?v=GHPoJmOG8qY",
+      "published_at": "2026-05-29",
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-09T10:59:32.943420+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "media_license": null,
+      "notes": "既有R70/R78或R67/R78，不新增作品；上傳者自述知本教材及十二階教材來源，語法主張待原書36/39頁及官方課程核實。族語E樂園第九條第三款排除十二年國教教材，不能套用共用CC；是否為該類教材仍待原課程映射。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09",
+      "video_id": "riTplPA3TOs",
+      "canonical_url": "https://www.youtube.com/watch?v=riTplPA3TOs",
+      "published_at": "2026-05-18",
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-09T10:59:33.188060+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "media_license": null,
+      "notes": "既有R70/R78或R67/R78，不新增作品；上傳者自述知本教材及十二階教材來源，語法主張待原書36/39頁及官方課程核實。族語E樂園第九條第三款排除十二年國教教材，不能套用共用CC；是否為該類教材仍待原課程映射。"
+    }
+  ],
+  "corrections": [
+    "2016及2018版ISBN不同；不能以2016版本直接核定2018頁碼。",
+    "新聞包含跨族內容，勿將整部歸為卑南族單曲。"
+  ],
+  "checkpoint": {
+    "baseline_json_files": 217,
+    "baseline_unique_video_refs": 154,
+    "baseline_explicit_video_ids": 143,
+    "new_video_ids": [
+      "JS_G6Bwa48c"
+    ],
+    "existing_video_ids": [
+      "GHPoJmOG8qY",
+      "riTplPA3TOs"
+    ],
+    "queries": [
+      "卑南族 下賓朗 歌謠",
+      "知本卑南語 格位 句型",
+      "卑南語語法概論 2018"
+    ],
+    "policy_source": "https://web.klokah.tw/creativeCommons/"
+  },
+  "open_questions": [
+    "個別影片授權、嵌入、播放、原始音訊與文化權利",
+    "官方電子書內頁及教材實際分類",
+    "歷史曲目與2025錄音及不同發布物件權利映射"
+  ]
+}
