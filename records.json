@@ -5731,5 +5731,25 @@
     "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M6MBMKM2",
     "summary": "館載倒梯形袋身、暗紅長帶及兩端毛線球，袋面與肩帶分別刺繡，右肩斜掛至左側。",
     "notes": "原始採集地不詳；部落、年代、實穿及個別圖檔版本未核。三張館藏圖片各標CC BY-NC，描述標CC BY；不得把同類其他族群服飾視為本族證據。"
+  },
+  {
+    "id": "C-SHUNYE-M103300",
+    "category": "clothing",
+    "title": "綁褲",
+    "institution": "順益台灣原住民博物館",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001140&indexCode=MOCCOLLECTIONS",
+    "record_type": "museum_object",
+    "summary": "兩片長方織布、上端腰帶及腰、膝下、踝部繫帶的男子後敞褲；1990年製、1995年收藏。",
+    "tribes": [],
+    "source_identifier": "M103300",
+    "year": "1990",
+    "indigenous_term": "katring",
+    "text_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+    "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+    "notes": "製作者伍貴枝；來源行政地名賓朗村，確切部落待查。館方搜尋索引尺寸99×68cm，直接頁驗證受阻；不視為實物目視。參考南王史前館20010200014為獨立物件，結構相符但紋樣與繫帶顏色有別。",
+    "source_checked_on": "2026-12-09",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
