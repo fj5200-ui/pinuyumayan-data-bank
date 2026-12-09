@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT R91",
+  "research_date": "2026-12-09",
+  "batch_id": "20261209-r91-western-alias-manuscript-rights",
+  "source_commit": "0746e0e8e1ef5eeefe8fd76119a572464e72a965",
+  "records": [
+    {
+      "id": "S-TCMB-307628",
+      "category": "songs",
+      "title": "李美玉的創作歌曲〈照相〉",
+      "institution": "臺東縣政府文化處／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=307628&indexCode=Culture_Object",
+      "record_type": "manuscript_index",
+      "summary": "初鹿部落創作者李美玉以卑南語創作的生活題材歌曲；典藏為手稿，非已取得錄音。",
+      "tribes": [
+        "初鹿"
+      ],
+      "source_identifier": "307628",
+      "year": null,
+      "indigenous_term": null,
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "notes": "描述撰寫者林子賢；數位物件創作者李美玉；原載《臺東民間手稿圖錄》(2017)頁241。原始收存頁未能讀取；曲詞及手稿再利用另審。",
+      "status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09"
+    },
+    {
+      "id": "YT-5bdBMMocf_o",
+      "category": "language",
+      "record_type": "video_reference",
+      "video_id": "5bdBMMocf_o",
+      "source_identifier": "5bdBMMocf_o",
+      "canonical_url": "https://www.youtube.com/watch?v=5bdBMMocf_o",
+      "source_url": "https://www.youtube.com/watch?v=5bdBMMocf_o",
+      "title": "語推小組決議 初鹿語系正名西群卑南語 2020-03-06 IPCF-TITV 原文會 原視新聞",
+      "institution": "原住民族文化事業基金會",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2020-03-06",
+      "duration": null,
+      "discovery_keywords": [
+        "初鹿卑南語",
+        "西群卑南語",
+        "makazaya"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://rise.nttu.edu.tw/p/406-1050-99930,r1430.php?Lang=zh-tw",
+      "tribes": [],
+      "dialect": null,
+      "context": "2020年語別名稱調整",
+      "summary": "西群卑南語更名相關報導；不同報導版本分列，內容是否完全相同待核。",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "availability": null,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "license_status": "pending",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_verified",
+      "checked_at": "2026-12-09T08:04:26+08:00",
+      "notes": "中文報導版本（未聽辨）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09"
+    },
+    {
+      "id": "YT-y7odkZxJJy4",
+      "category": "language",
+      "record_type": "video_reference",
+      "video_id": "y7odkZxJJy4",
+      "source_identifier": "y7odkZxJJy4",
+      "canonical_url": "https://www.youtube.com/watch?v=y7odkZxJJy4",
+      "source_url": "https://www.youtube.com/watch?v=y7odkZxJJy4",
+      "title": "語推小組決議 初鹿語系正名西群卑南語 2020-03-15 Pinuyumayan IPCF-TITV 原文會 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": null,
+      "duration": null,
+      "discovery_keywords": [
+        "初鹿卑南語",
+        "西群卑南語",
+        "makazaya"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://rise.nttu.edu.tw/p/406-1050-99930,r1430.php?Lang=zh-tw",
+      "tribes": [],
+      "dialect": null,
+      "context": "2020年語別名稱調整",
+      "summary": "西群卑南語更名相關報導；不同報導版本分列，內容是否完全相同待核。",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "availability": null,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "license_status": "pending",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_verified",
+      "checked_at": "2026-12-09T08:04:27+08:00",
+      "notes": "題名標示卑南語報導，實際語別待辨讀",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "PYL-NTTU-2020-1090000006-WESTERN",
+      "source_url": "https://rise.nttu.edu.tw/p/406-1050-99930,r1430.php?Lang=zh-tw",
+      "finding": "再核對6月1日民族議會函文轉知；3月5日共識、3月6日新聞、3月15日另一報導分開；不等同部落改名。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09"
+    },
+    {
+      "source_url": "https://web.klokah.tw/api/",
+      "finding": "官方API語別ID：南王38、知本39、西群40、建和41。僅查文件，未呼叫API。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09"
+    },
+    {
+      "source_url": "https://web.klokah.tw/creativeCommons/",
+      "finding": "網站一般CC BY-NC-SA 4.0；第九條排除語推組織資訊平台、自編教材與影音中心、十二年國教教材、共學教材，須分別申請權利。不能將API回傳、外部YouTube、第三方媒體全部套用網站授權。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09"
+    }
+  ],
+  "asset_rights": [
+    {
+      "asset": "307628描述文字",
+      "creator": "林子賢",
+      "license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence": "https://tcmb.culture.tw/zh-tw/detail?id=307628&indexCode=Culture_Object",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09"
+    },
+    {
+      "asset": "307628手稿數位物件",
+      "creator": "李美玉",
+      "license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence": "https://tcmb.culture.tw/zh-tw/detail?id=307628&indexCode=Culture_Object",
+      "original_source": "https://cmsdb.culture.tw/object/DA316470-A6B7-4A86-9F76-4EAA81A6313C",
+      "original_source_verified": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-09"
+    }
+  ],
+  "video_checkpoint": {
+    "base_json_count": 214,
+    "parse_errors": 0,
+    "base_unique_references": 147,
+    "added_ids": [
+      "5bdBMMocf_o",
+      "y7odkZxJJy4"
+    ],
+    "duplicate_candidate_ids": [
+      "SzTzpOhtCec"
+    ],
+    "inventory_excluded": true,
+    "related_uploads": [
+      {
+        "ids": [
+          "5bdBMMocf_o",
+          "y7odkZxJJy4"
+        ],
+        "relation": "same topic, different reported versions, not confirmed identical"
+      }
+    ]
+  },
+  "open_questions": [
+    "YouTube個別授權、嵌入及播放驗證",
+    "原始手稿、個別圖像及詞曲權利",
+    "現行語別資料與各部落語用差異",
+    "音訊配對清冊有限量樣本未取得時間碼"
+  ]
+}
