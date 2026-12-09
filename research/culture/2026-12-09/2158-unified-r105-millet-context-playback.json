@@ -1,0 +1,336 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT / PYL / PVC",
+  "research_date": "2026-12-09",
+  "batch_id": "R105-2158-research-only-millet-lexical-playback",
+  "source_commit": "f5a7af0db79110488e2c8abc2942d1f73f8f7392",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-sWii4bsvh_k",
+      "category": "rituals",
+      "title": "puyuma部落比賽搗小米 體驗製作過程 2015-03-20 Pinuymayan TITV 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_identifier": "sWii4bsvh_k",
+      "source_url": "https://www.youtube.com/watch?v=sWii4bsvh_k",
+      "canonical_url": "https://www.youtube.com/watch?v=sWii4bsvh_k",
+      "video_id": "sWii4bsvh_k",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2015-03-20",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "南王",
+        "小米",
+        "misaur"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "tribes": [],
+      "described_tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2015",
+      "context": "農事文化與完工慶活動新聞",
+      "record_type": "video_reference",
+      "summary": "發布者介紹南王小米除草完工慶中的農事體驗競賽；節目技術播放已驗證，未辨讀畫面或聲音。",
+      "checked_at": "2026-12-09T21:56:59.351437+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "playback_observed_at_check",
+      "embeddable": null,
+      "browser_access": true,
+      "playback_verified": true,
+      "timestamp_verified": true,
+      "visual_observed": false,
+      "audio_observed": false,
+      "media_saved": false,
+      "timestamps": [
+        4.670263,
+        8.597776
+      ],
+      "playback_checked_at": "2026-12-09T21:57:53.360148+08:00",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "音樂、影像與受訪者權利待查",
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_and_technical_playback_verified",
+      "notes": "直接觀看頁網頁工具失敗；Z1中繼資料及正常瀏覽器播放成功；無影格擷取或音訊辨讀。題名及說明中的日期/拼寫保留，活動日期待查。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-R105-misaur-context-crosscheck",
+      "category": "language",
+      "title": "misaur／misa’ur 與完工慶：來源語境對照",
+      "institution": "原語會、原視、文化部文化資產局、國家文化記憶庫、臺大臺文所",
+      "source_identifier": "R105-misaur-context",
+      "source_url": "https://gitl.ntu.edu.tw/%E3%80%90%E5%B0%88%E9%A1%8C%E6%BC%94%E8%AC%9B%EF%BC%9A%E8%B3%B4%E9%9D%88%E6%81%A9__%E5%BE%9Emisaur%E5%88%B0muhamut%E3%80%91/",
+      "record_type": "lexical_context_crosscheck",
+      "tribes": [
+        "南王",
+        "初鹿",
+        "建和",
+        "下賓朗",
+        "巴布麓"
+      ],
+      "dialect": null,
+      "period": "2012–2026",
+      "context": "農事合作、除草及完工慶",
+      "summary": "南王教材將 misaur 解作合作或團結；初鹿報導的受訪者以換工解釋 misa’ur；建和568162用該詞指除草完工祭。下賓朗臺大講座報導將 misa’ur 與 muhamut 分開討論。這些是語境及來源差異，不是四語別完整詞典或同一詞義的證明。",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "cross_source_text_checked",
+      "notes": "R104初鹿詞義不可推及其他部落；R06已記錄建和用法。保留原始詞形，不以2024正字規範自動轉換。未核對真人音文、構詞及所有語別。",
+      "related_sources": [
+        "https://www.youtube.com/watch?v=8XRPdtynyHY",
+        "https://www.ilrdf.org.tw/basic/?node=10146",
+        "https://news.ipcf.org.tw/120582",
+        "https://tcmb.culture.tw/zh-tw/detail?id=568162&indexCode=Culture_Invisible",
+        "https://tcmb.culture.tw/zh-tw/detail?id=20121226000005&indexCode=BOCH_CountryCulture_51"
+      ],
+      "source_details": [
+        {
+          "source": "https://www.youtube.com/watch?v=8XRPdtynyHY",
+          "described_dialect": "南王",
+          "evidence": "發布說明；非實際聽辨",
+          "term": "misaur",
+          "gloss": "合作、團結"
+        },
+        {
+          "source": "https://news.ipcf.org.tw/120582",
+          "tribe": "初鹿",
+          "dialect": null,
+          "term": "misa’ur",
+          "gloss": "換工"
+        },
+        {
+          "source": "https://tcmb.culture.tw/zh-tw/detail?id=568162&indexCode=Culture_Invisible",
+          "tribe": "建和",
+          "dialect": "建和",
+          "term": "misa’ur",
+          "gloss": "小米除草完工祭"
+        },
+        {
+          "source": "https://gitl.ntu.edu.tw/%E3%80%90%E5%B0%88%E9%A1%8C%E6%BC%94%E8%AC%9B%EF%BC%9A%E8%B3%B4%E9%9D%88%E6%81%A9__%E5%BE%9Emisaur%E5%88%B0muhamut%E3%80%91/",
+          "tribe": "下賓朗",
+          "dialect": null,
+          "term": "misa’ur",
+          "gloss": "除草儀式",
+          "related_term": "muhamut",
+          "event_date": "2026-05-21",
+          "published_at": "2026-06-16"
+        }
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PVC-R105-19930200116-exclusion-supplement",
+      "category": "clothing",
+      "title": "臀鈴（跨族群誤分類排除補證）",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "19930200116",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MEM1MPM2",
+      "record_type": "comparative_exclusion",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "跨族群配件資料辨識",
+      "summary": "原館明列阿美族、花蓮富里採集，不能因描述提及卑南族而作為卑南族服飾正例。R24已排除，本輪補文化記憶庫對應識別碼及權利證據。",
+      "text_license": "CC BY 3.0 TW+（文化記憶庫）",
+      "media_license": "CC BY-NC 3.0 TW+（文化記憶庫數位物件）",
+      "evidence_status": "source_text_cross_platform_checked",
+      "notes": "非新增卑南族館藏。未目視原圖；不將鈴數或形制套用卑南族。",
+      "related_sources": [
+        "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAxMTY%3D&SYSUID=16",
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000001935&indexCode=MOCCOLLECTIONS"
+      ]
+    }
+  ],
+  "reverification": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "8XRPdtynyHY",
+      "source_url": "https://www.youtube.com/watch?v=8XRPdtynyHY",
+      "checked_at": "2026-12-09T21:57:52.758664+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "embeddable": null,
+      "notes": "既有影片，不增加ID；機構刊物入口搜尋索引可見，直接讀取失敗；個別影片授權未取得。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_id": "sWii4bsvh_k-video",
+      "source_url": "https://www.youtube.com/watch?v=sWii4bsvh_k",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "rights_holder": null
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_id": "8XRPdtynyHY-video",
+      "source_url": "https://www.youtube.com/watch?v=8XRPdtynyHY",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "rights_holder": null
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_id": "TCMB16000001935-description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000001935&indexCode=MOCCOLLECTIONS",
+      "license_raw": "CC BY 3.0 TW+",
+      "license_version": "3.0",
+      "jurisdiction": "TW",
+      "or_later": true,
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": "文化部典藏網（來源所列授權人）",
+      "evidence_location": "內容描述引用資訊",
+      "scope": "跨族群比較，非卑南族資產"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_id": "19930200116_0001.JPG",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAxMTY%3D&SYSUID=16",
+      "related_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000001935&indexCode=MOCCOLLECTIONS",
+      "license_raw": "原館 CC BY-NC；轉載數位物件 CC BY-NC 3.0 TW+",
+      "license_version": null,
+      "license_uri": null,
+      "related_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "原館圖檔清單第1張；轉載數位物件引用資訊",
+      "asset_bytes_verified": false,
+      "notes": "原館個別版本不回填；非卑南族正例。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_id": "19930200116_0002.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAxMTY%3D&SYSUID=16",
+      "related_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000001935&indexCode=MOCCOLLECTIONS",
+      "license_raw": "原館 CC BY-NC；轉載數位物件 CC BY-NC 3.0 TW+",
+      "license_version": null,
+      "license_uri": null,
+      "related_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "原館圖檔清單第2張；轉載數位物件引用資訊",
+      "asset_bytes_verified": false,
+      "notes": "原館個別版本不回填；非卑南族正例。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_id": "19940200189_0001.JPG",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAxODk%3D&SYSUID=16",
+      "related_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002427&indexCode=MOCCOLLECTIONS",
+      "license_raw": "原館 CC BY-NC；轉載頁第1張明標 CC BY-NC 3.0 TW+",
+      "license_version": null,
+      "license_uri": null,
+      "related_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "原館具名圖檔清單與轉載頁三張圖片各別標章",
+      "asset_bytes_verified": false,
+      "notes": "R53原先記錄轉載物件群組授權，本輪補逐圖標章位置；檔案未雜湊對應，不將轉載版本套用原館。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_id": "19940200189_0002.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAxODk%3D&SYSUID=16",
+      "related_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002427&indexCode=MOCCOLLECTIONS",
+      "license_raw": "原館 CC BY-NC；轉載頁第2張明標 CC BY-NC 3.0 TW+",
+      "license_version": null,
+      "license_uri": null,
+      "related_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "原館具名圖檔清單與轉載頁三張圖片各別標章",
+      "asset_bytes_verified": false,
+      "notes": "R53原先記錄轉載物件群組授權，本輪補逐圖標章位置；檔案未雜湊對應，不將轉載版本套用原館。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_id": "19940200189_0003.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAxODk%3D&SYSUID=16",
+      "related_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002427&indexCode=MOCCOLLECTIONS",
+      "license_raw": "原館 CC BY-NC；轉載頁第3張明標 CC BY-NC 3.0 TW+",
+      "license_version": null,
+      "license_uri": null,
+      "related_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "原館具名圖檔清單與轉載頁三張圖片各別標章",
+      "asset_bytes_verified": false,
+      "notes": "R53原先記錄轉載物件群組授權，本輪補逐圖標章位置；檔案未雜湊對應，不將轉載版本套用原館。"
+    }
+  ],
+  "corrections": [
+    "保留 R24 阿美族臀鈴排除，新增轉載來源與圖檔權利證據。",
+    "保留 R104 初鹿換工語境；各部落與來源用法不同。",
+    "R53 頭巾轉載頁三張圖片各有明確版本標章，但不等於原館個別檔案版本確認。"
+  ],
+  "open_questions": [
+    "個別影片授權及外站嵌入",
+    "族語原音、構詞、2024正字及四語別對照",
+    "館藏圖片位元組對應、署名及文化許可"
+  ],
+  "checkpoint": {
+    "candidate_video_ids": [
+      "Q25IR0hqjAY",
+      "3nDb0EbHVyA",
+      "lBgYMKk6KdY",
+      "8XRPdtynyHY",
+      "sWii4bsvh_k",
+      "y_IvAhuZRuk",
+      "_Gp1Aqv8y2Q",
+      "MeAj1Sg7lnY"
+    ],
+    "new_video_ids": [
+      "sWii4bsvh_k"
+    ],
+    "deduplicated": 7,
+    "metadata_checked": 2,
+    "playback_checked": 1,
+    "license_verified": 0
+  }
+}
