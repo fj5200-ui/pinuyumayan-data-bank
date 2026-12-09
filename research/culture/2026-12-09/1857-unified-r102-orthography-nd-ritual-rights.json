@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT / PYL / PVC",
+  "research_date": "2026-12-09",
+  "batch_id": "R102-1856-research-only-orthography-rights",
+  "source_commit": "43599e84b07a46c24af158a75d07eb9fb7ac31ff",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-lBgYMKk6KdY",
+      "category": "language",
+      "title": "133集建和/知本/西群卑南語 3-6唱歌與跳舞",
+      "institution": "族語教材語法自學分享",
+      "source_identifier": "lBgYMKk6KdY",
+      "source_url": "https://www.youtube.com/watch?v=lBgYMKk6KdY",
+      "canonical_url": "https://www.youtube.com/watch?v=lBgYMKk6KdY",
+      "video_id": "lBgYMKk6KdY",
+      "channel_name": "族語教材語法自學分享",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E6%97%8F%E8%AA%9E7-9%E9%9A%8E%E6%95%99%E6%9D%90%E8%87%AA%E5%AD%B8%E5%88%86%E4%BA%AB",
+      "published_at": "2025-02-02",
+      "duration": null,
+      "playlist": null,
+      "institution_source_url": null,
+      "tribes": [],
+      "dialect": null,
+      "claimed_dialects": [
+        "建和",
+        "知本",
+        "西群"
+      ],
+      "record_type": "video_reference",
+      "summary": "民間自學分享者以唱歌與跳舞為課題，說明自有教材調整及跨語別朗讀嘗試。不能當作官方原版教材或母語者標準發音。",
+      "discovery_keywords": [
+        "卑南語",
+        "建和",
+        "族語教材"
+      ],
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-09T18:56:58.435297+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "發布者聲稱引用十二階教材且調整課文；原教材種類、改作及影音權利須分開核定。",
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_verified",
+      "notes": "公開觀看頁讀取失敗，Z1公開中繼資料成功；未查得個別YouTube授權、精確長度及播放權。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "TCMB-568143",
+      "category": "rituals",
+      "title": "Kasavakan部落傳統飲食相關祭儀_祭祀回饋儀式(vavulias)",
+      "institution": "財團法人東台灣研究會文化藝術基金會",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568143&indexCode=Culture_Invisible",
+      "source_identifier": "tcmb:568143",
+      "record_type": "catalog_reference",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "period": null,
+      "context": "傳統飲食及祭儀",
+      "summary": "建和部落祭祀回饋文化的公開來源索引。文化意義及公開界線待部落確認。",
+      "evidence_status": "source_read",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "notes": "撰寫者卓幸君；原始收存頁不可讀，未取得原始媒體。僅保存最小索引，不轉載祭儀細節。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "TCMB-755441",
+      "category": "history",
+      "title": "卑南族傳統文身儀式與禁忌",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=755441&indexCode=Culture_Object",
+      "source_identifier": "tcmb:755441",
+      "record_type": "bibliographic_record",
+      "tribes": [],
+      "dialect": null,
+      "period": "1960",
+      "context": "歷史身體文化文獻",
+      "summary": "何廷瑞1960年文身文化研究的典藏入口，適用年代及部落待原文核實。",
+      "evidence_status": "source_read",
+      "text_license": "CC BY-ND 3.0 TW +",
+      "media_license": "CC BY-ND 3.0 TW +",
+      "notes": "撰寫者及創作者何廷瑞，出版者國立臺灣大學。原始收存頁不可讀；不重製、翻譯或改作原件。未將歷史習俗推定為當代全族規範。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "asset_id": "TCMB-568143:text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568143&indexCode=Culture_Invisible",
+      "original_license": "CC BY 3.0 TW +",
+      "license_version": "3.0 TW及其後版本",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "author": "卓幸君",
+      "institution": "財團法人東台灣研究會文化藝術基金會",
+      "evidence_location": "內容描述引用資訊",
+      "source_checked_on": "2026-12-09",
+      "license_status": "label_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "TCMB-568143:media",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568143&indexCode=Culture_Invisible",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_version": "3.0 TW及其後版本",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "數位物件引用資訊",
+      "source_checked_on": "2026-12-09",
+      "license_status": "label_verified",
+      "attribution": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "TCMB-755441:text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=755441&indexCode=Culture_Object",
+      "original_license": "CC BY-ND 3.0 TW +",
+      "license_version": "3.0 TW及其後版本",
+      "license_uri": "https://creativecommons.org/licenses/by-nd/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "author": "何廷瑞",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "evidence_location": "描述文字授權及引用資訊",
+      "source_checked_on": "2026-12-09",
+      "license_status": "label_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "derivative_distribution": "not_permitted_under_ND"
+    },
+    {
+      "asset_id": "TCMB-755441:media",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=755441&indexCode=Culture_Object",
+      "original_license": "CC BY-ND 3.0 TW +",
+      "license_version": "3.0 TW及其後版本",
+      "license_uri": "https://creativecommons.org/licenses/by-nd/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "author": "何廷瑞",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "evidence_location": "數位物件授權及引用資訊",
+      "source_checked_on": "2026-12-09",
+      "license_status": "label_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "derivative_distribution": "not_permitted_under_ND"
+    },
+    {
+      "asset_id": "YT-lBgYMKk6KdY",
+      "source_url": "https://www.youtube.com/watch?v=lBgYMKk6KdY",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence_location": "發布者說明及舊版族語E樂園第九條第三款",
+      "related_policy_url": "https://web.klokah.tw/creativeCommons/",
+      "notes": "需先核實所引用十二階教材是否屬該例外；不推定個別影片授權。",
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "2024正字官方核定版複驗",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/E93DA6B5E2130657/B2B42DBDE795CEE4F1902311059684DE-info.html",
+      "announcement_id": "原民教字第11300502531號",
+      "effective_date": "2024-10-21",
+      "grace_period_years": 3,
+      "source_pages": [
+        46,
+        47
+      ],
+      "evidence_status": "official_pdf_page_images_reviewed",
+      "summary": "核定版第46頁及第47頁確認南王 ll 表[l]、知本西群建和 lr 表[ɮ]、四語別 l 表[ɭ]；建和增tr，c在其餘語別僅用於借詞，南王h亦僅用於借詞。原始拼寫及現行書寫應分欄，不全域替換。公告允許三年緩衝期使用舊版。本輪屬規範複驗，未新增真人聽辨或逐詞正字驗收。"
+    }
+  ],
+  "open_questions": [
+    "兩件典藏原始收存頁及個別數位物件、署名與文化限制待核",
+    "新版族語E樂園列表本輪未能讀取；新版授權待查",
+    "民間教學影片原始教材權利及實際語別待查"
+  ],
+  "checkpoint": {
+    "candidate_video_ids": [
+      "gKQELG5EJjo",
+      "50SNFGSk7DQ",
+      "lBgYMKk6KdY",
+      "9Kvf43zBfNE"
+    ],
+    "deduplicated_video_ids": [
+      "gKQELG5EJjo",
+      "50SNFGSk7DQ",
+      "9Kvf43zBfNE"
+    ],
+    "new_video_ids": [
+      "lBgYMKk6KdY"
+    ],
+    "root_update": false,
+    "root_update_reason": "兩件文化敏感性資料先保留最小獨立研究索引；族語不屬根索引四分類。",
+    "baseline_json_count_including_manifest": 225,
+    "baseline_unique_video_references": 166,
+    "baseline_root_count": 266,
+    "policy": "研究限定，不作產品整合或恢復。"
+  }
+}
