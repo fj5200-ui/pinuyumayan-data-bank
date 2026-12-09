@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT / PYL",
+  "research_date": "2026-12-09",
+  "batch_id": "R103-2003-research-only-concert-kasavakan-lexicon",
+  "source_commit": "c50dce98adb44df9c1cb6e155ff86e7e238429bb",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-RZuirPqhhnM",
+      "category": "songs",
+      "title": "台灣音樂館館藏利用計畫 藉音樂會展成果｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_identifier": "RZuirPqhhnM",
+      "source_url": "https://www.youtube.com/watch?v=RZuirPqhhnM",
+      "canonical_url": "https://www.youtube.com/watch?v=RZuirPqhhnM",
+      "video_id": "RZuirPqhhnM",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2025-11-02",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠復振",
+        "臺灣音樂館"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/186684",
+      "related_event_source": "https://event.culture.tw/mocweb/reg/XCT/Detail.init.ctr?actId=50136",
+      "tribes": [],
+      "event_participating_tribes": [
+        "南王",
+        "下賓朗",
+        "知本",
+        "建和",
+        "利嘉"
+      ],
+      "dialect": null,
+      "record_type": "video_reference",
+      "summary": "跨族群館藏活化成果音樂會的新聞報導；卑南族五部落參演由主辦活動頁確認，並非本影片各部落實際畫面已辨讀。",
+      "checked_at": "2026-12-09T20:01:48.659738+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "曲詞、編曲、表演及新聞影像均須獨立核對；機構新聞頁頁尾保留著作權，不等同影片個別授權。",
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_verified",
+      "notes": "YouTube觀看頁不可讀；中繼資料成功。主辦單位公告2025-10-26為演出日期，2025-11-03為新聞網站發布日期，與YouTube發布日分開。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "TCMB-568056",
+      "category": "rituals",
+      "title": "Kasavakan部落傳統飲食相關祭儀_祭山水神",
+      "institution": "財團法人東台灣研究會文化藝術基金會",
+      "source_identifier": "tcmb:568056",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568056&indexCode=Culture_Invisible",
+      "record_type": "catalog_reference",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "1973年後",
+      "context": "地方災害記憶與跨族群信仰",
+      "summary": "來源將建和祭山水神與1973年水災及後續地方共同信仰連結。另有農田水利署資料支持敬山宮跨族群信仰背景，但未獨立證明祭儀起始日期。",
+      "evidence_status": "source_read",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "notes": "撰寫者卓幸君。原始收存頁不可讀；僅保存最小索引，部落公開界線待審。",
+      "crosscheck_source": "https://www.ia.gov.tw/zh-TW/media/StoryContent?a=109&id=466&listid=109&p=4"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-2026-KATRIPULR-PDF-VERSION-CHECK-R103",
+      "category": "language",
+      "title": "2026年知本卑南語學習詞表：同名下載檔版本與表格抽取異常",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_identifier": "ilrdf:2026:39:pdf-variant-check",
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "record_type": "document_version_reference",
+      "tribes": [],
+      "dialect": "知本",
+      "period": "2026",
+      "context": "PYL書寫與資料品質",
+      "summary": "官方下載頁明列2026年版資源；同一語別兩個PDF網址的搜尋解析在第1頁第10列及第48頁有文字差異、重複欄位現象，尚不可確認是原件版本變更或表格解析錯誤。不得自動改詞典。",
+      "evidence_status": "parsed_text_only",
+      "text_license": null,
+      "media_license": null,
+      "source_variants": [
+        {
+          "url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf",
+          "pages_checked": [
+            1,
+            48
+          ],
+          "visual_verified": false
+        },
+        {
+          "url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf",
+          "pages_checked": [
+            1,
+            48
+          ],
+          "visual_verified": false
+        }
+      ],
+      "notes": "兩份PDF均標2026年公告版、77頁；四次頁面圖版擷取均失敗。未取得檔案雜湊、原始Excel或正式修訂公告。官方下載頁頁尾保留版權；不收錄全文或詞表批量內容。"
+    }
+  ],
+  "asset_rights": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "cultural_clearance": "pending",
+      "asset_id": "TCMB-568056:text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568056&indexCode=Culture_Invisible",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "attribution": "卓幸君；財團法人東台灣研究會文化藝術基金會；國家文化記憶庫",
+      "evidence_location": "內容描述引用資訊",
+      "license_status": "label_verified",
+      "allowed_use": [
+        "研究索引"
+      ],
+      "open_questions": [
+        "文化公開界線"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "cultural_clearance": "pending",
+      "asset_id": "TCMB-568056:media",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568056&indexCode=Culture_Invisible",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "attribution": "財團法人東台灣研究會文化藝術基金會；個別創作者待查",
+      "evidence_location": "數位物件引用資訊",
+      "license_status": "label_verified",
+      "allowed_use": [
+        "研究索引"
+      ],
+      "open_questions": [
+        "個別圖檔及署名",
+        "文化公開界線",
+        "非商業性適用目的"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_id": "YT-RZuirPqhhnM:video",
+      "source_url": "https://www.youtube.com/watch?v=RZuirPqhhnM",
+      "evidence_url": "https://news.ipcf.org.tw/186684",
+      "evidence_location": "機構新聞頁頁尾版權聲明；影片中繼資料未含license",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "allowed_use": [
+        "研究連結"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_id": "PYL-2026-KATRIPULR:pdf-variants",
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "evidence_location": "官方下載頁頁尾版權聲明",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "allowed_use": [
+        "研究連結"
+      ],
+      "notes": "下載功能不是重發布或訓練授權。"
+    }
+  ],
+  "checkpoint": {
+    "discovery_keywords": [
+      "卑南族 歌謠復振",
+      "建和 祭山水神",
+      "卑南語 2026 學習詞表"
+    ],
+    "selected_video_candidates": [
+      "6iQiKtBKx9g",
+      "q4ZWh0C4Z4I",
+      "nmIhFRuBngw",
+      "EPxudzKMgLE",
+      "RZuirPqhhnM",
+      "CYQ2QAbBVmY"
+    ],
+    "existing_video_ids": [
+      "6iQiKtBKx9g",
+      "q4ZWh0C4Z4I",
+      "nmIhFRuBngw",
+      "EPxudzKMgLE",
+      "CYQ2QAbBVmY"
+    ],
+    "new_video_ids": [
+      "RZuirPqhhnM"
+    ],
+    "deep_metadata_checks": 1,
+    "baseline_research_json_count": 226,
+    "baseline_unique_video_ids": 167,
+    "baseline_parse_errors": 0,
+    "existing_related_culture_ids": [
+      "568146",
+      "696663",
+      "568145",
+      "568143"
+    ],
+    "no_api_call": true,
+    "source_event": {
+      "url": "https://event.culture.tw/mocweb/reg/XCT/Detail.init.ctr?actId=50136",
+      "date": "2025-10-26",
+      "organizer": "國立傳統藝術中心臺灣音樂館",
+      "scope": "卑南族、拉阿魯哇族、阿美族；卑南族五部落參與"
+    }
+  },
+  "corrections": [
+    "將音樂會演出日期、新聞頁發布日、YouTube發布日分開；參演部落不等於影片實際語別或畫面。",
+    "PDF網址及搜尋抽取差異不作為正式版本變更證明。"
+  ],
+  "open_questions": [
+    "YouTube個別授權與嵌入狀態",
+    "祭山水神原始數位物件及文化權利",
+    "知本PDF兩版本頁面目視、檔案雜湊及官方修訂說明"
+  ]
+}
