@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE unified research R111 / CULTURE-YT R55",
+  "research_date": "2026-12-10",
+  "batch_id": "R111",
+  "source_commit": "0af4a5e98b6ce9c580c1842a310ab8882166dd53",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "yt-6q2oy5yeKR8",
+      "category": "history",
+      "record_type": "news_video",
+      "video_id": "6q2oy5yeKR8",
+      "source_identifier": "6q2oy5yeKR8",
+      "canonical_url": "https://www.youtube.com/watch?v=6q2oy5yeKR8",
+      "source_url": "https://www.youtube.com/watch?v=6q2oy5yeKR8",
+      "title": "卑南族木雕大師Haku 獲文化部人間國寶殊榮｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2025-12-25",
+      "duration": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "卑南族",
+        "木雕",
+        "哈古"
+      ],
+      "institution_source_url": "https://news.ipcf.org.tw/191741",
+      "tribes": [
+        "建和"
+      ],
+      "period": "2025",
+      "context": "新聞發布說明的部落關聯，非實際播放辨讀",
+      "summary": "原視在正式公告前報導建和木雕保存者認定消息；應與2026年公告日分開。",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "media_saved": false,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News（發布者）",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "allowed_use": "public source reference only; other uses not cleared",
+      "evidence_status": "metadata_verified",
+      "checked_at": "2026-12-10T03:57:22.734243+08:00",
+      "notes": "直接觀看頁失敗；Z1既有工具中繼資料成功，發布日期來自搜尋索引。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "history-woodcraft-recognition-timeline-r111",
+      "category": "history",
+      "record_type": "chronology_supplement",
+      "title": "卑南族tu’tu’木雕審議、公告與授證時間區分",
+      "institution": "文化部文化資產局",
+      "source_identifier": "20260522000001:timeline",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20260522000001&indexCode=BOCH_CountryCulture_42",
+      "related_sources": [
+        "https://news.ipcf.org.tw/191741",
+        "https://news.ipcf.org.tw/202638",
+        "https://www.cna.com.tw/news/acul/202605190300.aspx",
+        "https://www.cna.com.tw/postwrite/chi/449346",
+        "https://www.moc.gov.tw/News_Content.aspx?n=105&s=266050&sms=10550"
+      ],
+      "tribes": [
+        "建和"
+      ],
+      "period": "2025–2026",
+      "context": "既有R20、R73登錄及獎項研究補證",
+      "summary": "2025-12-17審議通過（中央社引縣府）；原視2025-12-26報導稱12-18認定。正式公告2026-05-08，文授資局傳字第11530048321號；2026-11-07舉行授證，2026-12-01頒國家工藝成就獎。各日期屬不同事件，12-18說法仍待原始公文。",
+      "evidence_status": "source_pages_and_search_indices_read",
+      "notes": "不把新聞發布日或獎項授證日當法定公告日。未取得審議紀錄原件。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": "南王",
+      "id": "pyl-nanwang-deng-numerals-2011-1340",
+      "category": "language",
+      "record_type": "academic_grammar_source",
+      "title": "淺談南王卑南語的數詞系統",
+      "institution": "中央研究院",
+      "author": "鄧芳青",
+      "source_identifier": "sinica-newsletter-1340-2011-09-29",
+      "source_url": "https://newsletter.sinica.edu.tw/reviews/100/1340/1340.pdf",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2011",
+      "context": "PYL數詞、構詞與疑問詞",
+      "summary": "週報第1340期頁7–9區分純數數、人物數量、非人物數量、事件次數四種用法；分析人數前綴mi-與非人數後綴-a，次數詞具有動詞性。問人數、次數、非人數量的疑問詞各有搭配限制。只作南王歷史語法證據，不自動推廣至其他語別。",
+      "evidence_status": "pdf_extracted_text_read_screenshot_failed",
+      "notes": "已讀PDF頁7–9文字，原始頁圖版請求失敗；保留歷史正字，未批量抽取詞表、未聽辨，授權未確認。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "asset_id": "6q2oy5yeKR8",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=6q2oy5yeKR8",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "個別YouTube授權與嵌入狀態未確認"
+    },
+    {
+      "asset_id": "ipcf-191741-text",
+      "asset_type": "text",
+      "source_url": "https://news.ipcf.org.tw/191741",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "新聞網站版權保留，未取得獨立再利用授權"
+    },
+    {
+      "asset_id": "ipcf-202638-text",
+      "asset_type": "text",
+      "source_url": "https://news.ipcf.org.tw/202638",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "頁尾明示版權所有"
+    },
+    {
+      "asset_id": "sinica-1340-article",
+      "asset_type": "text",
+      "source_url": "https://newsletter.sinica.edu.tw/reviews/100/1340/1340.pdf",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "公開PDF不等於開放授權；未取得個別授權"
+    }
+  ],
+  "corrections": [
+    "2025年審議、2026年5月公告、11月授證與12月工藝成就獎分別建模。",
+    "南王數詞四功能分類不得以單一純數數詞表替代。"
+  ],
+  "open_questions": [
+    "南王數詞原始圖版、2024正字及真人音文對照",
+    "木雕2025-12-17/18會議與認定文件",
+    "影音個別授權、實際播放與嵌入狀態"
+  ],
+  "discovery_checkpoint": {
+    "queries": [
+      "卑南族 木雕 哈古",
+      "利嘉 西群卑南語 族語微影片",
+      "111年度 卑南族語言推動組織 成果",
+      "卑南語 數詞"
+    ],
+    "selected_video_ids": [
+      "6q2oy5yeKR8",
+      "Ewz0n2UUdbE",
+      "FWo-Ji_kGJc",
+      "u9Fzk67bpRI",
+      "4vv6XZMwoYY",
+      "ySEpp3aA8Qc",
+      "XajqPXdNIuA"
+    ],
+    "duplicate_video_ids": [
+      "Ewz0n2UUdbE",
+      "FWo-Ji_kGJc",
+      "u9Fzk67bpRI",
+      "4vv6XZMwoYY",
+      "ySEpp3aA8Qc",
+      "XajqPXdNIuA"
+    ],
+    "historical_coverage": "有限公開搜尋；非完整頻道掃描",
+    "new_video_ids": [
+      "6q2oy5yeKR8"
+    ]
+  }
+}
