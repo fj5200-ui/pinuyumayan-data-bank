@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-10",
+  "batch_id": "R108-CULTURE-YT-R52",
+  "source_commit": "3af6227c0adb6469ba97901563dde2f2504b7315",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "category": "history",
+      "record_type": "video_reference",
+      "dialect": null,
+      "period": null,
+      "context": "公開研究索引，未實際辨讀",
+      "source_checked_on": "2026-12-10",
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "metadata_accessible",
+      "embeddable": null,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "media_saved": false,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "待查（含肖像、影音著作及口述權利）",
+      "cultural_restrictions": "待核",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_verified",
+      "id": "YT-4vv6XZMwoYY",
+      "source_identifier": "4vv6XZMwoYY",
+      "video_id": "4vv6XZMwoYY",
+      "source_url": "https://www.youtube.com/watch?v=4vv6XZMwoYY",
+      "canonical_url": "https://www.youtube.com/watch?v=4vv6XZMwoYY",
+      "title": "卑南族成立\"語言推動組織\" 推動族語復振 2021-02-21 Pinuyumayan IPCF-TITV 原文會 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2021-02-21",
+      "tribes": [],
+      "discovery_keywords": [
+        "卑南族",
+        "族語復振",
+        "語言推動組織",
+        "Pinuyumayan"
+      ],
+      "institution_source_url": "https://sites.google.com/view/pinuyumayan-ngaiyan/",
+      "summary": "2021年族語復振新聞，介紹語推組織及生活化學習、師徒制與詞彙整理工作。機構首頁所嵌入影片ID與原始新聞相同。",
+      "checked_at": "2026-12-10T01:04:26.831477+08:00",
+      "notes": "機構頁有相同影片嵌入連結；未驗證實際外站播放或授權。歷史語言人口描述不得作現況統計。"
+    },
+    {
+      "category": "history",
+      "record_type": "video_reference",
+      "dialect": null,
+      "period": null,
+      "context": "公開研究索引，未實際辨讀",
+      "source_checked_on": "2026-12-10",
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "metadata_accessible",
+      "embeddable": null,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "media_saved": false,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "待查（含肖像、影音著作及口述權利）",
+      "cultural_restrictions": "待核",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_verified",
+      "id": "YT-S91rpUJL9Is",
+      "source_identifier": "S91rpUJL9Is",
+      "video_id": "S91rpUJL9Is",
+      "source_url": "https://www.youtube.com/watch?v=S91rpUJL9Is",
+      "canonical_url": "https://www.youtube.com/watch?v=S91rpUJL9Is",
+      "title": "【語料039】Puyma南王部落-陳光榮長老談sabusabungan",
+      "institution": "卑南族語言推動組織",
+      "channel_name": "卑南族語言推動組織",
+      "channel_url": "https://www.youtube.com/@%E5%8D%91%E5%8D%97%E6%97%8F%E8%AA%9E%E8%A8%80%E6%8E%A8%E5%8B%95%E7%B5%84%E7%B9%94",
+      "published_at": null,
+      "tribes": [
+        "南王"
+      ],
+      "tribe_evidence": "原始題名；實際語別未辨讀",
+      "discovery_keywords": [
+        "南王",
+        "語料039",
+        "口述歷史",
+        "sabusabungan"
+      ],
+      "institution_source_url": null,
+      "publisher_homepage": "https://sites.google.com/view/pinuyumayan-ngaiyan/",
+      "discovery_index_url": "https://pinuyumayan.tw/collections/song-youtube-s91rpujl9is",
+      "summary": "南王口述語料第039件之來源索引；保留題名詞形，不推定中文詞義。",
+      "checked_at": "2026-12-10T01:04:27.112304+08:00",
+      "notes": "直接觀看頁未能讀取；公開中繼資料HTTP 200；未聽辨。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "asset_id": "4vv6XZMwoYY",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=4vv6XZMwoYY",
+      "license_raw": null,
+      "version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "evidence_location": "公開題名/發布者中繼資料及來源頁；未取得個別授權",
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "S91rpUJL9Is",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=S91rpUJL9Is",
+      "license_raw": null,
+      "version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "evidence_location": "公開題名/發布者中繼資料及來源頁；未取得個別授權",
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "source_identifier": "20010200015",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4MZMLMW",
+      "status": "existing_recheck_no_new_asset",
+      "note": "R50既有5圖CC BY-NC及文字CC BY標示仍可見，版本未明；館方列舉malatawan及bansalan的佩戴情境，不能泛化所有男子階層。未新增原圖或實穿證據。"
+    }
+  ],
+  "open_questions": [
+    "兩部影片個別授權、時間長度、實際語別與文化公開界線",
+    "sabusabungan語義與真人音文證據",
+    "兔毛足飾授權精確版本仍待核"
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族語言推動組織",
+      "南王口述語料",
+      "卑南族織布 tenun"
+    ],
+    "video_candidates": 6,
+    "duplicate_ids": [
+      "y_IvAhuZRuk",
+      "_Gp1Aqv8y2Q",
+      "LhDBdx76SV0",
+      "u9Fzk67bpRI"
+    ],
+    "new_ids": [
+      "4vv6XZMwoYY",
+      "S91rpUJL9Is"
+    ],
+    "metadata_verified": 2,
+    "playback_verified": 0,
+    "baseline_research_json": 231,
+    "baseline_unique_video_ids": 174,
+    "root_update": false
+  }
+}
