@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT / PYL",
+  "research_date": "2026-12-09",
+  "batch_id": "R100-1702-kawayan-western-course",
+  "source_commit": "753f8af600b7db7d93a83678db1d8bc491a4fc8b",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開研究來源連結"
+      ],
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "duration": null,
+      "timestamps": [],
+      "availability": null,
+      "id": "YT-BpPtQ7bJJeo",
+      "category": "rituals",
+      "record_type": "video_reference",
+      "video_id": "BpPtQ7bJJeo",
+      "source_identifier": "BpPtQ7bJJeo",
+      "source_url": "https://www.youtube.com/watch?v=BpPtQ7bJJeo",
+      "canonical_url": "https://www.youtube.com/watch?v=BpPtQ7bJJeo",
+      "title": "746山海誌 卑南族 / Kawayan刺竹篇《從泥土裡長出來的故事》",
+      "institution": "原住民族文化事業基金會",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "channel_id": null,
+      "published_at": "2020-09-13",
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/program/special/129830",
+      "related_source_date": "2024-06-29",
+      "tribes": [
+        "知本（卡大地布）"
+      ],
+      "dialect": null,
+      "summary": "公開節目介紹知本部落小米收穫祭的刺竹材料、精神標竿與青年集體文化實踐。2024機構節目頁與2020影片題材及製作資訊相符，但未核定兩者為同一影音檔。",
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-09T17:01:45.674097+08:00",
+      "evidence_status": "metadata_verified",
+      "discovery_keywords": [
+        "卑南族",
+        "知本",
+        "刺竹",
+        "Kawayan",
+        "傳統工藝"
+      ],
+      "notes": "機構節目頁列原文會製作及音韶文化事業公司音樂；網站頁尾保留權利，不等於YouTube個別授權已確認。文化限制、音樂權利、影片授權及嵌入待查。未觀看或聽辨。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開研究來源連結"
+      ],
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "duration": null,
+      "timestamps": [],
+      "availability": null,
+      "id": "KLOKAH-7086",
+      "category": "language",
+      "record_type": "institutional_video_reference",
+      "source_identifier": "7086",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=7086",
+      "title": "課程06-西群卑南語-族語基礎學習與認證輔導初級2",
+      "institution": "族語E樂園",
+      "tribes": [],
+      "dialect": "西群卑南語",
+      "summary": "公務人員族語線上學習西群系列的初級認證輔導課程；原頁標示西群語別。未播放，不能確認課程實際例句與發音。",
+      "video_id": null,
+      "metadata_access": true,
+      "evidence_status": "source_page_verified",
+      "notes": "影音中心個別權利待查，網站一般CC授權不可直接套用。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "asset_id": "YT-BpPtQ7bJJeo",
+      "source_url": "https://news.ipcf.org.tw/program/special/129830",
+      "original_label": "All Rights Reserved（機構網站頁尾）",
+      "scope": "機構頁面，非YouTube個別授權",
+      "license_status": "pending",
+      "source_checked_on": "2026-12-09"
+    },
+    {
+      "asset_id": "KLOKAH-7086",
+      "source_url": "https://web.klokah.tw/creativeCommons/",
+      "evidence_location": "第九條第二款",
+      "original_label": "影音中心例外；個別同意",
+      "license_status": "pending",
+      "source_checked_on": "2026-12-09"
+    }
+  ],
+  "corrections": [
+    {
+      "subject": "教材語別與系列歸屬",
+      "evidence": "https://web.klokah.tw/video/watch.php?vid=7087",
+      "status": "search_index_only",
+      "summary": "基本語法課程搜尋索引標不限方言，但列於西群系列；不得據系列名稱指定實際語別。原頁未能開啟。"
+    }
+  ],
+  "open_questions": [
+    "兩個節目發布版本是否同一影音",
+    "影片個別授權、音樂第三方權利、文化審核及嵌入",
+    "7086教材獨立權利與實際發音",
+    "7087原頁查證"
+  ],
+  "checkpoint": {
+    "youtube_candidates": 2,
+    "youtube_duplicates": [
+      "EPxudzKMgLE"
+    ],
+    "youtube_new": [
+      "BpPtQ7bJJeo"
+    ],
+    "institution_candidates": [
+      "7086",
+      "7087"
+    ],
+    "institution_deferred": [
+      "7087"
+    ],
+    "no_stream_download": true
+  }
+}
