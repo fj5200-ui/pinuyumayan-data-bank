@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT / PYL",
+  "research_date": "2026-12-09",
+  "batch_id": "R101-1802-klokah-migration-shared-video",
+  "source_commit": "5e0acc44208fd4649d0317a689bdfb90307fc881",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "機構頁列音韶文化事業公司音樂，個別權利待查",
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開研究來源連結"
+      ],
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "duration": null,
+      "timestamps": [],
+      "availability": null,
+      "channel_id": null,
+      "playlist": null,
+      "published_at": "2024-06-29",
+      "metadata_access": true,
+      "http_status": 200,
+      "evidence_status": "metadata_verified",
+      "record_type": "video_reference",
+      "id": "YT-3nOALFutc54",
+      "video_id": "3nOALFutc54",
+      "source_identifier": "3nOALFutc54",
+      "source_url": "https://www.youtube.com/watch?v=3nOALFutc54",
+      "canonical_url": "https://www.youtube.com/watch?v=3nOALFutc54",
+      "category": "rituals",
+      "title": "【從泥土裡長出來的故事】EP.05卑南族｜Kawayan刺竹篇｜原住民族電視台",
+      "institution": "原住民族文化事業基金會",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "institution_source_url": "https://news.ipcf.org.tw/program/special/129830",
+      "tribes": [
+        "知本（卡大地布）"
+      ],
+      "dialect": null,
+      "summary": "原視2024發布的刺竹節目與2020發布版本題材及製作資訊相符；保留各自影片ID，未核定影音完全相同。",
+      "checked_at": "2026-12-09T18:01:30.561826+08:00",
+      "discovery_keywords": [
+        "卑南族",
+        "知本",
+        "Kawayan",
+        "精神標竿"
+      ],
+      "related_video_candidates": [
+        "BpPtQ7bJJeo"
+      ],
+      "notes": "未播放；個別授權、文化限制及嵌入權限待查。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開研究來源連結"
+      ],
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "duration": null,
+      "timestamps": [],
+      "availability": null,
+      "channel_id": null,
+      "playlist": null,
+      "published_at": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "evidence_status": "metadata_verified",
+      "record_type": "video_reference",
+      "id": "YT-4vdXBBWwcrE",
+      "video_id": "4vdXBBWwcrE",
+      "source_identifier": "4vdXBBWwcrE",
+      "source_url": "https://www.youtube.com/watch?v=4vdXBBWwcrE",
+      "canonical_url": "https://www.youtube.com/watch?v=4vdXBBWwcrE",
+      "category": "language",
+      "title": "12族語基本語法-卑南語",
+      "institution": "族語E樂園",
+      "channel_name": "klokah2020族語e樂園",
+      "channel_url": "https://www.youtube.com/@klokahe",
+      "institution_source_url": "https://klokah.iformosa.com.tw/video/show/7061",
+      "institution_source_urls": [
+        "https://klokah.iformosa.com.tw/video/show/7061",
+        "https://klokah.iformosa.com.tw/video/show/7076",
+        "https://klokah.iformosa.com.tw/video/show/7087",
+        "https://klokah.iformosa.com.tw/video/show/7097"
+      ],
+      "institution_series": [
+        "南王",
+        "知本",
+        "西群",
+        "建和"
+      ],
+      "tribes": [],
+      "dialect": null,
+      "summary": "四語別公務人員教材的課程07皆指向相同YouTube影片。南王列表標南王，其餘三系列標不限方言；實際語別仍未聽辨。新版頁提醒歷史教材須與2024書寫符號修訂分開。",
+      "checked_at": "2026-12-09T18:02:26.127915+08:00",
+      "discovery_keywords": [
+        "卑南語",
+        "公務人員",
+        "基本語法"
+      ],
+      "notes": "機構頁有官方嵌入連結，但播放未驗證、外站嵌入與個別授權未確認；不重複建立四個影音ID。"
+    },
+    {
+      "source_checked_on": "2026-12-09",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": [
+        "公開研究來源連結"
+      ],
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "duration": null,
+      "timestamps": [],
+      "availability": null,
+      "channel_id": null,
+      "playlist": null,
+      "published_at": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "evidence_status": "metadata_verified",
+      "record_type": "video_reference",
+      "id": "YT-7fbDktqwKV4",
+      "video_id": "7fbDktqwKV4",
+      "source_identifier": "7fbDktqwKV4",
+      "source_url": "https://www.youtube.com/watch?v=7fbDktqwKV4",
+      "canonical_url": "https://www.youtube.com/watch?v=7fbDktqwKV4",
+      "category": "language",
+      "title": "39 知本卑南語-族語基礎學習與認證輔導初級2",
+      "institution": "族語E樂園",
+      "channel_name": "klokah2020族語e樂園",
+      "channel_url": "https://www.youtube.com/@klokahe",
+      "institution_source_url": "https://klokah.iformosa.com.tw/video/show/7075",
+      "legacy_source_url": "https://web.klokah.tw/video/watch.php?vid=7075",
+      "tribes": [],
+      "dialect": "知本卑南語",
+      "dialect_evidence": "機構教材標示，未聽辨",
+      "summary": "知本初級認證教材既有機構ID補上新版連結及YouTube識別碼；不新增另一筆教材作品。新版個別頁提醒歷史教材正字問題。",
+      "checked_at": "2026-12-09T18:02:26.376050+08:00",
+      "discovery_keywords": [
+        "知本卑南語",
+        "公務人員",
+        "初級認證"
+      ],
+      "notes": "列表標族語與中文字幕，個別頁卻表示無字幕內容；不得推定影片實際字幕存在與否。個別權利待查。"
+    },
+    {
+      "id": "KLOKAH-MIGRATION-20261207",
+      "category": "language",
+      "record_type": "source_migration_notice",
+      "source_identifier": "312",
+      "source_url": "https://klokah.iformosa.com.tw/news/312",
+      "institution": "族語E樂園",
+      "title": "族語E樂園舊站即將關閉！",
+      "tribes": [],
+      "dialect": null,
+      "summary": "2026-12-02公告舊站12月7日18時關閉，12月8日新站更新並遷移自編教材及會員功能。新站四個卑南語系列頁均可從公開網頁索引讀取；舊頁偶可讀不代表服務仍正常。",
+      "source_checked_on": "2026-12-09",
+      "evidence_status": "source_page_verified",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "legacy_notice": "https://web.klokah.tw/news/?nid=296",
+      "new_home": "https://klokah.iformosa.com.tw/",
+      "new_series_index": "https://klokah.iformosa.com.tw/video/channel/elearn_hrd",
+      "series_mapping": [
+        {
+          "series": "南王",
+          "list_id": 1588,
+          "source_url": "https://klokah.iformosa.com.tw/video/list/1588",
+          "listed_entries": 10,
+          "explicit_series_dialect_labels": 8,
+          "unrestricted_dialect_labels": 2,
+          "course07_id": 7061,
+          "course07_url": "https://klokah.iformosa.com.tw/video/show/7061",
+          "course07_video_id": "4vdXBBWwcrE",
+          "course07_label": "南王卑南語"
+        },
+        {
+          "series": "知本",
+          "list_id": 1589,
+          "source_url": "https://klokah.iformosa.com.tw/video/list/1589",
+          "listed_entries": 10,
+          "explicit_series_dialect_labels": 6,
+          "unrestricted_dialect_labels": 4,
+          "course07_id": 7076,
+          "course07_url": "https://klokah.iformosa.com.tw/video/show/7076",
+          "course07_video_id": "4vdXBBWwcrE",
+          "course07_label": "不限方言"
+        },
+        {
+          "series": "西群",
+          "list_id": 1590,
+          "source_url": "https://klokah.iformosa.com.tw/video/list/1590",
+          "listed_entries": 10,
+          "explicit_series_dialect_labels": 6,
+          "unrestricted_dialect_labels": 4,
+          "course07_id": 7087,
+          "course07_url": "https://klokah.iformosa.com.tw/video/show/7087",
+          "course07_video_id": "4vdXBBWwcrE",
+          "course07_label": "不限方言"
+        },
+        {
+          "series": "建和",
+          "list_id": 1591,
+          "source_url": "https://klokah.iformosa.com.tw/video/list/1591",
+          "listed_entries": 10,
+          "explicit_series_dialect_labels": 6,
+          "unrestricted_dialect_labels": 4,
+          "course07_id": 7097,
+          "course07_url": "https://klokah.iformosa.com.tw/video/show/7097",
+          "course07_video_id": "4vdXBBWwcrE",
+          "course07_label": "不限方言"
+        }
+      ],
+      "notes": "四系列40個列表項目、非40個唯一影音。現有API與其他教材逐項映射仍待查。新站權利條款未取得，不沿用舊站授權。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "asset_id": "YT-3nOALFutc54",
+      "source_url": "https://news.ipcf.org.tw/program/special/129830",
+      "scope": "節目製作與音樂署名，非個別影片授權",
+      "license_status": "pending",
+      "source_checked_on": "2026-12-09"
+    },
+    {
+      "asset_id": "YT-4vdXBBWwcrE",
+      "source_url": "https://web.klokah.tw/creativeCommons/",
+      "evidence_location": "舊站第九條第二款影音中心例外；新版個別教材權利未確認",
+      "original_label": "個別同意；非共用CC授權證明",
+      "license_status": "pending",
+      "source_checked_on": "2026-12-09"
+    },
+    {
+      "asset_id": "YT-7fbDktqwKV4",
+      "source_url": "https://web.klokah.tw/creativeCommons/",
+      "evidence_location": "舊站第九條第二款影音中心例外；新版個別教材權利未確認",
+      "original_label": "個別同意；非共用CC授權證明",
+      "license_status": "pending",
+      "source_checked_on": "2026-12-09"
+    }
+  ],
+  "corrections": [
+    {
+      "subject": "四語別課程07去重",
+      "evidence": [
+        "https://klokah.iformosa.com.tw/video/show/7061",
+        "https://klokah.iformosa.com.tw/video/show/7076",
+        "https://klokah.iformosa.com.tw/video/show/7087",
+        "https://klokah.iformosa.com.tw/video/show/7097"
+      ],
+      "summary": "四個機構教材ID指向相同YouTube iframe ID；保留四系列關係，影音只計一次。機構列表語別與內容實際語別分開。"
+    },
+    {
+      "subject": "歷史教材字幕與正字",
+      "evidence": "https://klokah.iformosa.com.tw/video/show/7075",
+      "summary": "列表與個別頁字幕標示不同；個別頁提醒2024書寫符號修訂。不可宣稱已核對實際字幕、原始語音或現行正字。"
+    }
+  ],
+  "open_questions": [
+    "新版個別權利條款與舊API契約是否仍有效",
+    "四系列其他課程的唯一影音ID與歷史正字映射",
+    "三部影片個別授權與播放/嵌入權限",
+    "知本刺竹兩版本是否同內容"
+  ],
+  "checkpoint": {
+    "youtube_discovered": 4,
+    "youtube_existing": [
+      "BpPtQ7bJJeo"
+    ],
+    "youtube_new": [
+      "3nOALFutc54",
+      "4vdXBBWwcrE",
+      "7fbDktqwKV4"
+    ],
+    "metadata_verified": 3,
+    "series_entries": 40,
+    "series_explicit_dialect_labels": 26,
+    "series_unrestricted_labels": 14,
+    "course07_shared": true,
+    "no_stream_download": true
+  }
+}
