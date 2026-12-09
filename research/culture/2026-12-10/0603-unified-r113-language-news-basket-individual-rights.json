@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-10",
+  "batch_id": "R113",
+  "source_commit": "fff4ea9cc44e661c9639df69287481e3ff42faed",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "period": null,
+      "id": "yt-eJTqBatgkuo",
+      "category": "language",
+      "record_type": "language_news_reference",
+      "video_id": "eJTqBatgkuo",
+      "source_identifier": "eJTqBatgkuo",
+      "source_url": "https://www.youtube.com/watch?v=eJTqBatgkuo",
+      "canonical_url": "https://www.youtube.com/watch?v=eJTqBatgkuo",
+      "title": "【看見族語－卑南族語】20260614｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2026-06-14",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南語",
+        "看見族語"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "context": "族語新聞",
+      "summary": "發布者題名為卑南族語新聞；技術播放已確認，未直接聽辨或辨讀畫面，實際語別與新聞細項待查。",
+      "metadata_access": true,
+      "http_status": 200,
+      "browser_access": true,
+      "playback_verified": true,
+      "timestamp_verified": true,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": "playback_verified_at_check",
+      "embeddable": null,
+      "timestamps": [
+        9.545285,
+        13.553817
+      ],
+      "playback_evidence": {
+        "decoded_frames": [
+          294,
+          414
+        ],
+        "resolution": "640x360",
+        "checked_at": "2026-12-10T06:03:04.688893+08:00"
+      },
+      "checked_at": "2026-12-10T06:02:25.502869+08:00",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News（發布者）",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "license_status": "pending",
+      "allowed_use": "public source reference only; other uses not cleared",
+      "media_saved": false,
+      "evidence_status": "metadata_and_technical_playback_verified",
+      "notes": "公開搜尋有發布日期；觀看頁直接讀取失敗，經既有研究工具查證。未取得個別授權或嵌入許可。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "period": "2026-10-13（教育部收錄頁日期）",
+      "id": "PYL-MOE-TSMhiResource-004997-reference",
+      "category": "language",
+      "title": "原住民族語學習－族語生字簿",
+      "institution": "教育部本土語言資源網／臺北市原住民族教育資源中心",
+      "source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-004997/?lang=%2F013%2F",
+      "source_identifier": "TSMhiResource-004997",
+      "record_type": "educational_index_supplement",
+      "context": "初階書寫及發音教材",
+      "summary": "教育部新收錄索引指出族語生字簿具電子檔與發音示範資源；原中心已有卑南語教材及影片入口。建和發音影片既有索引不重複；教材實際語別及正字版本仍需核對。",
+      "related_source": "https://tpiercenter.tp.edu.tw/nss/p/vocabulary",
+      "evidence_status": "search_index_verified",
+      "notes": "原中心頁直接開啟僅顯示JavaScript提示；教育部內容由公開搜尋索引取得，未讀教材原檔。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "text_license": "OGDL 1.0（文化記憶庫）",
+      "media_license": "CC BY-NC 3.0 TW +（文化記憶庫群組）；原館各圖CC BY-NC版本未標示",
+      "period": null,
+      "id": "K-TCMP-121000000993-individual-rights-r113",
+      "category": "crafts",
+      "title": "竹揹簍、藤簍",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000993&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "121000000993",
+      "related_id": "K-TCMP-121000000993",
+      "original_catalog_url": "https://collections.culture.tw/Object?RNO=MTk5MC4wOTA0MDMuMDAz&SYSUID=121",
+      "original_identifier": "1990.090403.003",
+      "record_type": "cross_catalog_rights_supplement",
+      "context": "竹藤搬運器具",
+      "summary": "原館明列卑南族，尺寸44.5×33×48公分；方底與透孔編身、支腳及提耳構造。新增四個具名圖檔授權證據，不另計文物。",
+      "evidence_status": "original_catalog_and_rights_verified",
+      "notes": "精確部落及年代未知；未目視原圖，未核對跨站圖檔雜湊，不自動移植版本。"
+    }
+  ],
+  "rights": [
+    {
+      "asset": "https://www.youtube.com/watch?v=eJTqBatgkuo",
+      "original_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "https://mhi.moe.edu.tw/resource/TSMhiResource-004997/?lang=%2F013%2F",
+      "original_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "https://tcmb.culture.tw/zh-tw/detail?id=121000000993&indexCode=MOCCOLLECTIONS",
+      "asset_type": "description",
+      "original_license": "OGDL 1.0",
+      "license_uri": "https://data.gov.tw/license",
+      "rights_holder": "文化部典藏網",
+      "license_status": "label_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "https://tcmb.culture.tw/zh-tw/detail?id=121000000993&indexCode=MOCCOLLECTIONS",
+      "asset_type": "media_group",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": "文化部典藏網",
+      "license_status": "label_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "https://collections.culture.tw/Object?RNO=MTk5MC4wOTA0MDMuMDAz&SYSUID=121",
+      "asset_identifier": "1990090403003_P001.jpg",
+      "asset_type": "image",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_version_pending",
+      "rights_holder": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "https://collections.culture.tw/Object?RNO=MTk5MC4wOTA0MDMuMDAz&SYSUID=121",
+      "asset_identifier": "1990090403003_P002.jpg",
+      "asset_type": "image",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_version_pending",
+      "rights_holder": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "https://collections.culture.tw/Object?RNO=MTk5MC4wOTA0MDMuMDAz&SYSUID=121",
+      "asset_identifier": "1990090403003_P003.jpg",
+      "asset_type": "image",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_version_pending",
+      "rights_holder": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "https://collections.culture.tw/Object?RNO=MTk5MC4wOTA0MDMuMDAz&SYSUID=121",
+      "asset_identifier": "1990090403003_P004.jpg",
+      "asset_type": "image",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_version_pending",
+      "rights_holder": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "K-TCMP-121000000993",
+      "finding": "R72已驗證群組授權；本輪補證原館編號、尺寸、四張個別圖檔標示。"
+    }
+  ],
+  "query_checkpoint": {
+    "video_candidates": [
+      "riTplPA3TOs",
+      "GHPoJmOG8qY",
+      "MrHhHJluRRw",
+      "eJTqBatgkuo"
+    ],
+    "duplicate_video_ids": [
+      "riTplPA3TOs",
+      "GHPoJmOG8qY",
+      "MrHhHJluRRw"
+    ],
+    "new_video_ids": [
+      "eJTqBatgkuo"
+    ]
+  },
+  "open_questions": [
+    "影音個別授權與實際語別",
+    "原館圖檔精確版本及跨站雜湊",
+    "教材版本、發音及文化權利"
+  ]
+}
