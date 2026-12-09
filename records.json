@@ -5669,5 +5669,47 @@
     "publication_status": "review_required",
     "ai_training_status": "not_cleared",
     "source_checked_on": "2026-12-09"
+  },
+  {
+    "id": "H-TCMB-128000001595",
+    "category": "history",
+    "title": "卑南族(Puyuma)",
+    "institution": "南投縣政府文化局／南投縣文學資料館（國家文化記憶庫索引）",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=128000001595&indexCode=MOCCOLLECTIONS",
+    "record_type": "manuscript_index",
+    "summary": "鄧相揚相關族群分類手稿的館藏入口，可供歷史文獻及分類觀念比較；不據此核定族源或歷史領域。",
+    "tribes": [],
+    "source_identifier": "128000001595",
+    "year": null,
+    "indigenous_term": null,
+    "text_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+    "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+    "notes": "記憶庫原始資料連結指向064-1-078；該頁不可讀，手稿未目視，作者欄與年代欄未填。",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "source_checked_on": "2026-12-09"
+  },
+  {
+    "id": "C-TELDAP-9479",
+    "category": "clothing",
+    "title": "林秀玉耆老訪談-介紹傳統服裝",
+    "institution": "台灣原住民族文化歷史記憶數位典藏／數位典藏與學習聯合目錄",
+    "source_url": "https://catalog.digitalarchives.tw/item/00/45/bd/68.html",
+    "record_type": "oral_history_index",
+    "summary": "2009年初鹿服飾訪談的目錄入口；提供刺繡配置與舞蹈活動需求的研究線索，不能據此概括所有部落的服飾身分制度。",
+    "tribes": [
+      "初鹿"
+    ],
+    "source_identifier": "9479",
+    "year": "2009",
+    "indigenous_term": null,
+    "text_license": null,
+    "media_license": null,
+    "notes": "2009-11-28；目錄時長72秒，語言欄中文及卑南語，實際語別與內容待聽辨；管理權欄為當時原民會文化園區管理局。",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "source_checked_on": "2026-12-09"
   }
 ]
