@@ -5647,5 +5647,27 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "S-TCMB-307628",
+    "category": "songs",
+    "title": "李美玉的創作歌曲〈照相〉",
+    "institution": "臺東縣政府文化處／國家文化記憶庫",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=307628&indexCode=Culture_Object",
+    "record_type": "manuscript_index",
+    "summary": "初鹿部落創作者李美玉以卑南語創作的生活題材歌曲；典藏為手稿，非已取得錄音。",
+    "tribes": [
+      "初鹿"
+    ],
+    "source_identifier": "307628",
+    "year": null,
+    "indigenous_term": null,
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "描述撰寫者林子賢；數位物件創作者李美玉；原載《臺東民間手稿圖錄》(2017)頁241。原始收存頁未能讀取；曲詞及手稿再利用另審。",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "source_checked_on": "2026-12-09"
   }
 ]
