@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-10",
+  "batch_id": "R109-CULTURE-YT-R53",
+  "source_commit": "4ab5fa6b0bbffa3d963db76b6cb0f8f02cdf991e",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "category": "history",
+      "record_type": "video_reference",
+      "dialect": null,
+      "period": null,
+      "source_checked_on": "2026-12-10",
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "metadata_accessible",
+      "embeddable": null,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "media_saved": false,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "待查",
+      "cultural_restrictions": "待核",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_verified",
+      "id": "YT-ySEpp3aA8Qc",
+      "video_id": "ySEpp3aA8Qc",
+      "source_identifier": "ySEpp3aA8Qc",
+      "source_url": "https://www.youtube.com/watch?v=ySEpp3aA8Qc",
+      "canonical_url": "https://www.youtube.com/watch?v=ySEpp3aA8Qc",
+      "title": "卑南族成立\"語言推動組織\" 推動族語復振 2021-02-20 IPCF-TITV 原文會 原視新聞",
+      "institution": "原住民族文化事業基金會",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2021-02-19",
+      "publication_date_evidence": "公開搜尋資料日期；題名為2021-02-20，尚未用API複核",
+      "tribes": [],
+      "discovery_keywords": [
+        "卑南族語言推動組織",
+        "南王",
+        "族語復振"
+      ],
+      "institution_source_url": "https://sites.google.com/view/pinuyumayan-ngaiyan/",
+      "context": "族語復振歷史",
+      "summary": "與既有族語新聞4vv6XZMwoYY主題相同的另一發布版本；尚未比對畫面、聲音及剪輯。",
+      "related_video_candidates": [
+        "4vv6XZMwoYY"
+      ],
+      "checked_at": "2026-12-10T02:03:30.536747+08:00",
+      "notes": "機構首頁介紹影片為既有版本，並非本ID嵌入證據；影片授權、時長及實際語別待查。"
+    },
+    {
+      "category": "history",
+      "record_type": "video_reference",
+      "dialect": null,
+      "period": null,
+      "source_checked_on": "2026-12-10",
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "metadata_accessible",
+      "embeddable": null,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "media_saved": false,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "待查",
+      "cultural_restrictions": "涉及祭司傳承，內容公開界線待部落核定；僅存公開題名及來源索引。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "evidence_status": "metadata_verified",
+      "id": "YT-TWx2Z5NMrKs",
+      "video_id": "TWx2Z5NMrKs",
+      "source_identifier": "TWx2Z5NMrKs",
+      "source_url": "https://www.youtube.com/watch?v=TWx2Z5NMrKs",
+      "canonical_url": "https://www.youtube.com/watch?v=TWx2Z5NMrKs",
+      "title": "【113年語料】029-南王部落-李蓮添長老：成為祭司及帶徒弟的歷程 tu nilrangan dra mutu kapurigasan",
+      "institution": "卑南族語言推動組織",
+      "channel_name": "卑南族語言推動組織",
+      "channel_url": "https://www.youtube.com/@%E5%8D%91%E5%8D%97%E6%97%8F%E8%AA%9E%E8%A8%80%E6%8E%A8%E5%8B%95%E7%B5%84%E7%B9%94",
+      "published_at": "2024-09-22",
+      "publication_date_evidence": "公開搜尋資料，未用API複核",
+      "tribes": [
+        "南王"
+      ],
+      "discovery_keywords": [
+        "卑南族語言推動組織",
+        "南王",
+        "口述歷史"
+      ],
+      "institution_source_url": "https://sites.google.com/view/pinuyumayan-ngaiyan/",
+      "context": "公開口述歷史索引",
+      "summary": "南王口述語料029的公開書目索引。祭司文化相關內容尚待文化審核，不轉錄、不摘錄。",
+      "checked_at": "2026-12-10T02:03:36.214084+08:00",
+      "notes": "未確認語別或實際內容；族語題名保持原樣。"
+    },
+    {
+      "id": "PVC-TCMB-16000004786",
+      "category": "clothing",
+      "title": "女子胸兜",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004786&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "16000004786",
+      "record_type": "museum_catalogue_reference",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "女子胸兜館藏比較",
+      "indigenous_term": "pakelrep",
+      "summary": "館方記載本件以亮藍色底布、下部口袋繡飾與格紋背襯組成；另載頸部和兩側繫帶。不能據此推定穿戴者婚姻、部落或實際打結方式。",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "source_checked_on": "2026-12-10",
+      "evidence_status": "source_verified",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原館連結含登錄號候選20042000054，直接讀取失敗，未目視原圖。館方所述日文字意義及年代未確認。保留使用者已確認當代穿法，不以其他歷史館藏文字推翻。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "asset_id": "ySEpp3aA8Qc",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=ySEpp3aA8Qc",
+      "license_status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "checked_on": "2026-12-10",
+      "evidence": "Z1公開中繼資料成功；無個別授權與嵌入證據"
+    },
+    {
+      "asset_id": "TWx2Z5NMrKs",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=TWx2Z5NMrKs",
+      "license_status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "checked_on": "2026-12-10",
+      "evidence": "Z1公開中繼資料成功；無個別授權與嵌入證據"
+    },
+    {
+      "asset_id": "16000004786:description",
+      "asset_type": "text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004786&indexCode=MOCCOLLECTIONS",
+      "rights_holder": "文化部典藏網（來源列授權人）",
+      "original_license": "CC BY 3.0 TW +",
+      "license_version": "3.0 TW及其後版本（來源標示）",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified",
+      "evidence": "典藏描述標章及引用資訊",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "checked_on": "2026-12-10",
+      "cultural_restrictions": "待核"
+    },
+    {
+      "asset_id": "16000004786:image_1",
+      "asset_type": "image",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004786&indexCode=MOCCOLLECTIONS",
+      "rights_holder": "文化部典藏網（來源列授權人）",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_version": "3.0 TW及其後版本（來源標示）",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified",
+      "evidence": "典藏頁第1張圖個別授權標章；未取得原始圖檔雜湊",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "checked_on": "2026-12-10",
+      "cultural_restrictions": "待核"
+    },
+    {
+      "asset_id": "16000004786:image_2",
+      "asset_type": "image",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004786&indexCode=MOCCOLLECTIONS",
+      "rights_holder": "文化部典藏網（來源列授權人）",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_version": "3.0 TW及其後版本（來源標示）",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified",
+      "evidence": "典藏頁第2張圖個別授權標章；未取得原始圖檔雜湊",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "checked_on": "2026-12-10",
+      "cultural_restrictions": "待核"
+    },
+    {
+      "asset_id": "16000004786:image_3",
+      "asset_type": "image",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004786&indexCode=MOCCOLLECTIONS",
+      "rights_holder": "文化部典藏網（來源列授權人）",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_version": "3.0 TW及其後版本（來源標示）",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified",
+      "evidence": "典藏頁第3張圖個別授權標章；未取得原始圖檔雜湊",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "checked_on": "2026-12-10",
+      "cultural_restrictions": "待核"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "語推組織成立日期",
+      "note": "2024年語料發布說明稱民國108年成立；2021年新聞稱前一年成立；機構首頁列109年1月10日辦理依據。區分籌組、計畫辦理及正式成立，不確定精確成立日期。",
+      "sources": [
+        "https://www.youtube.com/watch?v=ySEpp3aA8Qc",
+        "https://www.youtube.com/watch?v=TWx2Z5NMrKs",
+        "https://sites.google.com/view/pinuyumayan-ngaiyan/"
+      ]
+    },
+    {
+      "topic": "胸兜歷史與實穿",
+      "note": "館藏底布色彩不等於裙色、婚姻或身分。館方描述不同年代的穿戴方式，須與部落實穿及使用者核定區分。"
+    }
+  ],
+  "open_questions": [
+    "影音個別授權、嵌入、第三方權利及實際語別待核",
+    "胸兜原館頁、圖檔雜湊、年代、部落及實穿證據待核",
+    "語推組織成立日期差異待原始公文核對"
+  ],
+  "checkpoint": {
+    "queries": [
+      "卑南族語言推動組織 語料 南王 歷史",
+      "卑南族 知本 傳統服飾 胸兜 披肩 典藏",
+      "卑南族 下賓朗 歌謠 傳承"
+    ],
+    "selected_video_ids": [
+      "4vv6XZMwoYY",
+      "ySEpp3aA8Qc",
+      "TWx2Z5NMrKs"
+    ],
+    "deduplicated": [
+      "4vv6XZMwoYY"
+    ],
+    "new_video_ids": [
+      "ySEpp3aA8Qc",
+      "TWx2Z5NMrKs"
+    ],
+    "metadata_verified": 2,
+    "root_index_changed": false,
+    "product_operations": false
+  }
+}
