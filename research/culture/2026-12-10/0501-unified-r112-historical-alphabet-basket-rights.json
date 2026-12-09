@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-10",
+  "batch_id": "R112",
+  "source_commit": "3fd25d321fb32bc6700183cbaea864668ba8c2f3",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "id": "yt-K0wAs34SPDo",
+      "category": "language",
+      "record_type": "historical_language_lesson",
+      "video_id": "K0wAs34SPDo",
+      "source_identifier": "K0wAs34SPDo",
+      "canonical_url": "https://www.youtube.com/watch?v=K0wAs34SPDo",
+      "source_url": "https://www.youtube.com/watch?v=K0wAs34SPDo",
+      "title": "20130608 南王卑南語 字母篇教學第一段",
+      "institution": "劉宇陽（YouTube發布者）",
+      "channel_name": "劉宇陽",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@qmalup",
+      "published_at": null,
+      "duration": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "南王卑南語",
+        "字母篇",
+        "教育部本土語言資源網"
+      ],
+      "institution_source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-001008/",
+      "institution_source_identifier": "TSMhiResource-001008",
+      "period": "2013（題名日期及教育部2013-06-11資源日期）",
+      "declared_dialect": "南王",
+      "context": "歷史書寫及聽說教材",
+      "summary": "教育部資源頁介紹南王母音、子音及詞例教學，頁面嵌入ID與YouTube中繼資料一致；歷史教材不直接當2024正字規範。",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "playback_verified_at_check",
+      "embeddable": null,
+      "browser_access": true,
+      "playback_verified": true,
+      "timestamp_verified": true,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [
+        5.01795,
+        8.897868
+      ],
+      "playback_evidence": {
+        "decoded_frames": [
+          124,
+          218
+        ],
+        "resolution": "640x360",
+        "paused": false,
+        "ad_showing": false,
+        "ready_state": 4,
+        "checked_at": "2026-12-10T05:00:45.442688+08:00"
+      },
+      "media_saved": false,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "劉宇陽（發布者）",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "allowed_use": "public source reference only; other uses not cleared",
+      "evidence_status": "metadata_and_technical_playback_verified",
+      "checked_at": "2026-12-10T05:00:17.832216+08:00",
+      "notes": "教育部資源頁有公開嵌入來源，不代表外站目前可嵌入；未取得實際語音或目視內容。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +（文化記憶庫）",
+      "media_license": "CC BY-NC 3.0 TW +（文化記憶庫數位物件群組引用資訊）；原館個別圖片CC BY-NC版本未標示",
+      "dialect": null,
+      "tribes": [],
+      "id": "K-NMP-19940200130-tcmb-rights",
+      "category": "crafts",
+      "record_type": "cross_catalog_rights_supplement",
+      "source_identifier": "16000002356",
+      "related_id": "K-NMP-19940200130",
+      "title": "背簍",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002356&indexCode=MOCCOLLECTIONS",
+      "original_catalog_url": "https://collections.culture.tw/Object.aspx?RNO=MTk5NDAyMDAxMzA%3D&SYSUID=16",
+      "period": null,
+      "context": "藤編搬運器具",
+      "summary": "既有單耳背簍的跨典藏對應與權利補證；方形底框與斜紋密編器身屬館方描述，非本輪目視。",
+      "evidence_status": "cross_catalog_text_and_rights_verified",
+      "notes": "R11已收錄原件；不新增第二件實物。未取得圖檔雜湊、實穿或精確部落。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "id": "klokah-video-185",
+      "category": "crafts",
+      "record_type": "institutional_media_index",
+      "source_identifier": "klokah:185",
+      "title": "原視－「族語新聞」長者的話-卑南族編織",
+      "institution": "族語E樂園（索引平台）",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=185",
+      "video_id": null,
+      "period": null,
+      "context": "編織文化新聞索引",
+      "summary": "影音中心收錄編織相關原視新聞，頁面語別標示不限方言；原始YouTube ID未取得，不能確認內容是否與既有影音相同。",
+      "evidence_status": "institutional_index_verified",
+      "license_status": "pending",
+      "notes": "未實際播放，未取得原始影音授權；只保存最小機構索引，不計入YouTube唯一ID。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "asset": "yt-K0wAs34SPDo",
+      "source_url": "https://www.youtube.com/watch?v=K0wAs34SPDo",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "影片個別授權待查；播放成功不等同再利用。"
+    },
+    {
+      "asset": "TSMhiResource-001008-description",
+      "source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-001008/",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "教育部網站保留版權，個別教材描述再利用授權未核定。"
+    },
+    {
+      "asset": "16000002356-description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002356&indexCode=MOCCOLLECTIONS",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "來源引用資訊列授權人文化部典藏網；文化限制另核。"
+    },
+    {
+      "asset": "16000002356-digital-object-group",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002356&indexCode=MOCCOLLECTIONS",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "群組引用標示，非逐圖精確版本；來源授權人文化部典藏網。"
+    },
+    {
+      "asset": "19940200130_0001.JPG",
+      "source_url": "https://collections.culture.tw/Object.aspx?RNO=MTk5NDAyMDAxMzA%3D&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原館個別圖片版本未知；未驗證跨站圖檔雜湊。"
+    },
+    {
+      "asset": "19940200130_0002.jpg",
+      "source_url": "https://collections.culture.tw/Object.aspx?RNO=MTk5NDAyMDAxMzA%3D&SYSUID=16",
+      "original_license": "CC BY-NC",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原館個別圖片版本未知；未驗證跨站圖檔雜湊。"
+    },
+    {
+      "asset": "klokah:185-video",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=185",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "個別影音權利待查，未確認原始發布者與ID。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "K-NMP-19940200130",
+      "finding": "R11既有館藏；本輪補文字授權及跨典藏來源，不重複計入實物。"
+    }
+  ],
+  "open_questions": [
+    "2013南王教材與2024正字逐項比較，須實際內容辨讀",
+    "YouTube個別授權、嵌入狀態及上傳日期待查",
+    "背簍各圖片精確版本、雜湊及部落歸屬待查",
+    "族語E樂園編織新聞原始ID待查"
+  ],
+  "discovery_checkpoint": {
+    "keywords": [
+      "南王卑南語字母篇",
+      "知本數詞",
+      "卑南族竹藤編織"
+    ],
+    "existing_video_ids": [
+      "BpPtQ7bJJeo",
+      "MeAj1Sg7lnY",
+      "gKQELG5EJjo",
+      "Ewz0n2UUdbE",
+      "kEYCIZqPke0",
+      "ctkDMZNoJhY"
+    ],
+    "new_video_ids": [
+      "K0wAs34SPDo"
+    ],
+    "institutional_index_without_video_id": [
+      "klokah:185"
+    ]
+  }
+}
