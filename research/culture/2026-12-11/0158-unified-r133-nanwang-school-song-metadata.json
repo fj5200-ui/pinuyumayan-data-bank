@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE-R133 / CULTURE-YT-R77",
+  "research_date": "2026-12-11",
+  "batch_id": "20261211-r133-nanwang-school-song-metadata",
+  "base_commit": "424e72f07f4030a701e5093449e6a298f91725cf",
+  "records": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "songs-yt-3EMFWl6Od18",
+      "category": "songs",
+      "title": "1.花環實小歌謠集(二)青少年之歌  senay dra trakubakuban 青少年之歌",
+      "institution": "南王花環（發布頻道）",
+      "source_url": "https://www.youtube.com/watch?v=3EMFWl6Od18",
+      "source_identifier": "3EMFWl6Od18",
+      "record_type": "youtube_video_reference",
+      "video_id": "3EMFWl6Od18",
+      "canonical_url": "https://www.youtube.com/watch?v=3EMFWl6Od18",
+      "channel_name": "南王花環",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環實小 歌謠集 青少年之歌"
+      ],
+      "playlist": "https://www.youtube.com/playlist?list=PLkVOR779g6GEq0afhQp3N2kQvn6FawhLm",
+      "playlist_verified": false,
+      "source_institution_page": null,
+      "discovery_source": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-02-01",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "學校歌謠教材第二冊候選；南王文化脈絡依發布者及既有公開目錄，實際語別未辨讀。",
+      "summary": "公開中繼資料確認教材第二冊第1首題名為青少年之歌。目前只確認影片索引，不推定曲調、歌詞、演唱資格或文化用途。",
+      "evidence_status": "oembed_verified_not_played",
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-11T01:58:22+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "available": null,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": "南王花環（發布者）",
+      "rights_holder": null,
+      "allowed_use": "最小來源索引及正常來源連結；重製、嵌入、改作、公開發布、商用及AI用途待核",
+      "notes": "原始觀看頁與播放清單未能直接讀取，公開目錄只作發現線索；oEmbed確認題名及發布者。個別著作、表演、錄音及文化權利未清理。"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "songs-yt-RPsik2jUQ3c",
+      "category": "songs",
+      "title": "2.花環實小歌謠集(二)青少年之歌  tratruwalri ku driya 拜訪歌",
+      "institution": "南王花環（發布頻道）",
+      "source_url": "https://www.youtube.com/watch?v=RPsik2jUQ3c",
+      "source_identifier": "RPsik2jUQ3c",
+      "record_type": "youtube_video_reference",
+      "video_id": "RPsik2jUQ3c",
+      "canonical_url": "https://www.youtube.com/watch?v=RPsik2jUQ3c",
+      "channel_name": "南王花環",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環實小 歌謠集 青少年之歌"
+      ],
+      "playlist": "https://www.youtube.com/playlist?list=PLkVOR779g6GEq0afhQp3N2kQvn6FawhLm",
+      "playlist_verified": false,
+      "source_institution_page": null,
+      "discovery_source": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-02-01",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "學校歌謠教材第二冊候選；南王文化脈絡依發布者及既有公開目錄，實際語別未辨讀。",
+      "summary": "公開中繼資料確認教材第二冊第2首題名為拜訪歌。目前只確認影片索引，不推定曲調、歌詞、演唱資格或文化用途。",
+      "evidence_status": "oembed_verified_not_played",
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-11T01:58:22+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "available": null,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": "南王花環（發布者）",
+      "rights_holder": null,
+      "allowed_use": "最小來源索引及正常來源連結；重製、嵌入、改作、公開發布、商用及AI用途待核",
+      "notes": "原始觀看頁與播放清單未能直接讀取，公開目錄只作發現線索；oEmbed確認題名及發布者。個別著作、表演、錄音及文化權利未清理。"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "songs-yt-kxm29y0-xTs",
+      "category": "songs",
+      "title": "3.花環實小歌謠集(二)青少年之歌  panekun少年助陣歌",
+      "institution": "南王花環（發布頻道）",
+      "source_url": "https://www.youtube.com/watch?v=kxm29y0-xTs",
+      "source_identifier": "kxm29y0-xTs",
+      "record_type": "youtube_video_reference",
+      "video_id": "kxm29y0-xTs",
+      "canonical_url": "https://www.youtube.com/watch?v=kxm29y0-xTs",
+      "channel_name": "南王花環",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環實小 歌謠集 青少年之歌"
+      ],
+      "playlist": "https://www.youtube.com/playlist?list=PLkVOR779g6GEq0afhQp3N2kQvn6FawhLm",
+      "playlist_verified": false,
+      "source_institution_page": null,
+      "discovery_source": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-02-01",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "學校歌謠教材第二冊候選；南王文化脈絡依發布者及既有公開目錄，實際語別未辨讀。",
+      "summary": "公開中繼資料確認教材第二冊第3首題名為少年助陣歌。目前只確認影片索引，不推定曲調、歌詞、演唱資格或文化用途。",
+      "evidence_status": "oembed_verified_not_played",
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-11T01:58:22+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "available": null,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": "南王花環（發布者）",
+      "rights_holder": null,
+      "allowed_use": "最小來源索引及正常來源連結；重製、嵌入、改作、公開發布、商用及AI用途待核",
+      "notes": "原始觀看頁與播放清單未能直接讀取，公開目錄只作發現線索；oEmbed確認題名及發布者。個別著作、表演、錄音及文化權利未清理。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "3EMFWl6Od18 video",
+      "source_url": "https://www.youtube.com/watch?v=3EMFWl6Od18",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "oEmbed中繼資料確認；未取得個別授權或公開播放許可。教材使用情境不等同再利用授權。"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "RPsik2jUQ3c video",
+      "source_url": "https://www.youtube.com/watch?v=RPsik2jUQ3c",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "oEmbed中繼資料確認；未取得個別授權或公開播放許可。教材使用情境不等同再利用授權。"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "kxm29y0-xTs video",
+      "source_url": "https://www.youtube.com/watch?v=kxm29y0-xTs",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "oEmbed中繼資料確認；未取得個別授權或公開播放許可。教材使用情境不等同再利用授權。"
+    }
+  ],
+  "corrections": [
+    {
+      "subject": "教材題名與實際語言、祭儀歌謠分類",
+      "source_url": "https://ihc.cip.gov.tw/ihcfile/EJournals/16/16.pdf#page=23",
+      "notes": "2014年林志興〈從卑南族南王部落兒歌談語言復育〉（原住民族文獻16期）已有研究引用；本輪文字複核，圖版擷取失敗。文獻區別兒歌與少年祭儀歌；不能將學校青少年歌謠教材題名直接等同祭儀專用歌或現行正字。未新增文獻索引。"
+    }
+  ],
+  "checkpoint": {
+    "queries": [
+      "南王花環實小 歌謠集",
+      "西群卑南語 2026 學習詞表",
+      "卡大地布 lrengaw",
+      "卑南族 歌謠復振"
+    ],
+    "new_video_ids": [
+      "3EMFWl6Od18",
+      "RPsik2jUQ3c",
+      "kxm29y0-xTs"
+    ],
+    "existing_video_ids": [
+      "XdFsWy4HmBM",
+      "nUMdVe80alA",
+      "q4ZWh0C4Z4I",
+      "5bdBMMocf_o"
+    ],
+    "candidate_video_ids": [
+      "idBmU4M--UQ",
+      "47ebqMYI0tw",
+      "yEDceu5xxMk"
+    ],
+    "source_channel": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+    "playlist": "https://www.youtube.com/playlist?list=PLkVOR779g6GEq0afhQp3N2kQvn6FawhLm",
+    "coverage": "第2冊公開目錄列12項；本輪核驗第1–3項，尚未直接核對播放清單或其餘曲目。",
+    "existing_sources": [
+      "國立教育廣播電臺26082614525049926已見R130、R131；搜尋索引可見介紹及聲音來源，未核得錄音或權利。"
+    ]
+  },
+  "open_questions": [
+    "西群2026個別PDF/Excel原始下載",
+    "學校歌謠各曲詞曲、編曲、錄音權利與實際語別",
+    "官方播放清單直接核驗及影片實際內容",
+    "建和個別真人音訊XML與發音驗證"
+  ]
+}
