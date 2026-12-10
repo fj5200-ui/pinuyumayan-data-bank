@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE-R132 / CULTURE-YT-R76",
+  "research_date": "2026-12-11",
+  "batch_id": "20261211-r132-orthography-transition-triumphant-song",
+  "base_commit": "a5e86e1fc6f67cd56d41cd888df0581c99702e12",
+  "records": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "language-ilrdf-2021-orthography-consensus-p41",
+      "category": "language",
+      "title": "110年度原住民族語言書寫系統修訂共識成果報告書",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/basic/?code=node142&func=node&join=142&mode=download&path=MTEw5bm05bqm5Y6f5L2P5rCR5peP6Kqe6KiA5pu45a%282Br57O757Wx5L%282Bu6KiC5YWx6K2Y5oiQ5p6c5aCx5ZGK5pu4XzIyMDQxODA0NTYzOQ%283D%283D.pdf#page=41",
+      "source_identifier": "ILRDF-110-orthography-consensus-p40-41",
+      "record_type": "linguistic_policy_history_reference",
+      "tribes": [],
+      "period": "2020–2021年共識研究；2024年正式公告另見修正紀錄",
+      "context": "印刷頁40–41，109及110年度共識建議；作者李少揚、徐中文",
+      "summary": "109年度曾建議知本、西群及建和的lr改為lh；110年度共識則不再改這三語別的字母。110報告文字的音值記載與2024核定版須分開；現行規則以2024公告為準。",
+      "evidence_status": "pdf_text_verified_page_image_unavailable",
+      "notes": "2021報告第41頁文字將三語別lr標為[l]，2024核定版第47頁則為[ɮ]，保留差異而非據舊報告改發音。PDF圖版擷取失敗；2024核定圖版及正式公告原圖均已目視。"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "songs-yt-LNJle-oviUI",
+      "category": "songs",
+      "title": "卑南族勇士凱旋歌 十個部落文健站公播｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=LNJle-oviUI",
+      "source_identifier": "LNJle-oviUI",
+      "record_type": "youtube_video_reference",
+      "video_id": "LNJle-oviUI",
+      "canonical_url": "https://www.youtube.com/watch?v=LNJle-oviUI",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2025-10-12",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 凱旋歌 卑促會"
+      ],
+      "playlist": null,
+      "source_institution_page": "https://news.ipcf.org.tw/184550",
+      "tribes": [],
+      "period": "2025年10月",
+      "context": "跨部落文化傳承、公播及田野研究；原視新聞頁2025-10-13發布",
+      "summary": "報導卑促會製作凱旋歌MV後於十個部落文健站進行巡迴放映，並介紹歷史文獻與耆老口述的整理。新聞紀錄與原始MV是不同影音作品。",
+      "evidence_status": "publisher_page_and_oembed_verified_not_played",
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "available": null,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": "發布者原視新聞網；原始新聞署名Bunkiatr Katatrepan（陸浩銘）",
+      "rights_holder": null,
+      "allowed_use": "最小公開來源索引及正常來源連結；重製、公開嵌入、改作及訓練待核",
+      "notes": "2026-12-11原始新聞HTML直接核對相同影片ID，oEmbed HTTP 200。與既有CuJbS92psQc建立文化活動關聯，不視為同一影片；媒體內容及第三方音樂權利未核。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "2021書寫系統共識報告文字",
+      "source_url": "https://www.ilrdf.org.tw/basic/?code=node142&func=node&join=142&mode=download&path=MTEw5bm05bqm5Y6f5L2P5rCR5peP6Kqe6KiA5pu45a%282Br57O757Wx5L%282Bu6KiC5YWx6K2Y5oiQ5p6c5aCx5ZGK5pu4XzIyMDQxODA0NTYzOQ%283D%283D.pdf",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原始研究報告文字可讀，圖版擷取未成功，未取得個別再利用授權。",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "LNJle-oviUI video",
+      "source_url": "https://www.youtube.com/watch?v=LNJle-oviUI",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "取得發布者及新聞原始頁，未取得個別license與embeddable；公播活動並不授權第三方重播。",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "原視184550新聞文字",
+      "source_url": "https://news.ipcf.org.tw/184550",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原始頁頁尾標示原住民族文化事業基金會保留權利；個別再利用許可未確認。",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "subject": "2024書寫系統實施期間與歷史提案",
+      "source_url": "https://www.cip.gov.tw/data/news/202411/T-44761490.pdf?c=FCD4341A7CC43A679240C54ECFA00AB9&fn=6650D72E0C971224E9DA03C207E7EC8F042969EF36DE1A6B987D48080076CD7167826A14B3D051F0F44F6079333D4342F151140E3CECDC9602D1DE3DCEB210BC&s=35C5E1A3AE65EE0F#page=1",
+      "additional_source_url": "https://www.cip.gov.tw/data/news/202411/T-36649214.pdf?c=FCD4341A7CC43A673D5F8E6F28231EEA&fn=4272D0A982036A8580F1CB476E8B340158D32385194F404DA0633E15BBB2D4146441B8F98F8C97625743A260AA9125EE7DB933EDEBE7F7C928A93C9AD52C9BE5&s=AD0EEFC02FFAB9F9#page=47",
+      "notes": "原民教字第11300502531號，2024-10-21生效，緩衝期3年內得使用舊系統。以2027-10-21三周年為轉換基準，實際期滿日及適用情境依主管機關解釋。2026-12-11仍在緩衝期間，不可僅憑南王舊拼寫lr判錯；新系統南王用ll、其他三語別維持lr；四語別l對應[ɭ]。llengaw仍是規則推導候選，非詞典已核詞。"
+    }
+  ],
+  "checkpoint": {
+    "queries": [
+      "卑南族 凱旋歌 卑促會",
+      "2024 卑南語 lr ll 書寫系統",
+      "西群卑南語 2026學習詞表",
+      "卑南族 褲片 綁褲 授權"
+    ],
+    "new_video_ids": [
+      "LNJle-oviUI"
+    ],
+    "existing_video_ids": [
+      "CuJbS92psQc"
+    ],
+    "candidate_video_ids": [
+      "_nO2Ru762xM"
+    ],
+    "candidate_notes": "旅遊影片僅作待核來源，未以其文化描述建檔；未驗證授權。",
+    "existing_sources": [
+      "國家文化記憶庫108000001140，已見R99與根索引；原頁文字及數位物件群組僅限該平台有限公開瀏覽，不重複建檔。"
+    ]
+  },
+  "open_questions": [
+    "2021報告頁40–41圖版目視及音值記載差異",
+    "西群2026個別PDF/Excel原始下載",
+    "凱旋歌MV各部落版本與新聞個別權利",
+    "建和個別錄音XML及實際辨讀"
+  ]
+}
