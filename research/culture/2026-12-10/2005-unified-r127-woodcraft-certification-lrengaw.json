@@ -1,0 +1,353 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT / PYL",
+  "research_date": "2026-12-10",
+  "batch_id": "R127",
+  "source_commit": "68a952531857d52be14d687ec9419969bf0bcf42",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-QM8j68lnZC4",
+      "category": "history",
+      "title": "卑南族哈古獲雙殊榮 成首位原民工藝成就獎｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_identifier": "QM8j68lnZC4",
+      "source_url": "https://www.youtube.com/watch?v=QM8j68lnZC4",
+      "canonical_url": "https://www.youtube.com/watch?v=QM8j68lnZC4",
+      "record_type": "public_video_reference",
+      "video_id": "QM8j68lnZC4",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": null,
+      "duration": null,
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2026-11-07 (授證與獲獎消息公布)",
+      "context": "當代木雕工藝保存及授證",
+      "summary": "建和木雕保存者認定證書頒授活動及國家工藝成就獎消息公布，須與12月1日實際工藝頒獎區分。",
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "tu'tu'",
+        "木雕",
+        "保存者"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/214821",
+      "checked_at": "2026-12-10T20:04:11.351965+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": "metadata_access_verified",
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News（發布者）",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "license_status": "pending",
+      "allowed_uses": {
+        "research_public_index": true,
+        "official_link_candidate": true,
+        "embed": null,
+        "reproduce": false,
+        "adapt": false,
+        "commercial": false,
+        "publish": false,
+        "ai_training": false
+      },
+      "media_saved": false,
+      "evidence_status": "institution_page_and_public_metadata_verified",
+      "notes": "原視新聞頁日期2026-11-08，頁面嵌入ID已核對；影片上傳日期未知。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-q9KMiJJT3A8",
+      "category": "history",
+      "title": "卑南木雕列重要工藝 領袖Haku獲人間國寶｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_identifier": "q9KMiJJT3A8",
+      "source_url": "https://www.youtube.com/watch?v=q9KMiJJT3A8",
+      "canonical_url": "https://www.youtube.com/watch?v=q9KMiJJT3A8",
+      "record_type": "public_video_reference",
+      "video_id": "q9KMiJJT3A8",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": null,
+      "duration": null,
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2026-05 (正式登錄後報導)",
+      "context": "當代木雕工藝保存及授證",
+      "summary": "報導建和木雕保存者正式登錄後的地方表揚及傳習意義；不與11月授證或12月頒獎混作同一事件。",
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "tu'tu'",
+        "木雕",
+        "保存者"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/202638",
+      "checked_at": "2026-12-10T20:04:11.599584+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": "metadata_access_verified",
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News（發布者）",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "license_status": "pending",
+      "allowed_uses": {
+        "research_public_index": true,
+        "official_link_candidate": true,
+        "embed": null,
+        "reproduce": false,
+        "adapt": false,
+        "commercial": false,
+        "publish": false,
+        "ai_training": false
+      },
+      "media_saved": false,
+      "evidence_status": "institution_page_and_public_metadata_verified",
+      "notes": "新聞頁日期2026-05-22；原始新聞頁曾見於R111，本次只新增其正式影音ID。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "history-haku-20261107-certification-r127",
+      "category": "history",
+      "title": "2026年卑南族tu’tu’木雕保存者授證典禮",
+      "institution": "臺東縣政府文化處台東藝文平台",
+      "source_url": "https://culture.taitung.gov.tw/activity/%E8%97%9D%E6%B9%9B%E7%99%BB%E5%B3%AF%EF%BC%8D115%E5%B9%B4%E5%BA%A6%E9%87%8D%E8%A6%81%E5%82%B3%E7%B5%B1%E5%B7%A5%E8%97%9D%E4%BF%9D%E5%AD%98%E8%80%85%E6%8E%88%E8%AD%89%E5%85%B8%E7%A6%AE",
+      "source_identifier": "2026-11-07-woodcraft-certification",
+      "record_type": "public_event_reference",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2026-11-07",
+      "context": "重要傳統工藝保存者授證",
+      "summary": "2026年11月7日於建和舉行保存者授證，與5月8日正式登錄及12月1日工藝成就獎頒發為不同事件。",
+      "evidence_status": "institution_and_press_crosschecked",
+      "notes": "照片、文字及個別作品權利未核，僅保存最小索引。",
+      "related_sources": [
+        "https://www.cna.com.tw/news/acul/202611070197.aspx",
+        "https://www.moc.gov.tw/News_Content.aspx?n=105&s=266050",
+        "https://tcmb.culture.tw/zh-tw/detail?id=20260522000001&indexCode=BOCH_CountryCulture_42"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "pyl-lrengaw-r127-cross-dialect",
+      "category": "language",
+      "title": "lrengaw：三語別詞義與文化語境補證",
+      "institution": "原住民族語言研究發展基金會／族語認證教材",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=50",
+      "source_identifier": "34-14 / 1027 / lrengaw",
+      "record_type": "comparative_lexical_evidence",
+      "tribes": [],
+      "dialect": null,
+      "period": "2022–2026",
+      "context": "聲音、歌謠及聲景文化語彙",
+      "summary": "南王高級教材及西群、建和詞表均見lrengaw；基本義為聲響或聲音。知本部落專輯以此詞命名，但未核對知本獨立詞表。",
+      "evidence_status": "text_source_crosschecked_visual_unavailable",
+      "notes": "2026建和PDF文字抽取有跨列混入，只依34-14與多版本互證，不批量匯入。各語別音韻及正字未完成，個別授權待查。",
+      "evidence": [
+        {
+          "dialect": "南王",
+          "form": "lrengaw",
+          "gloss": "聲響、聲音",
+          "source": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=93",
+          "location": "印刷頁91，序號277"
+        },
+        {
+          "dialect": "西群",
+          "form": "lrengaw",
+          "gloss": "聲響",
+          "source": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=50",
+          "location": "第50頁，34-14"
+        },
+        {
+          "dialect": "建和",
+          "form": "lrengaw",
+          "gloss": "聲響",
+          "source": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-41建和卑南語.pdf#page=50",
+          "location": "第50頁，34-14"
+        },
+        {
+          "dialect": "建和",
+          "form": "lrengaw",
+          "gloss": "聲響、聲音",
+          "source": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-41建和卑南語.pdf#page=71",
+          "location": "第71頁，34-14"
+        },
+        {
+          "dialect": "西群",
+          "source": "https://wa-nmtl.azurewebsites.net/zh/Create/CreatePlatformCont?Createid=241",
+          "location": "2025-01-24文章",
+          "summary": "文學評論另以回聲及共鳴作語境說明，不當作其他語別的詞典定義。"
+        }
+      ],
+      "related_record": "yt-XdFsWy4HmBM",
+      "audio_observed": false
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "QM8j68lnZC4",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=QM8j68lnZC4",
+      "evidence_url": "https://news.ipcf.org.tw/214821",
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "公開新聞頁及中繼資料不證明個別授權或嵌入狀態。",
+      "source_checked_on": "2026-12-10"
+    },
+    {
+      "asset_id": "q9KMiJJT3A8",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=q9KMiJJT3A8",
+      "evidence_url": "https://news.ipcf.org.tw/202638",
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "公開新聞頁及中繼資料不證明個別授權或嵌入狀態。",
+      "source_checked_on": "2026-12-10"
+    },
+    {
+      "asset_id": "history-haku-20261107-certification-r127",
+      "asset_type": "event_page_text",
+      "source_url": "https://culture.taitung.gov.tw/activity/%E8%97%9D%E6%B9%9B%E7%99%BB%E5%B3%AF%EF%BC%8D115%E5%B9%B4%E5%BA%A6%E9%87%8D%E8%A6%81%E5%82%B3%E7%B5%B1%E5%B7%A5%E8%97%9D%E4%BF%9D%E5%AD%98%E8%80%85%E6%8E%88%E8%AD%89%E5%85%B8%E7%A6%AE",
+      "license_status": "pending",
+      "original_license": null,
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "history-haku-20261107-certification-r127",
+      "asset_type": "event_page_images",
+      "source_url": "https://culture.taitung.gov.tw/activity/%E8%97%9D%E6%B9%9B%E7%99%BB%E5%B3%AF%EF%BC%8D115%E5%B9%B4%E5%BA%A6%E9%87%8D%E8%A6%81%E5%82%B3%E7%B5%B1%E5%B7%A5%E8%97%9D%E4%BF%9D%E5%AD%98%E8%80%85%E6%8E%88%E8%AD%89%E5%85%B8%E7%A6%AE",
+      "license_status": "pending",
+      "original_license": null,
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "pyl-lrengaw-r127-cross-dialect",
+      "asset_type": "source_text",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=93",
+      "license_status": "pending",
+      "original_license": null,
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "pyl-lrengaw-r127-cross-dialect",
+      "asset_type": "source_text",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=50",
+      "license_status": "pending",
+      "original_license": null,
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "pyl-lrengaw-r127-cross-dialect",
+      "asset_type": "source_text",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-41建和卑南語.pdf#page=50",
+      "license_status": "pending",
+      "original_license": null,
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "pyl-lrengaw-r127-cross-dialect",
+      "asset_type": "source_text",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-41建和卑南語.pdf#page=71",
+      "license_status": "pending",
+      "original_license": null,
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "木雕登錄、授證與頒獎",
+      "summary": "2025-12-17審議、2026-05-08公告、2026-11-07授證、2026-12-01國家工藝成就獎頒獎分別建檔；已有公告及頒獎索引不重複新增。"
+    }
+  ],
+  "open_questions": [
+    "個別影音授權及嵌入狀態",
+    "知本lrengaw獨立詞典及四語別真人發音",
+    "西群2026原始詞表",
+    "卡大地布其他專輯曲目與授權"
+  ],
+  "checkpoint": {
+    "baseline_research_json": 250,
+    "baseline_root_records": 266,
+    "baseline_unique_video_ids": 207,
+    "baseline_unique_url_ids": 217,
+    "new_video_ids": [
+      "QM8j68lnZC4",
+      "q9KMiJJT3A8"
+    ],
+    "duplicate_candidate_ids": [
+      "gKQELG5EJjo",
+      "6q2oy5yeKR8",
+      "u9Fzk67bpRI"
+    ],
+    "metadata_only": true,
+    "api_used": false,
+    "media_downloaded": false
+  }
+}
