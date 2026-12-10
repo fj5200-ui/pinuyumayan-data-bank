@@ -1,0 +1,453 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R138-YT-R82",
+  "base_commit": "64eb26aa3a1146e9ad7184f8ed3795bec4656e38",
+  "records": [
+    {
+      "period": null,
+      "dialect": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-iegIFNY0Cak",
+      "category": "songs",
+      "title": "11 .花環實小歌謠集(一)讓我們來唱唱歌  sarumaenan ta我們都是一家人",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=iegIFNY0Cak",
+      "source_identifier": "iegIFNY0Cak",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "context": "南王花環實小歌謠教材（一）",
+      "summary": "教材第11項；題名關聯家與親屬語彙研究，未核演唱內容。",
+      "evidence_status": "metadata_verified",
+      "notes": "公開中繼資料 HTTP 200；觀看頁直接讀取失敗；非實際播放、語別或權利驗證。",
+      "video_id": "iegIFNY0Cak",
+      "canonical_url": "https://www.youtube.com/watch?v=iegIFNY0Cak",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "讓我們來唱唱歌"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GF2cLgbiWdADD-yGq86iADy",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-02",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T07:05:21.991520+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution_candidate": null,
+      "attribution_evidence": [],
+      "rights_holder": null,
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、部落權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引與正常連結；嵌入及其他再利用未核准"
+    },
+    {
+      "period": null,
+      "dialect": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-dGmLdoh_R_E",
+      "category": "songs",
+      "title": "12 .花環實小歌謠集(一)讓我們來唱唱歌  ho hay yan如在天堂",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=dGmLdoh_R_E",
+      "source_identifier": "dGmLdoh_R_E",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "context": "南王花環實小歌謠教材（一）",
+      "summary": "教材第12項；目錄列陸森寶改編，原作、改編及錄音權利尚未確認。",
+      "evidence_status": "metadata_verified",
+      "notes": "公開中繼資料 HTTP 200；觀看頁直接讀取失敗；非實際播放、語別或權利驗證。",
+      "video_id": "dGmLdoh_R_E",
+      "canonical_url": "https://www.youtube.com/watch?v=dGmLdoh_R_E",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "讓我們來唱唱歌"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GF2cLgbiWdADD-yGq86iADy",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-02",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T07:05:22.293302+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution_candidate": "陸森寶（詞曲改編，目錄候選）",
+      "attribution_evidence": [
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-02"
+      ],
+      "rights_holder": null,
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、部落權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引與正常連結；嵌入及其他再利用未核准"
+    },
+    {
+      "period": null,
+      "dialect": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-KuQP9f4bh9w",
+      "category": "songs",
+      "title": "13.花環實小歌謠集(一)讓我們來唱唱歌  tu babuyulr dra Pinuyumayan",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=KuQP9f4bh9w",
+      "source_identifier": "KuQP9f4bh9w",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "context": "南王花環實小歌謠教材（一）",
+      "summary": "教材第13項；目錄列陸森寶原詞曲，未確認與其他曲名之等同性。",
+      "evidence_status": "metadata_verified",
+      "notes": "公開中繼資料 HTTP 200；觀看頁直接讀取失敗；非實際播放、語別或權利驗證。",
+      "video_id": "KuQP9f4bh9w",
+      "canonical_url": "https://www.youtube.com/watch?v=KuQP9f4bh9w",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "讓我們來唱唱歌"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GF2cLgbiWdADD-yGq86iADy",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-02",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T07:05:22.585820+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution_candidate": "陸森寶（原詞曲，目錄候選）",
+      "attribution_evidence": [
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-02"
+      ],
+      "rights_holder": null,
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、部落權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引與正常連結；嵌入及其他再利用未核准"
+    },
+    {
+      "period": null,
+      "dialect": "南王為主（依作者說明）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-RUMA-CHEN-HOUSE",
+      "category": "language",
+      "title": "卑南族人的家（ruma、ruma’）",
+      "institution": "中央研究院民族學研究所",
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=%E5%8D%91%E5%8D%97%E6%97%8F%E4%BA%BA%E7%9A%84%E5%AE%B6_20210121110413.pdf&Siteid=530167135246736660&fd=ResearcherPublication#page=2",
+      "source_identifier": "ioe-chen-ruma-20210121110413",
+      "record_type": "linguistic_ethnographic_reference",
+      "tribes": [],
+      "context": "家與親屬語彙；教材第11項",
+      "summary": "陳文德於印刷頁6–7說明家之成員、家屋及小米種籽的關聯，並列 ruma（家）、sarumaenan（一家人）、nirumaenan（親戚）、karumaan（本家等）；南王同聚落者也可用一家人表達關係。",
+      "evidence_status": "source_text_read_image_unverified",
+      "notes": "原PDF第2頁文字已讀，圖版擷取失敗；2026南王詞表印刷頁7的nirumaenan可補證，詞表文字抽取有跨列問題；不推定完整詞綴或四語別等同性。",
+      "sources": [
+        "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=%E5%8D%91%E5%8D%97%E6%97%8F%E4%BA%BA%E7%9A%84%E5%AE%B6_20210121110413.pdf&Siteid=530167135246736660&fd=ResearcherPublication#page=2",
+        "https://www.ilrdf.org.tw/archive/file/2026學習詞表-38南王卑南語(1).pdf#page=7"
+      ],
+      "audio_observed": false
+    },
+    {
+      "period": "1958",
+      "dialect": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "id": "S-TCMB-307625",
+      "category": "songs",
+      "title": "陸森寶創作歌曲〈豐年〉（即〈美麗的稻穗〉原曲）",
+      "institution": "臺東縣政府文化處／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=307625&indexCode=Culture_Object",
+      "source_identifier": "307625",
+      "record_type": "manuscript_catalogue",
+      "tribes": [
+        "南王"
+      ],
+      "context": "當代創作與跨語言傳唱",
+      "summary": "館方記錄原曲以日文創作，與慰勞當時服役族人有關；通行演唱版本與原稿內容層級不同。資料源自2017年臺東民間手稿圖錄第238頁。",
+      "evidence_status": "source_text_read",
+      "creator": "陸森寶",
+      "description_author": "林子賢",
+      "contributor": "陸賢文",
+      "notes": "原頁引用資訊分別列文字及數位物件授權；未目視手稿，非其他錄音、樂譜版本或文化權利核定。"
+    },
+    {
+      "period": "1949原旋律；2011年7月四重奏",
+      "dialect": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": null,
+      "media_license": null,
+      "id": "S-NCFTA-212023010019",
+      "category": "songs",
+      "title": "卑南山，作品858-3",
+      "institution": "國立傳統藝術中心",
+      "source_url": "https://collections.ncfta.gov.tw/pages/product/view.aspx?id=212023010019",
+      "source_identifier": "212023010019",
+      "record_type": "score_catalogue",
+      "tribes": [],
+      "context": "當代音樂改編版本",
+      "summary": "典藏描述記錄林道生弦樂四重奏取材陸森寶1949年創作旋律，館方列4頁樂譜。與其他同名或族語題名作品的等同性尚未確認。",
+      "evidence_status": "source_text_read",
+      "notes": "館方創作者欄列林道生作曲、陸森寶作詞；描述另列陸森寶原旋律。4個圖片連結未目視，個別再利用權利未取得。",
+      "related_source": "https://collections.ncfta.gov.tw/page.aspx?id=7"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "yt-iegIFNY0Cak",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=iegIFNY0Cak",
+      "checked_at": "2026-12-11T07:05:21.991520+08:00",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "evidence_location": "公開中繼資料與教材目錄；個別授權無證據",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "公開最小索引與正常連結"
+    },
+    {
+      "asset_id": "yt-dGmLdoh_R_E",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=dGmLdoh_R_E",
+      "checked_at": "2026-12-11T07:05:22.293302+08:00",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "evidence_location": "公開中繼資料與教材目錄；個別授權無證據",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "公開最小索引與正常連結"
+    },
+    {
+      "asset_id": "yt-KuQP9f4bh9w",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=KuQP9f4bh9w",
+      "checked_at": "2026-12-11T07:05:22.585820+08:00",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "evidence_location": "公開中繼資料與教材目錄；個別授權無證據",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "公開最小索引與正常連結"
+    },
+    {
+      "asset_id": "PYL-RUMA-CHEN-HOUSE-text",
+      "asset_type": "text",
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=%E5%8D%91%E5%8D%97%E6%97%8F%E4%BA%BA%E7%9A%84%E5%AE%B6_20210121110413.pdf&Siteid=530167135246736660&fd=ResearcherPublication#page=2",
+      "source_checked_on": "2026-12-11",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution_candidate": "陳文德",
+      "license_status": "pending",
+      "evidence_location": "原始PDF文字；未見明確個別再利用授權",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "最小來源索引"
+    },
+    {
+      "asset_id": "S-TCMB-307625-text",
+      "asset_type": "text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=307625&indexCode=Culture_Object",
+      "source_checked_on": "2026-12-11",
+      "original_license": "CC BY 3.0 TW +",
+      "license_version": "3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "林子賢／臺東縣政府文化處",
+      "license_status": "explicit_label_cultural_review_pending",
+      "evidence_location": "原頁內容描述引用資訊",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "依個別條款及其他權利核對；目前僅研究索引"
+    },
+    {
+      "asset_id": "S-TCMB-307625-media",
+      "asset_type": "digital_object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=307625&indexCode=Culture_Object",
+      "source_checked_on": "2026-12-11",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_version": "3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "陸森寶；貢獻者陸賢文／臺東縣政府文化處",
+      "license_status": "explicit_label_cultural_review_pending",
+      "evidence_location": "原頁數位物件引用資訊",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "依個別條款及其他權利核對；目前僅研究索引"
+    },
+    {
+      "asset_id": "S-NCFTA-212023010019-text",
+      "asset_type": "text",
+      "source_url": "https://collections.ncfta.gov.tw/pages/product/view.aspx?id=212023010019",
+      "source_checked_on": "2026-12-11",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution_candidate": "國立傳統藝術中心",
+      "license_status": "pending",
+      "evidence_location": "典藏頁及資料開放宣告；個別開放資料未核",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "最小來源索引"
+    },
+    {
+      "asset_id": "S-NCFTA-212023010019-score-images",
+      "asset_type": "score_image_group",
+      "source_url": "https://collections.ncfta.gov.tw/pages/product/view.aspx?id=212023010019",
+      "source_checked_on": "2026-12-11",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution_candidate": null,
+      "license_status": "pending",
+      "evidence_location": "原頁4張圖片連結；未逐張取得權利，不推定開放",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "最小來源索引"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "R137-PYL-NANWANG-05-04-2022-2026",
+      "note": "2026年詞表圖版本輪再試仍失敗，保留alianayan候選，不變更原結論。"
+    }
+  ],
+  "open_questions": [
+    "第一冊1–7項未核驗；第7項已存在候選，1–6項全庫未出現。",
+    "三部新增影音實際語別、時長、發布日期、授權、播放與嵌入待核。",
+    "卑南山與教材第13項不得在無可靠證據下視作同作品。",
+    "ruma詞族精確詞綴及真人發音待核。"
+  ],
+  "checkpoint": {
+    "first_book": {
+      "verified_in_this_batch": [
+        11,
+        12,
+        13
+      ],
+      "prior_verified": [
+        8,
+        9,
+        10
+      ],
+      "pending": [
+        {
+          "order": 1,
+          "video_id": "77QQiOXs5cE"
+        },
+        {
+          "order": 2,
+          "video_id": "z414IJuzBP4"
+        },
+        {
+          "order": 3,
+          "video_id": "SRjLu--FGHg"
+        },
+        {
+          "order": 4,
+          "video_id": "6ZPZNtojV5Q"
+        },
+        {
+          "order": 5,
+          "video_id": "iPCH2SXR8_U"
+        },
+        {
+          "order": 6,
+          "video_id": "DDB0sQ7dqbY"
+        },
+        {
+          "order": 7,
+          "video_id": "a7Uo0X6Y260"
+        }
+      ]
+    },
+    "source_searches": [
+      "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-02",
+      "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-01"
+    ],
+    "dedup": {
+      "base_commit": "64eb26aa3a1146e9ad7184f8ed3795bec4656e38",
+      "root_records": 266,
+      "research_json": 261,
+      "formal_video_unique": 228,
+      "formal_video_occurrences": 235,
+      "new_formal_video": 3,
+      "prior_candidate_video": 3
+    }
+  },
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
