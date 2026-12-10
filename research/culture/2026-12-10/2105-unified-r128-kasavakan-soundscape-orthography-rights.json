@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT / PYL",
+  "research_date": "2026-12-10",
+  "batch_id": "R128",
+  "source_commit": "addf14464ebb6b765d810d93fb84562d7a59ea57",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY-ND 3.0 TW +",
+      "media_license": "CC BY-NC-SA 3.0 TW +（數位物件群組）",
+      "dialect": null,
+      "id": "history-tcmb-739335",
+      "category": "history",
+      "title": "張仁生Iwang、陳文生Haku耆老訪談",
+      "institution": "原住民村落文化發展計畫／國家文化記憶庫",
+      "source_identifier": "739335",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=739335&indexCode=Culture_Event",
+      "record_type": "public_oral_history_reference",
+      "tribes": [
+        "建和"
+      ],
+      "period": "2022-08-02（來源時間起）",
+      "context": "部落生活記憶與情感表達語料",
+      "summary": "公開典藏提供建和耆老訪談的歷史記憶及族語情境例證；原文與數位物件權利分開。",
+      "evidence_status": "institution_page_and_rights_read",
+      "notes": "公開索引不複製原文、圖片、訪談音訊；不推定個別數位物件或原始錄音均已清權。撰寫者洪石筆、林美雲、陳美娟、馬翊航。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "系列頁標示 © kasavakan建和部落版權所有；個別錄音授權待查",
+      "dialect": null,
+      "id": "podcast-apple-1000651407579",
+      "category": "history",
+      "title": "鞦韆的起源",
+      "institution": "KYO／Lrengaw i kasavakan 建和的聲音",
+      "source_identifier": "1000651407579",
+      "source_url": "https://podcasts.apple.com/tw/podcast/lrengaw-i-kasavakan/id1739564014?i=1000651407579",
+      "record_type": "public_podcast_episode_reference",
+      "tribes": [
+        "建和"
+      ],
+      "period": "2024-04-02",
+      "context": "部落聲景、鞦韆文化",
+      "summary": "節目目錄介紹建和鞦韆文化的起源及其與年祭的關係。",
+      "duration_minutes": 44,
+      "series_id": "1739564014",
+      "series_url": "https://podcasts.apple.com/tw/podcast/lrengaw-i-kasavakan/id1739564014",
+      "hosting_page": "https://player.soundon.fm/p/e94a8d68-7725-4a99-8ad5-c3670d3cfe37",
+      "evidence_status": "series_listing_verified_episode_page_unavailable",
+      "license_status": "rights_reserved_series_level",
+      "audio_observed": false,
+      "notes": "個別頁及SoundOn入口無法讀取；日期與時間取自系列目錄。未取得或保存音訊。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "系列頁標示 © kasavakan建和部落版權所有；個別錄音授權待查",
+      "dialect": null,
+      "id": "podcast-apple-1000655001697",
+      "category": "history",
+      "title": "做鞦韆的人",
+      "institution": "KYO／Lrengaw i kasavakan 建和的聲音",
+      "source_identifier": "1000655001697",
+      "source_url": "https://podcasts.apple.com/tw/podcast/lrengaw-i-kasavakan/id1739564014?i=1000655001697",
+      "record_type": "public_podcast_episode_reference",
+      "tribes": [
+        "建和"
+      ],
+      "period": "2024-05-09",
+      "context": "部落聲景、鞦韆文化",
+      "summary": "節目目錄介紹建和鞦韆工藝及傳承者的訪談主題。",
+      "duration_minutes": 31,
+      "series_id": "1739564014",
+      "series_url": "https://podcasts.apple.com/tw/podcast/lrengaw-i-kasavakan/id1739564014",
+      "hosting_page": "https://player.soundon.fm/p/e94a8d68-7725-4a99-8ad5-c3670d3cfe37",
+      "evidence_status": "series_listing_verified_episode_page_unavailable",
+      "license_status": "rights_reserved_series_level",
+      "audio_observed": false,
+      "notes": "個別頁及SoundOn入口無法讀取；日期與時間取自系列目錄。未取得或保存音訊。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "pyl-r128-nanwang-lr-ll-lrengaw-orthography",
+      "category": "language",
+      "title": "南王 lr／ll 修訂原始圖版及 lrengaw 歷史拼寫補證",
+      "institution": "原住民族委員會",
+      "source_identifier": "T-36649214-p47-r128",
+      "source_url": "https://www.cip.gov.tw/data/news/202411/T-36649214.pdf?c=FCD4341A7CC43A673D5F8E6F28231EEA&fn=4272D0A982036A8580F1CB476E8B340158D32385194F404DA0633E15BBB2D4146441B8F98F8C97625743A260AA9125EE7DB933EDEBE7F7C928A93C9AD52C9BE5&s=AD0EEFC02FFAB9F9#page=47",
+      "record_type": "orthography_evidence_supplement",
+      "tribes": [],
+      "period": "2024年修訂",
+      "context": "PYL01、PYL02；接續R127詞形比較",
+      "summary": "第47頁第6點原始圖版明示南王以ll取代表示[l]的lr；知本、西群、建和維持lr表示[ɮ]。不得將南王歷史拼寫直接當成現行核定詞形。",
+      "evidence_status": "official_pdf_page_visually_verified",
+      "related_sources": [
+        "https://www.cip.gov.tw/zh-tw/news/data-list/964B9BFAAA44B32A/B2B42DBDE795CEE4F1902311059684DE-info.html"
+      ],
+      "notes": "南王lrengaw依規則可提出llengaw作轉寫候選，須以現行詞表或族人確認，未正式核定；原始題名不改寫。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "739335-description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=739335&indexCode=Culture_Event",
+      "original_license": "CC BY-ND 3.0 TW +",
+      "license_version": "3.0 TW or later",
+      "license_uri": "https://creativecommons.org/licenses/by-nd/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "洪石筆、林美雲、陳美娟、馬翊航；原住民村落文化發展計畫；國家文化記憶庫；原題名及原網址",
+      "license_status": "explicit_label_original_source_followup",
+      "evidence": "內容描述引用資訊",
+      "adaptation_publication": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "739335-digital-object-group",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=739335&indexCode=Culture_Event",
+      "original_license": "CC BY-NC-SA 3.0 TW +",
+      "license_version": "3.0 TW or later",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "原住民村落文化發展計畫；國家文化記憶庫；個別作者待核",
+      "license_status": "explicit_group_label_individual_rights_pending",
+      "evidence": "數位物件引用資訊",
+      "commercial": false,
+      "share_alike": true,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "podcast-1739564014-series",
+      "source_url": "https://podcasts.apple.com/tw/podcast/lrengaw-i-kasavakan/id1739564014",
+      "original_license": "© kasavakan建和部落版權所有",
+      "license_status": "rights_reserved",
+      "evidence": "系列資訊／版權",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "podcast-1000651407579",
+      "source_url": "https://podcasts.apple.com/tw/podcast/lrengaw-i-kasavakan/id1739564014?i=1000651407579",
+      "license_status": "individual_pending_series_rights_reserved",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "podcast-1000655001697",
+      "source_url": "https://podcasts.apple.com/tw/podcast/lrengaw-i-kasavakan/id1739564014?i=1000655001697",
+      "license_status": "individual_pending_series_rights_reserved",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "yt-pHCOXm70fCw",
+      "source_url": "https://www.youtube.com/watch?v=pHCOXm70fCw",
+      "license_status": "pending",
+      "evidence": "影片說明載有原曲創作者對製作方之音樂授權致謝；不證明第三方再利用許可。",
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-10T21:04:59+08:00",
+      "playback_verified": false,
+      "audio_observed": false,
+      "visual_observed": false,
+      "embeddable": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "yt-3nDb0EbHVyA",
+      "source_url": "https://www.youtube.com/watch?v=3nDb0EbHVyA",
+      "license_status": "pending",
+      "evidence": "講座說明標記若干引用影片來源授權，非對講座全片的公眾授權；CC字幕非Creative Commons標示。",
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-10T21:05:00+08:00",
+      "playback_verified": false,
+      "audio_observed": false,
+      "visual_observed": false,
+      "embeddable": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "related_batch": "R127",
+      "statement": "lrengaw跨語別原始詞形應保留歷史拼寫欄；南王新正字候選另欄，不以相同拼寫推定相同音值。"
+    }
+  ],
+  "checkpoint": {
+    "youtube_candidates_checked": [
+      "pHCOXm70fCw",
+      "3nDb0EbHVyA",
+      "xA6RnsI2yzE",
+      "Q25IR0hqjAY",
+      "XdFsWy4HmBM"
+    ],
+    "existing_references": 5,
+    "new_video_ids": 0,
+    "metadata_rechecks": 2,
+    "query_scope": "下賓朗歌謠、建和工藝、卡大地布歌謠、lrengaw",
+    "baseline_research_files": 251,
+    "baseline_unique_video_ids": 209,
+    "baseline_url_ids": 219
+  },
+  "open_questions": [
+    "知本lrengaw獨立詞典及南王llengaw現行詞表確認",
+    "西群2026原始詞表",
+    "個別Podcast權利及來源頁",
+    "739335原始資料頁、單件數位物件權利與文化限制",
+    "兩件既有影片個別YouTube授權與嵌入狀態"
+  ],
+  "rights_policy_sources": [
+    "https://tcmb.culture.tw/zh-tw/license",
+    "https://tw.creativecommons.net/tcmb/faq-cc/"
+  ]
+}
