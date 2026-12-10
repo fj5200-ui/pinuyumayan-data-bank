@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-10",
+  "batch_id": "R126",
+  "source_commit": "7ba9380e1d8d62d1443188aa36f0f9a593276017",
+  "root_baseline_sha": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+  "records": [
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-YVtvs1bvup8",
+      "category": "songs",
+      "title": "(160424) 卡大地布部落傳統歌謠班 @ 鐵花村 (Full Version)",
+      "institution": "瓜農手創 X 參與商號",
+      "video_id": "YVtvs1bvup8",
+      "channel_name": "瓜農手創 X 參與商號",
+      "channel_url": "https://www.youtube.com/@tcyyy",
+      "period": "2016-04-24 (題名日期，未獨立確認)",
+      "tribes": [
+        "知本"
+      ],
+      "summary": "題名指卡大地布傳統歌謠班在鐵花村演出；未辨讀曲目與演唱版本。",
+      "checked_at": "2026-12-10T19:04:51.544873+08:00",
+      "discovery_source": "https://pinuyumayan.tw/collections/song-youtube-yvtvs1bvup8",
+      "context": "歷史歌謠公開演出",
+      "canonical_url": "https://www.youtube.com/watch?v=YVtvs1bvup8",
+      "source_url": "https://www.youtube.com/watch?v=YVtvs1bvup8",
+      "source_identifier": "YVtvs1bvup8",
+      "record_type": "public_video_reference",
+      "dialect": null,
+      "channel_id": null,
+      "published_at": null,
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "卡大地布",
+        "歌謠",
+        "口述歷史"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": "metadata_access_verified",
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "瓜農手創 X 參與商號（發布者）",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "license_status": "pending",
+      "allowed_uses": {
+        "research_public_index": true,
+        "official_link_candidate": true,
+        "embed": null,
+        "reproduce": false,
+        "adapt": false,
+        "commercial": false,
+        "publish": false,
+        "ai_training": false
+      },
+      "media_saved": false,
+      "evidence_status": "public_metadata_verified",
+      "notes": "舊典藏僅發現來源，Z1公開中繼資料交叉確認題名及發布者；未取得個別授權。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-D4LgRzi7V-U",
+      "category": "history",
+      "title": "【語料059】Katratripulr卡大地布--林清弘Hilusi長老（走著獵人的路--1)",
+      "institution": "卑南族語言推動組織",
+      "video_id": "D4LgRzi7V-U",
+      "channel_name": "卑南族語言推動組織",
+      "channel_url": "https://www.youtube.com/@%E5%8D%91%E5%8D%97%E6%97%8F%E8%AA%9E%E8%A8%80%E6%8E%A8%E5%8B%95%E7%B5%84%E7%B9%94",
+      "period": null,
+      "tribes": [
+        "知本"
+      ],
+      "summary": "題名標為語料059、長老口述山林生活系列；未辨讀實際敘述或語別。",
+      "checked_at": "2026-12-10T19:04:51.783071+08:00",
+      "discovery_source": "https://pinuyumayan.tw/collections/song-youtube-d4lgrzi7v-u",
+      "context": "口述歷史與語言紀錄",
+      "canonical_url": "https://www.youtube.com/watch?v=D4LgRzi7V-U",
+      "source_url": "https://www.youtube.com/watch?v=D4LgRzi7V-U",
+      "source_identifier": "D4LgRzi7V-U",
+      "record_type": "public_video_reference",
+      "dialect": null,
+      "channel_id": null,
+      "published_at": null,
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "卡大地布",
+        "歌謠",
+        "口述歷史"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": "metadata_access_verified",
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "卑南族語言推動組織（發布者）",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "license_status": "pending",
+      "allowed_uses": {
+        "research_public_index": true,
+        "official_link_candidate": true,
+        "embed": null,
+        "reproduce": false,
+        "adapt": false,
+        "commercial": false,
+        "publish": false,
+        "ai_training": false
+      },
+      "media_saved": false,
+      "evidence_status": "public_metadata_verified",
+      "notes": "舊典藏僅發現來源，Z1公開中繼資料交叉確認題名及發布者；未取得個別授權。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "RIGHTS-TIPO-1120317B",
+      "category": "songs",
+      "title": "電子郵件1120317b",
+      "institution": "經濟部智慧財產局",
+      "source_url": "https://www.tipo.gov.tw/tw/copyright/692-16883.html",
+      "source_identifier": "1120317b",
+      "record_type": "rights_reference",
+      "tribes": [],
+      "dialect": null,
+      "period": "2023-03-17",
+      "context": "傳統歌曲改作及公開傳輸的著作權說明",
+      "summary": "主管機關說明歌曲改詞及上傳影音可能涉及多種著作財產權；原曲權利期間、編曲錄音與傳統智慧創作應分開檢查。此函不是任何特定歌曲的授權。",
+      "evidence_status": "public_agency_text_verified",
+      "notes": "僅保存公開函釋索引及原創摘要；另核傳智條例及個別登記。"
+    }
+  ],
+  "rights_checks": [
+    {
+      "asset": "yt-YVtvs1bvup8",
+      "type": "video",
+      "license_status": "pending",
+      "evidence": "https://www.youtube.com/watch?v=YVtvs1bvup8"
+    },
+    {
+      "asset": "yt-D4LgRzi7V-U",
+      "type": "video",
+      "license_status": "pending",
+      "evidence": "https://www.youtube.com/watch?v=D4LgRzi7V-U"
+    },
+    {
+      "asset": "yt-XdFsWy4HmBM",
+      "type": "video",
+      "license_status": "restricted",
+      "evidence": "https://www.youtube.com/watch?v=XdFsWy4HmBM",
+      "notes": "R125發布者聲明複核；無獨立書面許可，未確認法定專用權登記。"
+    }
+  ],
+  "corrections": [
+    {
+      "subject": "傳統智慧創作與錄音權利分層",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0130021",
+      "note": "第4、7、9條規定認定及登記；第13條授權範圍、第16條必要或合理使用另有規範。卡大地布發布者限制不等同已取得特定法定證號；官方登記入口未取得該曲個案。建和tikelruwan案1090805000007、卑IJ000083是既有R13/R37/R66資料，不新增；不可套用到卡大地布歌曲。",
+      "additional_sources": [
+        "https://www.titic.cip.gov.tw/",
+        "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028095/ch02/type3/gov13/num3/Eg.htm"
+      ]
+    },
+    {
+      "subject": "PYL四語別問候來源複核",
+      "note": "既有2026-12-03問候批次已涵蓋四個臺東大學頁面；本輪確認南王問候及第二人稱形式與另外三語別有差異；感謝用語南王/建和與知本/西群分組。建和頁第16項仍明標南王，不當建和證據。未聽辨、未取得個別文字與音訊再利用授權，不重複入庫。",
+      "sources": [
+        "https://isrc.nttu.edu.tw/p/16-1067-128334.php",
+        "https://isrc.nttu.edu.tw/p/404-1067-128328.php",
+        "https://isrc.nttu.edu.tw/p/404-1067-128302.php",
+        "https://isrc.nttu.edu.tw/p/404-1067-128336.php"
+      ],
+      "prior_path": "research/language/2026-12-03/010456-pyl02-04-12-19-greeting-semantics-487a1bba.json"
+    }
+  ],
+  "open_questions": [
+    "卡大地布專輯其他曲目及個別授權仍待查；本輪未找到可核驗其他專輯曲目。",
+    "兩個新影音的發行日期、語別、可嵌入、個別權利及原始機構頁待查。",
+    "S3個別音檔及原始權利待查；未取得原音。",
+    "西群2026年詞表原始PDF/Excel未取得。"
+  ]
+}
