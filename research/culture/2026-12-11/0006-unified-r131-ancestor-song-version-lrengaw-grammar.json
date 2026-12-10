@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE-R131 / CULTURE-YT-R75",
+  "research_date": "2026-12-11",
+  "batch_id": "20261211-r131-ancestor-song-lexical-context",
+  "base_commit": "d58713112138524177928dc258c18c22cb2167c7",
+  "records": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "songs-yt-8-K2-758grs",
+      "category": "songs",
+      "title": "SANGPUY 桑布伊 同名專輯 Dalan【祖先的歌 senay na temuwamuwan】HD官方完整版",
+      "institution": "Uki Bauki",
+      "source_url": "https://www.youtube.com/watch?v=8-K2-758grs",
+      "source_identifier": "8-K2-758grs",
+      "record_type": "youtube_video_reference",
+      "video_id": "8-K2-758grs",
+      "canonical_url": "https://www.youtube.com/watch?v=8-K2-758grs",
+      "channel_name": "Uki Bauki",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@ukibauki",
+      "published_at": "2013-01-24",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "桑布伊 祖先的歌 官方完整版"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "tribes": [],
+      "period": "2012專輯發行；2013上傳",
+      "context": "卡大地布生活歌謠文化脈絡；部落傳唱版本待區分",
+      "summary": "導演頻道發布的較早版本，與2020歌手官方頻道版本的製作資訊和原曲語言說明相符，音畫等同性尚未驗證。",
+      "evidence_status": "publisher_description_and_oembed_read_not_played",
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "available": null,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": "發布者Uki Bauki；編曲鍾興民；製作陳主惠",
+      "rights_holder": null,
+      "allowed_use": "最小公開研究索引及正常來源連結；其他用途待查",
+      "notes": "與kChfHd6X4tU建立同作品候選關聯，不推定為相同錄音或剪輯。發布者編按指出歌詞非卑南語，可能接近排灣語；尚無獨立語言鑑定，不保存歌詞、不列卑南語訓練語料。"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "language-hsieh-2022-say-lrengaw-17e",
+      "category": "language",
+      "title": "台灣南島語「說」動詞語義現象初探",
+      "institution": "臺灣語文研究／謝富惠",
+      "source_url": "https://www.twlls.org.tw/Attachment/Journal/17.1-2.pdf#page=18",
+      "source_identifier": "10.6710/JTLL.202204_17(1).0002",
+      "record_type": "linguistic_article_reference",
+      "tribes": [],
+      "period": "2022年",
+      "context": "第17卷第1期，印刷頁64，例17e；引用原住民族語言線上辭典",
+      "summary": "文獻以機車發動聲的卑南語例句說明『說』動詞可以描述非語言聲響；lrengaw為聲音，kema標示主事焦點的說動詞，berber為擬聲詞，=ta為包含式第一人稱複數。",
+      "evidence_status": "pdf_text_and_page_image_verified",
+      "notes": "PDF第18頁（印刷頁64）已目視核對，例句未標語別；不據此證明知本詞條或南王新正字，不全文轉錄。另印刷頁49的kema示證功能屬不同語境，需後續原始語料比對。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "8-K2-758grs video",
+      "source_url": "https://www.youtube.com/watch?v=8-K2-758grs",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "公開發布說明提供製作及編曲署名，未取得個別再利用授權或平台license欄位。",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "Hsieh 2022 article text",
+      "source_url": "https://www.twlls.org.tw/Attachment/Journal/17.1-2.pdf#page=18",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原始論文可公開閱覽，未確認個別再利用授權。",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "NER 2026-05-22 episode audio",
+      "source_url": "https://www.ner.gov.tw/Program/Episode/26052212413981775/",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "搜尋索引具節目大綱，直接頁僅框架；網站頁尾保留權利，不推定個別錄音授權。",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "NER 2026-08-16 episode audio",
+      "source_url": "https://www.ner.gov.tw/Program/Episode/26082614525049926/",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "既有候選複查；搜尋索引註明聲音素材由卑促會頻道提供，不能延伸為第三方再利用許可。",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "subject": "2013祖先的歌影片版本關聯",
+      "prior_candidate": "_1yk21_ds_w",
+      "verified_video": "8-K2-758grs",
+      "related_video": "kChfHd6X4tU",
+      "notes": "前輪候選本輪直接頁無法取得，不能判定同一影片或失效；新核實的2013版本另列，不刪原候選。兩發布說明互相一致不代表獨立語言學證據。"
+    },
+    {
+      "subject": "AT000155-002分類矛盾複驗",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MAMI04MG",
+      "notes": "既有R08/R21已記錄排灣族欄位與知本群描述衝突；本輪原頁仍同，十張圖皆標僅限公開瀏覽，不重複新增或作核定服飾證據。"
+    }
+  ],
+  "checkpoint": {
+    "queries": [
+      "祖先的歌 桑布伊 官方完整版",
+      "lrengaw 知本 詞典",
+      "llengaw 南王",
+      "卑南族凱旋歌 教育廣播電臺"
+    ],
+    "new_video_ids": [
+      "8-K2-758grs"
+    ],
+    "existing_video_ids": [
+      "kChfHd6X4tU"
+    ],
+    "candidate_video_ids": [
+      "_1yk21_ds_w"
+    ],
+    "candidate_sources": [
+      {
+        "source_url": "https://www.ner.gov.tw/Program/Episode/26052212413981775/",
+        "source_identifier": "26052212413981775",
+        "title": "部落歌聲背後 那段被遺忘的歷史",
+        "date": "2026-05-22",
+        "evidence_status": "public_search_index_only",
+        "summary": "以歷史研究者訪談介紹凱旋歌與護鄉兵歷史；未核讀節目全文或聽辨音訊。",
+        "publication_status": "review_required",
+        "ai_training_status": "not_cleared"
+      },
+      {
+        "source_url": "https://www.ner.gov.tw/Program/Episode/26082614525049926/",
+        "source_identifier": "26082614525049926",
+        "date": "2026-08-16",
+        "evidence_status": "existing_candidate_search_index_rechecked",
+        "notes": "原頁仍僅框架，搜尋摘要可讀，不轉正式紀錄。"
+      }
+    ]
+  },
+  "open_questions": [
+    "兩個正式祖先的歌MV內容及剪輯等同性、個別授權及歌詞語言獨立核驗。",
+    "例17e原始線上辭典語別及真人發音；南王llengaw與知本lrengaw詞典仍待查。",
+    "教育廣播電臺兩集完整公開節目大綱與錄音權利。",
+    "西群2026年詞表個別下載。"
+  ]
+}
