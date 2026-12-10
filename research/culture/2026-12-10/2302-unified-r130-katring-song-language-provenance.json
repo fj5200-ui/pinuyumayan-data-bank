@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE-R130 / CULTURE-YT-R74",
+  "research_date": "2026-12-10",
+  "base_commit": "8ecf41ddb142f56a42073885d2b66b756a784d4b",
+  "records": [
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "clothing-ntm-AT3515-teldap",
+      "category": "clothing",
+      "title": "男子後敞褲",
+      "institution": "國立臺灣博物館／數位典藏國家型科技計畫",
+      "source_url": "https://content.teldap.tw/main/dc_detail.php?dc_id=20254",
+      "source_identifier": "AT3515",
+      "record_type": "museum_object_reference",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1990年入藏（來源記載）",
+      "context": "成年男性服飾",
+      "summary": "歷史目錄使用katin，記錄雙片長方形構造、腰部與腿部固定帶。來源地域欄列南王里；不由此確定語別或現行正字。",
+      "evidence_status": "catalog_text_read_images_not_observed",
+      "notes": "原館對應頁未能取得；目錄權限欄僅列典藏單位，未明示重製授權。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "clothing-shungye-M103200",
+      "category": "clothing",
+      "title": "綁褲",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=882&lang=zh-tw",
+      "source_identifier": "M103200",
+      "record_type": "museum_object_reference",
+      "tribes": [],
+      "period": "1980年代初製作，1995年入藏（館方記載）",
+      "context": "賓朗村製作來源；具體部落待核",
+      "summary": "館方以katring命名，記載雙片織布、綠腰帶及膝下與踝部固定繩，提供與歷史katin目錄對照的結構證據。",
+      "evidence_status": "institution_page_text_read_image_not_observed",
+      "notes": "不將賓朗村直接指定為單一部落或語別；原圖與描述授權待查。"
+    },
+    {
+      "source_checked_on": "2026-12-10",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "songs-yt-kChfHd6X4tU",
+      "category": "songs",
+      "title": "桑布伊 Sangpuy 【祖先的歌 tu senay na temuwamuwan】 Official MV",
+      "institution": "Sangpuy Official",
+      "source_url": "https://www.youtube.com/watch?v=kChfHd6X4tU",
+      "source_identifier": "kChfHd6X4tU",
+      "record_type": "youtube_video_reference",
+      "video_id": "kChfHd6X4tU",
+      "canonical_url": "https://www.youtube.com/watch?v=kChfHd6X4tU",
+      "channel_name": "Sangpuy Official",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@sangpuyofficial2954",
+      "published_at": "2020-03-27",
+      "duration_seconds": null,
+      "tribes": [],
+      "period": "2012年專輯發行；2020年影片上傳",
+      "context": "卡大地布生活意象；跨部落流傳古調之當代編曲",
+      "summary": "官方發布說明將作品定位為傳統歌謠的現代編曲，並提醒傳唱語詞未必屬卑南語，應分開記錄文化傳承歸屬、歌詞語言與編曲錄音版本。",
+      "evidence_status": "publisher_description_and_oembed_read_not_played",
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "available": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "notes": "編曲鍾興民；發布者描述歌詞可能接近排灣語但不等於語言學確認。不得用作已驗證卑南語語料。未保存歌詞。2013年另上傳版本僅列候選，尚未核對內容。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "AT3515 catalog text",
+      "source_url": "https://content.teldap.tw/main/dc_detail.php?dc_id=20254",
+      "status": "pending",
+      "evidence": "權限欄僅列典藏單位",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "AT3515 digital objects",
+      "source_url": "https://content.teldap.tw/main/dc_detail.php?dc_id=20254",
+      "status": "pending",
+      "evidence": "頁面有兩個圖片連結，未明示個別授權",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "M103200 text",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=882&lang=zh-tw",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "M103200 image",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=882&lang=zh-tw",
+      "status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "kChfHd6X4tU video",
+      "source_url": "https://www.youtube.com/watch?v=kChfHd6X4tU",
+      "status": "pending",
+      "evidence": "官方發布列製作及編曲資訊，未確認個別再利用授權",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "subject": "歌謠文化歸屬與歌詞語言分開",
+      "source_url": "https://www.youtube.com/watch?v=kChfHd6X4tU",
+      "notes": "官方編按明示歌詞語言不可直接歸入卑南語；保存為跨部落傳唱文化與當代編曲索引，語別維持null。"
+    }
+  ],
+  "open_questions": [
+    "AT3515原館現行頁及逐圖權利；M103200個別圖片權利及實穿證據。",
+    "2013候選影片 _1yk21_ds_w 與2020官方MV之版本差異、語言學互證及個別授權。",
+    "國立教育廣播電臺2026-08-16凱旋歌節目 https://www.ner.gov.tw/Program/Episode/26082614525049926/ ：搜尋索引可見大綱，直接頁僅取得標題及頁框，尚待完整內容。"
+  ],
+  "checkpoint": {
+    "queries": [
+      "卑南族2026歌謠",
+      "桑布伊 祖先的歌 官方MV",
+      "katin katring 後敞褲"
+    ],
+    "existing_video_ids": [
+      "XdFsWy4HmBM",
+      "nUMdVe80alA",
+      "0c5suwtHQes",
+      "RkBkNOFsinU",
+      "CYQ2QAbBVmY",
+      "3nDb0EbHVyA",
+      "XajqPXdNIuA",
+      "CuJbS92psQc"
+    ],
+    "new_video_ids": [
+      "kChfHd6X4tU"
+    ],
+    "candidate_video_ids": [
+      "_1yk21_ds_w"
+    ]
+  }
+}
