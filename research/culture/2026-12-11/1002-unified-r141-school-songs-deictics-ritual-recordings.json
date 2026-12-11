@@ -438,6 +438,10 @@
     {
       "subject": "歷史影音統計",
       "notes": "本輪僅以GitHub精確識別碼搜尋及固定版本樹狀清單確認增量；因避免額外主機負載未全庫重新解析，歷史總數與metadata_access嚴格口徑差異未結案。"
+    },
+    {
+      "subject": "R141補充清冊稽核",
+      "notes": "提交初稿後Z1資源降至安全範圍，實際完成一次低優先級隔離清冊解析，依inventory_audit列固定版本與統計口徑；此前未全庫解析的說明保留為當時狀態。"
     }
   ],
   "open_questions": [
@@ -480,5 +484,20 @@
         "status": "search_only_pending"
       }
     ]
+  },
+  "inventory_audit": {
+    "audited_at": "2026-12-11T10:04:28+08:00",
+    "audited_commit": "928c2e1f91249adb0fa86c4f6260c63793bc304d",
+    "research_json_files": 265,
+    "parse_errors": 0,
+    "scope": "research/**/*.json top-level records arrays; valid 11-character video_id first, otherwise canonical_url or source_url matching YouTube watch/short link; exclude checkpoint-only entries, nested references and root records; unique by video ID",
+    "unique_youtube_ids_in_scope": 242,
+    "metadata_access_boolean_true_unique_ids": 174,
+    "metadata_access_boolean_true_rows": 179,
+    "ids_without_direct_true_in_scope": 68,
+    "record_type_exact_youtube_video_unique_ids": 18,
+    "record_type_exact_youtube_video_rows": 18,
+    "interpretation": "242 includes research candidates and reference records; not a verified formal video count. 174 is a strict reproducible field-based count, not a license or playback count. 68 may include older evidence fields, candidates, and unverified records; do not mark them all missing or failed. Historical 234 estimate is not directly comparable. This audit adds no media and changes no past rows.",
+    "next": "Normalize historical evidence status mapping by reviewing original evidence fields, never infer playback or license; compare baseline using identical audit rule before reporting cumulative deltas."
   }
 }
