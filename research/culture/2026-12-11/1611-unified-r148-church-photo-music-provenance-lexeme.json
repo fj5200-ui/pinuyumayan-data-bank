@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R148",
+  "base_commit": "ca8369e0423d3bc06d34b04de49777376b201e8f",
+  "records": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "period": null,
+      "tribes": [],
+      "id": "yt-fq6OfbMq8aE",
+      "category": "songs",
+      "title": "思鄉情切 卑南歌手改編歌謠感動無數人－民視新聞",
+      "institution": "民視新聞網 Formosa TV News network",
+      "source_url": "https://www.youtube.com/watch?v=fq6OfbMq8aE",
+      "source_identifier": "fq6OfbMq8aE",
+      "record_type": "youtube_video",
+      "summary": "報導題材為卑南族歌手將傳統歌謠重新編作以表達思鄉；未確認曲目、歌手所屬部落、演唱語別、原曲或個別權利。",
+      "context": "當代歌謠改編報導",
+      "evidence_status": "metadata_verified",
+      "notes": "公開搜尋索引有日期與短描述；Z1正常公開中繼資料HTTP 200。未播放。",
+      "video_id": "fq6OfbMq8aE",
+      "canonical_url": "https://www.youtube.com/watch?v=fq6OfbMq8aE",
+      "channel_id": null,
+      "channel_name": "民視新聞網 Formosa TV News network",
+      "channel_url": "https://www.youtube.com/@FTV_News",
+      "published_at": "2016-12-04",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠改編",
+        "知本歌謠"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "metadata_access": true,
+      "checked_at": "2026-12-11T16:10:54.160862+08:00",
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "民視新聞網（發布者，非權利人核定）",
+      "third_party_rights": "原曲、改作、錄音、表演、肖像、文化使用限制待核",
+      "license_status": "pending",
+      "allowed_use": "僅公開來源最小索引及正常連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "PDM",
+      "dialect": null,
+      "period": "1956-12-08",
+      "tribes": [
+        "知本"
+      ],
+      "id": "C-TCMB-635695",
+      "category": "clothing",
+      "title": "知本天主堂落成典禮著傳統服飾的卑南族婦女",
+      "institution": "國家文化記憶庫／國立東華大學人文社會科學院大眾史學研究中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=635695&indexCode=Culture_Event",
+      "source_identifier": "635695",
+      "record_type": "historical_photo_index",
+      "context": "知本天主堂落成及歌舞活動；部落欄為活動地域，個別表演者歸屬未核",
+      "summary": "館方記載1956年12月8日教堂落成時有著傳統服飾的婦女歌舞演出。提供歷史實穿研究來源；不據文字判定裙、胸兜、花環結構或身分。",
+      "evidence_status": "source_text_verified",
+      "notes": "來源頁代表圖像第1張標PDM，描述文字CC BY 3.0 TW +；點擊原圖失敗，未目視。攝影者、公共領域判定依據及文化與肖像權待核。",
+      "visual_observed": false
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": "建和、西群",
+      "period": null,
+      "tribes": [],
+      "id": "PYL-HUNTING-RAWA-JW-WEST-R148",
+      "category": "language",
+      "title": "建和與西群卑南語獵物詞條16-08比較",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-41建和卑南語.pdf#page=37",
+      "source_identifier": "ILRDF:41:2026:16-08;40:2022:16-08",
+      "record_type": "comparative_language_evidence",
+      "context": "接續R146狩獵詞彙比較；以相同詞條編號對照，不等同同年版本",
+      "summary": "建和2026年第37頁與西群2022年第25頁均列rawa為獵物（統稱），兩者皆中級。文字抽取有跨列重複，原始頁圖版取得失敗；保留待複驗，不推定語義及實際發音完全相同。",
+      "evidence_status": "source_text_verified",
+      "notes": "兩份PDF文字已讀；頁面截圖均失敗。西群2026原檔未取得，未完成真人聽辨。",
+      "related_sources": [
+        "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=25"
+      ],
+      "audio_observed": false
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "period": "2021-02-14",
+      "tribes": [
+        "南王",
+        "知本"
+      ],
+      "id": "H-IPCF-20210214183408054-R148",
+      "category": "history",
+      "title": "歡慶春節 普悠瑪歡唱音樂之父陸森寶創作曲",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.ipcf.org.tw/zh-/News/Detail?newsId=20210214183408054",
+      "source_identifier": "20210214183408054",
+      "record_type": "source_index_supplement",
+      "context": "補證R147影音UICTXw6o1tc；部落欄是作品及報導脈絡，非演唱者逐人確認",
+      "summary": "機構公開搜尋索引提供2021年2月14日報導日期及三首作品脈絡：神職晉鐸紀念歌曲、散步歌、互助社之歌。可補證作品異名和1972年知本晉鐸歷史；尚未直接開啟文章或核對影片逐曲時間碼。",
+      "evidence_status": "source_index_verified",
+      "notes": "兩個正常官方頁路徑直開失敗。只保存來源連結、短摘要及曲目名稱，不保存原歌詞或完整原文。與R147影片為候選關聯，未驗證播放器video_id。",
+      "related_video_id": "UICTXw6o1tc",
+      "audio_observed": false
+    }
+  ],
+  "rights_audit": [
+    {
+      "record_id": "yt-fq6OfbMq8aE",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=fq6OfbMq8aE",
+      "original_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "公開中繼資料不含授權或嵌入欄位"
+    },
+    {
+      "record_id": "C-TCMB-635695",
+      "asset_type": "description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=635695&indexCode=Culture_Event",
+      "original_license": "CC BY 3.0 TW +",
+      "license_status": "explicit_label",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原頁描述引用欄，撰寫者盧詩雨"
+    },
+    {
+      "record_id": "C-TCMB-635695",
+      "asset_type": "photo_1",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=635695&indexCode=Culture_Event",
+      "original_license": "PDM",
+      "license_status": "public_domain_mark_pending_review",
+      "license_uri": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原頁第1張數位物件標記；非授權，原圖未取得"
+    },
+    {
+      "record_id": "PYL-HUNTING-RAWA-JW-WEST-R148",
+      "asset_type": "wordlist_text_jianhe",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-41建和卑南語.pdf#page=37",
+      "original_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "個別再利用權利未取得"
+    },
+    {
+      "record_id": "PYL-HUNTING-RAWA-JW-WEST-R148",
+      "asset_type": "wordlist_text_west",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=25",
+      "original_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "個別再利用權利未取得"
+    },
+    {
+      "record_id": "H-IPCF-20210214183408054-R148",
+      "asset_type": "article_text",
+      "source_url": "https://www.ipcf.org.tw/zh-/News/Detail?newsId=20210214183408054",
+      "original_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "機構搜尋索引可讀；直開失敗，未取得個別授權"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "R147去重",
+      "note": "UICTXw6o1tc已存在R147正式研究紀錄，本輪重新取得中繼資料但不重複建檔；只新增機構文章來源候選。"
+    }
+  ],
+  "checkpoint": {
+    "school_series": {
+      "metadata_verified_counts": [
+        13,
+        12,
+        13
+      ],
+      "total_counts": [
+        13,
+        12,
+        13
+      ],
+      "basis": "R146及R147已存紀錄，未重新核驗38部"
+    },
+    "dedup": "精確GitHub搜尋、根索引及R145-R147 records回讀；非全庫掃描。M0904322、dacm201401_sr08及師大119首出版來源已存在，未重複新增。",
+    "root_blob_before": "f69fb492e8e9d957f77669c98a3a24c8ca4f5e86"
+  },
+  "open_questions": [
+    "635695原照片與PDM判定依據、文化與肖像權",
+    "兩份詞表圖版與西群2026版原檔",
+    "民視影音個別授權與演唱語別",
+    "原文會報導直接原頁及影音關聯、各曲獨立權利"
+  ]
+}
