@@ -5883,5 +5883,27 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "C-NMP-20010200024",
+    "category": "clothing",
+    "title": "女子長裙（館藏題名）／工作圍裙",
+    "institution": "國立臺灣史前文化博物館",
+    "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRM1MLMW",
+    "record_type": "museum_object",
+    "summary": "2001年委託南王曾修花製作的年長婦女工作圍裙；館方記錄黑底、桃紅腰頭、白繫帶及對稱刺繡。與20010200023為不同藏品。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "20010200024",
+    "year": "2001",
+    "indigenous_term": "sukun",
+    "text_license": "CC BY（原館版本未明）",
+    "media_license": "CC BY-NC（原館三圖，版本未明）",
+    "notes": "TCMB 16000004138原始連結已確認對應本件，轉載文字CC BY 3.0 TW+、數位物件CC BY-NC 3.0 TW+，不推及原館個別圖檔版本。見R154對R52物件關聯修正。原圖與實穿未核。",
+    "source_checked_on": "2026-12-11",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
