@@ -5927,5 +5927,27 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-267801",
+    "category": "history",
+    "title": "187-194_卑南族_焦點座談會",
+    "institution": "總統府原住民族歷史正義與轉型正義委員會",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=267801&indexCode=Culture_Media",
+    "record_type": "oral_history_collection",
+    "summary": "2018年下賓朗座談會館藏介紹涉及過往語言政策、教育及世代間族語傳承。僅核讀目錄，未觀看原始影音，不推定每位參與者語別。",
+    "tribes": [
+      "下賓朗"
+    ],
+    "source_identifier": "267801",
+    "year": "2018",
+    "indigenous_term": null,
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC-ND 3.0 TW +",
+    "notes": "原轉會語言小組為影音創作者。描述文字作者未列；只保存公開最小書目及原創摘要。個人證詞、肖像及文化權利待核。",
+    "source_checked_on": "2026-12-12",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
