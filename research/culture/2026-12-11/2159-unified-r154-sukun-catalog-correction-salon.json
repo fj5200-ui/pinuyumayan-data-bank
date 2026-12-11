@@ -1,0 +1,325 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R154",
+  "base_commit": "23610bec3e0cb0aee0d1d45566c650f65f0dd7e8",
+  "root_baseline_sha": "875ec54a9201b8489ef6f2bc8e10ea53cb1dbd13",
+  "records": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-NMP-20010200024",
+      "category": "clothing",
+      "title": "女子長裙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRM1MLMW",
+      "source_identifier": "20010200024",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2001委製",
+      "context": "年長婦女工作圍裙 sukun",
+      "summary": "2001年委製自曾修花；館方描述黑底、桃紅腰頭、白繫帶及九道對稱刺繡。此件有三張圖，與20010200023六張圖的館藏不同。",
+      "evidence_status": "source_text_verified_images_unavailable",
+      "text_license": "CC BY (version unknown)",
+      "media_license": "CC BY-NC (version unknown)",
+      "notes": "16000004138原始資料連結已點開，明確對應20010200024；轉載授權版本只適用該頁。",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000004138&indexCode=MOCCOLLECTIONS"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-Bf_-bLmaQU4",
+      "category": "songs",
+      "title": "【給年輕人的話】對偶歌之—卑南族南王部落傳統歌謠之旅",
+      "institution": "國科會人文沙龍計畫",
+      "source_url": "https://www.youtube.com/watch?v=Bf_-bLmaQU4",
+      "source_identifier": "Bf_-bLmaQU4",
+      "record_type": "youtube_lecture_related",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2025-12-04",
+      "context": "傳統歌謠教育講座相關影音",
+      "summary": "講座相關發布，討論南王歌謠對偶與文化傳承；與2025年8月完整講座有主題關聯，不認定為相同錄音或剪輯版本。",
+      "evidence_status": "metadata_verified",
+      "text_license": null,
+      "media_license": null,
+      "notes": "Z1 21:57:57 HTTP 200; 個別授權及內容未核。",
+      "video_id": "Bf_-bLmaQU4",
+      "canonical_url": "https://www.youtube.com/watch?v=Bf_-bLmaQU4",
+      "channel_name": "國科會人文沙龍計畫",
+      "channel_url": "https://www.youtube.com/@nstcsalon",
+      "channel_id": null,
+      "published_at": "2025-12-04",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "年祭",
+        "南王",
+        "傳統歌謠"
+      ],
+      "playlist": null,
+      "related_sources": [
+        "https://www.nstc.gov.tw/folksonomy/detail/d6d0bea3-85b7-40a8-8f13-3008782030f9?l=ch",
+        "https://www.youtube.com/watch?v=3nDb0EbHVyA"
+      ],
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "allowed_use": "公開來源索引；其他用途待查",
+      "third_party_rights": null,
+      "culture_permission": "not_cleared"
+    }
+  ],
+  "candidate_records": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-TCMB-268642-CANDIDATE",
+      "category": "clothing",
+      "title": "初鹿尾蕃頭目的盛裝",
+      "institution": "國立臺東生活美學館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=268642&indexCode=Culture_Object",
+      "source_identifier": "268642",
+      "record_type": "historical_photo_catalog_candidate",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "period": "1931-06-28出版；拍攝日未知",
+      "context": "歷史身分服飾",
+      "summary": "公開館藏索引記載初鹿頭目盛裝照，收錄於1931年出版寫真集。保留歷史原題，不以單件推廣至所有部落。",
+      "evidence_status": "public_source_search_index_only",
+      "text_license": "CC0 (indexed label)",
+      "media_license": "CC BY-NC 3.0 TW + (indexed label)",
+      "notes": "原頁及原圖未取得；署名描述楊宇真、數位物件勝山吉作，待原頁複驗。"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "research/culture/2026-12-07/1655-unified-r52-apron-shawl-song-rights.json / C004",
+      "issue": "R52把16000004138（20010200024）誤連至20010200023，並將2001委製與曾修花署名套至23。",
+      "replacement": "16000004138點選原始資料連結明示20010200024。16000004137的原始資料連結目標RNO=MjAwMTAyMDAwMjM%3D解碼為20010200023，點選失敗但同網址原館頁本輪已讀且文字及六圖一致。23製作者及年份仍未知；24才有2001委製及曾修花記載。兩組轉載權利各自保存，不推及原館逐張精確版本。",
+      "sources": [
+        "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjM%3D&SYSUID=16",
+        "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRM1MLMW",
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000004137&indexCode=MOCCOLLECTIONS",
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000004138&indexCode=MOCCOLLECTIONS"
+      ],
+      "root_status": "C004根索引本來未載年份或製作者，無需覆寫"
+    }
+  ],
+  "evidence_updates": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "20043000054",
+      "prior_batch": "R20",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MSMZMHMA",
+      "visual_observed": true,
+      "worn_observed": false,
+      "preview_count": 2,
+      "preview_urls": [
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20043000054_0001.jpg",
+        "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20043000054_0002.jpg"
+      ],
+      "notes": "既有R20正反縮圖複驗；前深色、背格紋、兩側繩帶；非實穿，不能判定實際交叉方式。另兩圖讀取失敗。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "16000004137 description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004137&indexCode=MOCCOLLECTIONS",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "license_version": "3.0",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "creator": null,
+      "license_status": "source_label_confirmed_scope_pending",
+      "notes": "轉載引用；授權人文化部典藏網"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "16000004137 digital object group",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004137&indexCode=MOCCOLLECTIONS",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "license_version": "3.0",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "creator": null,
+      "license_status": "source_label_confirmed_scope_pending",
+      "notes": "六圖所在轉載頁，逐圖原館版本仍未知"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "16000004138 description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004138&indexCode=MOCCOLLECTIONS",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "license_version": "3.0",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "creator": null,
+      "license_status": "source_label_confirmed_scope_pending",
+      "notes": "R52既有授權標示，修正物件關聯"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "16000004138 digital object group",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004138&indexCode=MOCCOLLECTIONS",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "license_version": "3.0",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "creator": null,
+      "license_status": "source_label_confirmed_scope_pending",
+      "notes": "R52既有授權標示，修正物件關聯"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "20010200024 description",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRM1MLMW",
+      "original_license": "CC BY",
+      "license_uri": null,
+      "license_version": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "creator": null,
+      "license_status": "pending",
+      "notes": "原館版本未知"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "20010200024 image 1",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRM1MLMW",
+      "original_license": "CC BY-NC",
+      "license_uri": null,
+      "license_version": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "creator": null,
+      "license_status": "pending",
+      "notes": "原館逐圖標示，版本未知，圖像未取得"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "20010200024 image 2",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRM1MLMW",
+      "original_license": "CC BY-NC",
+      "license_uri": null,
+      "license_version": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "creator": null,
+      "license_status": "pending",
+      "notes": "原館逐圖標示，版本未知，圖像未取得"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "20010200024 image 3",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRM1MLMW",
+      "original_license": "CC BY-NC",
+      "license_uri": null,
+      "license_version": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "creator": null,
+      "license_status": "pending",
+      "notes": "原館逐圖標示，版本未知，圖像未取得"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "Bf_-bLmaQU4",
+      "source_url": "https://www.youtube.com/watch?v=Bf_-bLmaQU4",
+      "original_license": null,
+      "license_uri": null,
+      "license_version": null,
+      "badge_source_uri": null,
+      "creator": null,
+      "license_status": "pending",
+      "notes": "中繼資料不等於授權"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "268642 description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=268642&indexCode=Culture_Object",
+      "original_license": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_version": "1.0",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "creator": "楊宇真",
+      "license_status": "source_label_confirmed_scope_pending",
+      "notes": "搜尋索引標示；原頁未核"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "268642 digital object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=268642&indexCode=Culture_Object",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "license_version": "3.0",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "creator": "勝山吉作",
+      "license_status": "source_label_confirmed_scope_pending",
+      "notes": "搜尋索引標示；原頁未核"
+    }
+  ],
+  "open_questions": [
+    "20010200024三張原圖、兩件圍裙的實穿及原館逐張精確授權待核。",
+    "268642原始照片及直接典藏頁待查；出版年非拍攝年。",
+    "Bf_-bLmaQU4逐筆授權、嵌入、實際語別及是否剪輯自完整版待核。"
+  ],
+  "checkpoint": {
+    "new_video_ids": [
+      "Bf_-bLmaQU4"
+    ],
+    "dedup_existing_video_ids": [
+      "riTplPA3TOs",
+      "GHPoJmOG8qY",
+      "N5XayQyJeA4",
+      "3nDb0EbHVyA",
+      "gKQELG5EJjo",
+      "u9Fzk67bpRI",
+      "50SNFGSk7DQ"
+    ],
+    "new_root_records": 0,
+    "reason": "獨立研究先保留；根索引另按CAS驗證才追加。"
+  }
+}
