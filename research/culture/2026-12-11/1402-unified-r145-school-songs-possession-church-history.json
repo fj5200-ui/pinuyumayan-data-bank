@@ -1,0 +1,461 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R145",
+  "base_commit": "d857cf79d64ecc89e3274b81962abade8ad84ff4",
+  "records": [
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-acPaW8mSpnY",
+      "category": "songs",
+      "title": "4.花環實小歌謠集(三)懷念的金曲 temabang ku piyalaudr思故鄉",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=acPaW8mSpnY",
+      "source_identifier": "acPaW8mSpnY",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "第三冊第04項，部落欄僅發布脈絡",
+      "summary": "1958年作品；關聯國家文化記憶庫307626；原作品語言、書寫及演唱版本分開。",
+      "evidence_status": "metadata_verified",
+      "notes": "原始觀看頁讀取失敗；Z1公開中繼資料核驗成功，未播放或辨讀。",
+      "video_id": "acPaW8mSpnY",
+      "canonical_url": "https://www.youtube.com/watch?v=acPaW8mSpnY",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠",
+        "陸森寶"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GGMz1jm3KtB2pThnky1g2uN",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T14:01:22.568129+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "陸森寶詞曲（教材目錄候選）",
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像、文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開研究索引與來源連結；未核准嵌入、重製、改作、商用、公開再發布或訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-edpVGblp5O4",
+      "category": "songs",
+      "title": "7.花環實小歌謠集(三)懷念的金曲  marepanauwa ta driya再見大家",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=edpVGblp5O4",
+      "source_identifier": "edpVGblp5O4",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "第三冊第07項，部落欄僅發布脈絡",
+      "summary": "臺東大學南王問候教材第14項提供同形告別用語；徐睿楷文章另記卡帶題名出嫁留言，錄音等同性未核。",
+      "evidence_status": "metadata_verified",
+      "notes": "原始觀看頁讀取失敗；Z1公開中繼資料核驗成功，未播放或辨讀。",
+      "video_id": "edpVGblp5O4",
+      "canonical_url": "https://www.youtube.com/watch?v=edpVGblp5O4",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠",
+        "陸森寶"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GGMz1jm3KtB2pThnky1g2uN",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T14:01:22.830660+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "陸森寶詞曲（教材目錄候選）",
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像、文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開研究索引與來源連結；未核准嵌入、重製、改作、商用、公開再發布或訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-h2rWarKvLow",
+      "category": "songs",
+      "title": "9.花環實小歌謠集(三)懷念的金曲 pakasemangal dra temuwamuwan頌祭祖先",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=h2rWarKvLow",
+      "source_identifier": "h2rWarKvLow",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "第三冊第09項，部落欄僅發布脈絡",
+      "summary": "徐睿楷記載1957或1958創作，孫大川2008年文獻連結1958年部落事件；跨語言及錄音版本分開。祭儀使用限制另核。",
+      "evidence_status": "metadata_verified",
+      "notes": "原始觀看頁讀取失敗；Z1公開中繼資料核驗成功，未播放或辨讀。",
+      "video_id": "h2rWarKvLow",
+      "canonical_url": "https://www.youtube.com/watch?v=h2rWarKvLow",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠",
+        "陸森寶"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GGMz1jm3KtB2pThnky1g2uN",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-02",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T14:01:23.066156+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "陸森寶詞曲（教材目錄候選）",
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像、文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開研究索引與來源連結；未核准嵌入、重製、改作、商用、公開再發布或訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-NANWANG-FAREWELL-POSSESSION-R145",
+      "category": "language",
+      "title": "南王告別語與親屬領屬結構補證",
+      "institution": "國立臺東大學原住民族學生資源中心；中央研究院語言學研究所",
+      "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128334.php",
+      "source_identifier": "r145:nttu-128334:14:sinica-1652",
+      "record_type": "comparative_language_evidence",
+      "tribes": [],
+      "dialect": "南王、知本（依文獻原標籤）；泰安僅記文獻比較",
+      "context": "既有來源新增歌名對照及原始PDF圖版核驗",
+      "summary": "臺東大學問候教材第14項確認 marepanauwa ta driya 為告別用語，音檔待上傳；第13項提供semangalan的見面語境，支持R142需保留語境差異。鄧芳青中研院週報1652期第1至2頁圖版顯示南王與知本在親屬領屬形式、單複數使用範圍不同；不能據共同中文義項套用同一語法。",
+      "evidence_status": "text_and_pdf_page_verified",
+      "notes": "既有R03/R49及NTTU來源不重複計為新原始文獻；本筆為圖版與題名關聯補證。未直接聽辨；不推定temuwamuwan構詞。",
+      "related_sources": [
+        "https://newsletter.sinica.edu.tw/reviews/file/file/144/14445.pdf#page=1",
+        "https://newsletter.sinica.edu.tw/reviews/file/file/144/14445.pdf#page=2"
+      ],
+      "visual_observed": false,
+      "audio_observed": false,
+      "pdf_pages_verified": [
+        1,
+        2
+      ]
+    },
+    {
+      "period": "2008-12",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "H-NCCU-SUN-BALIWAKES-2008-R145",
+      "category": "history",
+      "title": "身教大師 BaLiwakes（陸森寶）——他的人格、教養與時代",
+      "institution": "國立政治大學；台灣文學學報",
+      "source_url": "https://chinese.nccu.edu.tw/upload/36/doc/3543/013-03-%E5%AD%AB%E5%A4%A7%E5%B7%9D.pdf",
+      "source_identifier": "NCCU:013-03-孫大川",
+      "record_type": "academic_article",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "台灣文學學報第13期，93–150頁，印刷頁131（PDF第39頁）",
+      "summary": "孫大川將陸森寶作品置於戰後社會變遷與部落歷史中，記述頌祭祖先與1958年部落事件的關聯，並以思故鄉與美麗的稻穗說明戰時親人離散的創作背景。與徐睿楷2014年作品版本研究比較，區分創作年代異說及後續錄音。",
+      "evidence_status": "source_text_and_pdf_page_verified",
+      "notes": "僅保存書目與原創短摘要，不重製歌詞、祭儀內容或全文。",
+      "related_sources": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/201"
+      ],
+      "pdf_pages_verified": [
+        39
+      ]
+    },
+    {
+      "period": "1972-03-21",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "id": "H-TCMB-635568",
+      "category": "history",
+      "title": "1972年曾建次與洪源成晉鐸典禮歌舞表演",
+      "institution": "國立東華大學人文社會科學院大眾史學研究中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=635568&indexCode=Culture_Event",
+      "source_identifier": "635568",
+      "record_type": "historical_photo_catalog",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "context": "知本天主堂歷史活動；地點非表演者歸屬",
+      "summary": "館方記載知本天主堂晉鐸活動與陸森寶為此創作神職晉鐸，描述歌舞及服飾可供歷史比較；表演者部落及衣飾結構尚需實照核定。",
+      "evidence_status": "catalog_text_and_rights_verified",
+      "notes": "原始圖片連結讀取失敗，未目視；攝影者、肖像及文化權利待核。",
+      "description_author": "盧詩雨",
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "period": "1962-07-16",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "PDM",
+      "id": "H-TCMB-551491",
+      "category": "history",
+      "title": "知本天主堂公教青年館落成紀念的留影",
+      "institution": "國立東華大學人文社會科學院大眾史學研究中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551491&indexCode=Culture_Event",
+      "source_identifier": "551491",
+      "record_type": "historical_photo_catalog",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "context": "知本天主堂歷史活動；地點非表演者歸屬",
+      "summary": "館方記載1950年代青年會所中斷，1962年新青年館成立與1968年拆除，提供會所制度及音樂紀念作品研究線索。",
+      "evidence_status": "catalog_text_and_rights_verified",
+      "notes": "原始圖片連結讀取失敗，未目視；攝影者、肖像及文化權利待核。",
+      "description_author": "莫崢",
+      "visual_observed": false,
+      "audio_observed": false
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "acPaW8mSpnY",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=acPaW8mSpnY",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "公開中繼資料沒有個別授權或嵌入欄位。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "edpVGblp5O4",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=edpVGblp5O4",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "公開中繼資料沒有個別授權或嵌入欄位。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "h2rWarKvLow",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=h2rWarKvLow",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "公開中繼資料沒有個別授權或嵌入欄位。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "635568-description",
+      "asset_type": "description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=635568&indexCode=Culture_Event",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "license_mark_observed",
+      "attribution": "盧詩雨；國立東華大學人文社會科學院大眾史學研究中心",
+      "evidence": "館藏引用資訊；數位物件及描述文字分別標示。PDM為標記，不是授權；其他權利待核。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "635568-digital_object",
+      "asset_type": "digital_object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=635568&indexCode=Culture_Event",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "license_mark_observed",
+      "attribution": "國立東華大學人文社會科學院大眾史學研究中心；攝影者未確認",
+      "evidence": "館藏引用資訊；數位物件及描述文字分別標示。PDM為標記，不是授權；其他權利待核。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "551491-description",
+      "asset_type": "description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551491&indexCode=Culture_Event",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "license_mark_observed",
+      "attribution": "莫崢；國立東華大學人文社會科學院大眾史學研究中心",
+      "evidence": "館藏引用資訊；數位物件及描述文字分別標示。PDM為標記，不是授權；其他權利待核。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "551491-digital_object",
+      "asset_type": "digital_object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551491&indexCode=Culture_Event",
+      "original_license": "PDM",
+      "license_uri": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "public_domain_mark_observed",
+      "attribution": "國立東華大學人文社會科學院大眾史學研究中心；攝影者未確認",
+      "evidence": "館藏引用資訊；數位物件及描述文字分別標示。PDM為標記，不是授權；其他權利待核。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "NTTU-128334",
+      "asset_type": "text",
+      "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128334.php",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "未取得適用個別再利用的開放授權。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "SINICA-1652",
+      "asset_type": "text",
+      "source_url": "https://newsletter.sinica.edu.tw/reviews/file/file/144/14445.pdf",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "未取得適用個別再利用的開放授權。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "NCCU-SUN-2008",
+      "asset_type": "text",
+      "source_url": "https://chinese.nccu.edu.tw/upload/36/doc/3543/013-03-%E5%AD%AB%E5%A4%A7%E5%B7%9D.pdf",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "未取得適用個別再利用的開放授權。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "subject": "頌祭祖先版本關係",
+      "evidence_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/201",
+      "summary": "徐睿楷第18期記載1957與1958兩個創作年代說法、1961年吳花枝主唱錄音及1968年阿美族版本；校歌教材題名與其他版本原名不同，不合併錄音。",
+      "status": "version_relation_candidate"
+    },
+    {
+      "subject": "慶賀歌名稱關聯",
+      "evidence_url": "https://www.youtube.com/watch?v=UICTXw6o1tc",
+      "summary": "原視描述中的慶賀歌有宗教歷史背景，但與第三冊同中文題名的作品是否同曲待辨，僅候選。"
+    }
+  ],
+  "checkpoint": {
+    "school_series": {
+      "metadata_verified_counts": [
+        13,
+        12,
+        11
+      ],
+      "total_counts": [
+        13,
+        12,
+        13
+      ],
+      "pending_third": [
+        "meM1WDyvyhA",
+        "3hfRSFMAHJw"
+      ]
+    },
+    "new_discovery_candidates": [
+      {
+        "video_id": "UICTXw6o1tc",
+        "url": "https://www.youtube.com/watch?v=UICTXw6o1tc",
+        "title": "歡慶春節 普悠瑪歡唱音樂之父陸森寶創作曲",
+        "channel": "原住民族文化事業基金會",
+        "published_at": "2021-02-14",
+        "license_status": "pending"
+      },
+      {
+        "video_id": "cMjOiatblpw",
+        "url": "https://www.youtube.com/watch?v=cMjOiatblpw",
+        "title": "影響卑南族世代的音樂教育家─陳實與陸森寶",
+        "channel": "原視 TITV+",
+        "published_at": "2024-11-17",
+        "license_status": "pending"
+      }
+    ],
+    "dedup": "精確ID搜尋及命中研究檔records回讀；三部影音僅在checkpoint；635568、551491、身教大師及兩個新候選ID未見命中；根索引266筆未見相同。未全庫掃描。",
+    "root_blob": "651e16bb6d502cee30afca2bc496b4d549fb851e"
+  },
+  "open_questions": [
+    "原始YouTube觀看頁及個別授權、嵌入、演唱語別",
+    "兩件照片原圖目視及肖像文化權利",
+    "西群2026年原始詞表",
+    "歷史影音欄位68項分類",
+    "S3音訊合法取得及直接聽辨"
+  ]
+}
