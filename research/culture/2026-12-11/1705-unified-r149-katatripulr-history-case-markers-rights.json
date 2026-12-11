@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R149",
+  "base_commit": "3009e11e05e6f203f474269f3af97a187933c2c5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "id": "yt-VfQAMtkWtho",
+      "category": "history",
+      "title": "第八季Kai試英雄之全民IN原_EP02 卑南族篇",
+      "institution": "原視 TITV+",
+      "source_url": "https://www.youtube.com/watch?v=VfQAMtkWtho",
+      "source_identifier": "VfQAMtkWtho",
+      "record_type": "youtube_video",
+      "context": "文化教育綜藝；公開節目介紹涉及建和、南王、泰安、利嘉",
+      "summary": "節目以文化問答與跨部落家庭文化學習為題；節目介紹列出四部落關聯，非實際族語或文化內容核驗。",
+      "evidence_status": "metadata_verified",
+      "notes": "Z1公開中繼資料HTTP 200；原始觀看頁不可讀；發布說明搜尋索引可讀。",
+      "video_id": "VfQAMtkWtho",
+      "canonical_url": "https://www.youtube.com/watch?v=VfQAMtkWtho",
+      "channel_id": null,
+      "channel_name": "原視 TITV+",
+      "channel_url": "https://www.youtube.com/@titv8932",
+      "published_at": "2026-08-14",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "卡地布",
+        "文化"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "metadata_access": true,
+      "checked_at": "2026-12-11T17:04:43.161909+08:00",
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原視 TITV+（發布者）",
+      "third_party_rights": "音樂、表演、肖像、文化內容待核",
+      "license_status": "pending",
+      "allowed_use": "公開最小來源索引；未核准嵌入、重製、商用、改作、再發布、AI訓練"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "1950年代初期（館方描述）",
+      "id": "H-TCMB-551472",
+      "category": "history",
+      "title": "知本卑南族祖靈屋",
+      "institution": "國家文化記憶庫／國立東華大學大眾史學研究中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551472&indexCode=Culture_Place",
+      "source_identifier": "551472",
+      "record_type": "historical_photo_index",
+      "context": "戰後宗教與聚落歷史；只保留公開書目索引",
+      "summary": "館藏描述提供戰後祖靈屋與教堂建設的歷史關聯；與其他研究的土地交易日期及遷建、延續情形須區分，不作全部祖靈屋消失的結論。",
+      "evidence_status": "source_text_verified",
+      "notes": "撰寫者莫崢；原圖連結讀取失敗。未目視，未保存地理座標、限制文化內容或原始媒體。",
+      "visual_observed": false,
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=20041216000003&indexCode=BOCH_CountryCulture_12",
+        "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=Wen-Te-24_20120111_20121218104104_20210119100347..pdf&Siteid=530167135246736660&fd=ResearcherPublication#page=9"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "OGDL 1.0",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": null,
+      "id": "H-BOCH-20041216000003",
+      "category": "history",
+      "title": "知本天主堂",
+      "institution": "文化部文化資產局／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20041216000003&indexCode=BOCH_CountryCulture_12",
+      "source_identifier": "20041216000003",
+      "record_type": "heritage_registry_index",
+      "context": "歷史建築及宗教教育",
+      "summary": "歷史建築登錄資料記載教堂1956年12月8日啟用及後續教育與文化裝飾。館載購地日期與551472不同；不據圖騰裝飾推定單一部落服飾。",
+      "evidence_status": "source_text_verified",
+      "notes": "館載1954年10月23日購地，551472載1955年10月8日；事件是否相同待核。原圖未目視。",
+      "visual_observed": false
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": null,
+      "period": "2017",
+      "id": "H-CHEN-2017-DOI-0006",
+      "category": "history",
+      "title": "隱藏的神恩：神恩復興運動（聖神同禱會）在卑南族天主教發展之研究",
+      "institution": "中央研究院民族學研究所／考古人類學刊",
+      "source_url": "https://doi.org/10.6152/jaa.2017.6.0006",
+      "source_identifier": "10.6152/jaa.2017.6.0006",
+      "record_type": "journal_article",
+      "context": "宗教與社會關係研究",
+      "summary": "陳文德討論當代卑南族教會個人宗教實踐與群體倫理的關係。本文匿名處理研究對象，不推測其身分或特定聚落。",
+      "evidence_status": "abstract_text_verified",
+      "notes": "第86期，原PDF頁139–182；國圖書目末頁181，版本差異待核。PDF圖版擷取失敗，權利未確認。",
+      "related_sources": [
+        "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22A17017502%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": "利嘉田野語料（不概括西群）",
+      "period": "2023",
+      "id": "PYL-JIANG-2023-P21-CASE-R149",
+      "category": "language",
+      "title": "利嘉卑南語名詞格標記與句法功能補證",
+      "institution": "《語言學論叢》／江豪文",
+      "source_url": "https://ccj.pku.edu.cn/Article/DownLoad?id=520145026719813&type=ArticleFile#page=2",
+      "source_identifier": "520145026719813:印刷頁21:表1",
+      "record_type": "comparative_language_evidence",
+      "context": "PYL05 格位、PYL06 語態；R11/R28既有來源的不同證據位置",
+      "summary": "表1區分單數人稱名詞、連類複數、有定和無定普通名詞。單數人稱名詞的主語及施語標記不同，連類複數與有定普通名詞則可同形。句法功能不宜只據格標記決定。",
+      "evidence_status": "pdf_text_verified_image_unavailable",
+      "notes": "印刷頁21，PDF第2頁；原圖擷取失敗。未重新複製整張表，不推廣至其他語別；真人音訊未取得。",
+      "audio_observed": false
+    }
+  ],
+  "rights_audit": [
+    {
+      "record_id": "yt-VfQAMtkWtho",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=VfQAMtkWtho",
+      "original_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "oEmbed型公開中繼資料無license/embeddable；非播放證據"
+    },
+    {
+      "record_id": "H-TCMB-551472",
+      "asset_type": "description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551472&indexCode=Culture_Place",
+      "original_license": "CC BY 3.0 TW +",
+      "license_status": "explicit_label",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原頁描述引用欄；莫崢"
+    },
+    {
+      "record_id": "H-TCMB-551472",
+      "asset_type": "photo",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551472&indexCode=Culture_Place",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_status": "explicit_label",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原頁數位物件引用欄，原圖未取得"
+    },
+    {
+      "record_id": "H-BOCH-20041216000003",
+      "asset_type": "description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20041216000003&indexCode=BOCH_CountryCulture_12",
+      "original_license": "OGDL 1.0",
+      "license_status": "explicit_label",
+      "license_uri": "https://data.gov.tw/license",
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原頁內容描述引用欄；國家文化資產網"
+    },
+    {
+      "record_id": "H-BOCH-20041216000003",
+      "asset_type": "media",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20041216000003&indexCode=BOCH_CountryCulture_12",
+      "original_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原頁數位物件引用欄"
+    },
+    {
+      "record_id": "H-CHEN-2017-DOI-0006",
+      "asset_type": "article",
+      "source_url": "https://doi.org/10.6152/jaa.2017.6.0006",
+      "original_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "公開摘要不等同授權"
+    },
+    {
+      "record_id": "PYL-JIANG-2023-P21-CASE-R149",
+      "asset_type": "article",
+      "source_url": "https://ccj.pku.edu.cn/Article/DownLoad?id=520145026719813&type=ArticleFile#page=2",
+      "original_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "既有來源補證，未取得個別再利用授權"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "知本宗教史",
+      "note": "551472與20041216000003土地交易日期不同，不能直接視為同事件。2011陳文德研究第9、17 PDF頁指出部分祖靈屋遷建、歲時祭儀延續及1990年代復振，與館藏描述需分層比較；不將拆除解讀為全部傳統斷絕。",
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=Wen-Te-24_20120111_20121218104104_20210119100347..pdf&Siteid=530167135246736660&fd=ResearcherPublication#page=9"
+    },
+    {
+      "topic": "人稱與格位",
+      "note": "既有R11/R28研究的印刷頁21補證，不新增同一文獻來源、不將學術語別直接等同現行認證四語別。"
+    }
+  ],
+  "checkpoint": {
+    "school_series": {
+      "metadata_verified": 38,
+      "total": 38,
+      "rights_review": "pending"
+    },
+    "video_candidates_reviewed": [
+      "MrHhHJluRRw",
+      "kQJSnGwTCpc",
+      "6iQiKtBKx9g",
+      "kEYCIZqPke0",
+      "Q25IR0hqjAY",
+      "50SNFGSk7DQ",
+      "ivVnYPk3Of0",
+      "eJTqBatgkuo",
+      "nmIhFRuBngw",
+      "EPxudzKMgLE",
+      "VfQAMtkWtho"
+    ],
+    "existing_reference_hits": 10,
+    "new_metadata_verified": 1,
+    "method": "GitHub精確搜尋；前10有既有引用，不重複建檔；未逐一分類正式或候選"
+  },
+  "open_questions": [
+    "祖靈屋與教堂用地歷史日期及不同建築事件辨別",
+    "個別YouTube授權與嵌入狀態",
+    "利嘉格標記原始圖版與真人語料複核",
+    "西群2026單一語別原檔"
+  ]
+}
