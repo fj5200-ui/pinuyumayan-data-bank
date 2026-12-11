@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R150",
+  "base_commit": "425dafd241cdbd5e86db3a6ed97d979eb477f9d3",
+  "root_baseline_sha": "b85351868143005c9c9042bc5bdd82e2ad639e4d",
+  "records": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "period": "2015-05-15（題名日期）",
+      "id": "yt-UgW7kohxiSk",
+      "category": "history",
+      "title": "利嘉人返發祥地祭祖 記錄文史傳子孫 2015-05-15 Pinuyumayan TITV 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=UgW7kohxiSk",
+      "source_identifier": "UgW7kohxiSk",
+      "record_type": "youtube_video",
+      "context": "部落尋根與歷史傳承；不保存限制性祭儀細節",
+      "summary": "原始發布題名與既有事典的2015年尋根活動記載相符；尚未確認具體活動內容及實際使用語別。",
+      "evidence_status": "metadata_verified",
+      "notes": "公開搜尋及Z1中繼資料HTTP 200；原始觀看頁讀取失敗；GitHub精確搜尋無結果，仍可能有未索引歷史檔。",
+      "video_id": "UgW7kohxiSk",
+      "canonical_url": "https://www.youtube.com/watch?v=UgW7kohxiSk",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "利嘉",
+        "Likavung",
+        "卑南族",
+        "文化祭儀"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "discovery_source": "https://pinuyumayan.tw/collections/song-youtube-ugw7kohxisk",
+      "related_sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?id=11347"
+      ],
+      "checked_at": "2026-12-11T18:00:05.150745+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原住民族文化事業基金會（發布者）",
+      "third_party_rights": "表演、肖像、祭儀文化限制待核",
+      "license_status": "pending",
+      "allowed_use": "公開最小來源索引；未核准嵌入、重製、改作、商用、公開再發布或AI訓練"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "period": "2025-01-25（發稿）",
+      "id": "H-CNA-POSTWRITE-393405",
+      "category": "history",
+      "title": "「naruniruni na tawlriyulr 2025卑南族聯合年祭」年初四利嘉部落登場",
+      "institution": "中央社訊息平台（投稿稿件）",
+      "source_url": "https://www.cna.com.tw/postwrite/chi/393405",
+      "source_identifier": "393405",
+      "record_type": "public_release_index",
+      "context": "跨部落聯合年聚與各部落歲時祭儀分列",
+      "summary": "活動預告將1月18日歌謠音樂會與2月1日主場分開，並記載跨部落聯合活動的歷史與主題。預告不當作所有節目已實際舉行的證明。",
+      "evidence_status": "source_text_verified",
+      "notes": "同稿內有相對年份與發稿日期不一致；以明確日期及其他來源核對，參與清單未逐一核實。圖片未目視；發布權利待查。",
+      "related_sources": [
+        "https://news.ipcf.org.tw/147064",
+        "https://pinuyumayan.tw/collections/series-hfz-rfmispc"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": "西群",
+      "period": "2014-09-01",
+      "id": "PYL-XIQUN-2014-CASE-DEIXIS-R150",
+      "category": "language",
+      "title": "西群卑南語2014高中句型教材：格位與指示詞圖版補證",
+      "institution": "原住民族語言學習補充教材／原語會認證教材入口",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/40_senior_book.pdf",
+      "source_identifier": "40_senior_book.pdf#pp3,7",
+      "record_type": "language_evidence_supplement",
+      "context": "對照R149利嘉格位研究；不將地方田野語法概括為全部西群",
+      "summary": "第3及第7頁圖版核對指示形式與格標記。教材把名詞標記按主格、受格、屬格簡列，而R149利嘉語法研究另按名詞類型、定指與句法位置細分。兩套描述層級須並存。",
+      "evidence_status": "source_page_image_verified",
+      "notes": "已目視印刷頁3及7；未取得第6及10頁圖版。僅保存來源索引與分析摘要，不複製完整教材、例句或原始圖片。未聽辨。",
+      "pages": [
+        3,
+        7
+      ],
+      "visual_observed": true,
+      "audio_observed": false,
+      "related_sources": [
+        "https://ccj.pku.edu.cn/Article/DownLoad?id=520145026719813&type=ArticleFile#page=2"
+      ]
+    }
+  ],
+  "rights_records": [
+    {
+      "asset_id": "yt-UgW7kohxiSk",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=UgW7kohxiSk",
+      "original_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "H-CNA-POSTWRITE-393405",
+      "asset_type": "text",
+      "source_url": "https://www.cna.com.tw/postwrite/chi/393405",
+      "original_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "H-CNA-POSTWRITE-393405",
+      "asset_type": "images",
+      "source_url": "https://www.cna.com.tw/postwrite/chi/393405",
+      "original_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "PYL-XIQUN-2014-CASE-DEIXIS-R150",
+      "asset_type": "text",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/40_senior_book.pdf",
+      "original_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "H-TCMB-272058",
+      "asset_type": "text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272058&indexCode=Culture_Object",
+      "original_license": "CC0",
+      "attribution": "劉莒安",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "existing_label_reverified",
+      "notes": "既有來源權利複驗，非新增館藏或完整清權",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "H-TCMB-272058",
+      "asset_type": "digital_object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272058&indexCode=Culture_Object",
+      "original_license": "CC0",
+      "attribution": "郭俊麟",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "existing_label_reverified",
+      "notes": "既有來源權利複驗，非新增館藏或完整清權",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "H-TCMB-272365",
+      "asset_type": "text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272365&indexCode=Culture_Object",
+      "original_license": "CC0",
+      "attribution": "劉莒安",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "existing_label_reverified",
+      "notes": "既有來源權利複驗，非新增館藏或完整清權",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "H-TCMB-272365",
+      "asset_type": "digital_object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272365&indexCode=Culture_Object",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "attribution": "吳光婷、陳羿如",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "existing_label_reverified",
+      "notes": "既有來源權利複驗，非新增館藏或完整清權",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?id=11347",
+      "subject": "利嘉歷史年序",
+      "summary": "既有事典1930年淨水場條目同時寫明治19年，年代不相容；不直接擇一。2015年尋根活動記載與本輪影片題名交叉支持，實際內容與日期仍須原始報導或部落資料。1952年祭儀停辦等為事典敘述，不能據以推定所有家族文化停止。"
+    },
+    {
+      "source_url": "https://www.cna.com.tw/postwrite/chi/393405",
+      "subject": "聯合年聚時間",
+      "summary": "1月18日音樂會與2月1日主場分列；2025年1月25日稿件同時出現明年字樣，不將其當2026年活動。"
+    }
+  ],
+  "open_questions": [
+    "西群2026年原始詞表仍未取得",
+    "利嘉歷史年代原檔及活動報導全文",
+    "YouTube個別授權、嵌入狀態與播放核驗",
+    "S3真人音文對照"
+  ],
+  "checkpoint": {
+    "youtube_checked": [
+      "UgW7kohxiSk"
+    ],
+    "historical_hits": [
+      "ICAGzRlMZ2M",
+      "wQFx9B3Ut8w",
+      "WIfX46vcS9A",
+      "Q25IR0hqjAY"
+    ],
+    "root_index_update": "none; research supplement and reference sources only"
+  }
+}
