@@ -1,0 +1,417 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R142-YT-R86",
+  "base_commit": "7eeaae046700ed75c6026e3ddbbb88b87c090226",
+  "records": [
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-a7Uo0X6Y260",
+      "category": "songs",
+      "title": "7.花環實小歌謠集(一)讓我們來唱唱歌  isuwa lra i alialian朋友在哪裡I",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=a7Uo0X6Y260",
+      "source_identifier": "a7Uo0X6Y260",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "花環實小歌謠教材第1冊第7項；部落欄表示發布脈絡非演唱者歸屬",
+      "summary": "與第二版本yj-NvepWmnA建立題名關聯，未確認演唱、歌詞或錄音等同性。",
+      "evidence_status": "metadata_verified",
+      "notes": "Z1公開中繼資料HTTP 200；原始觀看頁無法直接核讀；未播放。",
+      "video_id": "a7Uo0X6Y260",
+      "canonical_url": "https://www.youtube.com/watch?v=a7Uo0X6Y260",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GF2cLgbiWdADD-yGq86iADy",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-01",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T10:57:54.031619+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": null,
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引及正常來源連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-IBv0LR5gvyU",
+      "category": "songs",
+      "title": "6.花環實小歌謠集(三)懷念的金曲 masangala ta慶賀歌",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=IBv0LR5gvyU",
+      "source_identifier": "IBv0LR5gvyU",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "花環實小歌謠教材第3冊第6項；部落欄表示發布脈絡非演唱者歸屬",
+      "summary": "文化教育演唱版本；不將同名慶賀歌一律視為神職晉鐸作品。",
+      "evidence_status": "metadata_verified",
+      "notes": "Z1公開中繼資料HTTP 200；原始觀看頁無法直接核讀；未播放。",
+      "video_id": "IBv0LR5gvyU",
+      "canonical_url": "https://www.youtube.com/watch?v=IBv0LR5gvyU",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GGMz1jm3KtB2pThnky1g2uN",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T10:57:54.309326+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "陸森寶（公開教材目錄署名候選，未核原片完整說明）",
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引及正常來源連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-ErtxHid1rdA",
+      "category": "songs",
+      "title": "5.花環實小歌謠集(三)懷念的金曲 kayta kureayawa散步歌",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=ErtxHid1rdA",
+      "source_identifier": "ErtxHid1rdA",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "花環實小歌謠教材第3冊第5項；部落欄表示發布脈絡非演唱者歸屬",
+      "summary": "學校演唱版本，與陸森寶散步歌研究文獻建立作品候選關聯；實際編曲與錄音未驗。",
+      "evidence_status": "metadata_verified",
+      "notes": "Z1公開中繼資料HTTP 200；原始觀看頁無法直接核讀；未播放。",
+      "video_id": "ErtxHid1rdA",
+      "canonical_url": "https://www.youtube.com/watch?v=ErtxHid1rdA",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GGMz1jm3KtB2pThnky1g2uN",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T10:57:54.597665+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "陸森寶（公開教材目錄及學術文獻作品署名，未核原片完整說明）",
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引及正常來源連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-NANWANG-SEMANGAL-CONTEXT-R142",
+      "category": "language",
+      "title": "南王 semangal、semangalan 與慶賀語境補證",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=73",
+      "source_identifier": "nanwang-semangal-29-05-34-35-r142",
+      "record_type": "lexeme_context_comparison",
+      "tribes": [],
+      "dialect": "南王",
+      "context": "情緒、致謝、祝賀及包含式代詞",
+      "summary": "早期詞表第73頁原始圖版顯示semangal用於高興及快樂；2022及2026詞表索引文字亦支持高興。早期及2022詞表致謝列為semangalan。族語E樂園過年會話的搜尋索引顯示祝賀、致謝與慶祝語境，動態原頁未完整顯示會話。另目視早期第6頁：ta/tayta包含式、mi/mimi/maymi排除式。歌名masangala ta不是已完成構詞分析，不直接當成semangalan同義詞。",
+      "evidence_status": "partial_pdf_visual_verified",
+      "notes": "第73、6頁目視；第91頁及2022、2026新版PDF圖版未取得；高級指南第32頁圖版亦失敗。未聽辨；來源詞彙為研究補證非完整語料搬運。",
+      "sources": [
+        {
+          "url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=73",
+          "visual_verified": true,
+          "rows": [
+            "29-05",
+            "29-09"
+          ]
+        },
+        {
+          "url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=6",
+          "visual_verified": true,
+          "rows": [
+            "02-13",
+            "02-14"
+          ]
+        },
+        {
+          "url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=91",
+          "visual_verified": false,
+          "rows": [
+            "34-35"
+          ],
+          "access": "search_text"
+        },
+        {
+          "url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-38南王卑南語.pdf#page=41",
+          "visual_verified": false,
+          "access": "search_text"
+        },
+        {
+          "url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-38南王卑南語.pdf#page=51",
+          "visual_verified": false,
+          "access": "search_text"
+        },
+        {
+          "url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-38南王卑南語(1).pdf#page=59",
+          "visual_verified": false,
+          "access": "search_text"
+        },
+        {
+          "url": "https://web.klokah.tw/extension/con_practice/index.php?d=38&l=20&view=dialogue",
+          "access": "search_index_and_dynamic_page_shell",
+          "asset_license_status": "specific_scope_pending"
+        },
+        {
+          "url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=34",
+          "access": "search_text",
+          "visual_verified": false
+        }
+      ],
+      "audio_observed": false
+    },
+    {
+      "period": "1958",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "id": "SONG-TCMB-307626",
+      "category": "songs",
+      "title": "陸森寶創作歌曲〈思故鄉〉",
+      "institution": "臺東縣政府文化處／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=307626&indexCode=Culture_Object",
+      "source_identifier": "307626",
+      "record_type": "manuscript_catalog_reference",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "當代歌謠手稿、故鄉與部落記憶",
+      "summary": "館方記載作品以卑南語創作，書寫方式採日文；陸賢文提供中文譯意。須將作品語言、書寫系統、描述語言與後續錄音語言分開。學術文獻另列1958年作品及歷史題名。未直接目視手稿。",
+      "evidence_status": "source_page_read",
+      "notes": "原頁資料使用語言標中文，不能據此判斷原歌為中文；2017臺東民間手稿圖錄第239頁。創作者陸森寶、貢獻者陸賢文、撰寫者林子賢。文化及其他權利待核。",
+      "visual_observed": false,
+      "audio_observed": false,
+      "related_sources": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/201"
+      ]
+    },
+    {
+      "period": "2014-12",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "SONG-IHC-201-LU-VERSIONS-R142",
+      "category": "songs",
+      "title": "陸森寶音樂的傳唱、出版與流變",
+      "institution": "原住民族委員會《原住民族文獻》",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/201",
+      "source_identifier": "IHC-EJournalCat-201",
+      "record_type": "research_article_reference",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "歌謠作品與錄音版本史",
+      "summary": "徐睿楷第18期研究指出散步歌為男女對唱創作，年代有1951、1953及1950年代末不同說法；另述阿美語演唱改編與當代版本。作品表指出我們都是一家人為1979年作品，曲作者另列高子洋（高飛龍）；與R138教材建立待核作品署名補證。思故鄉列1958年。",
+      "evidence_status": "source_page_read",
+      "notes": "原文作品表與錄音版本史支持候選關聯；不將學校版與歷史唱片合併；不保存歌詞、原圖、樂譜或錄音。權利待核。",
+      "audio_observed": false
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "a7Uo0X6Y260",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=a7Uo0X6Y260",
+      "original_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "公開中繼資料無個別授權及embeddable欄位；觀看頁未取得。"
+    },
+    {
+      "asset_id": "IBv0LR5gvyU",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=IBv0LR5gvyU",
+      "original_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "公開中繼資料無個別授權及embeddable欄位；觀看頁未取得。"
+    },
+    {
+      "asset_id": "ErtxHid1rdA",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=ErtxHid1rdA",
+      "original_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "公開中繼資料無個別授權及embeddable欄位；觀看頁未取得。"
+    },
+    {
+      "asset_id": "307626-text",
+      "asset_type": "description_text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=307626&indexCode=Culture_Object",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "林子賢／臺東縣政府文化處／國家文化記憶庫",
+      "evidence": "原頁內容描述引用資訊",
+      "license_status": "explicit_license_label_review_required",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "307626-media",
+      "asset_type": "digital_object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=307626&indexCode=Culture_Object",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "陸森寶／貢獻者陸賢文／臺東縣政府文化處／國家文化記憶庫",
+      "evidence": "原頁數位物件引用資訊；未目視手稿",
+      "license_status": "explicit_license_label_review_required",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "IHC-EJournalCat-201-text",
+      "asset_type": "article_text",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/201",
+      "original_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "未取得個別開放授權"
+    }
+  ],
+  "corrections": [
+    "R138《我們都是一家人》教材與徐睿楷作品表的1979年及高子洋曲作者署名作候選補證；不能據作品表直接核定學校錄音權利。",
+    "思故鄉館方描述指出卑南語創作與日文書寫方式，資料使用語言欄中文另列，不把原歌等同中文或日語創作。",
+    "R141嚴格統計基準242個唯一ID及174個直接true。本輪3個ID搜尋未見既有正式record，其中1個只在checkpoint；未重新全庫掃描，不把增量推算當本輪全庫重算。"
+  ],
+  "checkpoint": {
+    "school_song_book_1": {
+      "verified_items_from_prior_and_current": 13,
+      "total": 13,
+      "pending": []
+    },
+    "school_song_book_2": {
+      "verified_items_from_prior": 12,
+      "total": 12
+    },
+    "school_song_book_3": {
+      "verified_items_from_current": 2,
+      "total": 13,
+      "verified_orders": [
+        5,
+        6
+      ],
+      "discovery_pages": [
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01",
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-02"
+      ],
+      "pending_known_ids": [
+        "acPaW8mSpnY",
+        "edpVGblp5O4",
+        "kEosXzbHjnk",
+        "h2rWarKvLow",
+        "meM1WDyvyhA",
+        "PwGsfg9Yc9I",
+        "3hfRSFMAHJw",
+        "bwe3HtEeiHI"
+      ],
+      "notes": "待核候選不計正式紀錄；第一卷1–3需重新取得完整目錄。"
+    }
+  },
+  "open_questions": [
+    "歌謠實際語別、時長、發布日期及個別授權；原片播放與聲音未核。",
+    "semangal詞族及masangala構詞、四語別差異與真人音文；2026圖版未取得。",
+    "思故鄉原手稿目視、原詞及各錄音版本獨立權利。",
+    "歷史68個無直接true欄位的影音證據映射仍未完成。"
+  ],
+  "dedup": {
+    "method": "以GitHub精確識別碼/題名搜尋並讀取a7Uo0X6Y260全部4個命中檔案的records陣列；未另作全庫掃描",
+    "root_index_blob": "651e16bb6d502cee30afca2bc496b4d549fb851e",
+    "results": "a7Uo0X6Y260四個歷史checkpoint命中，無records命中；IBv0LR5gvyU、ErtxHid1rdA、307626、IHC文章201及題名搜尋無命中。"
+  }
+}
