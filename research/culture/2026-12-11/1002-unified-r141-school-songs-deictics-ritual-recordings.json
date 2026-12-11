@@ -1,0 +1,484 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R141-YT-R85",
+  "base_commit": "1384859994406140fdf265d8c5bb1e0ba091d0a6",
+  "records": [
+    {
+      "period": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-6ZPZNtojV5Q",
+      "category": "songs",
+      "title": "4.花環實小歌謠集(一)讓我們來唱唱歌  tulatulaw白鷺鷥之歌",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=6ZPZNtojV5Q",
+      "source_identifier": "6ZPZNtojV5Q",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "南王花環實小歌謠教材（一）",
+      "summary": "白鷺鷥教材，與R140四語別教材題名可比較；不判定錄音等同。",
+      "evidence_status": "metadata_verified",
+      "notes": "公開中繼資料200；觀看頁讀取未成功，未實際播放或聽辨。",
+      "video_id": "6ZPZNtojV5Q",
+      "canonical_url": "https://www.youtube.com/watch?v=6ZPZNtojV5Q",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "讓我們來唱唱歌"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GF2cLgbiWdADD-yGq86iADy",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-01",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T10:01:40.867597+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": null,
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引與正常連結；嵌入、重製、改作、商用、公開再利用及AI訓練未核准"
+    },
+    {
+      "period": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-iPCH2SXR8_U",
+      "category": "songs",
+      "title": "5.花環實小歌謠集(一)讓我們來唱唱歌  muka ku kadru我去了那邊",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=iPCH2SXR8_U",
+      "source_identifier": "iPCH2SXR8_U",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "南王花環實小歌謠教材（一）",
+      "summary": "移動及遠指詞語境；另有詞表補證。",
+      "evidence_status": "metadata_verified",
+      "notes": "公開中繼資料200；觀看頁讀取未成功，未實際播放或聽辨。",
+      "video_id": "iPCH2SXR8_U",
+      "canonical_url": "https://www.youtube.com/watch?v=iPCH2SXR8_U",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "讓我們來唱唱歌"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GF2cLgbiWdADD-yGq86iADy",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-01",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T10:01:41.107131+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": null,
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引與正常連結；嵌入、重製、改作、商用、公開再利用及AI訓練未核准"
+    },
+    {
+      "period": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-DDB0sQ7dqbY",
+      "category": "songs",
+      "title": "6.花環實小歌謠集(一)讓我們來唱唱歌  uwadrimutr捉鬼歌",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=DDB0sQ7dqbY",
+      "source_identifier": "DDB0sQ7dqbY",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "南王花環實小歌謠教材（一）",
+      "summary": "遊戲歌題名；不確認玩法、歌詞或祭儀用途。",
+      "evidence_status": "metadata_verified",
+      "notes": "公開中繼資料200；觀看頁讀取未成功，未實際播放或聽辨。",
+      "video_id": "DDB0sQ7dqbY",
+      "canonical_url": "https://www.youtube.com/watch?v=DDB0sQ7dqbY",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "讓我們來唱唱歌"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GF2cLgbiWdADD-yGq86iADy",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-01",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T10:01:41.352107+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": null,
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引與正常連結；嵌入、重製、改作、商用、公開再利用及AI訓練未核准"
+    },
+    {
+      "period": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-NANWANG-DEICTIC-KADRU-R141",
+      "category": "language",
+      "title": "南王遠近指示詞及移動詞的歷年詞表補證",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=6",
+      "source_identifier": "nanwang-02-16-19-kadru-2022-2026",
+      "record_type": "lexeme_comparison",
+      "tribes": [],
+      "dialect": "南王",
+      "context": "教材muka ku kadru題名及指示詞",
+      "summary": "早期詞表第6頁圖版確認：idru/idrunu/idriyu指那個；idri/idrini指這個；kadri/kadrini指這裡；kadru/kadriyu指那裡。2022及2026詞表主詞形一致保留部分省略形式。移動詞muka lra與muka lla有歷史及新版文字證據；未確認完整歌名語法或演唱。",
+      "evidence_status": "partial_pdf_visual_verified",
+      "notes": "早期第6頁已目視；第59頁及2022、2026圖版未取得，文字抽取跨列混入。權利待核。",
+      "sources": [
+        {
+          "url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=6",
+          "visual_verified": true,
+          "rows": [
+            "02-16",
+            "02-17",
+            "02-18",
+            "02-19"
+          ]
+        },
+        {
+          "url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=59",
+          "visual_verified": false,
+          "rows": [
+            "25-48"
+          ]
+        },
+        {
+          "url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-38南王卑南語.pdf#page=4",
+          "visual_verified": false,
+          "rows": [
+            "02-16",
+            "02-17",
+            "02-18",
+            "02-19"
+          ]
+        },
+        {
+          "url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-38南王卑南語(1).pdf#page=5",
+          "visual_verified": false,
+          "rows": [
+            "02-16",
+            "02-17",
+            "02-18",
+            "02-19"
+          ]
+        },
+        {
+          "url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-38南王卑南語(1).pdf#page=48",
+          "visual_verified": false,
+          "rows": [
+            "25-48"
+          ]
+        }
+      ],
+      "audio_observed": false
+    },
+    {
+      "period": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": null,
+      "media_license": null,
+      "id": "SONG-TMI-M0904315",
+      "category": "songs",
+      "title": "南王卑南族年祭Temilatiraw歌舞",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/946f66a234b0fc2de778c1e8f779f5b7",
+      "source_identifier": "M0904315",
+      "record_type": "music_catalog_reference",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "年祭歌舞歷史錄音",
+      "summary": "館方記錄陸森寶演唱、呂炳川錄音；題名Temilatiraw與描述Temiratiraw不一致，保留兩形並待核。",
+      "evidence_status": "source_page_read_audio_unverified",
+      "notes": "採集地南王；無個別授權證明，不保存原音、歌詞或樂譜；舞蹈與文化資格未實際驗證。",
+      "audio_observed": false,
+      "visual_observed": false
+    },
+    {
+      "period": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": null,
+      "media_license": null,
+      "id": "SONG-TMI-M0904167",
+      "category": "songs",
+      "title": "卑南鄉賓朗村卑南族年祭之歌",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e8097f2ad02a51e1ea8e4329af2d0fa8",
+      "source_identifier": "M0904167",
+      "record_type": "music_catalog_reference",
+      "tribes": [],
+      "dialect": null,
+      "context": "年祭歌謠歷史錄音",
+      "summary": "館方分類為儀式音樂，記錄呂炳川錄音；題名指賓朗村而採集地欄為南王里，未據此認定部落或語別。",
+      "evidence_status": "source_page_read_conflicting_location",
+      "notes": "題名與採集地衝突；描述涉及Pairairaw類型，不等同確認特定唱詞、曲目或儀式資格。無個別授權。",
+      "audio_observed": false,
+      "visual_observed": false,
+      "related_catalog": [
+        "M0904166",
+        "M0904315"
+      ]
+    },
+    {
+      "period": "1983-12-31",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "id": "H-TCMB-275040",
+      "category": "history",
+      "title": "南王老人會長陸森寶新年祝辭",
+      "institution": "臺東縣政府文化處／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=275040&indexCode=Culture_Object",
+      "source_identifier": "275040",
+      "record_type": "manuscript_catalog_reference",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "南王長者與青年文化傳承",
+      "summary": "館方記錄1983年年底陸森寶向南王青年提出勉勵及新年期許。手稿語言為中文；不視為族語語料或錄音。",
+      "evidence_status": "source_page_read",
+      "notes": "林子賢撰寫描述，陸森寶創作，陸賢文貢獻；臺東民間手稿圖錄2017頁181。原始手稿未目視；保留原授權標示，不解除文化及第三方權利審查。",
+      "visual_observed": false
+    }
+  ],
+  "rights_evidence": [
+    {
+      "asset_id": "yt-6ZPZNtojV5Q",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=6ZPZNtojV5Q",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11"
+    },
+    {
+      "asset_id": "yt-iPCH2SXR8_U",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=iPCH2SXR8_U",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11"
+    },
+    {
+      "asset_id": "yt-DDB0sQ7dqbY",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=DDB0sQ7dqbY",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11"
+    },
+    {
+      "asset_id": "M0904315:description",
+      "asset_type": "description",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/946f66a234b0fc2de778c1e8f779f5b7",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "M0904315:recording",
+      "asset_type": "recording",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/946f66a234b0fc2de778c1e8f779f5b7",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "M0904167:description",
+      "asset_type": "description",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e8097f2ad02a51e1ea8e4329af2d0fa8",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "M0904167:recording",
+      "asset_type": "recording",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e8097f2ad02a51e1ea8e4329af2d0fa8",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "275040:description",
+      "asset_type": "description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=275040&indexCode=Culture_Object",
+      "license_raw": "CC BY 3.0 TW +",
+      "license_status": "explicit_label_review_required",
+      "license_version": "3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "林子賢",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "館方引用資訊；僅該資產，不延伸其他作品；原始數位物件與文化權利仍待核。"
+    },
+    {
+      "asset_id": "275040:digital_object",
+      "asset_type": "digital_object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=275040&indexCode=Culture_Object",
+      "license_raw": "CC BY-NC 3.0 TW +",
+      "license_status": "explicit_label_review_required",
+      "license_version": "3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "陸森寶；陸賢文（貢獻者）",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "館方引用資訊；僅該資產，不延伸其他作品；原始數位物件與文化權利仍待核。"
+    }
+  ],
+  "corrections": [
+    {
+      "subject": "歷史影音統計",
+      "notes": "本輪僅以GitHub精確識別碼搜尋及固定版本樹狀清單確認增量；因避免額外主機負載未全庫重新解析，歷史總數與metadata_access嚴格口徑差異未結案。"
+    }
+  ],
+  "open_questions": [
+    "M0904167題名與採集地不一致",
+    "M0904315題名與描述拼寫差異",
+    "南王詞表新版圖版及muka完整句法",
+    "影音個別授權與可嵌入狀態",
+    "M0000475捉迷藏之歌僅搜尋索引候選，原頁讀取失敗，不與捉鬼歌合併"
+  ],
+  "checkpoint": {
+    "school_song_book_1": {
+      "verified_items_from_prior_and_current": 12,
+      "total": 13,
+      "pending": [
+        {
+          "order": 7,
+          "video_id": "a7Uo0X6Y260"
+        }
+      ]
+    },
+    "school_song_book_3": {
+      "discovery_pages": [
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01",
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-02"
+      ],
+      "candidate_ids": [
+        "kEosXzbHjnk",
+        "h2rWarKvLow",
+        "meM1WDyvyhA",
+        "PwGsfg9Yc9I",
+        "3hfRSFMAHJw",
+        "bwe3HtEeiHI"
+      ],
+      "status": "公開搜尋索引候選，尚未本輪逐筆去重或核驗"
+    },
+    "other_candidates": [
+      {
+        "source_identifier": "M0000475",
+        "source_url": "https://openmuseum.tw/muse/digi_object/cdd732330c652970980fe1578cfbe285",
+        "status": "search_only_pending"
+      }
+    ]
+  }
+}
