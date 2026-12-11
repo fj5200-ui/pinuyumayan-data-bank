@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R159",
+  "base_commit": "9d25328dc5ef9f2b41395890a26731221f486644",
+  "root_baseline_sha": "693267a245bab4dd5081c973a3216caa04e762f2",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC0",
+      "media_license": "CC0",
+      "dialect": null,
+      "id": "H-TCMB-272056",
+      "category": "history",
+      "title": "阿里擺部落（A’lripay）",
+      "institution": "國立臺東生活美學館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272056&indexCode=Culture_Object",
+      "source_identifier": "272056",
+      "record_type": "regional_history_collection",
+      "tribes": [
+        "阿里擺"
+      ],
+      "period": "2018-06-01",
+      "context": "聚落歷史與名稱",
+      "summary": "館藏說明阿里擺與下賓朗同屬賓朗村但為不同部落，並記載阿里擺名稱的詞義。此為2018年資料，不作當代人口或邊界證明。",
+      "evidence_status": "source_text_and_rights_read",
+      "notes": "同名272363為不同館藏，描述文字同作者、數位物件不同作者及權利；不作完全獨立互證。未目視原圖。",
+      "visual_observed": false
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-ErJnROxiMhc",
+      "category": "history",
+      "title": "牽手回家!卑南\"瘋年聚\" 阿里擺部落超熱鬧 2018-04-10 Yami TITV 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=ErJnROxiMhc",
+      "source_identifier": "ErJnROxiMhc",
+      "record_type": "youtube_reference",
+      "tribes": [
+        "阿里擺"
+      ],
+      "period": "2018-04-06",
+      "context": "跨部落聯合年聚；非單一部落傳統歲時祭儀",
+      "summary": "原視描述2018年4月6日阿里擺主辦跨部落年聚；新聞題名標示Yami族語新聞，不能歸入卑南語平行語料。另有4月3日公開預告支持活動日期。",
+      "evidence_status": "metadata_verified",
+      "notes": "影片觀看頁未讀取，Z1中繼資料查詢成功；未聽辨實際語言。",
+      "video_id": "ErJnROxiMhc",
+      "canonical_url": "https://www.youtube.com/watch?v=ErJnROxiMhc",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2018-04-10",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "阿里擺",
+        "2018",
+        "聯合年祭"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "related_sources": [
+        "https://taiwandiginews.com.tw/?p=73202"
+      ],
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-12T03:02:42.027604+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "license_status": "pending",
+      "allowed_uses": {
+        "link": "research_index_candidate",
+        "embed": null,
+        "reproduction": null,
+        "adaptation": null,
+        "commercial": null,
+        "publication": null,
+        "ai_training": "not_cleared"
+      },
+      "open_questions": [
+        "時長、個別授權、嵌入、實際語言、文化與第三方權利"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": "初鹿卑南語（舊版原始表頭；現行西群名稱須另核版本）",
+      "id": "PYL-R159-CHULU-P40-17-09-10",
+      "category": "language",
+      "title": "舊版初鹿卑南語詞表：少年會所與少年年祭",
+      "institution": "原住民族語言研究發展基金會網站",
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_3.pdf#page=40",
+      "source_identifier": "lan5_3.pdf:p40:17-9-10",
+      "record_type": "lexical_evidence_crosscheck",
+      "tribes": [],
+      "period": null,
+      "context": "PYL16/17；歷史詞表補證",
+      "summary": "第40頁列trakuvan（少年會所）及vasivas（少年年祭）。兩詞已見既有文獻或R122下賓朗校方報導，本輪新增獨立教材頁碼證據，非新增詞彙。",
+      "evidence_status": "pdf_text_read_image_failed",
+      "notes": "截圖失敗，未聽辨。詞表原始標題為初鹿；不直接概括整個西群或將下賓朗活動詞形等同某語別。知本、建和舊版檔未找到少年會所精確搜尋命中，不能推論缺詞。",
+      "related_sources": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+        "https://epaper.nutn.edu.tw/newsreport-detail/4350"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "H-NEWS-73202",
+      "category": "history",
+      "title": "卑南族聯合年祭　「瘋年聚」族人回家歡聚",
+      "institution": "兩岸好報",
+      "source_url": "https://taiwandiginews.com.tw/?p=73202",
+      "source_identifier": "73202",
+      "record_type": "news_event_index",
+      "tribes": [
+        "阿里擺"
+      ],
+      "period": "2018-04-03",
+      "context": "年聚前活動預告",
+      "summary": "4月3日報導預告4月6日阿里擺年聚；主辦方區分跨部落團聚與傳統年祭。與原視4月10日報導分列；不將活動新聞人口統計當現況。",
+      "evidence_status": "public_text_read",
+      "notes": "未核實個別再利用權利；僅索引及原創摘要。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272056&indexCode=Culture_Object",
+      "asset_id": "272056-text",
+      "attribution": "劉莒安",
+      "original_license": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_version": "1.0",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_cultural_review_pending",
+      "evidence": "原始館藏引用欄",
+      "cultural_restrictions": null,
+      "third_party_rights": null
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272056&indexCode=Culture_Object",
+      "asset_id": "272056-media",
+      "attribution": "郭俊麟",
+      "original_license": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_version": "1.0",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_cultural_review_pending",
+      "evidence": "原始館藏引用欄",
+      "cultural_restrictions": null,
+      "third_party_rights": null
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272363&indexCode=Culture_Object",
+      "asset_id": "272363-text",
+      "attribution": "劉莒安",
+      "original_license": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_version": "1.0",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_cultural_review_pending",
+      "evidence": "原始館藏引用欄",
+      "cultural_restrictions": null,
+      "third_party_rights": null
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272363&indexCode=Culture_Object",
+      "asset_id": "272363-media",
+      "attribution": "吳光婷、陳羿如",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "license_version": "3.0 TW",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_cultural_review_pending",
+      "evidence": "原始館藏引用欄",
+      "cultural_restrictions": null,
+      "third_party_rights": null
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_url": "https://www.youtube.com/watch?v=ErJnROxiMhc",
+      "asset_id": "ErJnROxiMhc",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "evidence": "未取得個別授權標示；僅來源索引"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_3.pdf#page=40",
+      "asset_id": "lan5_3-p40",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "evidence": "未取得個別授權標示；僅來源索引"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_url": "https://taiwandiginews.com.tw/?p=73202",
+      "asset_id": "73202",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "evidence": "未取得個別授權標示；僅來源索引"
+    }
+  ],
+  "corrections": [
+    {
+      "finding": "R158南王詞表第40頁palakuwan/trakuban早於R80已圖版核對，本輪確認屬複驗，不當新增來源。R159初鹿詞表第40頁是新的頁碼補證。",
+      "related_batches": [
+        "R80",
+        "R158"
+      ]
+    },
+    {
+      "finding": "新聞題名Yami是節目語言標記，與報導對象卑南族分開；未聽辨不填實際語別。跨部落聯合年聚與部落歲時祭儀分列。",
+      "related_sources": [
+        "https://www.youtube.com/watch?v=ErJnROxiMhc",
+        "https://taiwandiginews.com.tw/?p=73202"
+      ]
+    },
+    {
+      "finding": "272056與272363同名但數位物件署名及權利不同；不可合併。"
+    }
+  ],
+  "checkpoint": {
+    "keywords": [
+      "阿里擺",
+      "下賓朗",
+      "聯合年祭",
+      "少年會所",
+      "初鹿卑南語"
+    ],
+    "candidate_ids": [
+      "ErJnROxiMhc"
+    ],
+    "existing_video_matches": [
+      "gceo4wBHIn8",
+      "XajqPXdNIuA",
+      "KAF4jdLL0x4",
+      "kWN8p7o20Tw"
+    ],
+    "dedup_method": "GitHub精確識別碼搜尋及根索引實際解析；非全部歷史檔逐筆掃描",
+    "root_count": 273,
+    "root_unique": 273,
+    "root_cc_or_cc0_count": 88
+  },
+  "open_questions": [
+    "影片實際語言、時長、嵌入及權利",
+    "初鹿舊詞表圖版和現行西群詞表對照",
+    "賓朗天主堂部落歸屬仍待獨立歷史文獻",
+    "館藏圖像與文化權利待核"
+  ]
+}
