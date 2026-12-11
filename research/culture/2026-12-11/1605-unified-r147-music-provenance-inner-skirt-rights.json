@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R147",
+  "base_commit": "3b8b44028bb964dbe4cb722ce2261840cf97f6ff",
+  "records": [
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-UICTXw6o1tc",
+      "category": "history",
+      "title": "歡慶春節 普悠瑪歡唱音樂之父陸森寶創作曲 2021-02-14 Pinuyumayan IPCF-TITV 原文會 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=UICTXw6o1tc",
+      "source_identifier": "UICTXw6o1tc",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "主題地域，不代表演唱者或語別核定",
+      "summary": "族語新聞題名指向春節與陸森寶作品傳唱；題名日期2021-02-14，未獨立取得上架日期或核實曲目。",
+      "evidence_status": "metadata_verified",
+      "notes": "Z1公開中繼資料HTTP 200，未播放；原始觀看頁直開失敗。",
+      "video_id": "UICTXw6o1tc",
+      "canonical_url": "https://www.youtube.com/watch?v=UICTXw6o1tc",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "陸森寶",
+        "普悠瑪",
+        "卑南族歌謠"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T16:04:11.907500+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原住民族文化事業基金會（發布者，權利人待核）",
+      "third_party_rights": "詞曲、演出、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "僅最小公開來源索引與正常連結；不核准嵌入、重製、改作、商用、公開再發布或訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-b-8XerUp-Tw",
+      "category": "history",
+      "title": "2010-03-12 世界原住民廣電大會（歡送宴）：1-卡地布部落",
+      "institution": "山霧教學誌 by 朱芳慶",
+      "source_url": "https://www.youtube.com/watch?v=b-8XerUp-Tw",
+      "source_identifier": "b-8XerUp-Tw",
+      "record_type": "youtube_video",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "context": "主題地域，不代表演唱者或語別核定",
+      "summary": "題名記載2010年歡送宴；搜尋索引上架日2011-01-20，描述涉及知本部落文化與工藝。未核實實際節目、服飾或音樂，不將發布者視為權利人。",
+      "evidence_status": "metadata_verified",
+      "notes": "Z1公開中繼資料HTTP 200，未播放；原始觀看頁直開失敗。",
+      "video_id": "b-8XerUp-Tw",
+      "canonical_url": "https://www.youtube.com/watch?v=b-8XerUp-Tw",
+      "channel_id": null,
+      "channel_name": "山霧教學誌 by 朱芳慶",
+      "channel_url": "https://www.youtube.com/@ezboon",
+      "published_at": "2011-01-20",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卡地布",
+        "知本",
+        "卑南族歌謠"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T16:04:12.203364+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "山霧教學誌 by 朱芳慶（發布者，權利人待核）",
+      "third_party_rights": "詞曲、演出、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "僅最小公開來源索引與正常連結；不核准嵌入、重製、改作、商用、公開再發布或訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY（原館版本未確認）",
+      "media_license": "CC BY-NC（原館版本未確認）",
+      "id": "C-NMP-19930200236",
+      "category": "clothing",
+      "title": "女子長裙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMAM8MD",
+      "source_identifier": "19930200236",
+      "record_type": "museum_object",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "原始採集地南王；館方辨為內裙，非外裙或婚姻身分標記",
+      "summary": "黑色方形棉布裙身，下緣接長方形刺繡片，兩上角各接白棉布繫帶；館方稱穿著時紋飾置於穿戴者右側。三張原館圖片均標CC BY-NC，未取得圖片畫面。",
+      "evidence_status": "source_text_verified",
+      "notes": "國家文化記憶庫16000002089搜尋索引有相同描述及CC BY 3.0 TW +文字/CC BY-NC 3.0 TW +數位物件標示，但直接開頁失敗；不把轉載精確版本套用原館圖檔。年代、穿戴者身分、裁片尺寸與實穿待核。",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000002089&indexCode=MOCCOLLECTIONS"
+      ],
+      "visual_observed": false
+    },
+    {
+      "period": "2008",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "H-NHU-096NHU05673014-R147",
+      "category": "history",
+      "title": "鄒族傳統音樂在學校與社區中的現代論述",
+      "institution": "南華大學",
+      "source_url": "https://nhuir.nhu.edu.tw/retrieve/25707/096NHU05673014-001.pdf#page=218",
+      "source_identifier": "096NHU05673014",
+      "record_type": "comparative_academic_evidence",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "context": "吳佩芸碩士論文，印刷頁200；僅陳實比較段落",
+      "summary": "作者以陳實等音樂教育家為例，論及知本傳統聲詞和近代多聲部創作的結合，並描述《海洋》的輪唱及跨族傳唱；這是文獻分析，不是本輪聽辨。",
+      "evidence_status": "source_text_verified",
+      "notes": "PDF文字可讀，原始圖版擷取失敗；論文主題為鄒族，僅保存卑南相關書目及短摘要，未保存歌詞或譜例。再利用權利待查。",
+      "audio_observed": false
+    }
+  ],
+  "rights_audit": [
+    {
+      "record_id": "yt-UICTXw6o1tc",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=UICTXw6o1tc",
+      "original_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "中繼資料不含個別授權與嵌入欄位"
+    },
+    {
+      "record_id": "yt-b-8XerUp-Tw",
+      "asset_type": "video",
+      "source_url": "https://www.youtube.com/watch?v=b-8XerUp-Tw",
+      "original_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "中繼資料不含個別授權與嵌入欄位"
+    },
+    {
+      "record_id": "C-NMP-19930200236",
+      "asset_type": "museum_description",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMAM8MD",
+      "original_license": "CC BY",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館描述文字授權欄"
+    },
+    {
+      "record_id": "C-NMP-19930200236",
+      "asset_type": "museum_photo_1",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMAM8MD",
+      "original_license": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館第1張圖的獨立標示；實際圖片讀取失敗"
+    },
+    {
+      "record_id": "C-NMP-19930200236",
+      "asset_type": "museum_photo_2",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMAM8MD",
+      "original_license": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館第2張圖的獨立標示；實際圖片讀取失敗"
+    },
+    {
+      "record_id": "C-NMP-19930200236",
+      "asset_type": "museum_photo_3",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMAM8MD",
+      "original_license": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館第3張圖的獨立標示；實際圖片讀取失敗"
+    },
+    {
+      "record_id": "C-NMP-19930200236",
+      "asset_type": "mirror_description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002089&indexCode=MOCCOLLECTIONS",
+      "original_license": "CC BY 3.0 TW +",
+      "license_status": "indexed_evidence_pending",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "國家文化記憶庫搜尋索引引用資訊；直開失敗"
+    },
+    {
+      "record_id": "C-NMP-19930200236",
+      "asset_type": "mirror_digital_object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002089&indexCode=MOCCOLLECTIONS",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_status": "indexed_evidence_pending",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "國家文化記憶庫搜尋索引引用資訊；直開失敗；不推定與原館三圖位元組相同"
+    },
+    {
+      "record_id": "H-NHU-096NHU05673014-R147",
+      "asset_type": "academic_text",
+      "source_url": "https://nhuir.nhu.edu.tw/retrieve/25707/096NHU05673014-001.pdf#page=218",
+      "original_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "未取得個別再利用權利"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "女子內裙",
+      "note": "館藏名稱女子長裙，類型依館方描述記為內裙。不可把黑色內裙直接等同外裙婚姻色規；紋飾位置僅屬本物件描述。"
+    }
+  ],
+  "open_questions": [
+    "原館三張裙圖原檔目視與授權精確版本；轉載頁原始引用複驗",
+    "陳實1943年三曲原譜、1947年選集及《海洋》錄音合法取得",
+    "兩部影音個別授權、嵌入狀態及實際語別"
+  ],
+  "checkpoint": {
+    "school_series": {
+      "metadata_verified_counts": [
+        13,
+        12,
+        13
+      ],
+      "total_counts": [
+        13,
+        12,
+        13
+      ],
+      "basis": "R146已存研究Checkpoint，未重掃"
+    },
+    "pending_candidate": {
+      "video_id": "-65BbCprQzQ",
+      "status": "跨族語候選；原始觀看頁不可讀；尚未深度核驗，不當卑南語資產"
+    },
+    "dedup": "精確識別碼搜尋、R145/R146候選與正式records回讀、根索引比對；非全庫掃描。",
+    "root_blob_before": "651e16bb6d502cee30afca2bc496b4d549fb851e"
+  }
+}
