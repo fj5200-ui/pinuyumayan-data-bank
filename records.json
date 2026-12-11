@@ -5773,5 +5773,27 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "C-TCMB-635695",
+    "category": "clothing",
+    "title": "知本天主堂落成典禮著傳統服飾的卑南族婦女",
+    "institution": "國家文化記憶庫／國立東華大學人文社會科學院大眾史學研究中心",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=635695&indexCode=Culture_Event",
+    "record_type": "historical_photo_index",
+    "summary": "館方記載1956年12月8日知本天主堂落成活動有著傳統服飾的卑南族婦女歌舞演出；歷史實穿研究索引，原圖未目視。",
+    "tribes": [
+      "知本"
+    ],
+    "source_identifier": "635695",
+    "year": "1956",
+    "indigenous_term": null,
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "PDM",
+    "notes": "撰寫者盧詩雨；部落欄僅活動地域。原頁第1張數位物件PDM，原圖讀取失敗；攝影者、公共領域判定、文化及肖像權待核。不可據此核定服飾結構。",
+    "source_checked_on": "2026-12-11",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
