@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R163",
+  "base_commit": "6363a8148f4d96e22a4c8151624cdc5bca9b9249",
+  "root_baseline_sha": "acc616b355f37c1c856e2c30d76a848ad1079083",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "id": "CRAFT-TCMB-16000002359",
+      "category": "craft",
+      "title": "藤籃",
+      "institution": "國立臺灣史前文化博物館／文化部典藏網",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002359&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "16000002359",
+      "record_type": "object_catalog_reference",
+      "tribes": [
+        "下賓朗",
+        "利嘉",
+        "初鹿"
+      ],
+      "context": "跨部落編器使用史；部落欄為文獻提及地域，非實物產地",
+      "summary": "館藏描述同類藤編容器兼具穀物保存、婚姻禮俗與成年分享等用途，並記錄不同部落保存技藝的差異；器型為方底圓口，四處提耳。",
+      "evidence_status": "catalog_text_and_rights_read_original_images_unavailable",
+      "notes": "原館連結RNO解碼為19940200133，原館頁及兩張圖片讀取失敗；製作者、製作地與年代未知。不把館藏描述套用所有部落，不以此認定南王kamuu同一器型。",
+      "related_sources": [
+        "https://collections.culture.tw/Object.aspx?RNO=MTk5NDAyMDAxMzM%3D&SYSUID=16"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "南王",
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-NAN-AGRICULTURE-R163",
+      "category": "language",
+      "title": "南王種植動詞與農耕器具詞彙補證",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=86",
+      "source_identifier": "high-guide:printed84:113-118",
+      "record_type": "lexical_crosscheck",
+      "tribes": [],
+      "context": "高級應考指南農耕分類",
+      "summary": "教材區分種植（semalem）與備註的進行語境（semasalem），另有穀物籃kamuu。這些詞彙與R161建和、R162知本的播種及穀物容器不宜直接視為完全同義。",
+      "evidence_status": "pdf_text_read_target_page_image_unavailable",
+      "notes": "印刷84頁／PDF第86頁文字可核；該頁截圖三次失敗，鄰近印刷83頁圖版成功。未判定重疊構詞的完整功能，未聽辨，未核新版詞表及再利用權利。",
+      "audio_observed": false,
+      "visual_observed": false
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-948XLbYsNBc",
+      "category": "culture_youtube",
+      "title": "當印尼香料遇上卑南山林：跨文化的浮誇料理對決",
+      "institution": "原住民族文化事業基金會／原視 TITV+",
+      "source_url": "https://www.youtube.com/watch?v=948XLbYsNBc",
+      "source_identifier": "948XLbYsNBc",
+      "record_type": "video_catalog_reference",
+      "tribes": [],
+      "context": "當代跨文化飲食展演",
+      "summary": "原視第四季節目將卑南與印尼飲食置於交流情境。影片標籤提及大巴六九，但未驗證場地或參與者部落；不把跨文化創作直接歸為傳統食譜。",
+      "evidence_status": "metadata_access_verified",
+      "notes": "官網搜尋索引列第44集／第4季，直接讀取失敗；發布說明有兩個不同播出日，暫不核定。瀏覽器播放嘗試未取得證據。",
+      "video_id": "948XLbYsNBc",
+      "canonical_url": "https://www.youtube.com/watch?v=948XLbYsNBc",
+      "channel_id": null,
+      "channel_name": "原視 TITV+",
+      "channel_url": "https://www.youtube.com/@titv8932",
+      "published_at": "2025-11-22",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "大巴六九",
+        "小米",
+        "飲食"
+      ],
+      "playlist_id": null,
+      "source_institution_url": "https://index.ipcf.org.tw/zh-TW/Program/Program_Detail?programID=22062503353603974",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-12T07:06:05+08:00",
+      "http_status": 200,
+      "availability_status": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": "最小公開書目索引與正常來源連結；其餘待核",
+      "open_questions": [
+        "部落歸屬",
+        "實際語言",
+        "時長",
+        "播出日期",
+        "個別授權與第三方權利",
+        "嵌入"
+      ]
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "16000002359:description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002359&indexCode=MOCCOLLECTIONS",
+      "source_label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": "文化部典藏網",
+      "evidence": "原頁內容描述引用資訊",
+      "status": "label_verified_scope_review_required"
+    },
+    {
+      "asset": "16000002359:digital_object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002359&indexCode=MOCCOLLECTIONS",
+      "source_label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": "文化部典藏網",
+      "evidence": "原頁數位物件引用資訊",
+      "status": "label_verified_individual_images_pending"
+    },
+    {
+      "asset": "high-guide:printed84",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf",
+      "source_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "948XLbYsNBc",
+      "source_url": "https://www.youtube.com/watch?v=948XLbYsNBc",
+      "source_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "歷史農耕來源去重",
+      "summary": "268646、32251、272058、16000003679、IXjIuitDVGQ、wiWlA1QSUqk、3nOALFutc54均有既有搜尋命中，不列新紀錄。"
+    }
+  ],
+  "checkpoint": {
+    "search_method": "公開搜尋、GitHub精確識別碼搜尋，非全庫解析",
+    "new_video_ids": [
+      "948XLbYsNBc"
+    ],
+    "duplicate_video_ids": [
+      "IXjIuitDVGQ",
+      "wiWlA1QSUqk",
+      "3nOALFutc54"
+    ],
+    "new_catalog_ids": [
+      "16000002359"
+    ],
+    "root_records": 275,
+    "root_changed": false
+  },
+  "open_questions": [
+    "原館藤籃圖像與各圖授權",
+    "南王詞彙原始目標頁圖版、發音及構詞",
+    "影音授權、時長及實際播放",
+    "歷史來源互證"
+  ]
+}
