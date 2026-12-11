@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R153",
+  "base_commit": "7da2567f603f4a8dfabae316f1c566b0c542b9c6",
+  "root_baseline_sha": "875ec54a9201b8489ef6f2bc8e10ea53cb1dbd13",
+  "records": [
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-NMP-19920500288",
+      "category": "history",
+      "title": "刀鞘",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MEMGMXM2",
+      "source_identifier": "19920500288",
+      "record_type": "ethnographic_craft_collection",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "禮刀鞘裝飾、木作工藝",
+      "summary": "南王採集之彩繪木鞘，館方記載多色幾何及植物紋飾、嵌入歷史錢幣，並指出此件形制並非典型。不能以單件概括部落或全族。",
+      "evidence_status": "source_text_verified",
+      "text_license": "CC BY (version unknown)",
+      "media_license": "CC BY-NC (version unknown)",
+      "notes": "原頁第1至5張圖各自標示CC BY-NC；描述CC BY。未取得原圖，未核作者、版本、其他權利。館藏屬文化工藝研究，非武器製作。"
+    },
+    {
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-JIANHE-11530048321-NAME-R153",
+      "category": "language",
+      "title": "建和卑南語名稱及姓名語境對照",
+      "institution": "文化部／原住民族委員會",
+      "source_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032083/ch05/type3/gov46/num12/Eg.pdf#page=2",
+      "source_identifier": "11530048321#name-fields",
+      "record_type": "language_evidence_supplement",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "period": "2026公報；2014國中教材",
+      "context": "行政名稱與一般姓名用語",
+      "summary": "公報表名稱欄為 pinungadan，姓名欄為 ngadan，所在地欄為 kinekaduwan。2014國中教材第4頁詞彙與第8頁問姓名會話支持 ngadan 的名字語義；不直接推定其派生詞綴功能。",
+      "evidence_status": "source_text_verified_and_textbook_page8_visual_verified",
+      "text_license": null,
+      "media_license": null,
+      "notes": "公報第2頁及教材第4頁圖版取得失敗；教材第8頁圖版實際目視。未聽辨真人發音。",
+      "related_sources": [
+        "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/41_junior_book.pdf#page=4",
+        "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/41_junior_book.pdf#page=8",
+        "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032083/ch05/type3/gov46/num12/Eg.pdf#page=3"
+      ]
+    }
+  ],
+  "corrections": [
+    "R152 two candidate videos: metadata now observed, do not create duplicate record IDs."
+  ],
+  "video_evidence_updates": [
+    {
+      "video_id": "xnw3HEr_pyw",
+      "canonical_url": "https://www.youtube.com/watch?v=xnw3HEr_pyw",
+      "prior_batch": "R152",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "checked_at": "2026-12-11T20:59:16.001311+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "duration_seconds": null,
+      "original_license": null,
+      "license_status": "pending",
+      "allowed_use": "公開來源索引；其他用途待核",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "RDBAl5YoR5Q",
+      "canonical_url": "https://www.youtube.com/watch?v=RDBAl5YoR5Q",
+      "prior_batch": "R152",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "checked_at": "2026-12-11T20:59:16.264536+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "duration_seconds": null,
+      "original_license": null,
+      "license_status": "pending",
+      "allowed_use": "公開來源索引；其他用途待核",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "19920500288 description",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MEMGMXM2",
+      "original_license": "CC BY",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "pending",
+      "notes": "原頁描述授權標示，版本未明",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "19920500288 image 1",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MEMGMXM2",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "pending",
+      "notes": "原頁逐張標示；版本未明；未取得原圖",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "19920500288 image 2",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MEMGMXM2",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "pending",
+      "notes": "原頁逐張標示；版本未明；未取得原圖",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "19920500288 image 3",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MEMGMXM2",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "pending",
+      "notes": "原頁逐張標示；版本未明；未取得原圖",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "19920500288 image 4",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MEMGMXM2",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "pending",
+      "notes": "原頁逐張標示；版本未明；未取得原圖",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "19920500288 image 5",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MEMGMXM2",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "pending",
+      "notes": "原頁逐張標示；版本未明；未取得原圖",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "xnw3HEr_pyw",
+      "source_url": "https://www.youtube.com/watch?v=xnw3HEr_pyw",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "notes": "只核中繼資料",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "RDBAl5YoR5Q",
+      "source_url": "https://www.youtube.com/watch?v=RDBAl5YoR5Q",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "notes": "只核中繼資料",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "11530048321",
+      "source_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032083/ch05/type3/gov46/num12/Eg.pdf",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "notes": "未核個別再利用權利",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "2014 Jianhe junior textbook",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/41_junior_book.pdf",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "notes": "未核個別再利用權利",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "個別圖像CC版本及作者、實穿對照；公報詞形構詞和真人發音；兩部影片個別授權及嵌入欄位。"
+  ],
+  "checkpoint": {
+    "new_video_ids": [],
+    "metadata_upgrades": [
+      "xnw3HEr_pyw",
+      "RDBAl5YoR5Q"
+    ],
+    "dedup_search_matches": [
+      "gKQELG5EJjo",
+      "u9Fzk67bpRI",
+      "yhYu779JN4g",
+      "9Kvf43zBfNE",
+      "mt3mNGu6ZXA"
+    ],
+    "new_root_records": 0,
+    "reason": "工藝配件與語言證據保留獨立研究，未修改根索引。"
+  }
+}
