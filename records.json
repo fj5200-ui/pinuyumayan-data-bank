@@ -5839,5 +5839,49 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-272462",
+    "category": "history",
+    "title": "射馬干部落（Kasavakan）",
+    "institution": "國立臺東生活美學館",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272462&indexCode=Culture_Object",
+    "record_type": "regional_history_collection",
+    "summary": "館方將建和聚落遷移與水災及農耕環境變化相聯繫，並記載1926年知本圳完工後的遷居。人口數字屬歷史出版資料，不能當現況。",
+    "tribes": [
+      "建和"
+    ],
+    "source_identifier": "272462",
+    "year": "2018",
+    "indigenous_term": null,
+    "text_license": "CC0",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "館方引用欄分列邱泰嘉描述文字與吳光婷、陳羿如數位物件。與既有272163同名但不同典藏識別碼；同一撰寫者及出版機構，非完全獨立互證。未目視原圖。",
+    "source_checked_on": "2026-12-11",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-556499",
+    "category": "history",
+    "title": "臺東建和敬山宮",
+    "institution": "臺東縣政府文化處",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=556499&indexCode=Culture_Place",
+    "record_type": "regional_religious_history",
+    "summary": "館方記載戰後移民與建和居民共同參與地方信仰形成，1960年正式建廟。此為跨族群地方宗教歷史，不是卑南族傳統歲時祭儀。",
+    "tribes": [
+      "建和"
+    ],
+    "source_identifier": "556499",
+    "year": "1946–1960",
+    "indigenous_term": null,
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "柯宗鑫撰寫描述；數位物件作者未在引用欄明示。原圖未目視，歷史敘述尚待獨立原始檔案佐證。不保存座標。",
+    "source_checked_on": "2026-12-11",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
