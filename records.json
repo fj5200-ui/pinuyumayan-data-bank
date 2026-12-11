@@ -5795,5 +5795,49 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-551472",
+    "category": "history",
+    "title": "知本卑南族祖靈屋",
+    "institution": "國家文化記憶庫／國立東華大學大眾史學研究中心",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551472&indexCode=Culture_Place",
+    "record_type": "historical_photo_index",
+    "summary": "館藏描述提供戰後祖靈屋與教堂建設的歷史關聯；與其他研究的土地交易日期及遷建、延續情形須區分，不作全部祖靈屋消失的結論。",
+    "tribes": [
+      "知本"
+    ],
+    "source_identifier": "551472",
+    "year": "1950年代初期",
+    "indigenous_term": null,
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "撰寫者莫崢；原圖連結讀取失敗。未目視，未保存地理座標、限制文化內容或原始媒體。",
+    "source_checked_on": "2026-12-11",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-BOCH-20041216000003",
+    "category": "history",
+    "title": "知本天主堂",
+    "institution": "文化部文化資產局／國家文化記憶庫",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20041216000003&indexCode=BOCH_CountryCulture_12",
+    "record_type": "heritage_registry_index",
+    "summary": "歷史建築登錄資料記載教堂1956年12月8日啟用及後續教育與文化裝飾。館載購地日期與551472不同；不據圖騰裝飾推定單一部落服飾。",
+    "tribes": [
+      "知本"
+    ],
+    "source_identifier": "20041216000003",
+    "year": null,
+    "indigenous_term": null,
+    "text_license": "OGDL 1.0",
+    "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+    "notes": "館載1954年10月23日購地，551472載1955年10月8日；事件是否相同待核。原圖未目視。",
+    "source_checked_on": "2026-12-11",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
