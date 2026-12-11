@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R156",
+  "base_commit": "c5031aa5f11d0817cf79a09014ecbc38d435e25f",
+  "root_baseline_sha": "693267a245bab4dd5081c973a3216caa04e762f2",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-PnfFLj5TLP8",
+      "category": "history",
+      "title": "建立文化教育場域 卑南龍過脈聚會所落成｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=PnfFLj5TLP8",
+      "source_identifier": "PnfFLj5TLP8",
+      "record_type": "youtube_reference",
+      "tribes": [
+        "龍過脈"
+      ],
+      "period": "2024-08-03（活動）",
+      "context": "會所復振與跨世代教育",
+      "summary": "原視報導龍過脈男子聚會所落成及其文化教育功能；與既有H-TITV-134260文字報導關聯，不重複計算事件。",
+      "evidence_status": "metadata_verified",
+      "notes": "原始觀看頁未讀取；Z1公開中繼資料 HTTP 200；未觀看，部落係報導主題而非所有演出者歸屬。",
+      "video_id": "PnfFLj5TLP8",
+      "canonical_url": "https://www.youtube.com/watch?v=PnfFLj5TLP8",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2024-08-06",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "龍過脈",
+        "Danadanaw",
+        "卑南族",
+        "聚會所",
+        "文化教育"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/134260",
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-12T00:02:38.011269+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "license_status": "pending",
+      "allowed_use": [
+        "公開來源研究連結"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "LANG-CHENG-2015-58652-PUYUMA-INSTRUMENTS",
+      "category": "language",
+      "title": "Native Terminology and Classification of Taiwanese Musical Instruments",
+      "institution": "Universidad Nacional de Colombia / Ensayos",
+      "source_url": "https://revistas.unal.edu.co/index.php/ensayo/article/view/58652",
+      "source_identifier": "58652",
+      "record_type": "academic_reference",
+      "tribes": [
+        "知本",
+        "利嘉",
+        "南王"
+      ],
+      "period": "2015",
+      "context": "樂器術語與歷史拼寫",
+      "summary": "第7.6至7.9節記錄口簧琴ruver及歷史拼寫roval、ruburu，弓琴ratok及異形ratokk、ratoku；笛類詞形依採錄部落和器型不同。不得推定現行四語別標準拼寫。",
+      "evidence_status": "source_text_read",
+      "notes": "印刷頁101–102，PDF第38–39頁；圖版工具失敗。期刊原頁CC BY 4.0與國家聚合庫CC BY-NC 4.0標示不一致；原機構儲存庫未能開啟，text_license保留null待確認；圖像另核。",
+      "related_sources": [
+        "https://dialnet.unirioja.es/descarga/articulo/5686220.pdf",
+        "https://redcol.minciencias.gov.co/Record/UNACIONAL2_d562afc85b261561bba4a3836bdc0eb6/Details",
+        "https://repositorio.unal.edu.co/handle/unal/64318"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": "南王卑南語",
+      "id": "LANG-INDIGENAPEDIA-9988-LLEBER",
+      "category": "language",
+      "title": "口簧琴",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=31&id=9988&race=0&search=&writer=",
+      "source_identifier": "9988",
+      "record_type": "lexical_reference",
+      "tribes": [
+        "南王"
+      ],
+      "period": null,
+      "context": "樂器詞彙",
+      "summary": "事典詞條列南王口簧琴詞形lleber；與Cheng 2015歷史詞形並列，不擅自轉為lr或推定語別、同源或實際發音。",
+      "evidence_status": "source_text_read",
+      "notes": "撰寫者孫俊彥；詞條名稱欄已讀；現行正字、錄音及再利用權利待查。正文泛族群器型不作龍過脈實物判定。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "YT-PnfFLj5TLP8",
+      "asset_type": "video",
+      "license_status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "evidence_url": "https://www.youtube.com/watch?v=PnfFLj5TLP8",
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "LANG-CHENG-2015-58652-PUYUMA-INSTRUMENTS",
+      "asset_type": "article",
+      "license_status": "conflicting_evidence",
+      "original_license": "CC BY 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_url": "https://revistas.unal.edu.co/index.php/ensayo/article/view/58652",
+      "evidence_location": "Licencia，期刊所有內容聲明",
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "LANG-CHENG-2015-58652-PUYUMA-INSTRUMENTS",
+      "asset_type": "article",
+      "license_status": "conflicting_evidence",
+      "original_license": "Atribución-NoComercial 4.0 Internacional",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_url": "https://redcol.minciencias.gov.co/Record/UNACIONAL2_d562afc85b261561bba4a3836bdc0eb6/Details",
+      "evidence_location": "License及repository metadata",
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "LANG-INDIGENAPEDIA-9988-LLEBER",
+      "asset_type": "text",
+      "license_status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "evidence_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=31&id=9988&race=0&search=&writer=",
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "subject": "龍過脈會所報導去重",
+      "detail": "134260已存在R36及根索引；132245與既有原文會24072220235992560同一興建報導，僅補充來源關聯；新增影片ID不另計歷史事件。",
+      "related_sources": [
+        "https://news.ipcf.org.tw/132245",
+        "https://www.ipcf.org.tw/-/News/Detail?newsId=24072220235992560"
+      ]
+    },
+    {
+      "subject": "歷史樂器圖片分類",
+      "detail": "國圖4260口簧琴與弓琴合奏題名與描述器型及服飾歸屬有待釐清，直接頁讀取失敗，不收錄為服飾模型證據。"
+    }
+  ],
+  "checkpoint": {
+    "search_ids": [
+      "PnfFLj5TLP8",
+      "DkNFN4CML58",
+      "x-Exs9ITzOs"
+    ],
+    "historical_matches": [
+      "DkNFN4CML58",
+      "x-Exs9ITzOs"
+    ],
+    "dedup_method": "GitHub exact search, not full corpus",
+    "root_records": 273,
+    "root_update": false
+  },
+  "open_questions": [
+    "確認期刊與機構典藏版本授權差異及第三方圖版權利",
+    "取得南王lleber現行書寫與真人發音，核對ruver歷史採錄語別",
+    "龍過脈影音播放、嵌入及個別授權",
+    "西群2026官方原始詞表"
+  ]
+}
