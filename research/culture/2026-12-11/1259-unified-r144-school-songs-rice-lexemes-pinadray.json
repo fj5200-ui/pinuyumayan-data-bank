@@ -1,0 +1,451 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R144-YT-R88",
+  "base_commit": "dd61fbaca53b1061cfb9febf4d7fe06d00ed9dd8",
+  "records": [
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-ubkXipn1Nj8",
+      "category": "songs",
+      "title": "1.花環實小歌謠集(三)懷念的金曲 Pinadray卑南王",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=ubkXipn1Nj8",
+      "source_identifier": "ubkXipn1Nj8",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "第三冊第1項；部落欄僅發布脈絡",
+      "summary": "學校教材第1項。史前館電子報公開索引指出曲調源自西洋民謠；原頁未成功讀取，曲調來源、改編及錄音權利仍待核。",
+      "evidence_status": "metadata_verified",
+      "notes": "原始觀看頁未取得；Z1公開中繼資料HTTP 200，未播放或辨讀。",
+      "video_id": "ubkXipn1Nj8",
+      "canonical_url": "https://www.youtube.com/watch?v=ubkXipn1Nj8",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠",
+        "陸森寶"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GGMz1jm3KtB2pThnky1g2uN",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T12:59:08.759187+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "陸森寶詞；西洋民謠改編（教材目錄候選）",
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "僅研究索引及來源連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-V63avUYLTSU",
+      "category": "songs",
+      "title": "2.花環實小歌謠集(三)懷念的金曲 Truwangalan卑南山",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=V63avUYLTSU",
+      "source_identifier": "V63avUYLTSU",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "第三冊第2項；部落欄僅發布脈絡",
+      "summary": "學校教材第2項；與既有2014年作品研究、傳藝中心2011年四重奏典藏建立候選關聯，未確認錄音與版本等同性。",
+      "evidence_status": "metadata_verified",
+      "notes": "原始觀看頁未取得；Z1公開中繼資料HTTP 200，未播放或辨讀。",
+      "video_id": "V63avUYLTSU",
+      "canonical_url": "https://www.youtube.com/watch?v=V63avUYLTSU",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠",
+        "陸森寶"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GGMz1jm3KtB2pThnky1g2uN",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T12:59:09.019495+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "陸森寶詞曲（教材目錄；R142文獻支持作品歸屬）",
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "僅研究索引及來源連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-nMQ3aPlDevQ",
+      "category": "songs",
+      "title": "3.花環實小歌謠集(三)懷念的金曲 bulay naniyam kalalumayan美麗的稻穗",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=nMQ3aPlDevQ",
+      "source_identifier": "nMQ3aPlDevQ",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "第三冊第3項；部落欄僅發布脈絡",
+      "summary": "學校教材第3項；與1958年《豐年》手稿及事典9979相關，不能將手稿授權套用至此影音。",
+      "evidence_status": "metadata_verified",
+      "notes": "原始觀看頁未取得；Z1公開中繼資料HTTP 200，未播放或辨讀。",
+      "video_id": "nMQ3aPlDevQ",
+      "canonical_url": "https://www.youtube.com/watch?v=nMQ3aPlDevQ",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠",
+        "陸森寶"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GGMz1jm3KtB2pThnky1g2uN",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T12:59:09.323482+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "陸森寶詞曲（教材目錄、事典與既有手稿資料支持作品歸屬）",
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "僅研究索引及來源連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "pyl-nanwang-rice-bulay-r144",
+      "category": "language",
+      "title": "南王稻穀與美麗詞義、歌名版本比較",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf",
+      "source_identifier": "nanwang-early-08-02-21-15-21-18-32-11-r144",
+      "record_type": "lexeme_comparison",
+      "tribes": [],
+      "dialect": "南王",
+      "context": "農耕詞彙及歌名；非完整語料匯入",
+      "summary": "早期詞表將lumay/asalr列於稻穀及穀粒義項，dawa列為小米，bulay列為美麗。2026年文字索引可見lumay與bulay，但原始新版圖版待核；不可將整個歌名當作單詞或將稻米與小米混同。",
+      "evidence_status": "pdf_text_verified_image_unavailable",
+      "notes": "早期PDF印刷頁23、52、82；第23、82頁圖版擷取失敗。2026年PDF搜尋文字第18及66頁存在跨列混入。未聽辨或完成構詞。",
+      "lexemes": [
+        {
+          "form": "lumay/asalr",
+          "gloss": "稻穀、穀粒",
+          "evidence": [
+            "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=23",
+            "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=52"
+          ]
+        },
+        {
+          "form": "dawa",
+          "gloss": "小米",
+          "evidence": [
+            "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=52"
+          ]
+        },
+        {
+          "form": "bulay",
+          "gloss": "漂亮、美麗",
+          "evidence": [
+            "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=82"
+          ]
+        }
+      ],
+      "version_candidates": [
+        {
+          "form": "lumay",
+          "gloss": "稻子",
+          "source": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=18"
+        },
+        {
+          "form": "bulay",
+          "gloss": "漂亮",
+          "source": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=66"
+        }
+      ],
+      "audio_observed": false,
+      "visual_observed": false
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "indigenapedia-9979",
+      "category": "songs",
+      "title": "〈美麗的稻穗〉",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?id=9979",
+      "source_identifier": "9979",
+      "record_type": "encyclopedia_entry",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "陸森寶1958年創作及後來傳唱",
+      "summary": "蔡儒箴撰文梳理歌曲的創作、部落傳唱、唱片與民歌運動傳播。與既有文化記憶庫307625手稿互證創作年代；事典的南王語標題與教材標題不同，應保留原始來源形式。",
+      "evidence_status": "source_text_verified",
+      "notes": "事典標頭pasalaw bulay na lumay，另E欄bulai naniyam kalalumayan；教材bulay naniyam kalalumayan。未確認完整語義等同、語別或音檔。作者與描述文字再利用權利待核。",
+      "attribution": "蔡儒箴",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=307625&indexCode=Culture_Object",
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01"
+      ],
+      "audio_observed": false
+    },
+    {
+      "period": "1995-06（出版）",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC0",
+      "media_license": "CC BY-NC-ND 3.0 TW +",
+      "id": "tcmb-270488",
+      "category": "history",
+      "title": "卑南王",
+      "institution": "國立臺東生活美學館／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=270488&indexCode=Culture_Object",
+      "source_identifier": "270488",
+      "record_type": "artwork_catalog",
+      "tribes": [],
+      "dialect": null,
+      "context": "林建成水墨畫集之館藏目錄",
+      "summary": "1995年畫集收錄卑南王相關水墨作品。館方描述及藝術詮釋只能作為研究線索，歷史年代、勢力範圍及族群概括性措辭須另核，不能作服飾或歷史事實的直接證明。",
+      "evidence_status": "source_text_and_license_verified",
+      "notes": "未目視個別圖檔。原頁要求尊重原意並勿裁切改作。文字及圖像分開核定。",
+      "creator": "林建成",
+      "description_author": "吳光婷",
+      "visual_observed": false
+    },
+    {
+      "period": "2022-05-15（頁面日期）",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "ipcf-22051419363048114",
+      "category": "songs",
+      "title": "普悠瑪音樂家族 新添年輕族人傳唱部落歌",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.ipcf.org.tw/-/News/Detail?newsId=22051419363048114",
+      "source_identifier": "22051419363048114",
+      "record_type": "news_report",
+      "tribes": [],
+      "dialect": null,
+      "context": "跨世代傳唱與音樂人才培育",
+      "summary": "原始報導記載音樂家族由不同部落的年輕成員及長者共同傳唱，具有當代復振研究價值。搜尋索引另見卑南王歌改編說明，但開啟頁面未能定位該段，不當作全文核證。",
+      "evidence_status": "source_text_partially_verified",
+      "notes": "只核讀原始報導標題、日期及開頭段落；未播放嵌入影音，未核實個別授權或演唱語別。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "ubkXipn1Nj8",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=ubkXipn1Nj8",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "公開中繼資料未提供個別授權及嵌入欄位。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "V63avUYLTSU",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=V63avUYLTSU",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "公開中繼資料未提供個別授權及嵌入欄位。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "nMQ3aPlDevQ",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=nMQ3aPlDevQ",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "公開中繼資料未提供個別授權及嵌入欄位。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "nanwang-early-wordlist",
+      "asset_type": "dictionary_text",
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "PDF文字可讀；未確認重製授權，既有來源補證，非新資產。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "nanwang-2026-wordlist",
+      "asset_type": "dictionary_text",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "公開文字索引；個別權利及原始圖版未核。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "indigenapedia-9979-text",
+      "asset_type": "encyclopedia_text",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?id=9979",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "原始詞條及作者可讀；未取得個別開放授權。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "tcmb-270488-description",
+      "asset_type": "description_text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=270488&indexCode=Culture_Object",
+      "original_license": "CC0",
+      "license_version": null,
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "吳光婷；國立臺東生活美學館；國家文化記憶庫",
+      "license_status": "explicit_marking_pending_other_rights",
+      "evidence": "原頁內容描述引用資訊；頁面原始標示CC0，未另印版本。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "tcmb-270488-digital-object",
+      "asset_type": "digital_object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=270488&indexCode=Culture_Object",
+      "original_license": "CC BY-NC-ND 3.0 TW +",
+      "license_version": "3.0 TW",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-nd/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "林建成；國立臺東生活美學館；國家文化記憶庫",
+      "license_status": "explicit_marking_pending_other_rights",
+      "evidence": "原頁數位物件引用資訊；頁面另要求圖片勿切割改作。未目視圖檔。",
+      "allowed_use": "非商業、不散布改作；其他權利與文化限制待核，不核准衍生圖像或訓練。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "ipcf-22051419363048114-text",
+      "asset_type": "news_text",
+      "source_url": "https://www.ipcf.org.tw/-/News/Detail?newsId=22051419363048114",
+      "original_license": null,
+      "license_status": "pending",
+      "evidence": "原始新聞部分文字可讀；未確認重製授權。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    "R143三部候選轉為正式研究索引；第三冊8/13。",
+    "270488為1995年藝術作品，非歷史現場圖像。描述文字CC0不等於數位物件CC BY-NC-ND可改作。",
+    "R138既有307625及212023010019、R142既有201文獻不重複入庫。"
+  ],
+  "checkpoint": {
+    "school_series": {
+      "metadata_verified_counts": [
+        13,
+        12,
+        8
+      ],
+      "total_counts": [
+        13,
+        12,
+        13
+      ],
+      "pending_third": [
+        "acPaW8mSpnY",
+        "edpVGblp5O4",
+        "h2rWarKvLow",
+        "meM1WDyvyhA",
+        "3hfRSFMAHJw"
+      ],
+      "discovery_sources": [
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01",
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-02"
+      ]
+    },
+    "dedup": "GitHub精確ID搜尋三部影音只命中R143 checkpoint；270488、新聞ID無結果；9979僅命中無關歷史SHA片段；根索引266筆查無以上來源ID。未全庫掃描。",
+    "source_candidate": {
+      "url": "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=190&nid=706",
+      "status": "搜尋索引記載1964年卑南王改編來源，原頁未成功讀取；待核，不計為新正式研究紀錄。"
+    }
+  },
+  "open_questions": [
+    "原始詞表新版圖版及西群2026原檔、四語別發音。",
+    "三部影音個別授權、嵌入、演唱語別與作品版本；卑南王改編曲原始證據。",
+    "270488圖片個別權利與歷史主張交叉驗證；文化和AI權利保持未核。"
+  ]
+}
