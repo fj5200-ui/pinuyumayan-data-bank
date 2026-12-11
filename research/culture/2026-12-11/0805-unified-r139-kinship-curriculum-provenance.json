@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R139-YT-R83",
+  "base_commit": "2abf38d79912bd752039d5d3b78955e7c968083c",
+  "records": [
+    {
+      "period": null,
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "id": "PYL-KINSHIP-0406-0407-0414-CROSSDIALECT-2026-R139",
+      "category": "language",
+      "title": "四語別親屬、配偶及夫妻詞彙對照（2022／2026）",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-39知本卑南語(1).pdf#page=7",
+      "source_identifier": "ilrdf-kinship-0406-0407-0414-crossdialect-2026-r139",
+      "record_type": "cross_dialect_lexical_comparison",
+      "context": "接續 R138 ruma 詞族研究",
+      "summary": "相同中文欄位在不同語別有不同詞形；知本與建和配偶詞形相近，夫妻詞形不同，西群2022年親屬欄兼及兄弟姊妹。須保留語別、詞條編號及版本，不依中文義項推定構詞或文化等同性。",
+      "evidence_status": "source_text_read_image_unverified",
+      "sources": [
+        "https://www.ilrdf.org.tw/archive/file/2026學習詞表-38南王卑南語(1).pdf#page=7",
+        "https://www.ilrdf.org.tw/archive/file/2026學習詞表-39知本卑南語(1).pdf#page=7",
+        "https://www.ilrdf.org.tw/archive/file/2026學習詞表-41建和卑南語.pdf#page=7",
+        "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=5",
+        "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=3"
+      ],
+      "lexical_evidence": [
+        {
+          "dialect": "南王",
+          "edition": "2026",
+          "page": 7,
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-38南王卑南語(1).pdf#page=7",
+          "terms": {
+            "04-06": "nirumaenan",
+            "04-07": "kataguwin",
+            "04-14": "marekataguwin"
+          }
+        },
+        {
+          "dialect": "知本",
+          "edition": "2026",
+          "page": 7,
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-39知本卑南語(1).pdf#page=7",
+          "terms": {
+            "04-06": "wadadiyan",
+            "04-07": "turumaʼan",
+            "04-14": "sarumaʼan"
+          }
+        },
+        {
+          "dialect": "建和",
+          "edition": "2026",
+          "page": 7,
+          "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-41建和卑南語.pdf#page=7",
+          "terms": {
+            "04-06": "rinuma’enan",
+            "04-07": "turumaʼan",
+            "04-14": "mareturumaʼan"
+          }
+        },
+        {
+          "dialect": "西群",
+          "edition": "2022-04-01",
+          "page": 5,
+          "source_url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=5",
+          "terms": {
+            "04-06": "wadiyan",
+            "04-07": "’azin",
+            "04-14": "mare’azin"
+          },
+          "notes": "04-06原中文義項兼指兄弟姊妹；不是2026年核定詞形。"
+        }
+      ],
+      "notes": "四份PDF文字抽取存在重複列／跨欄混入，原圖版擷取失敗；僅保留可辨識的詞條候選。知本109年12月版第3頁另支持三個詞形。原始西群2026 PDF未取得。未聽辨、未確認詞綴及實際語用。",
+      "audio_observed": false
+    },
+    {
+      "period": null,
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "南王"
+      ],
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "id": "H-NAER-2018573-NANWANG-CURRICULUM",
+      "category": "history",
+      "title": "部落地圖、在地文化課程、部落服務與導覽",
+      "institution": "國家教育研究院（教育研究資訊庫）",
+      "source_url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1540263075118&format=pdf&xmlId=2018573#page=41",
+      "source_identifier": "teric:2018573",
+      "record_type": "education_research_reference",
+      "context": "《返本開新：臺灣原住民族學校本位課程跨領域案例探究》第三章",
+      "summary": "研究記述南王學校從土地與部落生活發展文化課程，並以社區參與及文化傳承連結學習。印刷頁123註8記載新校歌由林志興作詞、陳建年譜曲，補強教材目錄署名，未確認族語改編者或錄音權利。",
+      "evidence_status": "source_text_read_image_unverified",
+      "authors": [
+        "王雅萍",
+        "林明佳",
+        "洪志彰",
+        "藍琦",
+        "林佳靜",
+        "謝珍妮",
+        "呂志偉"
+      ],
+      "sources": [
+        "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1540263075118&format=pdf&xmlId=2018573#page=41",
+        "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1565990851914&format=pdf&xmlId=2045030#page=143",
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-01"
+      ],
+      "notes": "章首與摘要已核讀；校歌註8依公開PDF指定頁文字索引及全書另一PDF對照。圖版擷取失敗；兩份PDF為同章不同呈現，不當成獨立證據。只摘要南王相關部分，不納入其他族別個人資料、歌詞、照片或全文。校歌個別影音仍為既有待查候選。"
+    }
+  ],
+  "rights_evidence": [
+    {
+      "asset_id": "ilrdf-2026-39-text",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-39知本卑南語(1).pdf#page=7",
+      "asset_type": "document_text",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "notes": "本輪親屬詞項查證，未取得個別再利用授權，不保存詞表全文。"
+    },
+    {
+      "asset_id": "ilrdf-2026-41-text",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026學習詞表-41建和卑南語.pdf#page=7",
+      "asset_type": "document_text",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "notes": "本輪親屬詞項查證，未取得個別再利用授權。"
+    },
+    {
+      "asset_id": "ilrdf-2022-40-text",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=5",
+      "asset_type": "document_text",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "notes": "本輪歷史版本查證，未取得個別再利用授權。"
+    },
+    {
+      "asset_id": "teric-2018573-text",
+      "source_url": "https://teric.naer.edu.tw/wSite/DoDownload?fileName=1540263075118&format=pdf&xmlId=2018573#page=41",
+      "asset_type": "document_text",
+      "license_raw": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-11",
+      "notes": "公開學術文獻索引，未取得個別文字、圖像或校歌權利。"
+    }
+  ],
+  "checkpoint": {
+    "youtube": "R138待核第1–3項，公開目錄再次確認；觀看頁及公開oEmbed工具均不可讀，無API狀態、未播放或聽辨。保留既有候選、不轉為正式記錄。",
+    "prior_checkpoint": "research/culture/2026-12-11/0706-unified-r138-school-songs-ruma-song-provenance.json",
+    "checked_video_ids": [
+      "77QQiOXs5cE",
+      "z414IJuzBP4",
+      "SRjLu--FGHg"
+    ],
+    "source_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-01-01",
+    "metadata_verified_count": 0
+  },
+  "corrections": [
+    "史前館19940200189及記憶庫16000002427已見R10、R53、R105；原館3張圖片CC BY-NC、記憶庫轉載頁各圖CC BY-NC 3.0 TW +、文字CC BY 3.0 TW +本輪複驗一致，不計新增。未以轉載頁版本套用未確認同一檔案的原館圖。",
+    "2026南王朋友詞形仍未取得圖版，不改R137待核狀態。"
+  ],
+  "open_questions": [
+    "取得四語別PDF原始圖版；西群2026年PDF／Excel仍未取得。",
+    "校歌族語改編署名、演唱語別及三部影音的授權、可嵌入及播放狀態。",
+    "個別真人音訊XML關聯及合法聽辨尚未完成。"
+  ]
+}
