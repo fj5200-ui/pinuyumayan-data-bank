@@ -1,0 +1,370 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-11",
+  "batch_id": "R143-YT-R87",
+  "base_commit": "e6726ef5ed036e82674530e0a7d4415675eb9c1e",
+  "records": [
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-kEosXzbHjnk",
+      "category": "songs",
+      "title": "8.花環實小歌謠集(三)懷念的金曲 pawateg道別歌",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=kEosXzbHjnk",
+      "source_identifier": "kEosXzbHjnk",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "第三冊第8項；部落欄僅發布脈絡",
+      "summary": "教材目錄列陸森寶詞曲；與原始創作、演唱和錄音關係待查。",
+      "evidence_status": "metadata_verified",
+      "notes": "Z1公開中繼資料HTTP 200；原始觀看頁讀取失敗；未播放。",
+      "video_id": "kEosXzbHjnk",
+      "canonical_url": "https://www.youtube.com/watch?v=kEosXzbHjnk",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GGMz1jm3KtB2pThnky1g2uN",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-02",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T12:01:20.944982+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "陸森寶（教材目錄候選）",
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "僅最小研究索引及來源連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-PwGsfg9Yc9I",
+      "category": "songs",
+      "title": "11.花環實小歌謠集(三)懷念的金曲 sareedran dra amiyan懷念年祭",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=PwGsfg9Yc9I",
+      "source_identifier": "PwGsfg9Yc9I",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "第三冊第11項；部落欄僅發布脈絡",
+      "summary": "學校歌謠教材，與R142陸森寶作品研究建立候選關聯；不將當代年祭主題歌曲等同傳統祭歌。",
+      "evidence_status": "metadata_verified",
+      "notes": "Z1公開中繼資料HTTP 200；原始觀看頁讀取失敗；未播放。",
+      "video_id": "PwGsfg9Yc9I",
+      "canonical_url": "https://www.youtube.com/watch?v=PwGsfg9Yc9I",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GGMz1jm3KtB2pThnky1g2uN",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-02",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T12:01:21.187081+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "陸森寶（教材目錄候選）",
+      "third_party_rights": "詞曲、改編、表演、錄音、影像、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "僅最小研究索引及來源連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-bwe3HtEeiHI",
+      "category": "songs",
+      "title": "13.花環實小歌謠集(三)懷念的金曲 附錄-emayaayam鳥鳴啟示",
+      "institution": "南王花環",
+      "source_url": "https://www.youtube.com/watch?v=bwe3HtEeiHI",
+      "source_identifier": "bwe3HtEeiHI",
+      "record_type": "youtube_video",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "第三冊第13項；部落欄僅發布脈絡",
+      "summary": "學校教材附錄。既有事典與學術資料指出同名祭儀歌謠具有文化權利及使用條件；尚未辨讀確認教材版本等同性。",
+      "evidence_status": "metadata_verified",
+      "notes": "Z1公開中繼資料HTTP 200；原始觀看頁讀取失敗；未播放。",
+      "video_id": "bwe3HtEeiHI",
+      "canonical_url": "https://www.youtube.com/watch?v=bwe3HtEeiHI",
+      "channel_id": null,
+      "channel_name": "南王花環",
+      "channel_url": "https://www.youtube.com/@%E5%8D%97%E7%8E%8B%E8%8A%B1%E7%92%B0",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王花環",
+        "卑南族歌謠"
+      ],
+      "playlist_url": "https://www.youtube.com/playlist?list=PLkVOR779g6GGMz1jm3KtB2pThnky1g2uN",
+      "discovery_url": "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-02",
+      "original_institution_page": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-11T12:01:21.431090+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "教材目錄列普悠瑪部落傳統古謠及林娜鈴、林清美卑南語詞；原始影片署名未核",
+      "third_party_rights": "祭儀文化資格、傳統智慧創作範圍、改編、錄音、表演與影像權利待核",
+      "license_status": "pending_cultural_restriction_evidence",
+      "allowed_use": "僅最小研究索引及來源連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    },
+    {
+      "period": null,
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-NANWANG-AYAM-AMIYAN-R143",
+      "category": "language",
+      "title": "南王 ayam 與年祭 amiyan 語義證據補查",
+      "institution": "原住民族語言研究發展基金會／原住民族文獻",
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf",
+      "source_identifier": "nanwang-07-06-07-57-amiyan-r143",
+      "record_type": "lexeme_context_comparison",
+      "tribes": [],
+      "dialect": "南王",
+      "context": "動物詞彙及年節文化語義",
+      "summary": "早期詞表第17頁07-06列ayam為鳥，第22頁07-57列同形為水鳥泛稱；事典將emayaayam與ayam的關係列為一種可能解釋而非確證。陳俊斌2025年文章在年祭語境並列amiyan與betrelan，不能據此推定日常語境完全同義。",
+      "evidence_status": "text_read_visual_pending",
+      "notes": "詞表第17、22頁圖版擷取失敗；未聽辨；原文章及事典已存在，不重複計為新文獻。",
+      "sources": [
+        {
+          "url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=17",
+          "rows": [
+            "07-06"
+          ],
+          "visual_verified": false
+        },
+        {
+          "url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=22",
+          "rows": [
+            "07-57"
+          ],
+          "visual_verified": false
+        },
+        {
+          "url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=31&id=10008&race=0&search=&writer=",
+          "access": "source_page_read"
+        },
+        {
+          "url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/799",
+          "access": "source_page_read"
+        }
+      ],
+      "audio_observed": false
+    },
+    {
+      "period": "2008",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "RITUAL-NDLTD-096SCU05248012",
+      "category": "rituals",
+      "title": "卑南族南王部落mugamut音樂研究",
+      "institution": "東吳大學音樂學系／國家圖書館",
+      "source_url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22096SCU05248012%22.&searchmode=basic",
+      "source_identifier": "096SCU05248012",
+      "record_type": "thesis_bibliographic_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "南王除草完工祭歌謠研究",
+      "summary": "連淑霞碩士論文；公開搜尋索引摘要區分祭儀專屬歌謠與一般歌謠。第四章以emayaayam為主題。",
+      "evidence_status": "search_index_only",
+      "notes": "原頁要求驗證碼，未繞過；未讀全文、未保存歌詞、樂譜或儀式細節。頁45起為公開目錄位置，非全文核驗。"
+    },
+    {
+      "period": "2008-11-01",
+      "source_checked_on": "2026-12-11",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "id": "RITUAL-NMTH-TWLLD-668-7-1",
+      "category": "rituals",
+      "title": "卑南族南王部落mugamut儀式紀要(除草完工祭)圖檔",
+      "institution": "臺灣地方文獻資料庫／臺東縣政府",
+      "source_url": "https://twlld.nmth.gov.tw/literal-detail/668/7/1",
+      "source_identifier": "twlld:668/7/1",
+      "record_type": "photographic_catalog_reference",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "除草完工祭歷史圖版目錄",
+      "summary": "連淑霞，《臺東文獻》復刊第十四期，頁48–55。原頁明確標示僅限本平台有限度公開瀏覽。",
+      "evidence_status": "source_page_read",
+      "notes": "僅核對目錄與權利標示，未下載或目視原圖；個別攝影者及文化權利未核。",
+      "visual_observed": false
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "kEosXzbHjnk",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=kEosXzbHjnk",
+      "original_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "中繼資料未提供個別授權或嵌入狀態。"
+    },
+    {
+      "asset_id": "PwGsfg9Yc9I",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=PwGsfg9Yc9I",
+      "original_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "中繼資料未提供個別授權或嵌入狀態。"
+    },
+    {
+      "asset_id": "bwe3HtEeiHI",
+      "asset_type": "youtube_video",
+      "source_url": "https://www.youtube.com/watch?v=bwe3HtEeiHI",
+      "original_license": null,
+      "license_status": "pending_cultural_restriction_evidence",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "中繼資料未提供授權；事典10008及論文公開索引支持同名祭儀歌謠具有文化限制，但尚未核對個別影片等同性及官方登記範圍。"
+    },
+    {
+      "asset_id": "nanwang-early-wordlist",
+      "asset_type": "dictionary_text",
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf",
+      "original_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "詞表公開文字可讀，未取得個別重製授權。"
+    },
+    {
+      "asset_id": "096SCU05248012-text",
+      "asset_type": "thesis",
+      "source_url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22096SCU05248012%22.&searchmode=basic",
+      "original_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "公開搜尋索引，原頁驗證碼阻塞；未取得全文及授權。"
+    },
+    {
+      "asset_id": "twlld-668-7-1-images",
+      "asset_type": "photographic_collection",
+      "source_url": "https://twlld.nmth.gov.tw/literal-detail/668/7/1",
+      "original_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "license_status": "restricted_platform_browsing",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原始目錄權利標示；尚未逐圖查核。"
+    }
+  ],
+  "corrections": [
+    "R59既有事典10008不重複入庫；本輪將同名學校影片列文化權利高風險候選，不推定已取得任何許可。",
+    "R142第三冊目錄補全1–3識別碼；第三冊本輪中繼資料增量3項，合計5/13。"
+  ],
+  "checkpoint": {
+    "school_series": {
+      "metadata_verified_counts": [
+        13,
+        12,
+        5
+      ],
+      "total_counts": [
+        13,
+        12,
+        13
+      ],
+      "pending_third": [
+        "ubkXipn1Nj8",
+        "V63avUYLTSU",
+        "nMQ3aPlDevQ",
+        "acPaW8mSpnY",
+        "edpVGblp5O4",
+        "h2rWarKvLow",
+        "meM1WDyvyhA",
+        "3hfRSFMAHJw"
+      ],
+      "discovery_sources": [
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-01",
+        "https://pinuyumayan.tw/collections/puyuma-flower-school-songs-03-02"
+      ]
+    },
+    "candidate_article": {
+      "url": "https://twlld.nmth.gov.tw/literal-detail/668/5/1",
+      "status": "搜尋索引可見；原頁讀取失敗；不計入新研究紀錄"
+    },
+    "dedup": "精確識別碼搜尋及四份歷史候選檔回讀，三個本輪影音ID未見於records。未全庫掃描。"
+  },
+  "open_questions": [
+    "emayaayam學校演唱與傳統祭歌的關係、現行登記及部落許可。2022年末官方歷史登記總表文字未找到精確名稱，不能據此排除權利。",
+    "詞表原始圖版與四語別真人發音、影片個別授權及嵌入、論文全文與圖檔個別權利。"
+  ]
+}
