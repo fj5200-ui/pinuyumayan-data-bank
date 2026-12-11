@@ -5751,5 +5751,27 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "C-NMP-19930200236",
+    "category": "clothing",
+    "title": "女子長裙",
+    "institution": "國立臺灣史前文化博物館",
+    "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMAM8MD",
+    "record_type": "museum_object",
+    "summary": "黑色方形棉布裙身，下緣接長方形刺繡片，兩上角各接白棉布繫帶；館方稱穿著時紋飾置於穿戴者右側。三張原館圖片均標CC BY-NC，未取得圖片畫面。",
+    "tribes": [
+      "南王"
+    ],
+    "source_identifier": "19930200236",
+    "year": null,
+    "indigenous_term": null,
+    "text_license": "CC BY（原館版本未確認）",
+    "media_license": "CC BY-NC（原館版本未確認）",
+    "notes": "國家文化記憶庫16000002089搜尋索引有相同描述及CC BY 3.0 TW +文字/CC BY-NC 3.0 TW +數位物件標示，但直接開頁失敗；不把轉載精確版本套用原館圖檔。年代、穿戴者身分、裁片尺寸與實穿待核。",
+    "source_checked_on": "2026-12-11",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
