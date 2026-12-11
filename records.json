@@ -5905,5 +5905,27 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-272056",
+    "category": "history",
+    "title": "阿里擺部落（A’lripay）",
+    "institution": "國立臺東生活美學館",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272056&indexCode=Culture_Object",
+    "record_type": "regional_history_collection",
+    "summary": "2018年館藏說明阿里擺與下賓朗同屬賓朗村但為不同部落，並記載阿里擺名稱詞義。非當代人口或邊界證明。",
+    "tribes": [
+      "阿里擺"
+    ],
+    "source_identifier": "272056",
+    "year": "2018",
+    "indigenous_term": "A’lripay",
+    "text_license": "CC0",
+    "media_license": "CC0",
+    "notes": "原始引用欄：劉莒安描述文字、郭俊麟數位物件，皆CC0；同名272363為不同館藏，數位物件權利不同。未目視原圖，文化權利待核。",
+    "source_checked_on": "2026-12-12",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
