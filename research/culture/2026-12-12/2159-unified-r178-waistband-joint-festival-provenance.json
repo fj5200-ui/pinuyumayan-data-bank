@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PVC / PYL / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R178",
+  "base_commit": "66c53e605fae32bf92c0d91ea7f304762d08d0fb",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "僅限本平台有限度公開瀏覽",
+      "id": "C-TCMB-107000033704",
+      "category": "clothing",
+      "title": "卑南族綠色腰帶",
+      "institution": "國史館臺灣文獻館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000033704&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "TCMB:107000033704",
+      "record_type": "catalogue_candidate",
+      "tribes": [],
+      "period": null,
+      "context": "綠布腰帶與兩端刺繡、流蘇構件",
+      "summary": "館載綠色布面及兩端幾何刺繡、彩色線穗。未載製作者、年代或具體部落，不由綠色推定南王少年階級。",
+      "evidence_status": "original_aggregator_catalogue_read",
+      "notes": "原館連結識別碼20020010618，原頁未能讀取；兩張圖片未目視，不下載。",
+      "related_sources": [
+        "https://collections.culture.tw/Object.aspx?RNO=MjAwMjAwMTA2MTg%3D&SYSUID=107"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": "僅限本平台有限度公開瀏覽",
+      "media_license": "僅限本平台有限度公開瀏覽",
+      "id": "C-TCF-20170010633-R178-rights",
+      "category": "clothing",
+      "title": "腰帶：20170010633權利及詞形補證",
+      "institution": "臺中市纖維工藝博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=101000002973&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "20170010633 / TCMB:101000002973",
+      "record_type": "existing_catalogue_rights_supplement",
+      "tribes": [],
+      "period": null,
+      "context": "平織腰帶與後續綠布形制比較",
+      "summary": "館載paretr及窄長毛線織帶，兩端未織經線成流蘇；與既有順益M103700及臺史博2003.012.0078的結構、詞形比較。具體部落與語別未確定。",
+      "evidence_status": "aggregator_catalogue_read_existing_root_match",
+      "notes": "根索引已有C-TCF-20170010633，不新增物件；原館連結讀取失敗，記憶庫文字及媒體皆有限瀏覽。",
+      "related_sources": [
+        "https://museum.org.tw/collection_detail.php?id=886",
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0078",
+        "https://irp.openmuseum.tw/muse/digi_object/b5e6a33c01d0dbf4f1d4bf36c05fd217"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-2014-0406-joint-festival-source-comparison",
+      "category": "history",
+      "title": "2014年聯合年祭與花環交流：日期及沿革補證",
+      "institution": "更生日報（立法院委員動態轉載）",
+      "source_url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=5004&pid=31984",
+      "source_identifier": "LY:31984",
+      "record_type": "historical_event_source_candidate",
+      "tribes": [
+        "龍過脈"
+      ],
+      "period": "2014-04-06",
+      "context": "跨部落聯合年祭、工藝交流",
+      "summary": "兩篇2014-04-07報導及影音說明指向4月6日龍過脈主辦的交流活動。聯合年祭不等同各部落歲末祭儀。1982雛形、1989正式舉辦、1998或2000改兩年一次等沿革來源需分別保留。",
+      "evidence_status": "reposted_news_read_crosschecked_with_publication_and_video_description",
+      "notes": "立法院頁是轉載新聞，不能據政府網站推定第三方報導權利；人間福報僅搜尋索引，直接頁讀取失敗。原住民族文獻第50期陸浩宇附註1提供1982、1989、1998與2016名稱變更；陳文德研討會PDF第10頁文字另記2000，圖版擷取失敗。",
+      "related_sources": [
+        "https://www.merit-times.com.tw/NewsPage.aspx?unid=344329",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/619",
+        "https://www.youtube.com/watch?v=pHbJ-iyA4wU",
+        "https://www.youtube.com/watch?v=pKaq1kx84UQ"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-pKaq1kx84UQ",
+      "category": "history",
+      "title": "卑南聯合年祭 10部落較勁編花環 2014-04-07",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=pKaq1kx84UQ",
+      "source_identifier": "pKaq1kx84UQ",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "龍過脈"
+      ],
+      "period": "2014-04-07",
+      "context": "聯合年祭花環競賽",
+      "summary": "報導跨部落編花環交流；標題稱10部落，描述稱8個部落，競賽參加數待核，不以此判定整場活動人數。",
+      "evidence_status": "public_metadata_verified_not_played",
+      "notes": "主辦部落來自交叉新聞，並非全部參賽者或語別；舊網站公開索引已有同片，非全新發現；研究庫完整去重未完成。",
+      "video_id": "pKaq1kx84UQ",
+      "canonical_url": "https://www.youtube.com/watch?v=pKaq1kx84UQ",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2014-04-07",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "聯合年祭",
+        "花環",
+        "工藝"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "metadata_access": true,
+      "checked_at": "2026-12-12T21:58:31.633787+08:00",
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原住民族文化事業基金會（發布者，權利人待查）",
+      "third_party_rights": "音樂、影像、肖像與文化條件待查",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引及正常連結；不核准嵌入、重製、改作、商用、再發布或AI訓練",
+      "related_sources": [
+        "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=5004&pid=31984",
+        "https://www.merit-times.com.tw/NewsPage.aspx?unid=344329",
+        "https://pinuyumayan.tw/collections/song-youtube-pkaq1kx84uq"
+      ]
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "107000033704文字",
+      "status": "CC BY 3.0 TW +",
+      "rights_holder_label": "文化部典藏網",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=107000033704&indexCode=MOCCOLLECTIONS",
+      "evidence": "描述文字授權及引用資訊",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "107000033704數位物件",
+      "status": "有限公開瀏覽",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=107000033704&indexCode=MOCCOLLECTIONS",
+      "evidence": "禁止下載與數位物件授權標示",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "101000002973文字",
+      "status": "有限公開瀏覽",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=101000002973&indexCode=MOCCOLLECTIONS",
+      "evidence": "內容描述引用資訊",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "101000002973數位物件",
+      "status": "有限公開瀏覽",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=101000002973&indexCode=MOCCOLLECTIONS",
+      "evidence": "數位物件引用資訊",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "31984新聞文字",
+      "status": "待查",
+      "source": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=5004&pid=31984",
+      "evidence": "原載更生日報，立法院轉載",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "344329新聞文字",
+      "status": "待查",
+      "source": "https://www.merit-times.com.tw/NewsPage.aspx?unid=344329",
+      "evidence": "搜尋索引，原頁讀取失敗",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "pKaq1kx84UQ影音",
+      "status": "待查",
+      "source": "https://www.youtube.com/watch?v=pKaq1kx84UQ",
+      "evidence": "中繼資料不含授權",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    "palert與paretr保留各館原文，不直接建立語別對照或正字替換。",
+    "織造腰帶、綠布縫製腰帶、臀鈴分開，服飾資格及穿戴以部落實照與使用者修正為準。",
+    "八社十部落整場活動與單項比賽參與數分開；聯合年祭/年聚與歲末祭儀分開。",
+    "2016年名稱改為年聚據陸浩宇2022附註，不能回改2014年原標題；1998與2000兩年制起點差異待原始會議資料。"
+  ],
+  "dedup_checkpoint": {
+    "base": "66c53e605fae32bf92c0d91ea7f304762d08d0fb",
+    "history_index": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json",
+    "history_index_blob": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "history_source_commit": "7d0a65b6d7d8773e5c85c432fb456c6a3c6a139c",
+    "compare_files": 94,
+    "incremental_research_json": 93,
+    "excluded_generated_inventory": 1,
+    "recent_batches_parsed": "R163–R177",
+    "recent_files_parsed": 15,
+    "remaining_incremental_research_json": 77,
+    "targets": [
+      "107000033704",
+      "20020010618",
+      "pKaq1kx84UQ",
+      "pHbJ-iyA4wU",
+      "pid=31984",
+      "unid=344329"
+    ],
+    "recent_target_hits": 0,
+    "root_hits": 0,
+    "limitations": "完整歷史非影音目標未重掃；新影片另在舊網站索引已有收錄，僅作研究候選；不計全庫影音總數。"
+  },
+  "open_questions": [
+    "取得綠腰帶原館登錄號確認及合法圖片目視；確認具體部落、年代與身分。",
+    "取得2014競賽參與名單及1980年代至2000年聯合年祭會議紀錄。",
+    "影音授權及嵌入狀態未明，尚未聽辨。",
+    "2026四語別詞表原檔尚未取得。"
+  ]
+}
