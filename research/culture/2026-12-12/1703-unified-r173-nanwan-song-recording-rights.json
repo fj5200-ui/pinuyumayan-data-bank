@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R173",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": "[P+C] 2008 TCM -Taiwan Colors Music Co., Ltd. Taiwan.; no open licence verified",
+      "id": "SONG-TCM045-01",
+      "category": "songs",
+      "title": "美麗的情懷（Beautiful Dreaming）／南王姊妹花",
+      "institution": "Taiwan Colors Music（角頭音樂）",
+      "source_url": "https://www.tcmusic.com.tw/cd/045/Default.htm",
+      "source_identifier": "TCM 045; track 01",
+      "record_type": "commercial_recording_catalog_candidate",
+      "period": "2008",
+      "context": "當代卑南語創作歌曲及唱片出版",
+      "summary": "唱片公司目錄列《美麗的情懷》為第1軌，唱片製作人陳建年，並標示2008年P及C權利。競賽發布說明另列陳建年為詞曲作者。唱片公司記載歌者包括來自南王及都蘭的歌手，不能由歌唱語言推定個人族群。",
+      "evidence_status": "publisher_catalog_read_and_video_description_crosscheck",
+      "related_sources": [
+        "https://www.youtube.com/watch?v=wxdXCbBkoxE",
+        "https://tcmb.culture.tw/zh-tw/detail?id=507563&indexCode=Culture_Object"
+      ],
+      "notes": "未核聽錄音；原始唱片錄音與競賽演唱分列，不將當代作品分類為無名古謠。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "text_license": "CC BY-ND 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "id": "H-TCMB-507563",
+      "category": "history",
+      "title": "第20屆流行音樂金曲獎 陳建年得「最佳專輯製作人獎」",
+      "institution": "中央通訊社／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=507563&indexCode=Culture_Object",
+      "source_identifier": "507563",
+      "record_type": "photo_catalog_and_rights_candidate",
+      "period": "2009-06-27",
+      "context": "卑南族當代音樂史、唱片製作",
+      "summary": "館藏原頁記錄陳建年以《南王姐妹花同名專輯》獲第20屆流行音樂金曲獎專輯製作人獎；撰寫者中央通訊社，攝影蘇聖斌。文字與照片授權條件不同。",
+      "evidence_status": "original_catalog_read",
+      "notes": "未目視原始照片；照片及文字授權不可延伸至唱片、歌詞或其他影片。文化、肖像及第三方權利仍待查。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": "南王",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R173-PADREKAN-WAWADIYAN-CONTEXT",
+      "category": "language",
+      "title": "南王當代歌謠與官方詞表的詞義比較",
+      "institution": "原住民族語言研究發展基金會／美哉Pinuyumayan",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=28",
+      "source_identifier": "2022南王詞表 19-01、04-17；wxdXCbBkoxE",
+      "record_type": "lexical_context_comparison",
+      "period": "2022-04-01公告詞表；2022-03-28影音發布",
+      "context": "詞義、親屬稱謂及文化器物；當代歌謠語域",
+      "summary": "官方詞表第28頁列 padrekan 為女用揹籃，第6頁04-17備註區分親兄弟姐妹與親朋好友。競賽發布說明中的親友稱謂拼寫與詞表不完全相同，歌謠中文譯義亦依語境，不能據此定為同形詞或改寫現行正字。只保存詞表個別詞義及語境差異，不保存歌詞。",
+      "evidence_status": "official_pdf_text_and_publisher_description_read_screenshots_failed",
+      "related_sources": [
+        "https://www.youtube.com/watch?v=wxdXCbBkoxE",
+        "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=6"
+      ],
+      "notes": "padrekan為既有R38等研究詞，不新增核定詞數；未聽辨、未核2026詞表。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-wxdXCbBkoxE",
+      "category": "songs",
+      "title": "2021卑南族語歌謠競賽：美麗的情懷",
+      "institution": "美哉Pinuyumayan",
+      "source_url": "https://www.youtube.com/watch?v=wxdXCbBkoxE",
+      "source_identifier": "wxdXCbBkoxE",
+      "record_type": "youtube_metadata_candidate",
+      "period": "2021競賽；2022-03-28發布",
+      "context": "當代創作歌謠之競賽演唱版本",
+      "summary": "發布說明列陳建年為詞曲作者，並標示南王卑南語中文對照。唱片公司目錄列同名歌曲；兩件錄音不視為相同。競賽新聞提供2021活動背景，但本輪僅取得搜尋索引。",
+      "evidence_status": "metadata_verified_partial_dedup",
+      "video_id": "wxdXCbBkoxE",
+      "canonical_url": "https://www.youtube.com/watch?v=wxdXCbBkoxE",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_at": "2022-03-28",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠",
+        "2021",
+        "競賽"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://news.ipcf.org.tw/9646",
+      "checked_at": "2026-12-12T17:02:59.361571+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "unknown",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "詞曲署名陳建年；發布者美哉Pinuyumayan",
+      "third_party_rights": "詞曲、表演、錄音及影像權利另核；未核文化使用限制",
+      "allowed_use": "公開來源連結及最小書目索引；未核嵌入、重製、改作、公開再發布、商用或訓練",
+      "related_sources": [
+        "https://www.tcmusic.com.tw/cd/045/Default.htm"
+      ],
+      "notes": "歷史R86影音索引、根索引、GitHub ID及題名搜尋未命中；未完整解析歷史增量JSON。發布說明標示南王語，實際演唱語別未聽辨。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "507563描述文字",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=507563&indexCode=Culture_Object",
+      "evidence": "內容描述引用資訊；撰寫者中央通訊社",
+      "license": "CC BY-ND 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nd/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "review_required",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "507563照片",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=507563&indexCode=Culture_Object",
+      "evidence": "數位物件引用資訊；攝影蘇聖斌",
+      "license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "review_required",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "TCM045唱片錄音",
+      "source_url": "https://www.tcmusic.com.tw/cd/045/Default.htm",
+      "evidence": "頁尾P+C 2008 TCM",
+      "license": null,
+      "status": "copyright_notice_no_open_licence_verified",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "TCM045目錄文字",
+      "source_url": "https://www.tcmusic.com.tw/cd/045/Default.htm",
+      "license": null,
+      "status": "unknown",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "南王2022詞表",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E.pdf",
+      "license": null,
+      "status": "unknown",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "wxdXCbBkoxE影音",
+      "source_url": "https://www.youtube.com/watch?v=wxdXCbBkoxE",
+      "license": null,
+      "status": "unknown",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "finding": "有署名當代歌曲、商業錄音、競賽表演及頒獎照片為不同權利物件；不得將照片CC授權延伸至音樂。",
+      "sources": [
+        "https://www.tcmusic.com.tw/cd/045/Default.htm",
+        "https://tcmb.culture.tw/zh-tw/detail?id=507563&indexCode=Culture_Object",
+        "https://www.youtube.com/watch?v=wxdXCbBkoxE"
+      ]
+    },
+    {
+      "finding": "CC字幕為字幕功能，不表示Creative Commons授權；2025人文沙龍完整講座說明列部分引用片段經頻道授權，不代表第三方取得相同授權。",
+      "source_url": "https://www.youtube.com/watch?v=3nDb0EbHVyA",
+      "evidence_status": "publisher_description_read_existing_video"
+    }
+  ],
+  "dedup_checkpoint": {
+    "root_records": 276,
+    "root_target_matches": 0,
+    "github_search_video_id_matches": 0,
+    "github_search_title_matches": 0,
+    "github_search_507563_matches": 0,
+    "r86_inventory_sha": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "r86_video_id_match": false,
+    "full_incremental_parse": false,
+    "known_existing_video_ids": [
+      "nmIhFRuBngw",
+      "uImc-u_8MYs",
+      "Bf_-bLmaQU4",
+      "3nDb0EbHVyA",
+      "gaHbHezZTyc",
+      "CYQ2QAbBVmY",
+      "yZPXMLNAUBg"
+    ]
+  },
+  "open_questions": [
+    "2026四語別詞表原檔及現行正字；真人錄音分析權利；競賽影片個別權利及實際語別；唱片與競賽版本的作品識別關聯；歷史增量完整去重"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
