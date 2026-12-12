@@ -1,0 +1,456 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R181",
+  "base_commit": "ba1bc2462ef3ae88f39bb85e38bd5f47a1a6a1fe",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-IOE-7243",
+      "category": "history",
+      "title": "少年會所模型",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://mioe.openmuseum.tw/muse/digi_object/5517002281b8d496cce1eaaaed1ffa07",
+      "source_identifier": "IOE:7243",
+      "record_type": "architecture_model_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1989-02蒐藏及入藏；製作時間待查",
+      "context": "部落建築模型與文化教育",
+      "summary": "館藏記錄陸敏喜製作，陳文德蒐藏，木製，底座140×140厘米，高80厘米。為模型尺寸而非實際建築尺度。",
+      "evidence_status": "original_catalogue_text_read",
+      "notes": "原圖未目視；個別模型、數位圖像及描述權利待查；不供公開重製或衍生模型。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-IOE-7432",
+      "category": "history",
+      "title": "成人會所模型",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/99ed8387c5aeaf72af60b01605568e54",
+      "source_identifier": "IOE:7432",
+      "record_type": "architecture_model_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1989-11蒐藏及入藏；製作時間待查",
+      "context": "會所形制比較",
+      "summary": "館藏記錄陳文德蒐藏，木製，底座140×140厘米，高45厘米；作者未列。與7243是兩件不同模型，不能以高度比例推算實際建築。",
+      "evidence_status": "original_catalogue_text_read",
+      "notes": "原圖未目視；不推定成人會所模型作者同為陸敏喜；部落實際名稱及年代待核。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-Syemdr_tIBw",
+      "category": "history",
+      "title": "Trakuban:Puyuma's Boys House原住民族建築文化與科技 系列四－少年會所 屹立不搖",
+      "institution": "國立清華大學原住民族科學發展中心",
+      "source_url": "https://www.youtube.com/watch?v=Syemdr_tIBw",
+      "source_identifier": "Syemdr_tIBw",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2025-06-11發布（公開搜尋索引）",
+      "context": "文化科學教育與傳統建築",
+      "summary": "發布說明將南王少年會所的建築文化與當代工程概念連結；與既有2024講座及新聞屬不同發布物件，不能推定同內容。",
+      "evidence_status": "public_search_and_oembed_metadata_verified_not_played",
+      "notes": "Z1 00:57:11 HTTP 200；原始觀看頁讀取失敗；未取得實際播放或個別授權；工程類比不等同實測驗證。",
+      "video_id": "Syemdr_tIBw",
+      "canonical_url": "https://www.youtube.com/watch?v=Syemdr_tIBw",
+      "channel_id": null,
+      "channel_name": "國立清華大學原住民族科學發展中心",
+      "channel_url": "https://www.youtube.com/@%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E5%8E%9F%E4%BD%8F-q9u",
+      "published_at": "2025-06-11",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "Trakuban",
+        "清華大學",
+        "少年會所"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "metadata_access": true,
+      "metadata_source": "公開搜尋索引及正常公開中繼資料",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "國立清華大學原住民族科學發展中心（發布者）",
+      "third_party_rights": "文化、影像、肖像、音樂待查",
+      "license_status": "pending",
+      "allowed_use": "公開來源最小索引及正常連結；其他用途未核准"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-721-orthography-format-R181",
+      "category": "language",
+      "title": "會所名稱語別與來源版本差異補證",
+      "institution": "原住民族文獻／國立臺灣博物館",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+      "source_identifier": "EJournalCat:721:note3",
+      "record_type": "source_variant_supplement",
+      "tribes": [],
+      "period": "2024-04",
+      "context": "會所詞形、歷史轉寫及語別",
+      "summary": "期刊網頁附註3列南王trakuban、知本及西群trakuvan、建和cakuvan；PDF搜尋索引將知本及西群列為trakuwan，PDF圖版未能核讀，原因待查。歷史館藏所引parakoan亦不可當作現行少年會所正字。",
+      "evidence_status": "original_html_read_pdf_search_excerpt_only",
+      "notes": "詞形為既有研究補證而非新詞，未聽辨；不選定PDF或HTML何者為正字，不建立全語別自動替換。",
+      "related_sources": [
+        "https://ihc.cip.gov.tw/ihcfile/EJournals/58/Vol058.pdf#page=51",
+        "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME"
+      ]
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "7243描述文字",
+      "source": "https://mioe.openmuseum.tw/muse/digi_object/5517002281b8d496cce1eaaaed1ffa07",
+      "status": "個別再利用權利待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "7243模型作品",
+      "source": "https://mioe.openmuseum.tw/muse/digi_object/5517002281b8d496cce1eaaaed1ffa07",
+      "status": "個別再利用權利待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "7243數位圖片",
+      "source": "https://mioe.openmuseum.tw/muse/digi_object/5517002281b8d496cce1eaaaed1ffa07",
+      "status": "個別再利用權利待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "7432描述文字",
+      "source": "https://openmuseum.tw/muse/digi_object/99ed8387c5aeaf72af60b01605568e54",
+      "status": "個別再利用權利待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "7432模型作品",
+      "source": "https://openmuseum.tw/muse/digi_object/99ed8387c5aeaf72af60b01605568e54",
+      "status": "個別再利用權利待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "7432數位圖片",
+      "source": "https://openmuseum.tw/muse/digi_object/99ed8387c5aeaf72af60b01605568e54",
+      "status": "個別再利用權利待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "Syemdr_tIBw影音",
+      "source": "https://www.youtube.com/watch?v=Syemdr_tIBw",
+      "status": "待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "期刊721文字",
+      "source": "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+      "status": "待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "AT003245-028第1張圖（既有複驗）",
+      "source": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME",
+      "status": "CC BY-NC；版本未明",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "原館圖1個別標示"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "AT003245-028第2張圖（既有複驗）",
+      "source": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME",
+      "status": "CC BY-NC；版本未明",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "原館圖2個別標示"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "AT003245-028第3張圖（既有複驗）",
+      "source": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME",
+      "status": "僅限公開瀏覽",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "原館圖3個別標示"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "AT003245-028第4張圖（既有複驗）",
+      "source": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME",
+      "status": "僅限公開瀏覽",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "原館圖4個別標示"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "AT003245-028第5張圖（既有複驗）",
+      "source": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME",
+      "status": "僅限公開瀏覽",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "原館圖5個別標示"
+    }
+  ],
+  "corrections": [
+    "模型7243及7432的尺度不能視為實際建築尺度；7432作者未知。",
+    "歷史館藏AT003245-028五張圖有混合權利，已在R79列記，本輪複驗，不新增根索引。",
+    "期刊HTML與PDF搜尋片段拼寫差異，待原始圖版釐清。"
+  ],
+  "dedup_checkpoint": {
+    "previous_batch": "R180",
+    "previous_index_files": 24,
+    "reference_inventory": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json",
+    "reference_inventory_blob": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "compare_base": "7d0a65b6d7d8773e5c85c432fb456c6a3c6a139c",
+    "compare_head": "ba1bc2462ef3ae88f39bb85e38bd5f47a1a6a1fe",
+    "compare_files": 97,
+    "parsed_files": [
+      {
+        "path": "research/culture/2026-12-10/0259-unified-r110-annual-results-katring-rights.json",
+        "sha": "602df339ee199b17c74c923b8a72c6ffc32b0038",
+        "video_ids": [
+          "RWSBcNiLCXM",
+          "hZeN6jO4XGA",
+          "QpEnhqSjJe4",
+          "FWo-Ji_kGJc",
+          "5bdBMMocf_o",
+          "CYQ2QAbBVmY",
+          "CuJbS92psQc"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/0357-unified-r111-numeral-woodcraft-timeline.json",
+        "sha": "b8e8fa34854234e4e283860d427b7fa1c55c255a",
+        "video_ids": [
+          "6q2oy5yeKR8",
+          "Ewz0n2UUdbE",
+          "FWo-Ji_kGJc",
+          "u9Fzk67bpRI",
+          "4vv6XZMwoYY",
+          "ySEpp3aA8Qc",
+          "XajqPXdNIuA"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/0501-unified-r112-historical-alphabet-basket-rights.json",
+        "sha": "be68a52e78dadd6aed571cf56d85b6528b767397",
+        "video_ids": [
+          "K0wAs34SPDo",
+          "BpPtQ7bJJeo",
+          "MeAj1Sg7lnY",
+          "gKQELG5EJjo",
+          "Ewz0n2UUdbE",
+          "kEYCIZqPke0",
+          "ctkDMZNoJhY"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/0603-unified-r113-language-news-basket-individual-rights.json",
+        "sha": "acacbac93fda3941fdf95d87e556b593f1e4978b",
+        "video_ids": [
+          "eJTqBatgkuo",
+          "riTplPA3TOs",
+          "GHPoJmOG8qY",
+          "MrHhHJluRRw"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/0705-unified-r114-news-numerals-klokah-rights.json",
+        "sha": "9ee1ab49810f5575f5aca52d14b8dc52c8f725a5",
+        "video_ids": [
+          "wK2XwsgDi94",
+          "fFzslGlNRoU",
+          "QVAoCV4eMd0",
+          "J8pO6pNlKzM",
+          "4D5xKLloVjc",
+          "WuFNEwUh7Oc",
+          "aguWkuvG7BM",
+          "Ic3sK3ya9ZM",
+          "Pn6I0sLXMV0"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/0806-unified-r115-numeral-editions-rattan-rights.json",
+        "sha": "e6119e72017285d56851b3518cc8c61e29ece073",
+        "video_ids": [
+          "ivVnYPk3Of0"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/0902-unified-r116-western-language-millet-pestle.json",
+        "sha": "4a6d0f10282ce9b13c13ed2b4c36a4da3cb6af47",
+        "video_ids": [
+          "yQCM8n7TnhA",
+          "_-qgerOCrhE",
+          "_SiTQTTFwYI"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/0959-unified-r117-western-dialogue-millet-component-rights.json",
+        "sha": "8019c244b2f38eb5806d39711ac250f36e44415a",
+        "video_ids": [
+          "f2r1M-nk7xM",
+          "u3lAOxTs_i0",
+          "BfWXcRdy99Y"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/1104-unified-r118-western-weather-millet-sea-ritual.json",
+        "sha": "ff11fd61a70c82d298814e129c73fc6c4738e525",
+        "video_ids": [
+          "IXjIuitDVGQ",
+          "RxQRWTpI_AE",
+          "wiWlA1QSUqk"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/1207-unified-r119-ritual-video-inventory-western-orthography.json",
+        "sha": "5d88ce479d81f5173c678be9b727f86a96f5142b",
+        "video_ids": [
+          "YUUcOoYT1T4",
+          "yIh-U6qj8V0",
+          "FgYKlF1N7i8"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/1307-unified-r120-chulu-year-ritual-western-context.json",
+        "sha": "6f4f01fafe721bf92a90ade792a5efe5654fcdaf",
+        "video_ids": [
+          "phcuI7VKh3E",
+          "pztHWarGQhw",
+          "2cQ9Yr465wM"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/1406-unified-r121-chulu-taiwan-yawan-jianhe-meredek.json",
+        "sha": "5a9b037cf698d939b9c4bb7ef6dff623b5a24064",
+        "video_ids": [
+          "5EAB2bnLSWw",
+          "rQ-6NfR-Iqk",
+          "FIkXJ7vk9qU",
+          "yZPXMLNAUBg"
+        ]
+      }
+    ],
+    "target_hits": 0,
+    "scope": "R110-R121；未全庫去重；舊影片J8pO6pNlKzM及JXhzF0mKEzk已有紀錄"
+  },
+  "open_questions": [
+    "模型原始圖片、製作比例、作者與權利待核",
+    "影片授權、實際播放與嵌入狀態待核",
+    "期刊PDF原頁與2026詞表待核",
+    "2026年各部落年祭正式日程尚未取得"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
