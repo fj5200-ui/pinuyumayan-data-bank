@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R176",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": "2009-05",
+      "context": "歷史石生語系詞書與現行語別對照",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-NCL-9789868533318",
+      "category": "language",
+      "title": "臺灣原住民臺東縣（市）卑南族簡易字典",
+      "institution": "國家圖書館／數位典藏與數位學習聯合目錄",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/5f/c4/37.html",
+      "source_identifier": "9789868533318",
+      "record_type": "bibliographic_research_candidate",
+      "tribes": [],
+      "summary": "2009年初版書目顯示詞書承接1998年母語彙錄，收錄詞彙及例句並介紹語音與語法。目錄稱約3000單字、500例句；不等於本研究已取得詞條。",
+      "evidence_status": "catalogue_read_crosschecked_with_education_resource_listing",
+      "notes": "編者曾建次；國家圖書館系統識別碼002076330、聯合目錄6276151、145頁；出版者天主教會臺灣主教團原住民牧靈委員會。圖文授權應洽出版社或作者；原始國圖連結讀取失敗。歷史石生語系不直接映射成現行單一語別。",
+      "related_sources": [
+        "https://ttierc.boe.ttct.edu.tw/popular-services/cultural-book/"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "context": "族語保存、出版與文化復振",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "id": "H-TCMB-479486",
+      "category": "history",
+      "title": "曾建次神父",
+      "institution": "國立東華大學人文社會科學院大眾史學研究中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=479486&indexCode=Culture_People",
+      "source_identifier": "479486",
+      "record_type": "language_revival_history_candidate",
+      "tribes": [
+        "知本"
+      ],
+      "summary": "公開館藏記錄編纂族語教材、詞書及口述史的歷程，並記述1995年文化發展協會及部落復振活動。與2009年詞書書目建立來源關聯。",
+      "evidence_status": "original_catalogue_read_rights_fields_observed",
+      "notes": "描述作者楊婧函；未目視原圖，照片作者與第三方權利待查。只存來源索引，不存原始口述資料或祭儀細節。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": "2018-03-10",
+      "context": "族語教育史與語言政策口述紀錄",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC-ND 3.0 TW +",
+      "id": "H-TCMB-202526",
+      "category": "history",
+      "title": "070_卑南族_鄭玉蘭",
+      "institution": "總統府原住民族歷史正義與轉型正義委員會",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=202526&indexCode=Culture_People",
+      "source_identifier": "202526",
+      "record_type": "oral_history_catalogue_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "公開目錄收錄2018年族語政策經驗座談個人紀錄，具語言傳承與教育史研究價值。僅保存最小來源索引，不重製個人訪談。",
+      "evidence_status": "catalogue_text_read_media_license_version_from_search_index",
+      "notes": "撰寫者原轉會語言小組。原頁顯示媒體CC BY-NC-ND標章，精確版本另由同機構搜尋索引補證；原始圖像未核，口述內容及錄音不套用圖片權利。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": "2018-09-30",
+      "context": "族語復振、出版歷史與訪談",
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-nZ1PT4MMV7A",
+      "category": "history",
+      "title": "東海岸之聲第251集 曾建次首位原主教 退而不休致力文化",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=nZ1PT4MMV7A",
+      "source_identifier": "nZ1PT4MMV7A",
+      "record_type": "youtube_metadata_candidate",
+      "tribes": [
+        "知本"
+      ],
+      "summary": "原始發布說明介紹曾建次的文化保存及族語出版工作，可與詞書書目和人物文化典藏互參。",
+      "evidence_status": "public_search_description_and_oembed_metadata_verified",
+      "notes": "未實際播放或辨讀；不據受訪者身分推定影片使用語別。完整歷史去重未完成。",
+      "video_id": "nZ1PT4MMV7A",
+      "canonical_url": "https://www.youtube.com/watch?v=nZ1PT4MMV7A",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_date": "2018-09-30",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "曾建次",
+        "卑南族",
+        "族語",
+        "字典",
+        "知本"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "related_sources": [
+        "https://catalog.digitalarchives.tw/item/00/5f/c4/37.html",
+        "https://tcmb.culture.tw/zh-tw/detail?id=479486&indexCode=Culture_People"
+      ],
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-12T19:58:59.805273+08:00",
+      "http_status": 200,
+      "availability_status": "metadata_access_only",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "third_party_rights": "pending",
+      "cultural_restrictions": "pending",
+      "allowed_use": {
+        "link": "public_source_index_only",
+        "embed": "pending",
+        "reproduction": "not_cleared",
+        "adaptation": "not_cleared",
+        "commercial": "not_cleared",
+        "publication": "review_required",
+        "training": "not_cleared"
+      }
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "9789868533318:book",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/5f/c4/37.html",
+      "license": null,
+      "license_status": "permission_required_or_pending",
+      "evidence": "聯合目錄授權聯絡窗口明示圖文授權洽出版者或作者；未取得全文再利用權。",
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "pending"
+    },
+    {
+      "asset": "479486:text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=479486&indexCode=Culture_People",
+      "license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "楊婧函／國立東華大學人文社會科學院大眾史學研究中心",
+      "evidence": "內容描述引用資訊",
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "pending"
+    },
+    {
+      "asset": "479486:media",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=479486&indexCode=Culture_People",
+      "license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "國立東華大學人文社會科學院大眾史學研究中心；個別攝影者待查",
+      "evidence": "數位物件引用資訊",
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "pending"
+    },
+    {
+      "asset": "202526:text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=202526&indexCode=Culture_People",
+      "license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "原轉會語言小組／總統府原住民族歷史正義與轉型正義委員會",
+      "evidence": "內容描述引用資訊",
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "pending"
+    },
+    {
+      "asset": "202526:media",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=202526&indexCode=Culture_People",
+      "license": "CC BY-NC-ND 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-nd/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "總統府原住民族歷史正義與轉型正義委員會；個別權利人待查",
+      "evidence": "原始頁標章＋同機構搜尋索引引用資訊；未驗圖檔",
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "pending"
+    },
+    {
+      "asset": "nZ1PT4MMV7A:video",
+      "source_url": "https://www.youtube.com/watch?v=nZ1PT4MMV7A",
+      "license": null,
+      "license_status": "pending",
+      "evidence": "公開中繼資料及發布說明未確認個別授權或嵌入狀態",
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "pending"
+    }
+  ],
+  "corrections": [
+    "歷史石生語系分類與當前四語別分開；出版目錄所載單字及例句數不得計作已取得語料。",
+    "個人文化典藏的文字、代表圖像、口述錄音及受訪者權利不得互相套用；ND媒體不發布改作。",
+    "利嘉272058、272365及11347既有來源重新核對，不重複收錄；原住民族事典所稱初鹿卑南語保留歷史來源標示，與現行西群及利嘉地方用語分開。"
+  ],
+  "dedup_checkpoint": {
+    "baseline": "R175 b8090e3916d902c6941279d25c626c6ac433a43b",
+    "root_checked": true,
+    "github_search_terms": [
+      "6276151",
+      "002076330",
+      "9789868533318",
+      "卑南族簡易字典",
+      "479486",
+      "202526",
+      "nZ1PT4MMV7A"
+    ],
+    "historical_video_inventory": "R86 69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "new_video_in_historical_inventory": false,
+    "recent_incremental_json_checked": 7,
+    "recent_range": "R169–R175",
+    "recent_matches": 0,
+    "full_history_dedup": false,
+    "known_video_ids": [
+      "FWo-Ji_kGJc",
+      "Ewz0n2UUdbE",
+      "1zzErxgP2Uk"
+    ]
+  },
+  "open_questions": [
+    "2009字典完整書目及圖文再利用授權",
+    "原始照片及口述錄音分件權利",
+    "現行語別對照及2026詞表原檔",
+    "影音個別授權、嵌入及歷史完整去重"
+  ]
+}
