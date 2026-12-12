@@ -5949,5 +5949,25 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "C-SHUNYE-M103601-02",
+    "category": "clothing",
+    "title": "腳飾",
+    "institution": "順益台灣原住民博物館",
+    "source_url": "https://www.museum.org.tw/collection_detail.php?id=1614",
+    "record_type": "museum_object",
+    "summary": "賓朗村來源的成對男性兔毛踝飾。原館實物圖可見五顆絨球、四顆小鈴及紅色綁繩，與南王另一館藏樣式不同。",
+    "tribes": [],
+    "source_identifier": "M103601-02",
+    "year": "1980年初（製作）；1995（收藏）",
+    "indigenous_term": "alas",
+    "text_license": null,
+    "media_license": null,
+    "notes": "具體部落、個別授權及尺寸單位待查；實物圖已目視，未驗證實穿。詳R165獨立研究。",
+    "source_checked_on": "2026-12-12",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
