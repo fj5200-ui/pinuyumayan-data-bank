@@ -1,0 +1,367 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R182-20261213-0205",
+  "base_commit": "46d3127ca2318bb7f365d74a9e5a48a42f196d23",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "S-NPTU-149393-05",
+      "category": "songs",
+      "title": "來吧 alamu（《我們小時候的歌》第5曲）",
+      "institution": "國立屏東大學原住民專班",
+      "source_url": "https://indigenous.nptu.edu.tw/p/405-1133-149393,c13615.php?Lang=zh-tw",
+      "source_identifier": "NPTU:149393:05",
+      "record_type": "album_track_reference_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021年數位發行（依製作方影片說明）",
+      "context": "族語童謠當代音樂教育及錄音出版",
+      "summary": "校方專輯目錄確認無虞工作室製作與發行，16首跨族童謠中第5曲為卑南族 alamu。製作方影音說明列陳凱翔演唱；當代編曲錄音與傳統曲調、原始詞曲及族語E樂園版本分開。",
+      "evidence_status": "institutional_catalogue_and_publisher_metadata_read",
+      "notes": "未取得原始錄音、個別再利用權利、部落、語別及曲調互證。2022年合輯Spotify搜尋索引有©與℗ 2022無虞工作室標示，非2021影音精確權利證明。",
+      "related_sources": [
+        "https://www.youtube.com/watch?v=F6_PCjzptEQ",
+        "https://open.spotify.com/album/5yugiaLJkwcEYuqveNlrwA"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-KLOKAH-1175",
+      "category": "language",
+      "title": "歌謠篇 西群卑南語 06trakuvakuvan 少年歌之一-童謠",
+      "institution": "原住民族語言研究發展基金會／族語E樂園",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=1175",
+      "source_identifier": "KLOKAH:video:1175",
+      "record_type": "song_language_reference_candidate",
+      "tribes": [],
+      "dialect": "西群卑南語（頁面標示）",
+      "period": null,
+      "context": "童謠與少年文化詞形",
+      "summary": "影音中心原頁標示西群卑南語及童謠分類，題名含trakuvakuvan。保留題名詞形，不視為少年會所名稱的正字核定或自行分析重疊構詞。",
+      "evidence_status": "original_resource_metadata_read",
+      "notes": "舊清單標示初鹿卑南語；不據此指定演唱者部落。授權條款第九條第二款排除影音中心，須另洽作者。無播放或聽辨。",
+      "related_sources": [
+        "https://web.klokah.tw/creativeCommons/"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "S-KLOKAH-4674",
+      "category": "songs",
+      "title": "歌謠篇 西群卑南語 02alamu 來吧 童謠《傳唱篇》",
+      "institution": "原住民族語言研究發展基金會／族語E樂園",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4674",
+      "source_identifier": "KLOKAH:video:4674",
+      "record_type": "song_version_reference_candidate",
+      "tribes": [],
+      "dialect": "西群卑南語（頁面標示）",
+      "period": null,
+      "context": "童謠傳唱版本",
+      "summary": "題名和中文曲名與2021年當代錄音有關聯候選，仍需實際合法聽辨才可判定旋律、歌詞及版本是否相同。",
+      "evidence_status": "original_resource_metadata_read",
+      "notes": "影音中心例外不適用一般站級CC。未取得作者或個別權利、錄音及部落歸屬；無播放聽辨。",
+      "related_sources": [
+        "https://indigenous.nptu.edu.tw/p/405-1133-149393,c13615.php?Lang=zh-tw",
+        "https://www.youtube.com/watch?v=F6_PCjzptEQ",
+        "https://web.klokah.tw/creativeCommons/"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-F6_PCjzptEQ",
+      "category": "songs",
+      "title": "*我們小時候的歌* Indigenous Nursery Rhymes - 5.來吧 Alamu 卑南童謠／Pinuyumayan(字幕版)",
+      "institution": "無虞音樂工作室Happiness Music",
+      "source_url": "https://www.youtube.com/watch?v=F6_PCjzptEQ",
+      "source_identifier": "YouTube:F6_PCjzptEQ",
+      "record_type": "youtube_video_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021-06-26發布（公開搜尋資料）",
+      "context": "童謠當代錄音與教育成果",
+      "summary": "製作方說明列陳凱翔演唱、現代樂器伴奏；與屏東大學原始專輯目錄建立直接書目關聯，與族語E樂園同名童謠僅作版本待比較。",
+      "evidence_status": "publisher_metadata_and_institutional_catalogue_read",
+      "notes": "未播放或聽辨，未確認個別授權或嵌入。未保存歌詞、影像、音訊、串流網址。",
+      "video_id": "F6_PCjzptEQ",
+      "canonical_url": "https://www.youtube.com/watch?v=F6_PCjzptEQ",
+      "channel_id": null,
+      "channel_name": "無虞音樂工作室Happiness Music",
+      "channel_url": "https://www.youtube.com/@HappinessStudio",
+      "published_at": "2021-06-26",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "西群卑南語",
+        "童謠",
+        "alamu"
+      ],
+      "playlist": null,
+      "institutional_source_url": "https://indigenous.nptu.edu.tw/p/405-1133-149393,c13615.php?Lang=zh-tw",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-13T02:05:22+08:00",
+      "metadata_http_status": 200,
+      "video_availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_original": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "無虞音樂工作室；演唱陳凱翔（製作方說明）",
+      "third_party_rights": "詞曲、錄音、影像、演唱與文化權利分開待查",
+      "permitted_scope": {
+        "public_reference": true,
+        "embedding": null,
+        "reproduction": null,
+        "adaptation": null,
+        "commercial": null,
+        "public_republication": null,
+        "ai_training": null
+      },
+      "related_version_candidate": "https://web.klokah.tw/video/watch.php?vid=4674"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "NPTU:149393:05 catalogue",
+      "source_url": "https://indigenous.nptu.edu.tw/p/405-1133-149393,c13615.php?Lang=zh-tw",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "目錄文字"
+    },
+    {
+      "asset": "2021 alamu詞曲／編曲",
+      "source_url": "https://www.youtube.com/watch?v=F6_PCjzptEQ",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "作品及改作"
+    },
+    {
+      "asset": "2021 alamu錄音／影音",
+      "source_url": "https://www.youtube.com/watch?v=F6_PCjzptEQ",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "錄音及影音；分項權利待核"
+    },
+    {
+      "asset": "KLOKAH:1175影音",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=1175",
+      "policy_url": "https://web.klokah.tw/creativeCommons/",
+      "original_mark": "影音中心除外，須洽作者（第九條第二款）",
+      "status": "permission_required",
+      "license_uri": null,
+      "scope": "個別影音"
+    },
+    {
+      "asset": "KLOKAH:4674影音",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4674",
+      "policy_url": "https://web.klokah.tw/creativeCommons/",
+      "original_mark": "影音中心除外，須洽作者（第九條第二款）",
+      "status": "permission_required",
+      "license_uri": null,
+      "scope": "個別影音"
+    },
+    {
+      "asset": "族語E樂園一般站級規則（非上述影片）",
+      "source_url": "https://web.klokah.tw/creativeCommons/",
+      "original_mark": "CC BY-NC-SA 4.0 國際，含明示排除項目",
+      "status": "policy_only",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "scope": "僅站級一般規則，不是個別媒體權利"
+    },
+    {
+      "asset": "2022合輯版本",
+      "source_url": "https://open.spotify.com/album/5yugiaLJkwcEYuqveNlrwA",
+      "original_mark": "©及℗ 2022 無虞工作室 Happiness Studio（搜尋索引；原頁無可讀文字）",
+      "status": "search_index_only",
+      "scope": "合輯權利線索，不推及2021影音"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "會所詞形",
+      "source_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+        "https://ihc.cip.gov.tw/ihcfile/EJournals/58/Vol058.pdf#page=51",
+        "https://web.klokah.tw/video/watch.php?vid=1175",
+        "https://www.youtube.com/watch?v=F6_PCjzptEQ"
+      ],
+      "finding": "R181的HTML trakuvan與PDF文字層trakuwan差異仍存在；本輪PDF原始圖版擷取失敗。童謠標題trakuvakuvan及當代錄音說明takuvan只保留來源詞形，不得當作同一語別的正字規則。"
+    },
+    {
+      "topic": "影音授權",
+      "finding": "族語E樂園一般CC BY-NC-SA 4.0政策明文排除影音中心，兩項獨立影音候選不得繼承站級CC。"
+    },
+    {
+      "topic": "傳統工藝去重",
+      "source_urls": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000003679&indexCode=MOCCOLLECTIONS",
+        "https://collections.culture.tw/Object?RNO=MTk5NzA2MDAwMDY%3D&SYSUID=16"
+      ],
+      "finding": "既有竹籃R22、R72等為同一典藏19970600006／16000003679，館方推測與秧苗搬運及跨族文化交流有關；描述CC BY 3.0 TW +，數位物件CC BY-NC 3.0 TW +。原圖未能讀取。僅複驗不新增藏品。"
+    }
+  ],
+  "dedup_checkpoint": {
+    "reference_inventory": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json",
+    "reference_inventory_blob": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "previous_index_files": 36,
+    "parsed_files": [
+      {
+        "path": "research/culture/2026-12-10/1458-unified-r122-youth-ritual-pinaski-bib-rights.json",
+        "sha": "6c68b265be1a93cc31835216e77f488add92bdae",
+        "video_ids": [
+          "yZPXMLNAUBg",
+          "-C8f1CKIgDQ",
+          "MV2e0VdrHg0",
+          "2-IU_vz6t30",
+          "wQFx9B3Ut8w"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/1602-unified-r123-likavung-reporting-duplicate-uploads-bib-rights.json",
+        "sha": "0db8da9ffd6c573396fcfd7781599b32d88c4e0c",
+        "video_ids": [
+          "2-IU_vz6t30",
+          "1zzErxgP2Uk",
+          "PzahKO8hfGE"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/1658-unified-r124-bell-mixed-rights-ethnobotany.json",
+        "sha": "8e2605966f36330e4c54572ec04b930dadfb65ff",
+        "video_ids": [
+          "ydyGqCkcarI",
+          "B_JyfBuLNwg",
+          "0MwRo_-3OB8"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/1803-unified-r125-katratripulr-song-rights-epark-provenance.json",
+        "sha": "cd5c109d00ba0f7b5d1e25904070421dae231ad7",
+        "video_ids": [
+          "nUMdVe80alA",
+          "XdFsWy4HmBM",
+          "6iQiKtBKx9g"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/1905-unified-r126-katratripulr-oral-song-rights.json",
+        "sha": "384d34c9394811f0e2a0319463285ac6c57d9bd5",
+        "video_ids": [
+          "YVtvs1bvup8",
+          "D4LgRzi7V-U",
+          "XdFsWy4HmBM"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/2005-unified-r127-woodcraft-certification-lrengaw.json",
+        "sha": "0136678ff3163b8a7bc8ef9aece69580845ecf69",
+        "video_ids": [
+          "QM8j68lnZC4",
+          "q9KMiJJT3A8"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/2105-unified-r128-kasavakan-soundscape-orthography-rights.json",
+        "sha": "1519bcd05d2e681edaaaf584279fb1a5e805f027",
+        "video_ids": [
+          "pHCOXm70fCw",
+          "3nDb0EbHVyA"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/2159-unified-r129-katring-image-rights-epark-permission.json",
+        "sha": "ccc92a44b86a828417f0a0acd29a07c4b48b156f",
+        "video_ids": [
+          "4D5xKLloVjc",
+          "50SNFGSk7DQ"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/2302-unified-r130-katring-song-language-provenance.json",
+        "sha": "b8b7d174b1b0386b5c3894ffaed6cce49ee0e72c",
+        "video_ids": [
+          "kChfHd6X4tU"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/0006-unified-r131-ancestor-song-version-lrengaw-grammar.json",
+        "sha": "da0d99e57e7e750132d5e58b0762dcbe82f224d4",
+        "video_ids": [
+          "8-K2-758grs"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/0105-unified-r132-orthography-transition-triumphant-song.json",
+        "sha": "0026aeb231b5cb67d3d6b4d54d4f0e28aeca9cc6",
+        "video_ids": [
+          "LNJle-oviUI"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/0158-unified-r133-nanwang-school-song-metadata.json",
+        "sha": "b975981c68d7b3c3d20d65718fb862d691c88aed",
+        "video_ids": [
+          "3EMFWl6Od18",
+          "RPsik2jUQ3c",
+          "kxm29y0-xTs"
+        ]
+      }
+    ],
+    "parsed_count": 12,
+    "cumulative_persistent_files": 48,
+    "target_video": "F6_PCjzptEQ",
+    "target_inventory_match": false,
+    "target_root_match": false,
+    "target_search_no_match": [
+      "F6_PCjzptEQ",
+      "1175",
+      "4674",
+      "149393",
+      "trakuvakuvan",
+      "Alamu"
+    ],
+    "existing_video_matches": [
+      "CLFz5kWJm0A",
+      "xA6RnsI2yzE",
+      "JS_G6Bwa48c",
+      "pHbJ-iyA4wU"
+    ],
+    "scope": "僅引用索引；解析URL與明示video_id欄位，非全部裸ID或全庫完全去重；保留同內容版本候選。"
+  },
+  "open_questions": [
+    "原始影片播放、嵌入、精確時長及個別權利",
+    "族語E樂園個別作者及語音合法取樣",
+    "西群與其他語別會所拼寫及詞義核定",
+    "原始PDF圖版仍不可取",
+    "完整影音去重索引尚未完成",
+    "2026年各部落實際年祭日程尚未取得正式公告"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
