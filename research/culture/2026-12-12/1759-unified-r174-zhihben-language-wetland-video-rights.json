@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R174",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R174-ZHIBEN-2020-SEMANTIC-CATEGORIES",
+      "category": "language",
+      "title": "知本卑南語109年12月版詞表：色彩、歌謠及抽象概念",
+      "institution": "原住民族委員會網站",
+      "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=16",
+      "source_identifier": "109年12月版知本卑南語，第16頁22-09、23-02、24-07、24-10",
+      "record_type": "lexical_reference_supplement",
+      "tribes": [],
+      "dialect": "知本",
+      "period": "2020-12",
+      "context": "文化詞彙及色彩、語言、歌謠分類",
+      "summary": "詞表列 pinivalrayan（顏色，初級）、senay（歌，中級）、piningaiyan（語言，中級）、kakuwayanan（文化，中高級）。分級及拼寫限此版；不以歌名推定方言，不由構詞相似推定逐字翻譯。",
+      "evidence_status": "official_pdf_text_page_16_read_screenshot_failed",
+      "notes": "pinivalrayan精確搜尋未命中；其餘詞有既有研究線索或未完成全庫去重，均不計新核定詞。2026版尚未取得。未聽辨。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "H-IPCF-99211-R174",
+      "category": "history",
+      "title": "台東史前館辦活動 「走讀台灣」認識知本溼地",
+      "institution": "原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/99211",
+      "source_identifier": "99211",
+      "record_type": "historical_education_news_candidate",
+      "tribes": [
+        "知本卡大地布"
+      ],
+      "dialect": null,
+      "period": "2023-10-23",
+      "context": "博物館與部落協作、文化地名及生態歷史",
+      "summary": "報導記載史前館與卡大地布族人合作，藉文物解說與實地走讀介紹知本濕地的生活歷史。報導所用地名 Muveneng（姆芙嫩）按原文保存；借展酒罈的歷史敘述仍需查原始館藏、家族授權及史料，不據此劃定傳統領域。",
+      "evidence_status": "original_news_read_and_museum_newsletter_search_index",
+      "related_sources": [
+        "https://icloud.nmp.gov.tw/Library/EPaperMenu?a=211&edate=&id=124&p=3&pc=24&q=&sdate=&t=",
+        "https://icloud.nmp.gov.tw/Library/EPaper?a=79&edate=&p=2&pc=36&q=&sdate=&t=1"
+      ],
+      "notes": "史前館第502期2023-11-01電子報目錄有相關走讀文章，直接開啟目錄重導首頁，未核全文；非獨立歷史主張互證。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-pS_L4zwP_Ok",
+      "category": "history",
+      "title": "知本光電諮商同意過程紛擾 諮商辦法引討論 2019-06-16 Pinuyumayan IPCF-TITV 原文會 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=pS_L4zwP_Ok",
+      "source_identifier": "pS_L4zwP_Ok",
+      "record_type": "youtube_metadata_candidate",
+      "tribes": [
+        "知本卡大地布"
+      ],
+      "dialect": null,
+      "period": "2019-06-16",
+      "context": "當代部落公共事務、族語新聞",
+      "summary": "公開發布說明涉及知本卡大地布部落土地開發諮商程序及不同意見；僅研究當時新聞語域，不據舊新聞推定現況或立場。",
+      "evidence_status": "public_search_description_and_oembed_metadata_verified_partial_dedup",
+      "video_id": "pS_L4zwP_Ok",
+      "canonical_url": "https://www.youtube.com/watch?v=pS_L4zwP_Ok",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2019-06-16",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "知本",
+        "部落",
+        "族語",
+        "原視"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "checked_at": "2026-12-12T17:58:50.889567+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "reported_language_label": "Pinuyumayan",
+      "license_status": "unknown",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "發布者原住民族文化事業基金會",
+      "third_party_rights": "報導文字、影音、肖像及文化限制未核",
+      "allowed_use": "公開來源最小索引及正常連結；其他用途未核",
+      "notes": "根索引、R86歷史索引及GitHub精確識別碼搜尋未命中；後續所有增量JSON未解析；候選並非全庫去重完成。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-UXvr8JBvlNE",
+      "category": "history",
+      "title": "分屬排灣.卑南2族 巴卡魯固家族尋根 2015-05-15 SaySiyat TITV 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=UXvr8JBvlNE",
+      "source_identifier": "UXvr8JBvlNE",
+      "record_type": "youtube_metadata_candidate",
+      "tribes": [
+        "知本卡大地布"
+      ],
+      "dialect": null,
+      "period": "2015-05-15",
+      "context": "跨族家族歷史、文化復振",
+      "summary": "發布說明描述卡大地布與嘉蘭同名家族的尋根活動，不據同名推定共同血緣或族群歸屬。題名標示賽夏語新聞，不列卑南語真人語料。",
+      "evidence_status": "public_search_description_and_oembed_metadata_verified_partial_dedup",
+      "video_id": "UXvr8JBvlNE",
+      "canonical_url": "https://www.youtube.com/watch?v=UXvr8JBvlNE",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2015-05-15",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "知本",
+        "部落",
+        "族語",
+        "原視"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "checked_at": "2026-12-12T17:58:51.206234+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "reported_language_label": "SaySiyat",
+      "license_status": "unknown",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "發布者原住民族文化事業基金會",
+      "third_party_rights": "報導文字、影音、肖像及文化限制未核",
+      "allowed_use": "公開來源最小索引及正常連結；其他用途未核",
+      "notes": "根索引、R86歷史索引及GitHub精確識別碼搜尋未命中；後續所有增量JSON未解析；候選並非全庫去重完成。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "知本2020詞表",
+      "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=16",
+      "evidence": "官方PDF文字層；未取得個別再利用條款",
+      "license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "review_required",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "99211新聞文字",
+      "source_url": "https://news.ipcf.org.tw/99211",
+      "evidence": "原始新聞文字可讀，未取得開放授權證據",
+      "license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "review_required",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "99211新聞影音",
+      "source_url": "https://news.ipcf.org.tw/99211",
+      "evidence": "未核影音個別授權或播放",
+      "license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "review_required",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "pS_L4zwP_Ok影音",
+      "source_url": "https://www.youtube.com/watch?v=pS_L4zwP_Ok",
+      "evidence": "中繼資料HTTP 200，未取得license或embeddable",
+      "license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "review_required",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "UXvr8JBvlNE影音",
+      "source_url": "https://www.youtube.com/watch?v=UXvr8JBvlNE",
+      "evidence": "中繼資料HTTP 200，未取得license或embeddable",
+      "license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "review_required",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "M0000077目錄文字",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/f7f37e2d318bccb25a19a58757977372",
+      "evidence": "原館目錄及引用資訊可讀，未取得個別授權",
+      "license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "review_required",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "M0000077錄音",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/f7f37e2d318bccb25a19a58757977372",
+      "evidence": "館列錄製吳榮順、出版者風潮有聲，非開放再利用證據",
+      "license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "review_required",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "M0907619目錄文字",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/74ced6a719f0a3662c49b61c4d26b258",
+      "evidence": "原館目錄及引用資訊可讀，未取得個別授權",
+      "license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "review_required",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "M0907619錄音或採譜",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/74ced6a719f0a3662c49b61c4d26b258",
+      "evidence": "館列演唱及採譜、翻譯者，未取得可再利用檔案與權利證據",
+      "license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "review_required",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "歌謠舊索引複驗",
+      "summary": "根索引 S002、S005、S-TMI-M0000077、S-TMI-M0907619 已存在，不重複建檔。M0000077為1993出版之生活即興曲，M0907619為2007年度採集計畫所列填詞歌謠；不得由相近形式判定同曲。M0904322屬跨族改編，1967盤帶為集合層級。",
+      "source_urls": [
+        "https://tmi.openmuseum.tw/muse/digi_object/f7f37e2d318bccb25a19a58757977372",
+        "https://tmi.openmuseum.tw/muse/digi_object/74ced6a719f0a3662c49b61c4d26b258",
+        "https://tmi.openmuseum.tw/muse/digi_object/6ddcd256e3532ff01c49abe25f2c11a4",
+        "https://tmi.openmuseum.tw/muse/digi_object/b53f595a20dab8890cce95d31d270f55"
+      ]
+    },
+    {
+      "topic": "個別檔案授權",
+      "summary": "開放博物館授權說明明列個別檔案分開宣告；目錄引用資訊與平台提供CC選項不代表指定錄音或樂譜已授權。",
+      "source_url": "https://openmuseum.tw/node/4"
+    }
+  ],
+  "dedup_checkpoint": {
+    "historical_reference_index": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json",
+    "historical_reference_index_sha": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "new_video_ids": [
+      "pS_L4zwP_Ok",
+      "UXvr8JBvlNE"
+    ],
+    "existing_video_ids": [
+      "kQJSnGwTCpc",
+      "gaHbHezZTyc",
+      "CuJbS92psQc"
+    ],
+    "excluded_video_ids": [
+      "5WAPkom4RVY"
+    ],
+    "full_incremental_scan": false,
+    "notes": "兩候選R86、根索引與精確搜尋無命中；尚未解析全部歷史增量JSON。酒店歌舞未有足夠文化分類證據，排除。"
+  },
+  "open_questions": [
+    "2026年知本詞表原檔與現行拼寫",
+    "兩影片實際語言、時長、嵌入與授權",
+    "個別歌謠錄音及採譜授權",
+    "走讀電子報原文及借展文物登錄號"
+  ]
+}
