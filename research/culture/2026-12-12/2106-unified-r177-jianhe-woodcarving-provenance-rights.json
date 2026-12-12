@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PVC / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R177",
+  "base_commit": "d5117118c91858fb55ac3ea29c25e445d71c4185",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": "僅限公開瀏覽",
+      "id": "H-KMFA-04618",
+      "category": "history",
+      "title": "哈古的故事",
+      "institution": "高雄市立美術館",
+      "source_identifier": "KMFA:04618",
+      "source_url": "https://collections.culture.tw/kmfa_collectionsweb/Collection?GID=MAMIMHM4",
+      "record_type": "contemporary_art_catalogue_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "period": "1992",
+      "context": "當代木雕自刻像與文化傳承",
+      "summary": "樟木自我肖像，館藏尺寸49.5×55×81公分，私人捐贈。作品為藝術家個人創作，非直接田野服飾證據。",
+      "evidence_status": "original_catalogue_read_crosschecked_with_museum_essay",
+      "notes": "撰文張艾茹。館藏詮釋與同館導賞專文對持工具左右手記述相反，實物圖未目視，保留矛盾。作品著作權與照片權利須另核。",
+      "related_sources": [
+        "https://www.kmfa.gov.tw/ArtActivityInfo/ArtActivityInfoArticlesDetail.aspx?Cond=84ff9aae-f90e-456a-b17b-d758aef56336",
+        "https://collections.culture.tw/kmfa_collectionsweb/Author?AID=M4MBMPME"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": "僅限公開瀏覽",
+      "id": "H-KMFA-04617",
+      "category": "history",
+      "title": "獵獲的喜悅",
+      "institution": "高雄市立美術館",
+      "source_identifier": "KMFA:04617",
+      "source_url": "https://collections.culture.tw/kmfa_collectionsweb/Collection?GID=MSM1MHM4",
+      "record_type": "contemporary_art_catalogue_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "period": "1992",
+      "context": "當代木雕與生活記憶",
+      "summary": "以樟木製作的狩獵主題雕塑，館藏尺寸29×30×74公分，私人捐贈。館方記述煙燻表面與藝術化人體比例。",
+      "evidence_status": "original_catalogue_read_crosschecked_with_museum_essay",
+      "notes": "撰文張艾茹。不可用雕塑藝術比例及衣飾推定真人或祭儀服飾；圖未目視。",
+      "related_sources": [
+        "https://www.kmfa.gov.tw/ArtActivityInfo/ArtActivityInfoArticlesDetail.aspx?Cond=84ff9aae-f90e-456a-b17b-d758aef56336",
+        "https://collections.culture.tw/kmfa_collectionsweb/Author?AID=M4MBMPME"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-HPlG98jucM4",
+      "category": "history",
+      "title": "臺東地區藝術家訪談—哈古（陳文生）",
+      "institution": "臺東美術館 Taitung Art Museum",
+      "source_identifier": "HPlG98jucM4",
+      "source_url": "https://www.youtube.com/watch?v=HPlG98jucM4",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "period": "2023-12-18",
+      "context": "建和木雕及當代藝術傳承",
+      "summary": "發布說明介紹建和木雕創作及生活文化；未實際聽辨訪談。",
+      "evidence_status": "public_metadata_verified_not_played",
+      "notes": "建和是研究題材而非影片語別；完整歷史去重仍待查。",
+      "video_id": "HPlG98jucM4",
+      "canonical_url": "https://www.youtube.com/watch?v=HPlG98jucM4",
+      "channel_id": null,
+      "channel_name": "臺東美術館 Taitung Art Museum",
+      "channel_url": "https://www.youtube.com/@taitungartmuseum",
+      "published_at": "2023-12-18",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "哈古",
+        "木雕"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "metadata_access": true,
+      "checked_at": "2026-12-12T21:05:32.772823+08:00",
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "臺東美術館 Taitung Art Museum（發布者，非已核定權利人）",
+      "third_party_rights": "作品、拍攝、肖像、音樂及文化使用條件待查",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引及正常連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-m9L5AF0rscc",
+      "category": "history",
+      "title": "13  高美館「百夜藝術默讀：有聲有影的典藏導賞」系列   林育世讀哈古",
+      "institution": "高雄市立美術館-視覺藝術影像資料庫KMFA",
+      "source_identifier": "m9L5AF0rscc",
+      "source_url": "https://www.youtube.com/watch?v=m9L5AF0rscc",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "period": null,
+      "context": "建和木雕及當代藝術傳承",
+      "summary": "高美館導賞專文連結此影片，題材為哈古作品；未實際播放，日期與時長未核。",
+      "evidence_status": "public_metadata_verified_not_played",
+      "notes": "建和是研究題材而非影片語別；完整歷史去重仍待查。",
+      "video_id": "m9L5AF0rscc",
+      "canonical_url": "https://www.youtube.com/watch?v=m9L5AF0rscc",
+      "channel_id": null,
+      "channel_name": "高雄市立美術館-視覺藝術影像資料庫KMFA",
+      "channel_url": "https://www.youtube.com/@-kmfa9481",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "哈古",
+        "木雕"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://www.kmfa.gov.tw/ArtActivityInfo/ArtActivityInfoArticlesDetail.aspx?Cond=84ff9aae-f90e-456a-b17b-d758aef56336",
+      "metadata_access": true,
+      "checked_at": "2026-12-12T21:05:33.092218+08:00",
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "高雄市立美術館-視覺藝術影像資料庫KMFA（發布者，非已核定權利人）",
+      "third_party_rights": "作品、拍攝、肖像、音樂及文化使用條件待查",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引及正常連結；不核准嵌入、重製、改作、商用、再發布或AI訓練"
+    }
+  ],
+  "rights_records": [
+    {
+      "asset_id": "635695:text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=635695&indexCode=Culture_Event",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "author_or_licensor": "盧詩雨／國立東華大學人文社會科學院大眾史學研究中心",
+      "source_checked_on": "2026-12-12",
+      "notes": "既有權利重驗；原頁第58至60行",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "635695:image1",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=635695&indexCode=Culture_Event",
+      "original_license": "PDM",
+      "license_uri": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "author_or_licensor": "建檔單位國立東華大學人文社會科學院大眾史學研究中心；攝影者待核",
+      "source_checked_on": "2026-12-12",
+      "notes": "原頁第44至46行；圖檔公開讀取及直接下載均失敗，未目視；PDM不是授權",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "16000004148:text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "author_or_licensor": "文化部典藏網",
+      "source_checked_on": "2026-12-12",
+      "notes": "既有R41/R62來源重驗；引用資訊",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "16000004148:media",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "author_or_licensor": "文化部典藏網",
+      "source_checked_on": "2026-12-12",
+      "notes": "數位物件層級標示，未逐檔驗證",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "121000000995:text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000995&indexCode=MOCCOLLECTIONS",
+      "original_license": "OGDL 1.0",
+      "license_uri": "https://data.gov.tw/license",
+      "badge_source_uri": null,
+      "author_or_licensor": "文化部典藏網",
+      "source_checked_on": "2026-12-12",
+      "notes": "既有R104重驗",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "121000000995:media",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000995&indexCode=MOCCOLLECTIONS",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "author_or_licensor": "文化部典藏網",
+      "source_checked_on": "2026-12-12",
+      "notes": "數位物件層級標示，未逐檔驗證",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "KMFA:04618:text",
+      "source_url": "https://collections.culture.tw/kmfa_collectionsweb/Collection?GID=MAMIMHM4",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "author_or_licensor": "張艾茹／高雄市立美術館",
+      "source_checked_on": "2026-12-12",
+      "notes": "頁尾版權所有，個別再利用未取得",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "KMFA:04618:image1",
+      "source_url": "https://collections.culture.tw/kmfa_collectionsweb/Collection?GID=MAMIMHM4",
+      "original_license": "僅限公開瀏覽",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "author_or_licensor": "高雄市立美術館；攝影者待查",
+      "source_checked_on": "2026-12-12",
+      "notes": "原館第8、12行，未目視",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "KMFA:04617:text",
+      "source_url": "https://collections.culture.tw/kmfa_collectionsweb/Collection?GID=MSM1MHM4",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "author_or_licensor": "張艾茹／高雄市立美術館",
+      "source_checked_on": "2026-12-12",
+      "notes": "頁尾版權所有，個別再利用未取得",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "KMFA:04617:image1",
+      "source_url": "https://collections.culture.tw/kmfa_collectionsweb/Collection?GID=MSM1MHM4",
+      "original_license": "僅限公開瀏覽",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "author_or_licensor": "高雄市立美術館；攝影者待查",
+      "source_checked_on": "2026-12-12",
+      "notes": "原館第8、12行，未目視",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "HPlG98jucM4:video",
+      "source_url": "https://www.youtube.com/watch?v=HPlG98jucM4",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "author_or_licensor": "臺東美術館 Taitung Art Museum（發布者）",
+      "source_checked_on": "2026-12-12",
+      "notes": "授權及嵌入未知，HTTP 200不等於權利",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "m9L5AF0rscc:video",
+      "source_url": "https://www.youtube.com/watch?v=m9L5AF0rscc",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "author_or_licensor": "高雄市立美術館-視覺藝術影像資料庫KMFA（發布者）",
+      "source_checked_on": "2026-12-12",
+      "notes": "授權及嵌入未知，HTTP 200不等於權利",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "H-KMFA-04618",
+      "finding": "原館藏文字與同館導賞專文對木槌與雕刀所在左右手描述相反；未目視作品，不選定版本。尺寸前兩數排列不同，但數值相同，原館未明確標示軸向。",
+      "sources": [
+        "https://collections.culture.tw/kmfa_collectionsweb/Collection?GID=MAMIMHM4",
+        "https://www.kmfa.gov.tw/ArtActivityInfo/ArtActivityInfoArticlesDetail.aspx?Cond=84ff9aae-f90e-456a-b17b-d758aef56336"
+      ]
+    },
+    {
+      "related_id": "C-TCMB-635695",
+      "finding": "1956年知本天主堂照片已在根索引及R148，PDM及CC BY重驗，原始圖片取得失敗，不計新增藏品。",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=635695&indexCode=Culture_Event"
+      ]
+    },
+    {
+      "related_id": "C-NMP-20010200034",
+      "finding": "花環館載aputr為知本語境；館方記載的佩戴階段不得直接套用南王苦行青年。轉載並非獨立互證。",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS"
+      ]
+    }
+  ],
+  "dedup_checkpoint": {
+    "historical_inventory_sha": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "historical_video_references": 141,
+    "history_files": 209,
+    "comparison_files": 93,
+    "comparison_research_json": 92,
+    "recent_json_checked": 12,
+    "recent_batches": "R165–R176",
+    "target_hits_recent": 0,
+    "target_video_ids_found_historical": 0,
+    "code_search_targets_no_hits": [
+      "HPlG98jucM4",
+      "m9L5AF0rscc",
+      "MAMIMHM4",
+      "MSM1MHM4",
+      "哈古的故事",
+      "獵獲的喜悅"
+    ],
+    "scope_limit": "其餘80份增量JSON未解析；92份含歷史索引檔，僅候選，未聲稱全庫去重。gKQELG5EJjo已收錄。"
+  },
+  "open_questions": [
+    "兩項新影音完整歷史去重、授權與嵌入",
+    "兩件雕塑作品及照片個別著作權",
+    "原始PDM照片實際取得",
+    "花環地方語別與身分佩戴差異",
+    "四語別2026詞表原始檔"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
