@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R164",
+  "base_commit": "e0ca45c61f350457c2908c9785a201490b66be4d",
+  "root_baseline_sha": "acc616b355f37c1c856e2c30d76a848ad1079083",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "id": "CRAFT-TCMB-16000002363",
+      "category": "craft",
+      "title": "藤籃",
+      "institution": "國立臺灣史前文化博物館／文化部典藏網",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002363&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "16000002363",
+      "record_type": "object_catalog_reference",
+      "tribes": [],
+      "context": "藤編結構；館藏提及下賓朗、利嘉、初鹿為使用史而非產地",
+      "summary": "此件深籃具有方形底框、圓形開口及四個提耳。館藏記錄斜紋編織、底框及口緣的補強結構；與R163的16000002359是不同藏品。",
+      "evidence_status": "catalog_text_and_rights_read_original_object_link_failed",
+      "notes": "原始館藏連結RNO解碼為19940200137，但連結開啟失敗；作者及製作年代未明。未目視原圖。重複的三部落用途文字不能當獨立田野互證。",
+      "related_sources": [
+        "https://collections.culture.tw/Object.aspx?RNO=MTk5NDAyMDAxMzc%3D&SYSUID=16"
+      ],
+      "related_record_ids": [
+        "CRAFT-TCMB-16000002359"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": "2026-07-21/2026-07-31",
+      "text_license": null,
+      "media_license": null,
+      "id": "CRAFT-TBC-8731",
+      "category": "craft",
+      "title": "初鹿部落-傳統藤編工藝 vakar 揹籃技藝",
+      "institution": "原住民族部落大學資訊服務網／臺東縣部落大學",
+      "source_url": "https://www.tbc.cip.gov.tw/master/Course/Page/8731?url=taitung",
+      "source_identifier": "tbc:course:8731",
+      "record_type": "course_catalog_reference",
+      "tribes": [
+        "初鹿"
+      ],
+      "context": "當代工藝傳承課程公告",
+      "summary": "課程以女子側背籃vakar為主題，連結農務、日常及節慶用途；規劃循序練習編織、籃體成形及揹帶製作。公告並非實際上課或作品驗收證明。",
+      "evidence_status": "institution_course_page_read",
+      "notes": "公開講師高金嚴；未保存私人地址、報名資料或完整課程內容。頁尾保留所有權利，個別教材授權未確認。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "西群",
+      "period": "2022-04-01",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-WEST-VAKAR-R164",
+      "category": "language",
+      "title": "西群女用揹籃詞義及初鹿vakar實際使用語境補證",
+      "institution": "財團法人原住民族語言研究發展基金會／臺東縣部落大學",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=28",
+      "source_identifier": "western-202204:p28:19-01;19-02",
+      "record_type": "lexical_crosscheck",
+      "tribes": [
+        "初鹿"
+      ],
+      "context": "R38既有詞表與2026初鹿當代課程交叉核對",
+      "summary": "2022詞表將pazekan與vakar並列為女用揹籃，另列圓箕tripe’。2026初鹿課程以vakar指女子側背籃，提供具體地域使用情境；不能據此將所有藤籃或西群各部落用語統一。",
+      "evidence_status": "pdf_text_read_course_page_crosscheck_image_unavailable",
+      "notes": "19-01為R38既有詞彙，19-02為本輪補查項，未全庫解析。第28頁截圖失敗；未聽辨，2026年西群原詞表未確認。",
+      "related_sources": [
+        "https://www.tbc.cip.gov.tw/master/Course/Page/8731?url=taitung"
+      ],
+      "visual_observed": false,
+      "audio_observed": false
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "TCMB-16000002363-text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002363&indexCode=MOCCOLLECTIONS",
+      "asset_type": "description",
+      "original_label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor": "文化部典藏網",
+      "evidence_location": "內容描述引用資訊",
+      "license_status": "explicit_label_cultural_review_pending"
+    },
+    {
+      "asset_id": "TCMB-16000002363-media",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002363&indexCode=MOCCOLLECTIONS",
+      "asset_type": "digital_object_group",
+      "original_label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor": "文化部典藏網",
+      "evidence_location": "數位物件引用資訊",
+      "license_status": "explicit_group_label_individual_files_pending"
+    },
+    {
+      "asset_id": "TBC-8731-text",
+      "source_url": "https://www.tbc.cip.gov.tw/master/Course/Page/8731?url=taitung",
+      "original_label": "site footer All rights reserved; individual permission unknown",
+      "license_status": "pending"
+    },
+    {
+      "asset_id": "WEST-202204-p28",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=28",
+      "original_label": null,
+      "license_status": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "PYL-WEST-202204-18-30-19-01",
+      "finding": "R38已保存西群vakar/pazekan詞義；本輪課程補充初鹿側背方式與當代使用語境，不計為首次取得女用揹籃詞條。"
+    }
+  ],
+  "checkpoint": {
+    "queries": [
+      "卑南族 藤編 初鹿 竹編",
+      "vakar 初鹿 藤編",
+      "卑南族 西群 族語 教學",
+      "初鹿 鞦韆 文化"
+    ],
+    "deduplicated_video_ids": [
+      "jvxS-t394BU",
+      "pGy2nMGEIeQ",
+      "FWo-Ji_kGJc",
+      "kEYCIZqPke0",
+      "Q25IR0hqjAY",
+      "sHmKVkdxDeo"
+    ],
+    "deduplicated_catalog_ids": [
+      "19940200138",
+      "19940200178"
+    ],
+    "new_video_count": 0,
+    "video_license_verified_count": 0,
+    "root_count": 275,
+    "root_license_field_count": 90,
+    "duplicate_method": "GitHub exact search; not exhaustive history traversal"
+  },
+  "open_questions": [
+    "原館19940200137實物圖像與逐張授權",
+    "初鹿vakar實穿/實際背法圖像與真人發音",
+    "西群2026原始詞表",
+    "確認課程實際舉辦與成果，未獲授權不轉載教材",
+    "既有影音個別授權與可嵌入狀態"
+  ]
+}
