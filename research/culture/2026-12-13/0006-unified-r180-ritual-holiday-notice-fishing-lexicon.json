@@ -1,0 +1,411 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R180",
+  "base_commit": "1970655cc0847c8843fe407e47b6b322a6fe4846",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "R-CIP-1150028707-holiday-scope",
+      "category": "rituals",
+      "title": "原住民族歲時祭儀放假日期（2026年7月9日公告）",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/6EBE68EA8288674E/C782A9E0C4FE437EDAFFA5ED88C834AE-info.html",
+      "source_identifier": "原民綜字第1150028707號",
+      "record_type": "official_administrative_notice_candidate",
+      "tribes": [],
+      "period": "2026-07-09發文；2026-07-29上線",
+      "context": "歲時祭儀放假資格與日期，非部落活動日程",
+      "summary": "公告正本及附表第2頁實際圖版核讀。卑南族年祭日期分列1月1日至5日及12月15日至31日；小米收穫祭日期為7月1日至30日，南王海祭另列7月10日至20日。表中列KarawaKan為小米收穫祭儀，未指定部落。行政休假範圍不等於祭儀實際日期或觀禮許可。",
+      "evidence_status": "official_signed_notice_and_table_page_2_visual_verified",
+      "notes": "未取得各部落2026年歲末年祭正式日程；行政年度規則與民間文化曆法分開。公文性質與第三方內容權利另核，不標CC。",
+      "related_sources": [
+        "https://www.cip.gov.tw/data/news/202607/T-63148607.pdf?c=73187196B504317174C8AEECCC3415F8&fn=6650D72E0C97122406B448181B79B73793980448F78D7554A852238F00A7C162&s=99C88F95EA51650A",
+        "https://www.tacp.gov.tw/news/latest/1365",
+        "https://www.cip.gov.tw/zh-tw/news/data-list/0991B05985DBFF77/index.html?cumid=0991B05985DBFF77"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "南王卑南語",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-NANWAN-advanced-guide-p83-R180",
+      "category": "language",
+      "title": "南王卑南語高級應考指南：竹器與漁具詞義辨析",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=85",
+      "source_identifier": "Guide:12_20251118_165129.pdf:p83",
+      "record_type": "language_lexical_context_supplement",
+      "tribes": [],
+      "period": null,
+      "context": "生活器具詞彙",
+      "summary": "實際核讀PDF第85頁（印刷頁83）詞表，區分不同大小竹筒、網具及釣具的概念。pangasipan 為釣具，不能據此推定是R179小魚筌2814的名稱。",
+      "evidence_status": "original_pdf_page_visual_verified",
+      "notes": "僅保存少量術語與原創摘要；未取得全文再利用或AI訓練權利；未聽辨，不代表2026新版學習詞表。",
+      "lexical_reference": [
+        {
+          "term": "pangasipan",
+          "meaning": "釣具",
+          "item": 85
+        },
+        {
+          "term": "tabukulr",
+          "meaning": "網子",
+          "item": 83
+        },
+        {
+          "term": "lawas",
+          "meaning": "大竹筒",
+          "item": 79
+        },
+        {
+          "term": "taulung",
+          "meaning": "中竹筒",
+          "item": 79
+        },
+        {
+          "term": "putut",
+          "meaning": "小竹筒",
+          "item": 79
+        }
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "R-TITV-191396-semimusimu-history",
+      "category": "rituals",
+      "title": "2025年南王少年除穢歷史報導",
+      "institution": "原住民族文化事業基金會／中央通訊社",
+      "source_url": "https://news.ipcf.org.tw/191396",
+      "source_identifier": "TITV:191396 / CNA:202512200045",
+      "record_type": "historical_news_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2025-12-19活動；2025-12-20報導",
+      "context": "年祭與少年教育",
+      "summary": "兩家媒體報導同一場南王少年除穢，名稱記為Semimusimu／semimusimu。重點為少年文化教育及新年度祈福；此為2025年歷史記錄，不作2026年日期預告。",
+      "evidence_status": "two_original_news_pages_read",
+      "notes": "未保存照片、引語、儀式細節；個別媒體及兒童肖像權利待查。",
+      "related_sources": [
+        "https://www.cna.com.tw/news/acul/202512200045.aspx",
+        "https://www.youtube.com/watch?v=VEer_gS1PiA"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-VEer_gS1PiA",
+      "category": "rituals",
+      "title": "puyuma部落年祭登場 少年除穢儀式打頭陣｜每日熱點新聞｜原住民族電視台",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=VEer_gS1PiA",
+      "source_identifier": "VEer_gS1PiA",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2025-12-20發布（公開搜尋索引）",
+      "context": "歷史祭儀新聞",
+      "summary": "公開影音搜尋索引與原視191396報導題名及內容相符，記錄2025年南王少年除穢。",
+      "evidence_status": "public_search_metadata_and_original_news_cross_reference_not_played",
+      "notes": "全庫去重未完成；原視頁未取得實際嵌入識別碼，Z1資源門檻不通過，未做播放核驗。",
+      "video_id": "VEer_gS1PiA",
+      "canonical_url": "https://www.youtube.com/watch?v=VEer_gS1PiA",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": null,
+      "published_at": "2025-12-20",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "南王",
+        "年祭",
+        "少年除穢"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://news.ipcf.org.tw/191396",
+      "original_institution_embed_reference": null,
+      "metadata_access": true,
+      "metadata_source": "公開搜尋索引；非API或即時觀看頁",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原視新聞網（發布者）",
+      "third_party_rights": "音樂、影像、肖像（含未成年人）、文化權利待查",
+      "license_status": "pending",
+      "allowed_use": "最小公開索引與正常來源連結；其餘用途未核准"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": "OGDL 1.0",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "id": "H-TCMB-121000000993-rights-R180",
+      "category": "history",
+      "title": "竹揹簍、藤簍：既有典藏個別權利複驗",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000993&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "TCMB:121000000993",
+      "record_type": "existing_catalogue_rights_supplement",
+      "tribes": [],
+      "period": null,
+      "context": "竹藤編製及搬運器具",
+      "summary": "原始頁分列描述文字OGDL 1.0與數位物件CC BY-NC 3.0 TW +，館載編織底部及器身採不同技法；不將藏品自動指定為南王製作。",
+      "evidence_status": "original_catalogue_text_and_rights_read",
+      "notes": "R11/R38/R72/R113已有來源，本輪不新增獨立藏品；原圖未目視、逐檔及文化權利待查。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "2026年7月9日公告及附表",
+      "source": "https://www.cip.gov.tw/zh-tw/news/data-list/6EBE68EA8288674E/C782A9E0C4FE437EDAFFA5ED88C834AE-info.html",
+      "status": "官方公文；未標CC；個別適用範圍另核",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "高級應考指南文字",
+      "source": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=85",
+      "status": "再利用待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "原視191396文字",
+      "source": "https://news.ipcf.org.tw/191396",
+      "status": "再利用待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "中央社202512200045文字",
+      "source": "https://www.cna.com.tw/news/acul/202512200045.aspx",
+      "status": "再利用待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "VEer_gS1PiA影音",
+      "source": "https://www.youtube.com/watch?v=VEer_gS1PiA",
+      "status": "待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "121000000993描述文字",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=121000000993&indexCode=MOCCOLLECTIONS",
+      "status": "OGDL 1.0（既有複驗）",
+      "license_uri": "https://data.gov.tw/license",
+      "rights_holder_label": "文化部典藏網"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "asset": "121000000993數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=121000000993&indexCode=MOCCOLLECTIONS",
+      "status": "CC BY-NC 3.0 TW +（既有複驗）",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder_label": "文化部典藏網"
+    }
+  ],
+  "corrections": [
+    "2026年7月新版行政放假日期與各部落正式活動日程分開；不用2025年草案或舊年報導推定今年日期。",
+    "KarawaKan原附表未明列部落，不自行對應語別。",
+    "釣具、網子、魚筌不是同一詞義；魚筌名稱仍待核。"
+  ],
+  "dedup_checkpoint": {
+    "previous_batch": "R179",
+    "previous_index_files": 12,
+    "reference_inventory": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json",
+    "reference_inventory_blob": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "compare_base": "7d0a65b6d7d8773e5c85c432fb456c6a3c6a139c",
+    "compare_head": "1970655cc0847c8843fe407e47b6b322a6fe4846",
+    "compare_files": 96,
+    "parsed_files": [
+      {
+        "path": "research/culture/2026-12-09/1458-unified-r98-song-coverage-jianhe-course.json",
+        "sha": "4c77ecd33f8fd9ac37b14496e4aff21cd8eb3641",
+        "video_ids": [
+          "FwO7sv0HpUs",
+          "j4buKzbK2E0",
+          "7Ncrq7oEStc"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/1601-unified-r99-ritual-news-katring-rights.json",
+        "sha": "3f8eb5bd5027de3b19e11ec912f16c4b152fb297",
+        "video_ids": [
+          "tbYtfoKxVOg",
+          "uwkIyqbsrgI"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/1702-unified-r100-kawayan-western-course.json",
+        "sha": "1a1a652c1a61261af55cb61bc60a2b193d64864b",
+        "video_ids": [
+          "BpPtQ7bJJeo"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/1802-unified-r101-klokah-migration-shared-video.json",
+        "sha": "a33aeb6a4fdb2813142b27873bdcfe69dccb507d",
+        "video_ids": [
+          "3nOALFutc54",
+          "4vdXBBWwcrE",
+          "7fbDktqwKV4"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/1857-unified-r102-orthography-nd-ritual-rights.json",
+        "sha": "575c9dce3bc348b8707fdcba4c7442cfb5b9958f",
+        "video_ids": [
+          "lBgYMKk6KdY"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/2003-unified-r103-concert-kasavakan-lexicon.json",
+        "sha": "324dbb34f93b1cc6af6321aa9d4e208ad3d124f0",
+        "video_ids": [
+          "RZuirPqhhnM"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/2058-unified-r104-millet-adornment-rights.json",
+        "sha": "a5dc51110a61759722ad707e165e5fe8fe11b767",
+        "video_ids": [
+          "LO6t5d4afk0"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/2158-unified-r105-millet-context-playback.json",
+        "sha": "969c72f38ab5c9c6f88b5a4903278cd6f2952d01",
+        "video_ids": [
+          "sWii4bsvh_k",
+          "8XRPdtynyHY"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/2304-unified-r106-buttock-ornament-cross-cultural.json",
+        "sha": "221a5d4089c1f564fe4a9bd972668e1bd6d356f1",
+        "video_ids": [
+          "dS8aGgsSA-0"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/0004-unified-r107-oral-history-orthography-adornment.json",
+        "sha": "f2e9d46c7813088aed159a79ba86f846baefe642",
+        "video_ids": [
+          "PXjoiFtgkWc",
+          "NyYKdJH44-s",
+          "rFI-v_CdIdw"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/0105-unified-r108-language-revival-oral-reference.json",
+        "sha": "3e3006a92ff7f4f65e9bfd3853283a286fb7adaa",
+        "video_ids": [
+          "4vv6XZMwoYY",
+          "S91rpUJL9Is"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-10/0204-unified-r109-bib-and-revival-versions.json",
+        "sha": "6dbd9a3dd8016e1d1341977aa140bac9ace1f834",
+        "video_ids": [
+          "ySEpp3aA8Qc",
+          "TWx2Z5NMrKs"
+        ]
+      }
+    ],
+    "parsed_count": 12,
+    "cumulative_persistent_files_in_R179_R180": 24,
+    "remaining_unparsed_estimate": 70,
+    "scope": "兩輪24份不同文件，URL及明確video_id欄位；引用不等於獨立影音。剩餘量依前輪81+R179新檔1−本輪12估算，未重建全庫。",
+    "target_search_no_match": [
+      "VEer_gS1PiA",
+      "191396",
+      "1150028707",
+      "pangasipan",
+      "KarawaKan"
+    ],
+    "existing_video_matches": [
+      "3nOALFutc54",
+      "Q25IR0hqjAY",
+      "vlZn4OqAfoc",
+      "3nDb0EbHVyA"
+    ],
+    "target_inventory_match": false
+  },
+  "open_questions": [
+    "2026歲末各部落正式活動公告、觀禮規範未取得",
+    "四語別2026原始詞表未取得；真人發音未核",
+    "個別影音權利與完整去重待完成",
+    "魚筌族語名稱未確認"
+  ]
+}
