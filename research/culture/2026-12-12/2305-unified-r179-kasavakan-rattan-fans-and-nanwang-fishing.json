@@ -1,0 +1,466 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R179",
+  "base_commit": "b6f9a50dab72340a5e6e926381bc212871e6385c",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-IOE-2814-fish-trap",
+      "category": "history",
+      "title": "小魚筌",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://mioe.openmuseum.tw/muse/digi_object/58a4cae03a2e43b68d05f7c92beb2121",
+      "source_identifier": "IOE:2814",
+      "record_type": "catalogue_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1957-03（蒐藏及入藏，非製作日期）",
+      "context": "傳統漁具與竹藤工藝",
+      "summary": "館藏記錄李亦園於1957年3月採集，來源地南王村；竹條與藤圈構成筌身，另有內部漏斗構件。館載兩端直徑17.2與11.0公分，高20.8公分。",
+      "evidence_status": "original_catalogue_text_read",
+      "notes": "同一機構兩個展示入口，不算兩件藏品。未目視原圖，製作年代、製作者、族語名稱、個別文字及媒體權利待查。",
+      "related_sources": [
+        "https://irp.openmuseum.tw/muse/digi_object/58a4cae03a2e43b68d05f7c92beb2121"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-TITV-173558-fan-education",
+      "category": "history",
+      "title": "台東建和國小樂學計畫 童製藤扇迎小米祭",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://news.ipcf.org.tw/173558",
+      "source_identifier": "TITV:173558",
+      "record_type": "news_source_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "period": "2025-07-15（新聞發布）",
+      "context": "建和藤編、學校文化教育與夏祭",
+      "summary": "報導工藝師高文航指導學童編製藤扇供青年於夏祭使用；受訪工藝師區別原有檳榔葉鞘扇與課程製作的藤扇。",
+      "evidence_status": "original_news_text_read_same_publisher_cross_reference",
+      "notes": "不將兩種扇子混為同一歷史材質；2025-07-20為報導所述預定活動日，不作2026年日程。另一基金會頁僅搜尋索引可讀，屬同機構而非獨立證詞；未觀看影片。",
+      "related_sources": [
+        "https://www.ipcf.org.tw/zhTW/News/Detail?newsId=25071019070679264",
+        "https://tcmb.culture.tw/zh-tw/detail?id=568172&indexCode=Culture_Invisible"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-TITV-184449-craft-exchange",
+      "category": "history",
+      "title": "探討傳統工藝 射馬干部落辦「工藝價值交流塾」",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://news.ipcf.org.tw/184449",
+      "source_identifier": "TITV:184449",
+      "record_type": "news_source_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "period": "2025-10-16（新聞發布）",
+      "context": "跨族工藝交流與傳承",
+      "summary": "報導建和舉辦工藝交流活動，集合不同族群工藝師討論材料、生產方式變遷與傳承。",
+      "evidence_status": "original_news_text_read",
+      "notes": "活動所呈現的跨族作品不能全數認作卑南族傳統工藝；實際活動日期、各件工藝作品和再利用權利待查。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "建和卑南語",
+      "text_license": "CC BY 3.0 TW +（568172描述文字；不延伸至新聞）",
+      "media_license": "CC BY-NC 3.0 TW +（568172數位物件）",
+      "id": "PYL-JIANHE-568172-remnad-R179",
+      "category": "language",
+      "title": "Kemaderunan與remnad語境補證",
+      "institution": "財團法人東台灣研究會文化藝術基金會／原視",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568172&indexCode=Culture_Invisible",
+      "source_identifier": "TCMB:568172 / TITV:173558",
+      "record_type": "existing_language_context_supplement",
+      "tribes": [
+        "建和"
+      ],
+      "period": null,
+      "context": "夏祭、勇士精神舞與工藝",
+      "summary": "卓幸君記錄Kemaderunan為建和夏祭，remnad指勇士精神舞。2025年原視報導補充當代藤扇課程與精神舞的關聯。",
+      "evidence_status": "existing_catalogue_text_crosschecked_with_news",
+      "notes": "根索引已有R-TCMB-568172，僅補語境、不新增核定詞彙。未聽辨、未核現行詞表，不公布受限祭儀細節。",
+      "related_sources": [
+        "https://news.ipcf.org.tw/173558",
+        "https://www.ipcf.org.tw/zhTW/News/Detail?newsId=25071019070679264"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-tWle62AiXtw",
+      "category": "history",
+      "title": "台東建和國小樂學計畫 童製藤扇迎小米祭｜每日熱點新聞｜原住民族電視台",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=tWle62AiXtw",
+      "source_identifier": "tWle62AiXtw",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "period": null,
+      "context": "藤編工藝、文化教育",
+      "summary": "與原視173558號新聞對應，內容線索為學童藤扇工藝教育及夏祭；未實際播放。",
+      "evidence_status": "original_institution_embed_id_and_public_metadata_verified_not_played",
+      "notes": "發布日期未從YouTube取得；來源文章日期不作影音發布日期。原觀看頁讀取失敗，機構HTML及oEmbed成功；全庫去重未完成。",
+      "video_id": "tWle62AiXtw",
+      "canonical_url": "https://www.youtube.com/watch?v=tWle62AiXtw",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "射馬干",
+        "藤編",
+        "工藝"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://news.ipcf.org.tw/173558",
+      "original_institution_embed_reference": true,
+      "metadata_access": true,
+      "checked_at": "2026-12-12T23:03:49.496189+08:00",
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原視新聞網（發布者；權利人仍待確認）",
+      "third_party_rights": "音樂、影像、肖像及文化權利待查；涉及兒童時另查肖像權",
+      "license_status": "pending",
+      "allowed_use": "最小公開來源索引與正常連結；嵌入、重製、改作、商用、再發布及訓練均未核准"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-6waDIHFy2ms",
+      "category": "history",
+      "title": "探討傳統工藝 射馬干部落辦「工藝價值交流塾」｜每日熱點新聞｜原住民族電視台",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=6waDIHFy2ms",
+      "source_identifier": "6waDIHFy2ms",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "period": null,
+      "context": "跨族工藝交流",
+      "summary": "與原視184449號新聞對應，為跨族傳統工藝交流報導；未實際播放。",
+      "evidence_status": "original_institution_embed_id_and_public_metadata_verified_not_played",
+      "notes": "發布日期未從YouTube取得；來源文章日期不作影音發布日期。原觀看頁讀取失敗，機構HTML及oEmbed成功；全庫去重未完成。",
+      "video_id": "6waDIHFy2ms",
+      "canonical_url": "https://www.youtube.com/watch?v=6waDIHFy2ms",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "射馬干",
+        "藤編",
+        "工藝"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://news.ipcf.org.tw/184449",
+      "original_institution_embed_reference": true,
+      "metadata_access": true,
+      "checked_at": "2026-12-12T23:03:49.748575+08:00",
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原視新聞網（發布者；權利人仍待確認）",
+      "third_party_rights": "音樂、影像、肖像及文化權利待查；涉及兒童時另查肖像權",
+      "license_status": "pending",
+      "allowed_use": "最小公開來源索引與正常連結；嵌入、重製、改作、商用、再發布及訓練均未核准"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "IOE2814目錄文字",
+      "source": "https://mioe.openmuseum.tw/muse/digi_object/58a4cae03a2e43b68d05f7c92beb2121",
+      "status": "待查",
+      "rights_holder_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原始頁未取得個別開放授權證據",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "IOE2814數位物件",
+      "source": "https://mioe.openmuseum.tw/muse/digi_object/58a4cae03a2e43b68d05f7c92beb2121",
+      "status": "待查",
+      "rights_holder_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原始頁未取得個別開放授權證據",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "TITV173558新聞文字",
+      "source": "https://news.ipcf.org.tw/173558",
+      "status": "網站一般版權保留；個別再利用待查",
+      "rights_holder_label": "原住民族文化事業基金會",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原頁頁尾版權保留",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "TITV184449新聞文字",
+      "source": "https://news.ipcf.org.tw/184449",
+      "status": "待查",
+      "rights_holder_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原始頁未取得個別開放授權證據",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "tWle62AiXtw影音",
+      "source": "https://www.youtube.com/watch?v=tWle62AiXtw",
+      "status": "待查",
+      "rights_holder_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原始頁未取得個別開放授權證據",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "6waDIHFy2ms影音",
+      "source": "https://www.youtube.com/watch?v=6waDIHFy2ms",
+      "status": "待查",
+      "rights_holder_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原始頁未取得個別開放授權證據",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "568172描述文字",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=568172&indexCode=Culture_Invisible",
+      "status": "CC BY 3.0 TW +",
+      "rights_holder_label": "卓幸君／財團法人東台灣研究會文化藝術基金會",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence": "原頁內容描述引用資訊，既有藏品權利複驗",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset": "568172數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=568172&indexCode=Culture_Invisible",
+      "status": "CC BY-NC 3.0 TW +",
+      "rights_holder_label": "財團法人東台灣研究會文化藝術基金會",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence": "原頁數位物件引用資訊，既有藏品權利複驗",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    "建和原有檳榔葉鞘扇與2025年課程藤扇分開，不以現代替代材質推定傳統形制。",
+    "原視機構頁嵌入識別碼與YouTube當前可嵌入狀態是不同證據。",
+    "中研院同藏品不同網站不重複計件。"
+  ],
+  "dedup_checkpoint": {
+    "reference_inventory": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json",
+    "reference_inventory_blob": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "compare_base": "7d0a65b6d7d8773e5c85c432fb456c6a3c6a139c",
+    "compare_head": "b6f9a50dab72340a5e6e926381bc212871e6385c",
+    "compare_files": 95,
+    "research_json_excluding_reference_inventory": 93,
+    "parsed_files": [
+      {
+        "path": "research/culture/2026-12-09/0300-unified-r86-video-provenance-leggings-rights.json",
+        "sha": "b35082f72c115e0465fe7430a7c46234deac191b",
+        "video_ids": [
+          "3nDb0EbHVyA",
+          "YQgOouGPUFA"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/0358-unified-r87-likavung-concert-bell-embroidery.json",
+        "sha": "b734b5c79ee05c467214c4833650c6607c5ae47b",
+        "video_ids": [
+          "LhDBdx76SV0",
+          "T87suEVWfWI",
+          "moQylUg2zfg"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/0504-unified-r88-katatripul-rituals-embroidery-rights.json",
+        "sha": "968c8f0f1ee7d20d6131227a1a2f38090a917730",
+        "video_ids": [
+          "GYEvv22Qcyc",
+          "YjNcga0WzeU",
+          "iPjHEGhDR2c"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/0600-unified-r89-katratripulr-name-youth-song-rights.json",
+        "sha": "4a517260394f7daa0eeb46c6f330b5f8821b2210",
+        "video_ids": [
+          "Ewz0n2UUdbE",
+          "SzTzpOhtCec"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/0657-unified-r90-kasavakan-song-numeral-evidence.json",
+        "sha": "bdca15dc4f85132bf7cdca938ce3214128bb6993",
+        "video_ids": [
+          "5R6EPhgK58Q"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/0804-unified-r91-western-alias-manuscript-rights.json",
+        "sha": "40ffc2caac75095988eb207292b0e1da91f4bdb9",
+        "video_ids": [
+          "5bdBMMocf_o",
+          "y7odkZxJJy4"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/0903-unified-r92-chulu-songs-clothing-greetings.json",
+        "sha": "21fb89714e724cfd94a777391db38fa2f674238b",
+        "video_ids": [
+          "jmBj-rXWS5Y",
+          "uImc-u_8MYs"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/0958-unified-r93-alripai-danadanaw-tamalrakaw-rights.json",
+        "sha": "1b4d11e2fce30e0bdf83d31f5cbb081da0267b4f",
+        "video_ids": [
+          "CLFz5kWJm0A",
+          "DkNFN4CML58",
+          "KAF4jdLL0x4"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/1100-unified-r94-pinaski-revival-grammar-editions.json",
+        "sha": "794c0edd36e4cd876ca1933920379fcaf6beb478",
+        "video_ids": [
+          "GHPoJmOG8qY",
+          "JS_G6Bwa48c",
+          "riTplPA3TOs"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/1205-unified-r95-pinaski-chair-song-crossbody-bag.json",
+        "sha": "c4c750438aea33c4618c5c345075528e9d5d9ca6",
+        "video_ids": [
+          "Xp9bCKguPI4",
+          "gceo4wBHIn8"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/1302-unified-r96-bag-jianhe-course-rights.json",
+        "sha": "8e1c0761a5fb18e63e244a0b4f55b8d8e491316a",
+        "video_ids": [
+          "7-Cb9gERNWQ",
+          "CYQ2QAbBVmY",
+          "ROBkZbfuZsY"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-09/1359-unified-r97-tenun-preview-skirt-rights.json",
+        "sha": "d48ce92465462f009ae7347b6f3307f9febd7d15",
+        "video_ids": [
+          "u9Fzk67bpRI"
+        ]
+      }
+    ],
+    "parsed_count": 12,
+    "remaining_unparsed": 81,
+    "target_matches_in_chunk": [],
+    "target_search_no_match": [
+      "2814",
+      "58a4cae03a2e43b68d05f7c92beb2121",
+      "173558",
+      "184449",
+      "tWle62AiXtw",
+      "6waDIHFy2ms"
+    ],
+    "existing_root_match": [
+      "568172"
+    ],
+    "existing_video_matches": [
+      "GYEvv22Qcyc",
+      "50SNFGSk7DQ"
+    ],
+    "scope": "影片URL及明確video_id欄位；引用不等於獨立影片。後續依path及blob SHA重用本批，不重讀未變更檔。未完成全庫去重。"
+  },
+  "open_questions": [
+    "IOE2814個別權利、實物圖與族語名稱。",
+    "兩部影音實際發布日期、時長、播放、嵌入、個別授權及第三方權利。",
+    "四語別現行詞表、真人音文對照。",
+    "後續補齊81份增量JSON的持久引用索引。"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
