@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R175",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC0",
+      "media_license": "CC0",
+      "tribes": [
+        "卡大地布"
+      ],
+      "dialect": null,
+      "id": "H-TCMB-272258-R175",
+      "category": "history",
+      "title": "卡地布部落（Katatipul）",
+      "institution": "國立臺東生活美學館／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272258&indexCode=Culture_Object",
+      "source_identifier": "272258",
+      "record_type": "historical_place_name_source_candidate",
+      "period": "2018-06-01",
+      "context": "歷史地名、舊版地理描述",
+      "summary": "2018年公開目錄保留舊名Katatipul及其他歷史拼寫。行政範圍和名稱有時代性，不能直接當成當代行政區或傳統領域界線。",
+      "evidence_status": "original_catalogue_text_and_item_rights_read",
+      "notes": "描述撰寫者邱泰嘉，數位物件創作者郭俊麟。未目視原圖；未核部落文化及第三方權利。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC0",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "tribes": [
+        "卡大地布"
+      ],
+      "dialect": null,
+      "id": "H-TCMB-272461-R175",
+      "category": "history",
+      "title": "卡地布部落（Katatipul）",
+      "institution": "國立臺東生活美學館／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272461&indexCode=Culture_Object",
+      "source_identifier": "272461",
+      "record_type": "historical_demography_source_conflict",
+      "period": "2018-06-01",
+      "context": "歷史人口欄位衝突與同名館藏識別",
+      "summary": "此件與272258同題名但為不同識別碼及數位物件權利。人口描述中34%與1011人並不一致；事典11334的2016年資料另列510名原住民及1011名非原住民。保留原始差異，不當作現況或自行更正來源。",
+      "evidence_status": "original_catalogue_and_encyclopedia_crossread_conflict",
+      "notes": "描述撰寫者邱泰嘉；數位物件創作者吳光婷、陳羿如。未目視圖檔，不保存家族詳細資訊。",
+      "related_sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11334&race=0&search=&writer="
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "卡大地布"
+      ],
+      "dialect": null,
+      "id": "PYL-H-ALCD-11734-R175",
+      "category": "language",
+      "title": "知本系統/石生系統：地方名稱及語別標示",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=32&id=11734&race=0&search=&writer=",
+      "source_identifier": "11734",
+      "record_type": "place_name_orthography_context_candidate",
+      "period": null,
+      "context": "南王語別標示、知本地名及部落名稱變更歷史",
+      "summary": "事典11734原文在南王語欄使用Katratripull，而知本部落名稱使用Katratripulr。其記載2013年底部落會議正名決議；11334另記2024年名稱變更。決議與行政登記須分開，未查原始公文與真人發音；不據此訂定通用拼寫替換規則。",
+      "evidence_status": "two_encyclopedia_entries_read_not_independent_primary_confirmation",
+      "notes": "撰寫者陳玉苹；2026詞表官方資源頁已讀，全部42語ZIP連結無法由網頁檢索讀取，四語別原檔尚未取得。未核定新詞。",
+      "related_sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11334&race=0&search=&writer=",
+        "https://glossary.ilrdf.org.tw/resources"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "卡大地布"
+      ],
+      "dialect": null,
+      "id": "YT-UZj4KpNYT04",
+      "category": "history",
+      "title": "族語微影片-【Katratripulr 卡大地布(知本部落)】遊戲屋篇",
+      "institution": "美哉Pinuyumayan",
+      "source_url": "https://www.youtube.com/watch?v=UZj4KpNYT04",
+      "source_identifier": "UZj4KpNYT04",
+      "record_type": "youtube_metadata_candidate",
+      "period": "2022-06-01",
+      "context": "日常族語與遊戲文化",
+      "summary": "發布說明呈現部落遊戲屋及日常族語短片徵集；僅記來源，不由題名推定實際發音、語別、人物或遊戲屋結構。",
+      "evidence_status": "public_description_oembed_verified_partial_dedup",
+      "video_id": "UZj4KpNYT04",
+      "canonical_url": "https://www.youtube.com/watch?v=UZj4KpNYT04",
+      "channel_id": null,
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_at": "2022-06-01",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卡大地布",
+        "族語",
+        "知本",
+        "遊戲屋"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "checked_at": "2026-12-12T19:00:25.039572+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "unknown",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "發布者美哉Pinuyumayan；攝影後製依原發布說明",
+      "third_party_rights": "影像、兒童肖像及文化權利待核",
+      "allowed_use": "公開來源最小索引及正常連結；其他用途未核",
+      "notes": "根索引及GitHub精確搜尋未命中；R86索引及後續增量完整去重未完成，暫列候選。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "272258:text",
+      "original_label": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "邱泰嘉",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272258&indexCode=Culture_Object",
+      "evidence": "內容描述引用資訊",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "review_required"
+    },
+    {
+      "asset": "272258:digital",
+      "original_label": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "郭俊麟",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272258&indexCode=Culture_Object",
+      "evidence": "數位物件引用資訊",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "review_required"
+    },
+    {
+      "asset": "272461:text",
+      "original_label": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "邱泰嘉",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272461&indexCode=Culture_Object",
+      "evidence": "內容描述引用資訊",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "review_required"
+    },
+    {
+      "asset": "272461:digital",
+      "original_label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "吳光婷、陳羿如",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272461&indexCode=Culture_Object",
+      "evidence": "數位物件引用資訊",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "review_required"
+    },
+    {
+      "asset": "11734:text",
+      "original_label": null,
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=32&id=11734&race=0&search=&writer=",
+      "evidence": "個別再利用條款未確認",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "review_required"
+    },
+    {
+      "asset": "UZj4KpNYT04:video",
+      "original_label": null,
+      "source_url": "https://www.youtube.com/watch?v=UZj4KpNYT04",
+      "evidence": "公開描述與oEmbed中繼資料未提供個別授權",
+      "checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_rights": "review_required"
+    }
+  ],
+  "corrections": [
+    "同名館藏不合併不同資產權利。",
+    "歷史人口欄位矛盾保留，不作現況統計。",
+    "名稱決議、行政登記、語別拼寫及文化地理範圍分開。"
+  ],
+  "dedup_checkpoint": {
+    "source_commit": "4038cea94a65764b816f14941d51f6b09eee0239",
+    "root_records": 276,
+    "existing_video_ids": [
+      "nUMdVe80alA",
+      "zqEiVusoWOE",
+      "O1MYUmrgGJg"
+    ],
+    "candidate_video_ids": [
+      "UZj4KpNYT04"
+    ],
+    "prior_index_commit": "7d0a65b6d7d8773e5c85c432fb456c6a3c6a139c",
+    "compare_files": 91,
+    "delta_research_json_excluding_generated_inventory": 89,
+    "delta_complete": false,
+    "limitation": "增量批讀超過工具呼叫上限，未取得完整去重；候選不計正式累計。"
+  },
+  "open_questions": [
+    "2026四語別原始詞表及權利",
+    "2013部落會議與2024更名原始證據",
+    "原始數位物件與第三方、文化權利",
+    "影片時長、語別、嵌入及個別授權",
+    "歷史影音增量完整去重"
+  ]
+}
