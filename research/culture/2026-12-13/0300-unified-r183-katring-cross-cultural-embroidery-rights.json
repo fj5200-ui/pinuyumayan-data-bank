@@ -1,0 +1,498 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R183-20261213-0300",
+  "base_commit": "109850c8bad4928a2661e494f504e5bd9b246e78",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "C-TNIP-2004.080207.002",
+      "category": "clothing",
+      "title": "卑南族男子後敞褲",
+      "institution": "臺南市原住民文物館／臺南市政府原住民族事務委員會",
+      "source_url": "https://openmuseum.tw/muse/digi_object/103023e74792e513aecb766883b70501",
+      "source_identifier": "TNIP:2004.080207.002",
+      "record_type": "museum_object_reference_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2004年入藏，2021年拍攝；製作年代未明",
+      "context": "成年男性服飾及來源比對",
+      "summary": "館藏標示來源南王、名稱katring，記載前側兩片長布與腰後繫結、膝下及踝部繫帶。此館說明引用史前館，不能當成完全獨立的結構佐證。",
+      "evidence_status": "original_catalogue_read",
+      "notes": "未取得原始圖片及個別授權；授權聯絡為臺南市政府原住民族事務委員會。保留不同館藏物件識別碼，不合併照片權利。",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000004122&indexCode=MOCCOLLECTIONS"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "PYL-PVC-KATRING-20261213-R183",
+      "category": "language",
+      "title": "katring在男子後敞褲及女子護腳布館藏中的用法",
+      "institution": "國立臺灣史前文化博物館／順益台灣原住民博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "source_identifier": "comparison:NMP:20010200022:TCMB:16000004122:SHUNG:M103300:M104001",
+      "record_type": "lexeme_context_comparison",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1990年賓朗村製作、2001年南王委製（分別保留）",
+      "context": "服飾器物、性別與詞形",
+      "summary": "同一館藏詞形見於成年男性長褲片與女性成對小腿護布。研究分類須加上器物類別、穿戴位置、性別及地方語境，不能只靠詞形指定單一模型。南王兩類器物皆有同一製作者的2001年委製紀錄；順益亦有1990年賓朗村製作物件。",
+      "evidence_status": "multiple_catalogue_descriptions_read",
+      "notes": "賓朗村不逕定為阿里擺或下賓朗；現行四語別與真人發音待核。非新核定詞彙。原始圖片取讀失敗，無實穿驗證。",
+      "related_sources": [
+        "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=20010200022002&p=1863",
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000004122&indexCode=MOCCOLLECTIONS",
+        "https://tcmb.culture.tw/zh-tw/detail?id=108000001140&indexCode=MOCCOLLECTIONS",
+        "https://tcmb.culture.tw/zh-tw/detail?id=108000001149&indexCode=MOCCOLLECTIONS",
+        "https://www.museum.org.tw/collection_detail.php?id=1616&lang=zh-tw"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "OGDL 1.0",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "dialect": null,
+      "id": "H-BOCH-20190905000001",
+      "category": "history",
+      "title": "排灣族(大王部落)傳統刺繡",
+      "institution": "文化部文化資產局／國家文化資產網",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20190905000001&indexCode=BOCH_CountryCulture_42",
+      "source_identifier": "BOCH:20190905000001",
+      "record_type": "cross_cultural_heritage_reference_candidate",
+      "tribes": [],
+      "period": "2019-06-03登錄（府文資字第1080116019號）",
+      "context": "東排灣與卑南族文化交流，不列卑南族專屬素材",
+      "summary": "大王部落傳統刺繡的登錄資料說明保存者陳利友妹承接兩族文化知識，登錄項目仍為排灣族傳統工藝。以跨族工藝關聯保存，不將其圖紋或作品改分類為卑南族專屬素材。",
+      "evidence_status": "official_heritage_record_read",
+      "notes": "作品、圖像、文化權利分開；不重製圖像。祖源敘事依來源記載，不宣稱為已獨立證實的遷徙事實。",
+      "related_sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11477&race=0&search=&writer=",
+        "https://www.youtube.com/watch?v=DcIfs2Gj2JI"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC0",
+      "media_license": "CC0",
+      "dialect": null,
+      "id": "H-TCMB-272073-CROSSREF",
+      "category": "history",
+      "title": "大麻里部落（Tjavualji）",
+      "institution": "國立臺東生活美學館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272073&indexCode=Culture_Object",
+      "source_identifier": "TCMB:272073",
+      "record_type": "cross_cultural_geographical_reference_candidate",
+      "tribes": [],
+      "period": "2018-06-01出版",
+      "context": "東排灣鄰近部落及跨族文化研究參照",
+      "summary": "2018年部落事典資料的排灣族部落條目；另一事典11477記載2024年行政分立後範圍，兩份地方描述不可直接合併成同一時期的區域資料。只作卑南族文化交流的地理脈絡，不加入卑南族十部落清冊。",
+      "evidence_status": "institutional_record_and_encyclopedia_read",
+      "notes": "描述撰寫者劉宛儒、數位物件創作者郭俊麟。原始數位物件未目視，文化及第三方權利待查；2018與後續事典里鄰差異須核對正式行政文件。",
+      "related_sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11477&race=0&search=&writer=",
+        "https://tcmb.culture.tw/zh-tw/detail?id=20190905000001&indexCode=BOCH_CountryCulture_42"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-DcIfs2Gj2JI",
+      "category": "history",
+      "title": "穿卑南服說排灣語 大王村2族如一家 2015-09-04 Pinuyumayan TITV 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=DcIfs2Gj2JI",
+      "source_identifier": "YouTube:DcIfs2Gj2JI",
+      "record_type": "youtube_video_candidate",
+      "tribes": [],
+      "period": "2015-09-04發布",
+      "context": "大王村跨族服飾、語言、收穫祭文化交流",
+      "summary": "發布說明記載當地服飾與語言交互影響；屬跨族文化研究候選。新聞標題含Pinuyumayan，但現場語言與個人語別未聽辨，不列入卑南語訓練或純卑南服飾資料。",
+      "evidence_status": "search_metadata_and_public_oembed_metadata_read",
+      "notes": "影片直接開啟失敗，後續既有工具核對中繼資料成功。官方機構原始新聞頁未找到；另列文化資產資料為主題補證，非同一影音發布頁。",
+      "video_id": "DcIfs2Gj2JI",
+      "canonical_url": "https://www.youtube.com/watch?v=DcIfs2Gj2JI",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2015-09-04",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "服飾",
+        "大王村",
+        "跨族文化"
+      ],
+      "playlist": null,
+      "institutional_source_url": null,
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=20190905000001&indexCode=BOCH_CountryCulture_42",
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11477&race=0&search=&writer="
+      ],
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-13T03:00:27+08:00",
+      "metadata_http_status": 200,
+      "video_availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_original": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原住民族文化事業基金會（發布者）",
+      "third_party_rights": "報導、影像、音樂、肖像、文化權利待核",
+      "permitted_scope": {
+        "public_reference": true,
+        "embedding": null,
+        "reproduction": null,
+        "adaptation": null,
+        "commercial": null,
+        "publication": null,
+        "ai_training": false
+      }
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "TNIP:2004.080207.002目錄",
+      "source_url": "https://openmuseum.tw/muse/digi_object/103023e74792e513aecb766883b70501",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "描述文字；授權聯絡臺南市政府原住民族事務委員會",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "TNIP:2004.080207.002照片",
+      "source_url": "https://openmuseum.tw/muse/digi_object/103023e74792e513aecb766883b70501",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "數位物件",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "TCMB:16000004122描述",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004122&indexCode=MOCCOLLECTIONS",
+      "original_mark": "CC BY 3.0 TW +",
+      "status": "existing_recheck",
+      "scope": "描述文字",
+      "checked_on": "2026-12-13",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "文化部典藏網"
+    },
+    {
+      "asset": "TCMB:16000004122數位物件",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004122&indexCode=MOCCOLLECTIONS",
+      "original_mark": "CC BY-NC 3.0 TW +",
+      "status": "existing_recheck",
+      "scope": "數位物件",
+      "checked_on": "2026-12-13",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "文化部典藏網"
+    },
+    {
+      "asset": "108000001140描述文字",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001140&indexCode=MOCCOLLECTIONS",
+      "original_mark": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "status": "restricted_recheck",
+      "scope": "描述文字",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "108000001140數位物件",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001140&indexCode=MOCCOLLECTIONS",
+      "original_mark": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "status": "restricted_recheck",
+      "scope": "數位物件",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "108000001149描述文字",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001149&indexCode=MOCCOLLECTIONS",
+      "original_mark": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "status": "restricted_recheck",
+      "scope": "描述文字",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "108000001149數位物件",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001149&indexCode=MOCCOLLECTIONS",
+      "original_mark": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "status": "restricted_recheck",
+      "scope": "數位物件",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "BOCH:20190905000001描述",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20190905000001&indexCode=BOCH_CountryCulture_42",
+      "original_mark": "OGDL 1.0",
+      "status": "evidence_only",
+      "scope": "描述文字",
+      "checked_on": "2026-12-13",
+      "license_uri": "https://data.gov.tw/license",
+      "attribution_candidate": "國家文化資產網"
+    },
+    {
+      "asset": "BOCH:20190905000001數位物件",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20190905000001&indexCode=BOCH_CountryCulture_42",
+      "original_mark": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "status": "restricted",
+      "scope": "數位物件",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "TCMB:272073描述",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272073&indexCode=Culture_Object",
+      "original_mark": "CC0",
+      "status": "evidence_only",
+      "scope": "描述文字",
+      "checked_on": "2026-12-13",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "劉宛儒／國立臺東生活美學館"
+    },
+    {
+      "asset": "TCMB:272073數位物件",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272073&indexCode=Culture_Object",
+      "original_mark": "CC0",
+      "status": "evidence_only",
+      "scope": "數位物件",
+      "checked_on": "2026-12-13",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "郭俊麟／國立臺東生活美學館"
+    },
+    {
+      "asset": "事典11477",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11477&race=0&search=&writer=",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "文字",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "YouTube:DcIfs2Gj2JI",
+      "source_url": "https://www.youtube.com/watch?v=DcIfs2Gj2JI",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "影音",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "NMP:20010200022六張圖像（館頁逐張均標同類，精確版待核）",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "original_mark": "CC BY-NC（未明版本）",
+      "status": "version_pending",
+      "scope": "數位圖像群；逐張使用前須核實",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "katring詞形及物件分類",
+      "finding": "男子長褲片與女子短護腿布的館載名稱相同，不將詞形當物件唯一識別；圖紋與身分情境分開。",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000004122&indexCode=MOCCOLLECTIONS",
+        "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+        "https://tcmb.culture.tw/zh-tw/detail?id=108000001140&indexCode=MOCCOLLECTIONS",
+        "https://tcmb.culture.tw/zh-tw/detail?id=108000001149&indexCode=MOCCOLLECTIONS"
+      ]
+    },
+    {
+      "topic": "引用關係",
+      "finding": "臺南館描述明列史前館引用，不算獨立結構田野互證。館藏物件、圖片、文字各保留識別與權利。",
+      "sources": [
+        "https://openmuseum.tw/muse/digi_object/103023e74792e513aecb766883b70501",
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000004122&indexCode=MOCCOLLECTIONS"
+      ]
+    },
+    {
+      "topic": "跨族文化分類",
+      "finding": "大王村資料僅作東排灣與卑南族文化交流參照，不改部落清冊、不混入卑南族專屬服飾庫或訓練語料。",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=20190905000001&indexCode=BOCH_CountryCulture_42",
+        "https://tcmb.culture.tw/zh-tw/detail?id=272073&indexCode=Culture_Object",
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11477&race=0&search=&writer=",
+        "https://www.youtube.com/watch?v=DcIfs2Gj2JI"
+      ]
+    }
+  ],
+  "dedup_checkpoint": {
+    "reference_inventory": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json",
+    "reference_inventory_blob": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "previous_index_files": 48,
+    "parsed_files": [
+      {
+        "path": "research/culture/2026-12-11/0300-unified-r134-school-songs-language-nest.json",
+        "sha": "35c51a71f571d99a6e64c1f9e6a58feade767d40",
+        "video_ids": [
+          "idBmU4M--UQ",
+          "47ebqMYI0tw",
+          "yEDceu5xxMk"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/0403-unified-r135-school-song-authorship-cc.json",
+        "sha": "9387b8df074df70570b173b982b811228a620523",
+        "video_ids": [
+          "GjfIw2hZLBs",
+          "gAHPYuGZc_k",
+          "MUkc5XSGGOo"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/0507-unified-r136-school-song-completion-lullaby-terms.json",
+        "sha": "a8adaeb9b80f9a44065dfecd146374fed278e9b0",
+        "video_ids": [
+          "bmGe4Q0EZa8",
+          "gb8BU9JIkYo",
+          "JG_cey6IQZM",
+          "XDpaK4zfGg0"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/0600-unified-r137-school-songs-friend-lexeme-autobiography.json",
+        "sha": "7a81cf83a214ac9bb9717a2f844512594bc46766",
+        "video_ids": [
+          "yj-NvepWmnA",
+          "JcP2fypFQeY",
+          "iBq5CpzRRyM",
+          "a7Uo0X6Y260"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/0706-unified-r138-school-songs-ruma-song-provenance.json",
+        "sha": "353abe765cf0fbca6b369321e272e92c03c8b4b2",
+        "video_ids": [
+          "iegIFNY0Cak",
+          "dGmLdoh_R_E",
+          "KuQP9f4bh9w",
+          "77QQiOXs5cE",
+          "z414IJuzBP4",
+          "SRjLu--FGHg",
+          "6ZPZNtojV5Q",
+          "iPCH2SXR8_U",
+          "DDB0sQ7dqbY",
+          "a7Uo0X6Y260"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/0805-unified-r139-kinship-curriculum-provenance.json",
+        "sha": "7902e8da89e8bf27d79b28bc82d6475204978f53",
+        "video_ids": []
+      },
+      {
+        "path": "research/culture/2026-12-11/0905-unified-r140-school-song-egret-dialect-rights.json",
+        "sha": "1183665cfd2e9def5035ee5a6b5461fbfd8b17b3",
+        "video_ids": [
+          "77QQiOXs5cE",
+          "z414IJuzBP4",
+          "SRjLu--FGHg",
+          "6ZPZNtojV5Q",
+          "iPCH2SXR8_U",
+          "DDB0sQ7dqbY",
+          "a7Uo0X6Y260"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/1002-unified-r141-school-songs-deictics-ritual-recordings.json",
+        "sha": "f058c096d40fa337c46f8f79fd3babfc2dc92308",
+        "video_ids": [
+          "6ZPZNtojV5Q",
+          "iPCH2SXR8_U",
+          "DDB0sQ7dqbY",
+          "a7Uo0X6Y260"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/1059-unified-r142-school-songs-semangal-song-versions.json",
+        "sha": "2edd78ebdda9ddcb1d16d6d42e0e3bc4153be50c",
+        "video_ids": [
+          "a7Uo0X6Y260",
+          "IBv0LR5gvyU",
+          "ErtxHid1rdA"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/1201-unified-r143-school-songs-mugamut-rights.json",
+        "sha": "012df2e5c460047d1bfcb484bbcf20d30da126f4",
+        "video_ids": [
+          "kEosXzbHjnk",
+          "PwGsfg9Yc9I",
+          "bwe3HtEeiHI"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/1259-unified-r144-school-songs-rice-lexemes-pinadray.json",
+        "sha": "08d63a931afa93ae3b232045e8f6e2d20a017738",
+        "video_ids": [
+          "ubkXipn1Nj8",
+          "V63avUYLTSU",
+          "nMQ3aPlDevQ"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/1402-unified-r145-school-songs-possession-church-history.json",
+        "sha": "11f27f1542cd463ea835f8526aaf96fe1cbc6516",
+        "video_ids": [
+          "acPaW8mSpnY",
+          "edpVGblp5O4",
+          "h2rWarKvLow",
+          "UICTXw6o1tc",
+          "cMjOiatblpw"
+        ]
+      }
+    ],
+    "parsed_count": 12,
+    "cumulative_persistent_files": 60,
+    "target_video": "DcIfs2Gj2JI",
+    "target_inventory_match": false,
+    "target_root_match": false,
+    "target_search_no_match": [
+      "2004.080207.002",
+      "272073",
+      "20190905000001",
+      "11477",
+      "DcIfs2Gj2JI"
+    ],
+    "scope": "僅URL及明示video_id引用索引；既有及未解析檔案不宣稱全庫去重。"
+  },
+  "open_questions": [
+    "新館藏與既有物件的實際圖片及物件獨立性",
+    "katring的四語別現行詞表與真人發音",
+    "大王村歷史與現行部落行政文件",
+    "影音原始新聞發布頁、時長、嵌入及個別權利",
+    "2026年各部落正式年祭日程未取得",
+    "完整增量去重尚待處理"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
