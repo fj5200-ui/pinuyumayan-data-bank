@@ -1,0 +1,606 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R184-20261213-0400",
+  "base_commit": "b1cc519f6f552a729367c454b6ec4fc6cfaf4325",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +（國家文化記憶庫描述）",
+      "media_license": "CC BY-NC 3.0 TW +（國家文化記憶庫數位物件）；原館圖示未列版號",
+      "dialect": null,
+      "id": "PVC-R184-TH-20130010549-RIGHTS",
+      "category": "clothing",
+      "title": "卑南族女子胸兜20130010549權利補證及形制比較",
+      "institution": "國史館臺灣文獻館／文化部典藏網",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000024835&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "20130010549",
+      "record_type": "existing_artifact_rights_correction",
+      "tribes": [],
+      "period": null,
+      "context": "R64既有館藏，僅補證不重複計件；與R07的pakelrep詞形研究分列",
+      "summary": "原館登錄號20130010549，尺寸44×53公分，黑布近四方形；國家文化記憶庫的引用資訊補明描述CC BY 3.0 TW及其後版本、數位物件CC BY-NC 3.0 TW及其後版本。原館單張圖像只顯示CC BY-NC未列版本，保留各來源原始標示；不是兩件藏品。",
+      "evidence_status": "catalogue_and_mirror_rights_read",
+      "visual_observed": false,
+      "notes": "原始圖片開啟失敗；未推斷族語別、實穿方式或文化權利。順益M103400、M104100館載pakelrep與後交叉穿法，同一詮釋並非獨立田野佐證；不能用館藏說明否定現行地方穿法。",
+      "related_sources": [
+        "https://collections.culture.tw/Object?RNO=MjAxMzAwMTA1NDk%3D&SYSUID=107",
+        "https://www.museum.org.tw/collection_detail.php?id=883",
+        "https://museum.org.tw/collection_detail.php?id=1618&lang=zh-tw",
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0079"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "臺東市公所網站資料開放宣告（一般政策，個別權利須核）",
+      "media_license": null,
+      "dialect": null,
+      "id": "H-PAPULU-SHARED-CULTURAL-SPACE-20250702",
+      "category": "history",
+      "title": "寶桑巴布麓與布頌部落共用文化空間及分設聚會所",
+      "institution": "臺東市公所／中央通訊社／原住民族文化事業基金會",
+      "source_url": "https://www.taitungcity.gov.tw/news/布頌部落集會所動土啟建　開啟部落文化空間新篇章2025070214",
+      "source_identifier": "taitungcity:2025070214",
+      "record_type": "cross_cultural_space_history_candidate",
+      "tribes": [
+        "寶桑"
+      ],
+      "period": "2025-07-02動土；1927–1931年為受訪者所述歷史線索",
+      "context": "卑南族巴布麓與阿美族布頌部落，分屬不同族群；文化空間歷史",
+      "summary": "公所與兩家媒體記載長期共用四維寶桑活動中心及協商分設聚會空間，2025年7月2日為布頌部落新建聚會所動土日。巴布麓主席提出1927至1931年間共同開墾的口述線索，尚待早期文獻佐證。",
+      "evidence_status": "government_news_and_independent_reporting_read",
+      "notes": "不將阿美族布頌新建聚會所當卑南族會所，不把動土或預估完工日期當實際竣工。第三方照片、新聞、肖像及文化權利待核。",
+      "related_sources": [
+        "https://www.cna.com.tw/news/aloc/202507020218.aspx",
+        "https://news.ipcf.org.tw/173852",
+        "https://index.ipcf.org.tw/zh-TW/Radio/Radio_News_Page?newsId=25070218470377822",
+        "https://www.taitungcity.gov.tw/page/政府網站資料開放宣告"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "官方會議紀錄；網站一般開放宣告，個別適用待核",
+      "media_license": null,
+      "dialect": null,
+      "id": "H-PAPULU-BUSONG-20260119-STATUS",
+      "category": "history",
+      "title": "臺東市公所115年第1次市務會議紀錄：布頌部落聚會所進度補證",
+      "institution": "臺東市公所",
+      "source_url": "https://www.taitungcity.gov.tw/archive/article/9/MTE15bm056ysMeasoeW4guWLmeacg_itsOe0gOmMhC45NjY3OTM0NjI%3D.pdf#page=6",
+      "source_identifier": "taitungcity:115-01-19:meeting:1:p6",
+      "record_type": "historical_document_crosscheck_candidate",
+      "tribes": [
+        "寶桑"
+      ],
+      "period": "2026-01-19會議",
+      "context": "跨族文化場域發展，歷史工程狀態",
+      "summary": "2026年1月19日市務會議文字層第6頁記載布頌部落聚會所工程當時停工、建照變更送審，故2025年動土新聞所述預計2026年初完工並非竣工證明。2026年12月的實際完工狀態未確認。",
+      "evidence_status": "official_pdf_text_read_screenshot_failed",
+      "notes": "圖版擷取失敗，不列目視驗證。只留歷史行政狀態，不將其推為目前狀態。",
+      "related_sources": [
+        "https://www.taitungcity.gov.tw/news/布頌部落集會所動土啟建　開啟部落文化空間新篇章2025070214",
+        "https://www.cna.com.tw/news/aloc/202507020218.aspx"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-ChZXisHTu-o",
+      "category": "history",
+      "title": "實現多年盼望！ 布頌部落聚會所正式動土｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=ChZXisHTu-o",
+      "source_identifier": "YouTube:ChZXisHTu-o",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "寶桑"
+      ],
+      "period": "機構新聞2025-07-17；影片發布日期待核",
+      "context": "寶桑巴布麓與阿美族布頌文化空間的跨族研究",
+      "summary": "原視報導兩部落共用活動中心與布頌聚會所動土；依文字及公開中繼資料建立索引，未觀看或聽辨，不把現場儀式或服飾全部分類為卑南族。",
+      "evidence_status": "institutional_article_and_public_oembed_metadata_read",
+      "notes": "機構原頁有嵌入識別碼，現行可嵌入許可及個別授權仍待核。",
+      "video_id": "ChZXisHTu-o",
+      "canonical_url": "https://www.youtube.com/watch?v=ChZXisHTu-o",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "寶桑",
+        "巴布麓",
+        "布頌",
+        "文化空間"
+      ],
+      "playlist": null,
+      "institutional_source_url": "https://news.ipcf.org.tw/173852",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-13T03:58:36+08:00",
+      "metadata_http_status": 200,
+      "video_availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_original": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原視新聞網 TITV News（發布頻道）",
+      "third_party_rights": "新聞、影像、音樂、肖像與兩族文化權利待核",
+      "permitted_scope": {
+        "public_reference": true,
+        "embedding": null,
+        "reproduction": null,
+        "adaptation": null,
+        "commercial": null,
+        "publication": null,
+        "ai_training": false
+      }
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "20130010549描述文字（記憶庫）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000024835&indexCode=MOCCOLLECTIONS",
+      "original_mark": "CC BY 3.0 TW +",
+      "status": "version_supplement",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "文化部典藏網",
+      "scope": "描述",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "20130010549數位物件（記憶庫）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000024835&indexCode=MOCCOLLECTIONS",
+      "original_mark": "CC BY-NC 3.0 TW +",
+      "status": "version_supplement",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "文化部典藏網",
+      "scope": "數位物件",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "20130010549_A001.jpg原館標示",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAxMzAwMTA1NDk%3D&SYSUID=107",
+      "original_mark": "CC BY-NC（未列版號）",
+      "status": "version_pending",
+      "scope": "同件原館單張圖像",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "臺東市公所網站一般政策",
+      "source_url": "https://www.taitungcity.gov.tw/page/政府網站資料開放宣告",
+      "original_mark": "無償、非專屬、得再授權，須註明出處",
+      "status": "policy_evidence",
+      "license_uri": "https://www.taitungcity.gov.tw/page/政府網站資料開放宣告",
+      "scope": "著作權範圍，特別聲明與第三方權利排除",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "市公所2025-07-02新聞文字",
+      "source_url": "https://www.taitungcity.gov.tw/news/布頌部落集會所動土啟建　開啟部落文化空間新篇章2025070214",
+      "original_mark": null,
+      "status": "site_policy_candidate",
+      "scope": "個別文字權利待確認",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "市公所2025-07-02照片",
+      "source_url": "https://www.taitungcity.gov.tw/news/布頌部落集會所動土啟建　開啟部落文化空間新篇章2025070214",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "個別照片及肖像",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "市務會議紀錄2026-01-19",
+      "source_url": "https://www.taitungcity.gov.tw/archive/article/9/MTE15bm056ysMeasoeW4guWLmeacg_itsOe0gOmMhC45NjY3OTM0NjI%3D.pdf#page=6",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "公文適用與個別權利",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "中央社202507020218新聞文字",
+      "source_url": "https://www.cna.com.tw/news/aloc/202507020218.aspx",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "第三方新聞",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "原視173852新聞文字",
+      "source_url": "https://news.ipcf.org.tw/173852",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "第三方新聞",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "asset": "YouTube:ChZXisHTu-o",
+      "source_url": "https://www.youtube.com/watch?v=ChZXisHTu-o",
+      "original_mark": null,
+      "status": "pending",
+      "scope": "影音及個別使用範圍",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "R64胸兜權利版本",
+      "finding": "原館標示仍未列版本；同一物件在記憶庫有精確3.0 TW +描述和數位物件標示，不自動套用至其他來源。",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=107000024835&indexCode=MOCCOLLECTIONS",
+        "https://collections.culture.tw/Object?RNO=MjAxMzAwMTA1NDk%3D&SYSUID=107"
+      ]
+    },
+    {
+      "topic": "部落及建築分類",
+      "finding": "布頌為阿美族，巴布麓為卑南族，共用與分設場域屬跨族歷史；動土、預計完工及實際竣工不可混用。",
+      "sources": [
+        "https://www.taitungcity.gov.tw/news/布頌部落集會所動土啟建　開啟部落文化空間新篇章2025070214",
+        "https://www.cna.com.tw/news/aloc/202507020218.aspx",
+        "https://www.taitungcity.gov.tw/archive/article/9/MTE15bm056ysMeasoeW4guWLmeacg_itsOe0gOmMhC45NjY3OTM0NjI%3D.pdf#page=6"
+      ]
+    },
+    {
+      "topic": "影音去重索引",
+      "finding": "排除生成索引與dedup_checkpoint自身引用，R86既有索引加R86至R183的98份增量文件，並核對變動的根索引；引用識別碼不是權利或播放驗收。",
+      "sources": [
+        "https://github.com/fj5200-ui/pinuyumayan-data-bank/blob/b1cc519f6f552a729367c454b6ec4fc6cfaf4325/research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json"
+      ]
+    }
+  ],
+  "dedup_checkpoint": {
+    "reference_inventory": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json",
+    "reference_inventory_blob": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "reference_inventory_source_commit": "7d0a65b6d7d8773e5c85c432fb456c6a3c6a139c",
+    "checked_head": "b1cc519f6f552a729367c454b6ec4fc6cfaf4325",
+    "previous_index_files": 60,
+    "previous_index_paths": [
+      "research/culture/2026-12-12/2305-unified-r179-kasavakan-rattan-fans-and-nanwang-fishing.json",
+      "research/culture/2026-12-13/0006-unified-r180-ritual-holiday-notice-fishing-lexicon.json",
+      "research/culture/2026-12-13/0058-unified-r181-meetinghouse-models-orthography-video.json",
+      "research/culture/2026-12-13/0205-unified-r182-alamu-nursery-song-version-rights.json",
+      "research/culture/2026-12-13/0300-unified-r183-katring-cross-cultural-embroidery-rights.json"
+    ],
+    "previous_index_changed_since_r179": 0,
+    "parsed_files": [
+      {
+        "path": "research/culture/2026-12-11/1458-unified-r146-school-series-completion-hunting-music-history.json",
+        "sha": "2fe307b713b8c6a7d3ec02f0b0a3ba5eb114c773",
+        "video_ids": [
+          "-65BbCprQzQ",
+          "3hfRSFMAHJw",
+          "UICTXw6o1tc",
+          "cMjOiatblpw",
+          "meM1WDyvyhA"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/1605-unified-r147-music-provenance-inner-skirt-rights.json",
+        "sha": "f8ebbc7c98fae2d86244dd750b93bf60f5881824",
+        "video_ids": [
+          "-65BbCprQzQ",
+          "UICTXw6o1tc",
+          "b-8XerUp-Tw"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/1611-unified-r148-church-photo-music-provenance-lexeme.json",
+        "sha": "9cd78dc5bc6adfa5a9ffd1dfc2cf2dc6cd274ec8",
+        "video_ids": [
+          "fq6OfbMq8aE"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/1705-unified-r149-katatripulr-history-case-markers-rights.json",
+        "sha": "11f1d6550ca09f212231159669a154e31e02abe8",
+        "video_ids": [
+          "VfQAMtkWtho"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/1800-unified-r150-likavung-continuity-western-case-markers.json",
+        "sha": "a4fc3c3824c0650a100ae6cc2ae72b0431f4ca1f",
+        "video_ids": [
+          "UgW7kohxiSk"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/1856-unified-r151-likavung-waterworks-deixis-oral-history.json",
+        "sha": "04fadd4e77e9c46ac69da15f03a9a6be5344f361",
+        "video_ids": [
+          "GSeznOG2YAo"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/1956-unified-r152-kasavakan-history-program-craft-lexicon.json",
+        "sha": "afb041ac8bd398f3daf604c0823df9eade7dd605",
+        "video_ids": [
+          "RDBAl5YoR5Q",
+          "xnw3HEr_pyw"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/2100-unified-r153-metadata-recheck-name-craft-rights.json",
+        "sha": "745428809c648fb5d88dd1533198a04a67a3b6f2",
+        "video_ids": [
+          "RDBAl5YoR5Q",
+          "xnw3HEr_pyw"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/2159-unified-r154-sukun-catalog-correction-salon.json",
+        "sha": "95624d0932c47fb63891aa89089f4017b317217e",
+        "video_ids": [
+          "3nDb0EbHVyA",
+          "Bf_-bLmaQU4"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-11/2304-unified-r155-danadanaw-music-chulu-railway-western-assessment.json",
+        "sha": "804ef4d7634491338b42ff7b1fbd0a253be44e93",
+        "video_ids": [
+          "nm5hU7taMv0",
+          "vWfDQaYs-xQ"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/0003-unified-r156-danadanaw-meetinghouse-instrument-terminology.json",
+        "sha": "4eea4e8cd2fc9d689c6e3d7e97d8c18d4f817f27",
+        "video_ids": [
+          "PnfFLj5TLP8"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/0105-unified-r157-danadanaw-bilingual-revival-orthography.json",
+        "sha": "ba010386bfc65e4e67a5658d26060568ca8a5c22",
+        "video_ids": [
+          "Wl2B9Pq-E4c",
+          "gNP-wZIMLa0",
+          "zOX3qILq1iQ"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/0200-unified-r158-pinaski-alripai-meetinghouse-history.json",
+        "sha": "891cc6c8de7019a580cd8e3f8e6c910b13f16083",
+        "video_ids": [
+          "45zn_3_QGHw",
+          "kWN8p7o20Tw"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/0303-unified-r159-alripai-reunion-language-provenance.json",
+        "sha": "60c1bacfa485a2c74f1bed762238350a0b9c3c32",
+        "video_ids": [
+          "ErJnROxiMhc"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/0406-unified-r160-pinaski-oral-history-cognition.json",
+        "sha": "5f9ad33bddb8bcb543e3a357d2a2af3d5e63d366",
+        "video_ids": [
+          "4QsvWamtI3I",
+          "C7UXDER6mcI"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/0458-unified-r161-kasavakan-sowing-food-isrc.json",
+        "sha": "0206f711b6a4e640f7950510b6049d9b9c304fb9",
+        "video_ids": [
+          "TOsyJCw7q5c",
+          "lr_k1dmo1MM"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/0600-unified-r162-katatipul-sowing-kasavakan-food.json",
+        "sha": "a2e5e414b44c92d0545a7806b53567763b1f1fc0",
+        "video_ids": [
+          "HqQCsYrbiCw",
+          "yzVbgYEUQ1o"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/0707-unified-r163-basket-agriculture-cross-cultural-food.json",
+        "sha": "f1e931efc18fc40d3f0f6f29d963cd77eeda19db",
+        "video_ids": [
+          "948XLbYsNBc"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/0800-unified-r164-chulu-vakar-rattan-craft.json",
+        "sha": "c6539835eafc1f3d786ea2eaf7ed2945c93d5b01",
+        "video_ids": []
+      },
+      {
+        "path": "research/culture/2026-12-12/0906-unified-r165-anklewear-and-dawu-kinship.json",
+        "sha": "b86ca9703d4f4ba174c250d52ade0cdf89a4827f",
+        "video_ids": [
+          "14jntV7CtNI",
+          "xp2k-p7LRcs"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/1006-unified-r166-leggings-conflict-house-repair.json",
+        "sha": "6fd028740e97064212c6bb4fddb5fb7d599edb50",
+        "video_ids": [
+          "MjIEibsJguw"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/1059-unified-r167-leggings-pdm-building-exhibit.json",
+        "sha": "dbe3b695d03e36264ef84f0c6df5810cb817e91d",
+        "video_ids": [
+          "3-DQ8WjZ5YE",
+          "tB7Xrb7_e3M"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/1205-unified-r168-leggings-uncertain-provenance-architecture.json",
+        "sha": "f527f5845c7aeecc4e8e1691572bf8bab028e105",
+        "video_ids": [
+          "vZJY3b0zK9w"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/1257-unified-r169-chulu-paired-leggings-bamboo-transmission.json",
+        "sha": "36e8d282afaf6300da1fa603dc395c4bcc01ac08",
+        "video_ids": [
+          "olR7lAUwvaY"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/1401-unified-r170-possession-and-cross-cultural-bamboo.json",
+        "sha": "10fe5c322b09cd60b11be34776b90babef749dbc",
+        "video_ids": [
+          "nrEXO7GrOWo"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/1459-unified-r171-craft-terms-cultural-dictionary-bamboo.json",
+        "sha": "5e40273ea588c7e0a13839fcbfabae386ddafed1",
+        "video_ids": [
+          "aQivU4vKNkE",
+          "sTMPG1VGnQo"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/1600-unified-r172-western-translation-publication-rights.json",
+        "sha": "bfeb2522f1374deec96bb85d8cc27ab678cbdcae",
+        "video_ids": [
+          "OEKTFaFGh0Y"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/1703-unified-r173-nanwan-song-recording-rights.json",
+        "sha": "6150ec7ab11f3d280758cad6154ef62eada708e0",
+        "video_ids": [
+          "3nDb0EbHVyA",
+          "wxdXCbBkoxE"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/1759-unified-r174-zhihben-language-wetland-video-rights.json",
+        "sha": "994c85326ab2a11dd18abe6e664828df9650137f",
+        "video_ids": [
+          "UXvr8JBvlNE",
+          "pS_L4zwP_Ok"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/1901-unified-r175-katratripulr-names-source-rights.json",
+        "sha": "2d701dca5eaf13b6fa6ad86a6b276f01dd7fd3b1",
+        "video_ids": [
+          "UZj4KpNYT04"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/2000-unified-r176-dictionary-language-revival-rights.json",
+        "sha": "301933f0c609dc7e0446cbe6c05d8cbe61690878",
+        "video_ids": [
+          "nZ1PT4MMV7A"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/2106-unified-r177-jianhe-woodcarving-provenance-rights.json",
+        "sha": "15e4816c65b3f31030fae95b429f1fb01eb01ebe",
+        "video_ids": [
+          "HPlG98jucM4",
+          "m9L5AF0rscc"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/2159-unified-r178-waistband-joint-festival-provenance.json",
+        "sha": "9be3a789a60efb1565092af64ff783f8199efaa8",
+        "video_ids": [
+          "pHbJ-iyA4wU",
+          "pKaq1kx84UQ"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-12/2305-unified-r179-kasavakan-rattan-fans-and-nanwang-fishing.json",
+        "sha": "5d5fd35ee5841c48632bcdbd77955b9fea32f72f",
+        "video_ids": [
+          "6waDIHFy2ms",
+          "tWle62AiXtw"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-13/0006-unified-r180-ritual-holiday-notice-fishing-lexicon.json",
+        "sha": "e8aaf9f579d28215116e1ca16874717c1ed0ddcc",
+        "video_ids": [
+          "VEer_gS1PiA"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-13/0058-unified-r181-meetinghouse-models-orthography-video.json",
+        "sha": "1d9956e48fb2145d790a82a52b75fdcf28d8ab45",
+        "video_ids": [
+          "Syemdr_tIBw"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-13/0205-unified-r182-alamu-nursery-song-version-rights.json",
+        "sha": "37ae565c1e3d04ad4e92cebb6863164956ade1b6",
+        "video_ids": [
+          "F6_PCjzptEQ"
+        ]
+      },
+      {
+        "path": "research/culture/2026-12-13/0300-unified-r183-katring-cross-cultural-embroidery-rights.json",
+        "sha": "903a3336a2a231da8569f3716c7c2d6d81c800cc",
+        "video_ids": [
+          "DcIfs2Gj2JI"
+        ]
+      }
+    ],
+    "parsed_count": 38,
+    "cumulative_persistent_files": 98,
+    "expected_incremental_research_files": 98,
+    "unindexed_incremental_files": 0,
+    "root_blob": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+    "unique_reference_ids_before_this_record": 315,
+    "unique_reference_ids_including_this_record": 316,
+    "target_video": "ChZXisHTu-o",
+    "target_inventory_match": false,
+    "target_root_match": false,
+    "target_incremental_match": false,
+    "target_search_no_match": [
+      "ChZXisHTu-o",
+      "173852"
+    ],
+    "scope": "R86 reference inventory + 98 increment files + root; URL and explicit video_id references only, not content fingerprint, full non-JSON inventory or current availability; prior indexes reused, current 38 independently parsed with checkpoint excluded; previous R179–R183 file paths included.",
+    "excluded": [
+      "records.json",
+      "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json"
+    ]
+  },
+  "open_questions": [
+    "四語別官方2026詞表與真人音文對照",
+    "胸兜原始圖片目視及地方實穿、文化權利",
+    "布頌聚會所實際完工狀態與歷史口述互證",
+    "影片授權、時長、播放及嵌入核驗",
+    "同內容多上傳及非JSON引用的補充去重"
+  ]
+}
