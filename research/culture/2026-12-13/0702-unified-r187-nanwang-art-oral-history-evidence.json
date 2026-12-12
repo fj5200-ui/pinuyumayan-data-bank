@@ -1,0 +1,410 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R187",
+  "base_commit": "da06d698e48f046bcf93881b1c0cf4078d18e401",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": "CC BY 3.0 TW +（記憶庫描述）",
+      "media_license": "CC BY-NC 3.0 TW +（記憶庫數位物件）；原館CC BY-NC未列版本",
+      "period": "1993",
+      "context": "陳冠年藝術創作；非考古測繪或田野照片",
+      "id": "H-NMP-19930600002",
+      "category": "history",
+      "title": "月形石之時空穿越",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002164&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "19930600002",
+      "record_type": "artwork_catalogue_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "館方記載為南王藝術家陳冠年1993年畫作，99×79.5×7.3公分，運用象徵性構圖表現月形石。館載媒材有推測成分；不可據此還原石柱尺寸、位置、人物衣著或祭儀。",
+      "evidence_status": "original_catalogue_and_mirror_text_read",
+      "related_sources": [
+        "https://collections.culture.tw/Object?RNO=MTk5MzA2MDAwMDI%3D&SYSUID=16"
+      ],
+      "notes": "藝術家與數位物件授權人分列；未取得原始畫作授權，未目視原圖。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": "CC BY（版本未明）",
+      "media_license": "CC BY-NC（版本未明）",
+      "period": "1993",
+      "context": "既有根索引C-NMP-19930600004；人物部落及婚姻身分不可由作品題名確定",
+      "id": "PVC-R187-NMP-19930600004",
+      "category": "clothing",
+      "title": "卑南族少女畫作之服飾證據界線",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MYMGMLMD",
+      "source_identifier": "19930600004",
+      "record_type": "existing_artwork_clothing_evidence_review",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "館方將胸兜外穿連結知本舊式與南王當代變化，並說明畫中紅裙通常為婦女服飾。畫名與服飾不能單獨決定人物婚姻身分；畫作不是實穿照片，也不能核定背面穿法。",
+      "evidence_status": "catalogue_text_read_artwork_not_visually_observed",
+      "notes": "保存館方詮釋與地方穿法差異，不覆寫已核定南王規格。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "period": "2020",
+      "context": "當代藝術展覽；原住民族文獻第45期2020年12月互證",
+      "id": "H-R187-NMP-EXHIBIT-00081",
+      "category": "history",
+      "title": "以畫對話：Puyuma的神話與神靈",
+      "institution": "國立臺灣史前文化博物館／臺東縣普悠瑪文化發展協會",
+      "source_url": "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=00081",
+      "source_identifier": "NMP:actId:00081",
+      "record_type": "exhibition_history_and_visual_evidence_limit",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "2020-11-01於卑南遺址公園開展。館方活動頁展期末日列2021-11-14，期刊報導為兩週；同一場活動末日待核。期刊描述藝術家曾以創作方式為父親形象加入長老服飾，並非既存實穿照片；藝術作品不可替代身分與穿戴資格證據。",
+      "evidence_status": "institution_event_and_journal_html_read_date_conflict",
+      "related_sources": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/551"
+      ],
+      "notes": "不轉錄家族信仰細節，不重製畫作。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": "CC BY 3.0 TW +（莫崢描述）",
+      "media_license": "CC BY-NC 3.0 TW +（記憶庫數位物件）",
+      "period": null,
+      "context": "R63已發現年代矛盾，本輪增加獨立生平資料與原民會期刊另一處矛盾",
+      "id": "H-R187-TCMB-551474-CHRONOLOGY",
+      "category": "history",
+      "title": "知本口述歷史採錄與年代矛盾補證",
+      "institution": "國立東華大學人文社會科學院大眾史學研究中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551474&indexCode=Culture_Event",
+      "source_identifier": "551474",
+      "record_type": "existing_historical_photo_chronology_correction",
+      "tribes": [
+        "知本"
+      ],
+      "summary": "記憶庫將照片描述為1980年代，同頁列山道明卒於1974年。學術人物資料列1974-12-25卒及1964、1965–1966、1971田野；原住民族文獻另有1986年合影及到訪的敘述，須查原始照片人物與年代。1980年代錄音拷貝返臺不能當山道明本人當時在臺的證據。",
+      "evidence_status": "source_text_and_independent_biographical_reference_read_conflict_unresolved",
+      "related_sources": [
+        "https://whowaswho-indology.info/10044/schroeder-dominik/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/211",
+        "https://www.etsa-ac.org.tw/?p=2250"
+      ],
+      "notes": "R63基礎為既有成果，不重計典藏；新增互證及矛盾，不自行修改原館日期或辨識照片人物。未取得歷史錄音。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "period": "2020",
+      "context": "2020-11-01展覽開幕相關新聞",
+      "id": "YT-atAgjQDZ2oA",
+      "category": "culture_youtube",
+      "title": "陳冠年油畫個展 分享卑南族信仰文化",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=atAgjQDZ2oA",
+      "source_identifier": "atAgjQDZ2oA",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "原文會發布的展覽新聞，與史前館活動資料及期刊報導相符，可作南王當代藝術史索引；並未觀察影片畫面或音訊。",
+      "evidence_status": "public_search_metadata_and_event_sources_read_playback_unverified",
+      "video_id": "atAgjQDZ2oA",
+      "canonical_url": "https://www.youtube.com/watch?v=atAgjQDZ2oA",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": null,
+      "published_date": "2020-11-03",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "陳冠年",
+        "卑南族",
+        "油畫",
+        "南王"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=00081",
+      "institution_source_relation": "同一展覽事件；非影片嵌入頁證明",
+      "culture_category": "當代藝術與文化傳承",
+      "availability": null,
+      "embeddable": null,
+      "metadata_access": true,
+      "metadata_source": "public search result",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "third_party_rights": "畫作、新聞影像、音樂及肖像權利待核；文化限制另核",
+      "license_status": "pending",
+      "allowed_scope": "僅公開來源索引及連結；不重製、改作、公開再發布或訓練",
+      "related_sources": [
+        "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=00081",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/551"
+      ],
+      "notes": "未通過研究資源門檻，未執行Z1影音工具；未核實當前可播放性。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "16000002164-description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002164&indexCode=MOCCOLLECTIONS",
+      "asset_type": "description",
+      "license_raw": "CC BY 3.0 TW +",
+      "version": "3.0",
+      "jurisdiction": "TW",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": "文化部典藏網",
+      "creator": null,
+      "source_checked_on": "2026-12-13",
+      "rights_status": "source_label_version_confirmed",
+      "culture_permission": "not_cleared",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "adaptation": "none"
+    },
+    {
+      "asset_id": "16000002164-digital",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002164&indexCode=MOCCOLLECTIONS",
+      "asset_type": "digital_object",
+      "license_raw": "CC BY-NC 3.0 TW +",
+      "version": "3.0",
+      "jurisdiction": "TW",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": "文化部典藏網",
+      "creator": null,
+      "source_checked_on": "2026-12-13",
+      "rights_status": "source_label_version_confirmed",
+      "culture_permission": "not_cleared",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "adaptation": "none",
+      "notes": "底層畫作作者陳冠年；攝影者及畫作權利未確認"
+    },
+    {
+      "asset_id": "19930600004-description",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MYMGMLMD",
+      "asset_type": "description",
+      "license_raw": "CC BY",
+      "version": null,
+      "jurisdiction": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": null,
+      "creator": null,
+      "source_checked_on": "2026-12-13",
+      "rights_status": "label_version_pending",
+      "culture_permission": "not_cleared",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "adaptation": "none"
+    },
+    {
+      "asset_id": "19930600004_0001.JPG",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MYMGMLMD",
+      "asset_type": "image",
+      "license_raw": "CC BY-NC",
+      "version": null,
+      "jurisdiction": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": null,
+      "creator": null,
+      "source_checked_on": "2026-12-13",
+      "rights_status": "label_version_pending",
+      "culture_permission": "not_cleared",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "adaptation": "none"
+    },
+    {
+      "asset_id": "NMP-00081-description",
+      "source_url": "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=00081",
+      "asset_type": "description",
+      "license_raw": null,
+      "version": null,
+      "jurisdiction": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "creator": null,
+      "source_checked_on": "2026-12-13",
+      "rights_status": "pending",
+      "culture_permission": "not_cleared",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "adaptation": "none"
+    },
+    {
+      "asset_id": "IHC-551-article",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/551",
+      "asset_type": "article",
+      "license_raw": null,
+      "version": null,
+      "jurisdiction": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "creator": null,
+      "source_checked_on": "2026-12-13",
+      "rights_status": "pending",
+      "culture_permission": "not_cleared",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "adaptation": "none"
+    },
+    {
+      "asset_id": "551474-description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551474&indexCode=Culture_Event",
+      "asset_type": "description",
+      "license_raw": "CC BY 3.0 TW +",
+      "version": "3.0",
+      "jurisdiction": "TW",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": null,
+      "creator": "莫崢",
+      "source_checked_on": "2026-12-13",
+      "rights_status": "source_label_version_confirmed",
+      "culture_permission": "not_cleared",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "adaptation": "none"
+    },
+    {
+      "asset_id": "551474-digital",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551474&indexCode=Culture_Event",
+      "asset_type": "image",
+      "license_raw": "CC BY-NC 3.0 TW +",
+      "version": "3.0",
+      "jurisdiction": "TW",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder": null,
+      "creator": null,
+      "source_checked_on": "2026-12-13",
+      "rights_status": "source_label_version_confirmed",
+      "culture_permission": "not_cleared",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "adaptation": "none",
+      "notes": "原始攝影者未明，人物及年代待核"
+    },
+    {
+      "asset_id": "atAgjQDZ2oA",
+      "source_url": "https://www.youtube.com/watch?v=atAgjQDZ2oA",
+      "asset_type": "video",
+      "license_raw": null,
+      "version": null,
+      "jurisdiction": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "creator": null,
+      "source_checked_on": "2026-12-13",
+      "rights_status": "pending",
+      "culture_permission": "not_cleared",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "adaptation": "none"
+    }
+  ],
+  "corrections": [
+    {
+      "issue": "藝術創作中的長老服飾不得當實穿及資格證據",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/551"
+    },
+    {
+      "issue": "展覽起日一致，末日與期刊兩週敘述不一致",
+      "sources": [
+        "https://event.culture.tw/mocweb/reg/NMP/Detail.init.ctr?actId=00081",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/551"
+      ]
+    },
+    {
+      "issue": "R63山道明年代矛盾增加另一文獻1986記載，仍待原始照片及身分核實",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=551474&indexCode=Culture_Event",
+        "https://whowaswho-indology.info/10044/schroeder-dominik/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/211"
+      ]
+    },
+    {
+      "issue": "16000002164是月形石畫作19930600002而非卑南族少女19930600004，不合併其授權",
+      "sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000002164&indexCode=MOCCOLLECTIONS",
+        "https://collections.culture.tw/Object?RNO=MTk5MzA2MDAwMDI%3D&SYSUID=16",
+        "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MYMGMLMD"
+      ]
+    }
+  ],
+  "dedup_checkpoint": {
+    "reference_inventory": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json",
+    "reference_inventory_blob": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "r179_r184_cached_files": 98,
+    "prior_index_files_read": 6,
+    "checked_prior_batches": [
+      "R185",
+      "R186"
+    ],
+    "checked_head": "da06d698e48f046bcf93881b1c0cf4078d18e401",
+    "target_video_id": "atAgjQDZ2oA",
+    "target_matches_in_reference_and_checkpoints": 0,
+    "target_root_matches": 0,
+    "target_code_search_matches": 0,
+    "new_video_ids": [
+      "atAgjQDZ2oA"
+    ],
+    "known_duplicate_video_ids": [
+      "RkBkNOFsinU",
+      "HoHXZPAyM6E",
+      "SzTzpOhtCec",
+      "BpPtQ7bJJeo"
+    ],
+    "new_artwork_candidate": "19930600002",
+    "root_and_exact_search_matches_for_artwork": 0,
+    "existing_records": [
+      "C-NMP-19930600004",
+      "H-TCMB-551474"
+    ],
+    "historical_reference_count_not_recomputed": true,
+    "limitations": "非JSON、同內容不同影片、原始媒體及授權仍待查"
+  },
+  "open_questions": [
+    "展期末日與畫作權利",
+    "長老服飾實穿雙重證據",
+    "歷史照片真實拍攝年代",
+    "影音實際播放與權利",
+    "2026年各部落正式年祭日程尚未確認"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
