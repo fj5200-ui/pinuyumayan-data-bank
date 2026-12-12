@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R172",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": "西群",
+      "text_license": "© The Bible Society in Taiwan, 2023; no open reuse licence verified",
+      "media_license": null,
+      "id": "PYL-BSTWN-9786267223048",
+      "category": "language",
+      "title": "卑南語／現代中文譯本對照／新約聖經",
+      "institution": "台灣聖經公會",
+      "source_url": "https://shop.bstwn.org/shop/native/tpn263/",
+      "source_identifier": "ISBN 978-626-722-3048; TPN263; YouVersion 4226; PYUBST",
+      "record_type": "bibliographic_and_rights_candidate",
+      "period": "2023",
+      "context": "當代西群卑南語翻譯研究，非傳統祭儀文獻",
+      "summary": "出版社目錄確認紙本識別碼與雙語並排版本。YouVersion版本4226標示2023年台灣聖經公會著作權；公開索引另見PYUBST保留權利標示，但該原頁讀取失敗。只保留書目及權利證據，不擷取經文或製作訓練語料。",
+      "evidence_status": "publisher_and_online_version_read_archive_search_only",
+      "related_sources": [
+        "https://www.bible.com/versions/4226",
+        "https://arc.dbs.org/data/scripture/PYUBST/",
+        "https://news.ipcf.org.tw/104021",
+        "https://www.pct.org.tw/news_focus.aspx?strContentid=C2024042200005&strSiteID=S001"
+      ],
+      "audio_observed": false,
+      "notes": "西群語別由原視及教會報導交叉支持；不能代表其他三語別或六部落所有地方變體。未讀全文、未核音訊。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": "西群",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-BSTWN-9786267223307",
+      "category": "language",
+      "title": "Pinuyumayan Sihēng Singēng 卑南族語詩篇箴言（現代中文譯本並排版）",
+      "institution": "台灣聖經公會",
+      "source_url": "https://shop.bstwn.org/shop/native/tpn-tcv19pspr/",
+      "source_identifier": "ISBN 978-626-7223-30-7; TPN/TCV19PSPR",
+      "record_type": "bibliographic_candidate",
+      "period": "2025-11-10出版社介紹",
+      "context": "當代宗教翻譯與族語新詞研究",
+      "summary": "出版社2025年11月介紹確認延續西群翻譯方針，採並排中文及族語，包含新詞與借詞；產品目錄列469頁。不以書名或介紹推定已取得全文及詞形核定。",
+      "evidence_status": "publisher_pages_read",
+      "related_sources": [
+        "https://www.bstwn.org/台灣聖經公會-新書介紹-2025-11/",
+        "https://www.bstwn.org/about/"
+      ],
+      "notes": "未取得書內版權頁或開放授權；禁止將全書轉為研究語料、TTS或模型訓練。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": "西群",
+      "text_license": null,
+      "media_license": null,
+      "id": "CULT-TITV-104021-R172",
+      "category": "history",
+      "title": "西群卑南語新約翻譯與出版歷史",
+      "institution": "原住民族文化事業基金會／台灣基督長老教會",
+      "source_url": "https://news.ipcf.org.tw/104021",
+      "source_identifier": "104021; C2024042200005",
+      "record_type": "crosschecked_public_history_candidate",
+      "period": "1986–2024",
+      "context": "當代族語復振及出版史，不與傳統信仰祭儀混同",
+      "summary": "1986年組成翻譯小組；1989年馬可福音早期翻譯；教會報導列2005年試讀本與2015年合作計畫；2023年11月26日感恩禮拜，翌年4月教會總會報導回顧。西群譯本的選擇屬翻譯共識，不表示其他語別已統一。",
+      "evidence_status": "two_public_sources_read",
+      "related_sources": [
+        "https://www.pct.org.tw/news_focus.aspx?strContentid=C2024042200005&strSiteID=S001"
+      ],
+      "notes": "不同報導的1989年雛形與2005年試讀本分列；未推定出版前各稿內容。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-OEKTFaFGh0Y",
+      "category": "history",
+      "title": "卑南語新約聖經出版 感恩禮拜謝翻譯人員｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=OEKTFaFGh0Y",
+      "source_identifier": "OEKTFaFGh0Y",
+      "record_type": "youtube_metadata_candidate",
+      "period": "2023-11-27發布；活動2023-11-26",
+      "context": "當代族語出版史；影片語言與譯本語別分開",
+      "summary": "發布說明與原視新聞均涉及西群卑南語新約出版及感恩活動。未播放，不推定影片內所用語言或語別。",
+      "evidence_status": "metadata_verified_targeted_dedup",
+      "video_id": "OEKTFaFGh0Y",
+      "canonical_url": "https://www.youtube.com/watch?v=OEKTFaFGh0Y",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2023-11-27",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南語",
+        "西群卑南語",
+        "新約聖經出版"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://news.ipcf.org.tw/104021",
+      "checked_at": "2026-12-12T15:59:25.714541+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": null,
+      "third_party_rights": "影片、錄音、肖像、譯本文字與文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "公開來源最小索引及連結；嵌入、重製、改作、商用、再發布及AI用途未核",
+      "notes": "觀看頁讀取失敗；Z1公開中繼資料成功。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "2023新約譯本",
+      "source": "https://www.bible.com/versions/4226",
+      "evidence": "© The Bible Society in Taiwan, 2023；PYUBST索引另列RESERVED，原頁未能直讀",
+      "license_status": "reserved_or_no_open_license_verified"
+    },
+    {
+      "asset": "2025詩篇箴言",
+      "source": "https://shop.bstwn.org/shop/native/tpn-tcv19pspr/",
+      "evidence": "出版社書目及頁尾版權，未取得書內個別授權",
+      "license_status": "pending"
+    },
+    {
+      "asset": "原視104021新聞文字",
+      "source": "https://news.ipcf.org.tw/104021",
+      "license_status": "pending"
+    },
+    {
+      "asset": "教會2024年報導文字",
+      "source": "https://www.pct.org.tw/news_focus.aspx?strContentid=C2024042200005&strSiteID=S001",
+      "license_status": "pending"
+    },
+    {
+      "asset": "OEKTFaFGh0Y",
+      "source": "https://www.youtube.com/watch?v=OEKTFaFGh0Y",
+      "license_status": "pending"
+    }
+  ],
+  "dedup_checkpoint": {
+    "baseline_commit": "7d0a65b6d7d8773e5c85c432fb456c6a3c6a139c",
+    "checked_head": "8584d1c50016742cd1c8e0645681df82c8e7bffb",
+    "historical_inventory": "research/culture/2026-12-09/0300-culture-yt-reference-inventory-r86.json",
+    "historical_inventory_sha": "69211e3dc1d7ce081d2290a6130c7165fa1270e3",
+    "targets": [
+      "OEKTFaFGh0Y",
+      "PYUBST",
+      "978-626-7223-30-7",
+      "978-626-722-3048",
+      "C2024042200005",
+      "104021"
+    ],
+    "compare_files": 88,
+    "added_json": 87,
+    "complete_added_patches_checked": 58,
+    "missing_patches_direct_json_reads": 29,
+    "target_hits": 0,
+    "root_and_historical_inventory_hits": 0,
+    "limitations": "歷史208份JSON以影音索引覆蓋，未全面重掃其非影音內容或非JSON及裸ID；精確ISBN與來源ID搜尋不足以排除同內容不同識別碼。87份含R86索引本身；不計為全部新研究。"
+  },
+  "corrections": [
+    "新約2023年及詩篇箴言2025年分開建目錄；宗教翻譯文本與傳統口述語料分開，免費閱讀不代表開放再利用。",
+    "2023-11-26活動、11-27影音發布及11-28新聞發布分列。"
+  ],
+  "open_questions": [
+    "個別譯本書內權利及可研究引用範圍",
+    "西群翻譯對各部落地方變體的選詞差異",
+    "原視影音個別授權與嵌入",
+    "S3合法音文研究渠道",
+    "2026詞表四語別原檔"
+  ]
+}
