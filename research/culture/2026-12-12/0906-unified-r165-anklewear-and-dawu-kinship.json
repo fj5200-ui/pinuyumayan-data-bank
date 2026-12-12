@@ -1,0 +1,298 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PVC / CULTURE-YT",
+  "research_date": "2026-12-12",
+  "batch_id": "R165",
+  "base_commit": "ed8a11783071fb3f8f37e2f6092df5f3e922c9c0",
+  "root_baseline_sha": "acc616b355f37c1c856e2c30d76a848ad1079083",
+  "records": [
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": "1980年初製作（館方記載）；1995年收藏",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "id": "C-SHUNYE-M103601-02",
+      "category": "clothing",
+      "title": "腳飾",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=1614",
+      "source_identifier": "M103601-02",
+      "record_type": "museum_object",
+      "context": "賓朗村來源；具體部落待查；男性踝飾 alas",
+      "summary": "館頁記載一對兔毛踝飾。原始實物圖可見每件五顆桃紅、綠、紅、綠、桃紅絨球、絨球間四顆金色小鈴及兩端紅繩；館方記載為銅鈴。與南王20010200015的三絨球款不同，不應統一裝飾數量。",
+      "evidence_status": "museum_text_and_original_image_observed",
+      "notes": "館頁尺寸原列長33×寬6，未明示單位；原圖只見平置正面，未見實穿、背面或聲音。館頁總編號M103601-02，正文分列M103601與M103602。具體部落與語別未核實。",
+      "image_source_url": "https://www.museum.org.tw/uploads/collections_files/202211060208294086.jpg",
+      "visual_observed": true,
+      "audio_observed": false,
+      "related_record_ids": [
+        "C002"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "id": "CRAFT-NMP-19940200135-R165",
+      "category": "craft",
+      "title": "藤籃",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=19940200135&p=1985",
+      "source_identifier": "19940200135",
+      "record_type": "catalog_search_candidate",
+      "context": "四提耳頂戴式運輸盛器",
+      "summary": "館方搜尋索引描述方底圓口籃、四提耳及頂戴搬運用途，另有塑膠條與金屬線裝飾。與初鹿課程所述側背vakar不應直接等同。",
+      "evidence_status": "institution_search_excerpt_only_direct_page_redirected",
+      "notes": "原頁重導首頁，原圖及權利未取得，不當已核讀原件。"
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": "2016-11-27",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "南王"
+      ],
+      "id": "YT-14jntV7CtNI",
+      "category": "history",
+      "title": "大鳥 普悠瑪本是一家親 長輩盼親族會 2016-11-27 Pinuyumayan TITV 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=14jntV7CtNI",
+      "source_identifier": "14jntV7CtNI",
+      "record_type": "youtube_video_index",
+      "context": "南王與大鳥跨族親族關係之新聞報導；不推定受訪者個別族屬或語別",
+      "summary": "原發布說明聚焦南王與大鳥的親族聯繫及當代文化傳承，亦涉及跨族服飾。兩版說明高度相似，僅列疑似同內容重刊，尚未實際播放對比。",
+      "evidence_status": "publisher_description_index_and_oembed_metadata_verified",
+      "notes": "不保存族譜、個人詳細資料或原始影音；原觀看頁讀取失敗。",
+      "video_id": "14jntV7CtNI",
+      "canonical_url": "https://www.youtube.com/watch?v=14jntV7CtNI",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2016-11-27",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "服飾",
+        "南王",
+        "大鳥"
+      ],
+      "playlist_id": null,
+      "institution_source_url": null,
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-12T09:06:22.157629+08:00",
+      "metadata_http_status": 200,
+      "video_available": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": "public_source_index_only",
+      "possible_duplicate_video_ids": [
+        "xp2k-p7LRcs"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-12",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": "2018-05-20",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "南王"
+      ],
+      "id": "YT-xp2k-p7LRcs",
+      "category": "history",
+      "title": "大鳥.普悠瑪本是一家親 長輩盼親族會 2018-05-20 Pinuyumayan IPCF-TITV 原文會 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=xp2k-p7LRcs",
+      "source_identifier": "xp2k-p7LRcs",
+      "record_type": "youtube_video_index",
+      "context": "南王與大鳥跨族親族關係之新聞報導；不推定受訪者個別族屬或語別",
+      "summary": "原發布說明聚焦南王與大鳥的親族聯繫及當代文化傳承，亦涉及跨族服飾。兩版說明高度相似，僅列疑似同內容重刊，尚未實際播放對比。",
+      "evidence_status": "publisher_description_index_and_oembed_metadata_verified",
+      "notes": "不保存族譜、個人詳細資料或原始影音；原觀看頁讀取失敗。",
+      "video_id": "xp2k-p7LRcs",
+      "canonical_url": "https://www.youtube.com/watch?v=xp2k-p7LRcs",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2018-05-20",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "服飾",
+        "南王",
+        "大鳥"
+      ],
+      "playlist_id": null,
+      "institution_source_url": null,
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-12T09:06:22.460267+08:00",
+      "metadata_http_status": 200,
+      "video_available": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use": "public_source_index_only",
+      "possible_duplicate_video_ids": [
+        "14jntV7CtNI"
+      ]
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "SHUNYE-M103601-02-text",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=1614",
+      "asset_type": "description",
+      "original_label": null,
+      "license_status": "pending"
+    },
+    {
+      "asset_id": "SHUNYE-M103601-02-photo",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=1614",
+      "asset_type": "image",
+      "original_label": null,
+      "license_status": "pending",
+      "evidence_location": "館頁原圖已目視；未見個別授權"
+    },
+    {
+      "asset_id": "NMP-19940200135-catalog",
+      "source_url": "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=19940200135&p=1985",
+      "original_label": null,
+      "license_status": "pending"
+    },
+    {
+      "asset_id": "YT-14jntV7CtNI",
+      "source_url": "https://www.youtube.com/watch?v=14jntV7CtNI",
+      "asset_type": "video",
+      "original_label": null,
+      "license_status": "pending"
+    },
+    {
+      "asset_id": "YT-xp2k-p7LRcs",
+      "source_url": "https://www.youtube.com/watch?v=xp2k-p7LRcs",
+      "asset_type": "video",
+      "original_label": null,
+      "license_status": "pending"
+    },
+    {
+      "asset_id": "NMP-20010200015-text",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+      "original_label": "CC BY",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "version_unconfirmed",
+      "evidence_location": "藏品描述-授權標示"
+    },
+    {
+      "asset_id": "NMP-20010200015-image-1",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+      "original_label": "CC BY-NC",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "version_unconfirmed",
+      "evidence_location": "圖檔授權標示，第1張"
+    },
+    {
+      "asset_id": "NMP-20010200015-image-2",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+      "original_label": "CC BY-NC",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "version_unconfirmed",
+      "evidence_location": "圖檔授權標示，第2張"
+    },
+    {
+      "asset_id": "NMP-20010200015-image-3",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+      "original_label": "CC BY-NC",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "version_unconfirmed",
+      "evidence_location": "圖檔授權標示，第3張"
+    },
+    {
+      "asset_id": "NMP-20010200015-image-4",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+      "original_label": "CC BY-NC",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "version_unconfirmed",
+      "evidence_location": "圖檔授權標示，第4張"
+    },
+    {
+      "asset_id": "NMP-20010200015-image-5",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+      "original_label": "CC BY-NC",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "version_unconfirmed",
+      "evidence_location": "圖檔授權標示，第5張"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "C002",
+      "finding": "南王2001館藏描述三顆絨球及白繩；賓朗村來源的順益藏品原圖確認五顆絨球、四小鈴及紅繩。不得將兩件合成同一標準樣式或以階層詞形判定相同資格。南王原圖本輪無法取得。"
+    },
+    {
+      "related_id": "CRAFT-TBC-8731",
+      "finding": "史前館19940200130單提耳背簍及19940200135四提耳頂戴藤籃候選，不可僅因材質相同視為初鹿側背vakar。19940200130既有紀錄去重，原圖本輪未取得。",
+      "related_source": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAxMzA%3D&SYSUID=16"
+    }
+  ],
+  "checkpoint": {
+    "queries": [
+      "卑南族 服飾 南王",
+      "卑南族 藤編 初鹿",
+      "卑南族 兔毛足飾",
+      "大鳥 普悠瑪本是一家親"
+    ],
+    "deduplicated_catalog_ids": [
+      "19940200130",
+      "20010200015"
+    ],
+    "new_video_count": 2,
+    "video_metadata_verified_count": 2,
+    "video_license_verified_count": 0,
+    "root_count_before": 275,
+    "root_license_field_count": 90,
+    "duplicate_method": "GitHub exact ID searches and root inspection, not exhaustive history traversal"
+  },
+  "open_questions": [
+    "順益腳飾個別圖像授權、尺寸單位、製作地與部落資格",
+    "史前館踝飾五張圖精確授權版本與實穿證據",
+    "頂戴藤籃原館頁、原始實物及個別權利",
+    "兩部大鳥新聞是否同一剪輯、語別及授權"
+  ]
+}
