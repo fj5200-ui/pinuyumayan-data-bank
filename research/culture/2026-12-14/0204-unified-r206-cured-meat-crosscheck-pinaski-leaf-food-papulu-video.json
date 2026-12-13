@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R206",
+  "base_commit": "69ece426aa6e6729cb7db6fc1fadd8ee007bd3aa",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "period": null,
+      "dialect": null,
+      "id": "PYL-ALCD-10055-CURED-MEAT",
+      "category": "language",
+      "title": "醃肉（卑南族詞形補證）",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10055&race=0&search=&writer=",
+      "source_identifier": "10055",
+      "record_type": "lexical_crosscheck",
+      "tribes": [
+        "南王",
+        "建和"
+      ],
+      "context": "南王及建和飲食用語",
+      "summary": "張瑋琦撰寫的泛族群詞條明列南王nirudan、建和linungun，補足R205發布者文字以外的學術百科證據。另記卑南族sierangay與siraw，但詞條未指定其語別。",
+      "evidence_status": "source_page_read",
+      "notes": "原頁L102–127；未見個別再利用許可，未驗證現行官方正字或真人發音；不保存食物安全操作細節。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "period": null,
+      "dialect": null,
+      "id": "H-HW-d8d8aa0e43066aae601417285f963b3b",
+      "category": "history",
+      "title": "下賓朗傳統美食binalubuk照片典藏",
+      "institution": "臺東區農業改良場／原住民部落傳統農耕知識與飲食文化典藏網",
+      "source_url": "https://harvestwisdom.openmuseum.tw/muse/digi_object/d8d8aa0e43066aae601417285f963b3b",
+      "source_identifier": "d8d8aa0e43066aae601417285f963b3b",
+      "record_type": "foodways_photo_catalog_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "context": "葉包小米食物",
+      "summary": "典藏題名記錄磨粉小米及月桃葉、假酸漿葉的包覆結構。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "notes": "原頁L2–44，照片及描述授權皆未見明示，語別未核。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "period": null,
+      "dialect": null,
+      "id": "H-HW-29de23d411615e3a8501935f8371dde1",
+      "category": "history",
+      "title": "下賓朗血桐葉與binaluerva照片典藏",
+      "institution": "臺東區農業改良場／原住民部落傳統農耕知識與飲食文化典藏網",
+      "source_url": "https://harvestwisdom.openmuseum.tw/muse/digi_object/29de23d411615e3a8501935f8371dde1",
+      "source_identifier": "29de23d411615e3a8501935f8371dde1",
+      "record_type": "foodways_photo_catalog_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "context": "葉包小米食物與植物利用",
+      "summary": "典藏說明以不同植物葉材分層包覆顆粒小米，與磨粉小米的binalubuk分開建檔。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "notes": "原頁L2–45，照片及描述授權未見明示，不能推定與其他詞形同義。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "period": "2023-06-24活動；2023-08-28搜尋索引發布",
+      "dialect": null,
+      "id": "YT-RJCF6kWM-Z8",
+      "category": "history",
+      "title": "112社造：卑南族飲食習作工作坊-abay 阿粨",
+      "institution": "美哉Pinuyumayan（發布頻道）",
+      "source_url": "https://www.youtube.com/watch?v=RJCF6kWM-Z8",
+      "source_identifier": "RJCF6kWM-Z8",
+      "record_type": "youtube_reference_candidate",
+      "tribes": [
+        "寶桑"
+      ],
+      "context": "飲食文化教育",
+      "summary": "發布者註明寶桑拍攝、標註南王語別，提及abay及binariyaw。實際口語語別尚未辨讀。",
+      "evidence_status": "public_search_index_and_oembed_metadata_verified",
+      "notes": "直接觀看頁讀取失敗；Z1於02:04:21核驗題名、頻道。",
+      "video_id": "RJCF6kWM-Z8",
+      "canonical_url": "https://www.youtube.com/watch?v=RJCF6kWM-Z8",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_date": "2023-08-28",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 阿粨 南王 知本 傳統飲食"
+      ],
+      "playlist": null,
+      "related_institution_page": null,
+      "availability": null,
+      "embeddable": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": "美哉Pinuyumayan（發布者；權利人未確認）",
+      "third_party_rights": "未核",
+      "cultural_restrictions": "待核",
+      "allowed_use": "最小公開來源索引；嵌入、重製、改作、商用、再發布與AI用途未確認",
+      "metadata_checked_at": "2026-12-14T02:04:21.625721+08:00"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "10055描述文字",
+      "source": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10055&race=0&search=&writer=",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "下賓朗binalubuk描述",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/d8d8aa0e43066aae601417285f963b3b",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "下賓朗binalubuk照片",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/d8d8aa0e43066aae601417285f963b3b",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "下賓朗binaluerva描述",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/29de23d411615e3a8501935f8371dde1",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "下賓朗binaluerva照片",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/29de23d411615e3a8501935f8371dde1",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "RJCF6kWM-Z8影音",
+      "source": "https://www.youtube.com/watch?v=RJCF6kWM-Z8",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "R205醃肉用語",
+      "summary": "南王nirudan及建和linungun現有百科原頁文字補證；不能證明只是發音不同或現行官方正字。",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10055&race=0&search=&writer="
+    },
+    {
+      "topic": "葉包食物詞形不可合併",
+      "summary": "下賓朗binalubuk、binaluerva依典藏分開；寶桑活動的南王語標註不等同影音實際語別。事典使用pinariyaw及lavilru，影片描述為binariyaw及labilru，保留原詞形待語別正字核定。",
+      "sources": [
+        "https://harvestwisdom.openmuseum.tw/muse/digi_object/d8d8aa0e43066aae601417285f963b3b",
+        "https://harvestwisdom.openmuseum.tw/muse/digi_object/29de23d411615e3a8501935f8371dde1",
+        "https://www.youtube.com/watch?v=RJCF6kWM-Z8",
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=30&id=10056&race=0"
+      ]
+    }
+  ],
+  "open_questions": [
+    "四筆候選之指定ID搜尋及根索引未命中，未完成全歷史逐檔去重。",
+    "個別權利與文化審核、語音驗證、影音播放/嵌入未完成。"
+  ],
+  "checkpoint": {
+    "keywords": [
+      "南王 nirudan 醃肉",
+      "下賓朗 葉包小米 binalubuk",
+      "卑南族 阿粨 南王 知本 傳統飲食"
+    ],
+    "dedup_existing_ids": [
+      "272058",
+      "272365",
+      "GSeznOG2YAo",
+      "lr_k1dmo1MM",
+      "csplgnuPEUQ",
+      "10056",
+      "9445"
+    ],
+    "search_candidate_ids": [
+      "d8d8aa0e43066aae601417285f963b3b",
+      "29de23d411615e3a8501935f8371dde1",
+      "RJCF6kWM-Z8",
+      "10055"
+    ],
+    "full_history_dedup": false
+  },
+  "root_update": "not_attempted_pending_full_dedup_and_review"
+}
