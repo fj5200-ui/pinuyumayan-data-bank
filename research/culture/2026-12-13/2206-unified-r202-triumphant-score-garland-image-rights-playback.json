@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R202",
+  "base_commit": "4dd418d7c532278460eb350f1aab357ecaaa60a3",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY-NC 3.0 TW +",
+      "media_license": "CC BY 3.0 TW +",
+      "dialect": null,
+      "id": "S-TCMB-2259771",
+      "category": "songs",
+      "title": "1925護鄉兵凱旋之歌-曲譜(大正版)",
+      "institution": "國家文化記憶庫；原住民村落文化發展計畫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2259771&indexCode=Culture_Object",
+      "source_identifier": "2259771",
+      "record_type": "historical_score_catalog",
+      "tribes": [],
+      "period": "1925（館載）",
+      "context": "歷史歌謠版本溯源",
+      "summary": "2025地方文化計畫著錄的1925年曲譜，描述早期護鄉兵歌謠與即興段落，創作者不可考。與1980錄音的作者記載及2025當代版本應分層比較；尚未取得原始圖像或核讀音符。",
+      "evidence_status": "catalog_page_read_image_unavailable",
+      "notes": "管理者及撰寫者：臺東縣卑南族民族自治事務促進發展協會。原始系統連結與曲譜圖片本輪讀取失敗。不得將著錄年代當創作日期，或把數位圖像權利推廣至其他錄音、編曲及文化權利。",
+      "related_sources": [
+        "https://catalog.digitalarchives.tw/item/00/4d/bf/cd.html",
+        "https://tcmb.culture.tw/zh-tw/detail?id=2260673&indexCode=Culture_Media"
+      ],
+      "original_source_url": "https://cmsdb.culture.tw/object/30CA4109-A526-450A-93E0-0899A995CA70",
+      "visual_observed": false
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "PVC-R202-NMP-20010200033-IMAGE-RIGHTS",
+      "category": "clothing",
+      "title": "花環20010200033個別圖檔權利補證",
+      "institution": "國立臺灣史前文化博物館；文化部典藏網",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMzM%3D&SYSUID=16",
+      "source_identifier": "20010200033",
+      "record_type": "asset_rights_recheck",
+      "tribes": [
+        "南王"
+      ],
+      "period": null,
+      "context": "R42既有藏品補證",
+      "summary": "同件圖檔有兩張，第一張明載CC BY-NC，第二張未見單件授權標示。開放博物館同件著錄社名Puyuma、詞形aputr na inupidran；不據此推定知本或其他語別、身分資格。",
+      "evidence_status": "catalog_page_read_asset_labels_verified",
+      "notes": "原有詞形研究R42/R43不重複入庫；本次新增逐圖權利差異。未目視原始圖檔，未取得精確版本。",
+      "related_sources": [
+        "https://plaza.openmuseum.tw/muse/digi_object/d77ecdac61f3d005a3b4ea78386068b7",
+        "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS",
+        "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=83"
+      ],
+      "visual_observed": false,
+      "asset_rights": [
+        {
+          "asset": "20010200033_0001.JPG",
+          "label": "CC BY-NC",
+          "version": null
+        },
+        {
+          "asset": "20010200033_0002.jpg",
+          "label": null,
+          "version": null
+        }
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-NjViP1WRIDM",
+      "category": "history",
+      "title": "眼鏡熊波波：波波探險號 S2 第四集—卑南族花環 aputr",
+      "institution": "原視 TITV+",
+      "source_url": "https://www.youtube.com/watch?v=NjViP1WRIDM",
+      "source_identifier": "NjViP1WRIDM",
+      "record_type": "video_playback_recheck",
+      "tribes": [],
+      "period": null,
+      "context": "兒童文化教育、花環工藝",
+      "summary": "接續R201既有候選，22:05取得直接中繼資料，22:06公開播放器時間及解碼影格持續推進。未直接觀察畫面或聲音，文化細節、語別及再利用權利待核。",
+      "evidence_status": "metadata_and_browser_playback_verified",
+      "notes": "本筆為既有video_id的驗證修訂，非新增影片。",
+      "video_id": "NjViP1WRIDM",
+      "canonical_url": "https://www.youtube.com/watch?v=NjViP1WRIDM",
+      "channel_id": null,
+      "channel_name": "原視 TITV+",
+      "channel_url": "https://www.youtube.com/@titv8932",
+      "published_date": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 花環 aputr"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://index.ipcf.org.tw/zh-TW/Home/ProgramList?programType=Program",
+      "video_available": true,
+      "embeddable": null,
+      "metadata_access": true,
+      "playback_verified": true,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [
+        35.051327,
+        39.037569
+      ],
+      "original_license_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "license_status": "pending",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "pending_review",
+      "allowed_use": "公開來源索引；其他用途未確認",
+      "playback_evidence": {
+        "checked_at": "2026-12-13T22:06:05.247697+08:00",
+        "requested_timestamp_s": 30,
+        "video_width": 854,
+        "video_height": 480,
+        "decoded_frames": [
+          255,
+          375
+        ],
+        "ad_showing": false,
+        "player_error": null,
+        "timestamp_verified": true,
+        "media_saved": false
+      }
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "2259771 描述",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=2259771&indexCode=Culture_Object",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "臺東縣卑南族民族自治事務促進發展協會；原住民村落文化發展計畫",
+      "status": "label_verified_cultural_review_pending"
+    },
+    {
+      "asset": "2259771 曲譜數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=2259771&indexCode=Culture_Object",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "創作者不可考；原住民村落文化發展計畫",
+      "status": "label_verified_cultural_review_pending"
+    },
+    {
+      "asset": "20010200033_0001.JPG",
+      "source": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMzM%3D&SYSUID=16",
+      "label": "CC BY-NC",
+      "version": null,
+      "license_uri": null,
+      "status": "version_pending"
+    },
+    {
+      "asset": "20010200033_0002.jpg",
+      "source": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMzM%3D&SYSUID=16",
+      "label": null,
+      "status": "pending"
+    },
+    {
+      "asset": "NjViP1WRIDM",
+      "source": "https://www.youtube.com/watch?v=NjViP1WRIDM",
+      "label": null,
+      "status": "pending"
+    },
+    {
+      "asset": "16000004148 描述",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "文化部典藏網",
+      "status": "existing_label_rechecked"
+    },
+    {
+      "asset": "16000004148 數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "文化部典藏網",
+      "status": "existing_label_rechecked"
+    },
+    {
+      "asset": "卑南語高級應考指南",
+      "source": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=83",
+      "label": null,
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "PYL-ILRDF-2026-NW-08-09",
+      "finding": "高級應考指南印刷頁81第46項再次核對南王aputr對應花朵；知本20010200034館載花環aputr與南王20010200033複合形式分開。R43已有此補充，非新增詞彙；PDF圖版擷取仍未成功。",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=83",
+      "evidence_status": "pdf_text_read_screenshot_failed"
+    },
+    {
+      "related_id": "YT-NjViP1WRIDM",
+      "finding": "R201中繼資料已驗證，本輪補實際播放器進度。GitHub搜尋索引未命中但已直接回讀R201確認存在，不作新增影音。"
+    }
+  ],
+  "discovery": {
+    "keywords": [
+      "卑南族 花環 aputr 編織",
+      "護鄉兵 凱旋歌 1925"
+    ],
+    "existing_video_ids": [
+      "u9YH-wUJH9s",
+      "pKaq1kx84UQ",
+      "NjViP1WRIDM"
+    ],
+    "new_video_ids": [],
+    "new_score_catalog_ids": [
+      "2259771"
+    ],
+    "root_index_update": "none; independent research records"
+  },
+  "open_questions": [
+    "1925曲譜原圖、原始出版文獻及1980錄音比對",
+    "花環個別圖檔版本及實穿證據",
+    "影音個別授權、嵌入、內容語別及文化審核",
+    "四語別花環實際詞形與真人發音"
+  ],
+  "scope": "公開索引及原創短摘要；無原始影音、完整曲譜或私人主機資料；無產品整合"
+}
