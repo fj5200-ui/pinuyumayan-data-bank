@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R193",
+  "base_commit": "358b27d808545330476775bcf400f13d7e565606",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R193-WESTERN-BIB-2026",
+      "category": "language",
+      "title": "西群卑南語2026年胸兜詞形補證",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "source_identifier": "ILRDF:2026:40:18-27",
+      "record_type": "lexical_evidence_supplement",
+      "tribes": [],
+      "dialect": "西群",
+      "period": "2026年公告版",
+      "context": "R192四語別胸兜名稱比較缺口",
+      "summary": "2026版西群詞表第561項女用擋胸布為pakelrep；2022版同編號擋胸巾標示無此詞彙。是版本收錄差異，非證明昔日沒有此物件或詞彙。",
+      "evidence_status": "official_xlsx_crc_and_sha256_verified",
+      "related_sources": [
+        "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=27"
+      ],
+      "file_name": "excel/2026學習詞表-40西群卑南語.xlsx",
+      "sha256": "150b14d630135834f34c130ba10b1e5b66562aa8f63de124d11f6952d1bb5afa",
+      "bytes": 52622,
+      "cell": "D582",
+      "notes": "同檔第554項傳統女裙pesi，D575。2022 PDF文字層已核讀，圖版擷取失敗。未驗真人發音；完整詞表再利用權利待查。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "S-TMI-M0000079-R193",
+      "category": "songs",
+      "title": "上山工作歌",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e9d54a154cae991bef61b0e7dee8918f",
+      "source_identifier": "M0000079",
+      "record_type": "recording_catalog_index",
+      "tribes": [],
+      "dialect": null,
+      "period": "1993年出版，實際錄音日期待查",
+      "context": "採集地：臺東縣卑南鄉初鹿村",
+      "indigenous_term": "malsasaol",
+      "performer": "王玉朱",
+      "recordist": "吳榮順",
+      "publisher": "風潮有聲出版有限公司",
+      "summary": "非儀式工作歌；館方記載為較少聽見的古歌。",
+      "evidence_status": "institutional_catalog_read",
+      "notes": "採集地不等同演出者部落或語別；無實際聽辨，未核對曲譜；文字、錄音及傳統文化權利待查。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "S-TMI-M0000088-R193",
+      "category": "songs",
+      "title": "我的孩子在何方",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/59b27a55fdbe85b07781f498ae1d2bee",
+      "source_identifier": "M0000088",
+      "record_type": "recording_catalog_index",
+      "tribes": [],
+      "dialect": null,
+      "period": "1993年出版，實際錄音日期待查",
+      "context": "採集地：臺東縣卑南鄉初鹿村",
+      "indigenous_term": "akoalak wulauyan",
+      "performer": "林秀玉",
+      "recordist": "吳榮順",
+      "publisher": "風潮有聲出版有限公司",
+      "summary": "非儀式生活歌謠；館方記錄家族傳唱背景及思親情境。",
+      "evidence_status": "institutional_catalog_read",
+      "notes": "採集地不等同演出者部落或語別；無實際聽辨，未核對曲譜；文字、錄音及傳統文化權利待查。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "S-TMI-M0000085-R193-CANDIDATE",
+      "category": "songs",
+      "title": "溜樹皮之歌",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/8161a41e11e68f3734967b719d0f0b04",
+      "source_identifier": "M0000085",
+      "record_type": "catalog_search_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "1993年出版（搜尋索引）",
+      "context": "索引標示採集地初鹿村",
+      "indigenous_term": "isubai",
+      "summary": "搜尋索引標示非儀式童謠；原頁與開放博物館同件頁均讀取失敗，待補證。",
+      "evidence_status": "public_search_index_only",
+      "notes": "未驗證原頁及錄音，不核定旋律、玩法、語別或權利。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "asset": "2026西群Excel",
+      "status": "pending"
+    },
+    {
+      "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=27",
+      "asset": "2022西群PDF",
+      "status": "pending"
+    },
+    {
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e9d54a154cae991bef61b0e7dee8918f",
+      "asset": "描述文字",
+      "status": "pending"
+    },
+    {
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e9d54a154cae991bef61b0e7dee8918f",
+      "asset": "錄音",
+      "status": "pending"
+    },
+    {
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/59b27a55fdbe85b07781f498ae1d2bee",
+      "asset": "描述文字",
+      "status": "pending"
+    },
+    {
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/59b27a55fdbe85b07781f498ae1d2bee",
+      "asset": "錄音",
+      "status": "pending"
+    },
+    {
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/8161a41e11e68f3734967b719d0f0b04",
+      "asset": "描述文字",
+      "status": "pending"
+    },
+    {
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/8161a41e11e68f3734967b719d0f0b04",
+      "asset": "錄音",
+      "status": "pending"
+    },
+    {
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=307628&indexCode=Culture_Object",
+      "asset": "既有307628描述文字",
+      "status": "reverified_label",
+      "license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "credit": "林子賢；臺東縣政府文化處",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    },
+    {
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=307628&indexCode=Culture_Object",
+      "asset": "既有307628手稿數位物件",
+      "status": "reverified_label",
+      "license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "credit": "李美玉；臺東縣政府文化處",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=NNtkWMIsNIM",
+      "asset": "YouTube影音",
+      "status": "pending"
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=xXJ1rRTbJ_E",
+      "asset": "YouTube影音",
+      "status": "pending"
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=cv7q2jv2L0I",
+      "asset": "YouTube影音",
+      "status": "pending"
+    }
+  ],
+  "video_rechecks": [
+    {
+      "video_id": "NNtkWMIsNIM",
+      "canonical_url": "https://www.youtube.com/watch?v=NNtkWMIsNIM",
+      "program_date": "2026-08-09",
+      "publication_date": null,
+      "title": "【看見族語－卑南族語】20260809｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "checked_at": "2026-12-13T13:03:43.069071+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "duration_seconds": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_scope": "research index only",
+      "dialect": null,
+      "tribes": []
+    },
+    {
+      "video_id": "xXJ1rRTbJ_E",
+      "canonical_url": "https://www.youtube.com/watch?v=xXJ1rRTbJ_E",
+      "program_date": "2026-08-02",
+      "publication_date": null,
+      "title": "【看見族語－卑南族語】20260802｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "checked_at": "2026-12-13T13:03:43.321165+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "duration_seconds": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_scope": "research index only",
+      "dialect": null,
+      "tribes": []
+    },
+    {
+      "video_id": "cv7q2jv2L0I",
+      "canonical_url": "https://www.youtube.com/watch?v=cv7q2jv2L0I",
+      "program_date": "2026-07-26",
+      "publication_date": null,
+      "title": "【看見族語－卑南族語】20260726｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "checked_at": "2026-12-13T13:03:43.576002+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "duration_seconds": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_scope": "research index only",
+      "dialect": null,
+      "tribes": []
+    }
+  ],
+  "corrections": [
+    "R192西群胸兜詞形缺口：2026官方Excel第561項pakelrep；2022同編號無此詞彙，不應由歷史詞表推定當代無詞。",
+    "初鹿採集地不等同西群語別確認；1993出版年不等同錄音年。",
+    "機構索引與個別影片中繼資料不等同播放、嵌入或授權驗證。"
+  ],
+  "dedup_checkpoint": {
+    "root_records": 276,
+    "search_terms": [
+      "M0000079",
+      "M0000088",
+      "M0000085",
+      "malsasaol",
+      "akoalak wulauyan",
+      "isubai"
+    ],
+    "hits": 0,
+    "existing_song": "307628",
+    "existing_youtube": [
+      "Q25IR0hqjAY",
+      "50SNFGSk7DQ"
+    ],
+    "new_youtube": 0,
+    "r188_metadata_verified": 16,
+    "r188_pending": [
+      "ly2FUh_IkZA"
+    ]
+  },
+  "open_questions": [
+    "西群2026官方PDF原始圖版及四語別真人發音",
+    "初鹿三首歌謠個別錄音、權利、語別及文化核定",
+    "R188最後一部中繼資料及17部逐筆授權",
+    "2026年各部落正式年祭日程"
+  ]
+}
