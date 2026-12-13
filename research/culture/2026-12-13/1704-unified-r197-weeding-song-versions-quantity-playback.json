@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R197",
+  "base_commit": "10fab03a5f99cd62c2b540af1b91d64aea424d21",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": null,
+      "id": "S-TMI-M0000078-R197-RECHECK",
+      "category": "songs",
+      "title": "除草時工作歌：同件原始目錄補證",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/b9d24bf3a25190b51de0652a2f50c9e5",
+      "source_identifier": "M0000078",
+      "record_type": "catalog_evidence_recheck",
+      "period": "1993年出版",
+      "context": "初鹿村採集；非儀式工作歌",
+      "summary": "開放博物館同件目錄已可讀，支持R196所記錄的族語題名、王玉朱演唱、吳榮順採錄製作與工作歌分類。館方描述為聲詞演唱及較窄音域。",
+      "evidence_status": "catalog_page_read",
+      "notes": "補證既有候選，不新增曲目計數。未取得錄音或聽辨，不把初鹿採集地等同演唱語別。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "id": "S-TELDAP-117-040302-0090-010-001s",
+      "category": "songs",
+      "title": "除草歌：1980年南王錄音目錄",
+      "institution": "國史館／國立臺灣師範大學民族音樂研究所；數位典藏聯合目錄",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/bd.html",
+      "source_identifier": "117-040302-0090-010-001s",
+      "record_type": "sound_catalog_index",
+      "period": "1980年錄製",
+      "context": "南王演出；許常惠採錄；演唱者不詳",
+      "summary": "目錄記載此古調以聲詞演唱，亦可依場合即興填詞。與初鹿M0000078、1967盤帶及當代演出分列為來源版本，不預判旋律相同。",
+      "evidence_status": "catalog_page_read",
+      "notes": "原件所在地國史館；數位版權欄列國史館、國立臺灣師範大學民族音樂研究所。未取得開放授權或錄音。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": "南王",
+      "id": "PYL-38-2014-SENIOR-QUANTITY-R197",
+      "category": "language",
+      "title": "南王卑南語2014高中句型教材：數量疑問詞補證",
+      "institution": "原住民族語言能力認證教材下載平台",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/38_senior_book.pdf#page=4",
+      "source_identifier": "38_senior_book.pdf:p4:疑問詞",
+      "record_type": "official_teaching_evidence_supplement",
+      "period": "2014-09-01",
+      "context": "基本詞彙／疑問詞",
+      "summary": "人及動物數量：miyasama／samaya；歲數及物：munuma",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "與2026-12-03國中教材及語料研究、R196西群高中教材對照。非首次發現人數分類，屬同系列不同版本補證。現行正字、真人發音與再利用權利未核定。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": "知本",
+      "id": "PYL-39-2014-SENIOR-QUANTITY-R197",
+      "category": "language",
+      "title": "知本卑南語2014高中句型教材：數量疑問詞補證",
+      "institution": "原住民族語言能力認證教材下載平台",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/39_senior_book.pdf#page=3",
+      "source_identifier": "39_senior_book.pdf:p3:疑問詞",
+      "record_type": "official_teaching_evidence_supplement",
+      "period": "2014-09-01",
+      "context": "基本詞彙／疑問詞",
+      "summary": "人數：papida；歲數及物：pidaya",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "與2026-12-03國中教材及語料研究、R196西群高中教材對照。非首次發現人數分類，屬同系列不同版本補證。現行正字、真人發音與再利用權利未核定。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": "建和",
+      "id": "PYL-41-2014-SENIOR-QUANTITY-R197",
+      "category": "language",
+      "title": "建和卑南語2014高中句型教材：數量疑問詞補證",
+      "institution": "原住民族語言能力認證教材下載平台",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/41_senior_book.pdf#page=4",
+      "source_identifier": "41_senior_book.pdf:p4:疑問詞",
+      "record_type": "official_teaching_evidence_supplement",
+      "period": "2014-09-01",
+      "context": "基本詞彙／疑問詞",
+      "summary": "人數：papida；歲數及物：pidaya／munuman",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "與2026-12-03國中教材及語料研究、R196西群高中教材對照。非首次發現人數分類，屬同系列不同版本補證。現行正字、真人發音與再利用權利未核定。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": null,
+      "id": "YT-ToMxjnaC6wI",
+      "category": "songs",
+      "title": "吳昊恩 - 除草歌 / Wu Hao-en - Weeding Song",
+      "institution": "風潮音樂 Wind Music",
+      "source_url": "https://www.youtube.com/watch?v=ToMxjnaC6wI",
+      "source_identifier": "ToMxjnaC6wI",
+      "record_type": "youtube_video_index_candidate",
+      "period": "2015-07-06（搜尋索引發布日期）",
+      "context": "發布者說明為當代吉他伴奏演唱的卑南古調",
+      "summary": "發行方公開影片；與初鹿及南王歷史錄音為版本比較候選，未確認曲調相同。",
+      "evidence_status": "direct_metadata_and_browser_playback_verified",
+      "video_id": "ToMxjnaC6wI",
+      "canonical_url": "https://www.youtube.com/watch?v=ToMxjnaC6wI",
+      "channel_id": null,
+      "channel_name": "風潮音樂 Wind Music",
+      "channel_url": "https://www.youtube.com/@WindmusicTw",
+      "published_at": "2015-07-06",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "除草歌",
+        "工作歌"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://store.windmusic.com.tw/zh/story/Legends_of_Passage",
+      "institution_source_status": "search_index_only_artist_background_not_song_specific",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "browser_playback_verified_at_check",
+      "embeddable": null,
+      "playback_verified": true,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": true,
+      "timecodes": [
+        34.922549,
+        38.932444
+      ],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "演唱／吉他：吳昊恩；發布：風潮音樂",
+      "license_status": "pending",
+      "third_party_rights": "pending",
+      "culture_rights": "pending",
+      "portrait_rights": "pending",
+      "community_permission": "pending",
+      "permitted_scope": {
+        "link": "public_source_reference_candidate",
+        "embed": "pending",
+        "reproduction": "not_cleared",
+        "adaptation": "not_cleared",
+        "commercial": "not_cleared",
+        "publish": "review_required",
+        "training": "not_cleared"
+      },
+      "notes": "2026-12-13 17:03:31+08:00 metadata HTTP 200；17:03:43+08:00瀏覽器檢驗開始，播放器時間34.92→38.93秒、非廣告、無播放器錯誤。未擷取影格、未聽辨、未保存媒體。影片個別授權與嵌入仍未知。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "M0000078描述",
+      "source_url": "https://openmuseum.tw/muse/digi_object/b9d24bf3a25190b51de0652a2f50c9e5",
+      "status": "pending"
+    },
+    {
+      "asset": "M0000078錄音",
+      "source_url": "https://openmuseum.tw/muse/digi_object/b9d24bf3a25190b51de0652a2f50c9e5",
+      "status": "pending"
+    },
+    {
+      "asset": "117-040302-0090-010-001s描述",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/bd.html",
+      "status": "pending"
+    },
+    {
+      "asset": "117-040302-0090-010-001s錄音",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/bd.html",
+      "status": "named_digital_copyright_holders_no_reuse_permission",
+      "rights_holder": "國史館、國立臺灣師範大學民族音樂研究所"
+    },
+    {
+      "asset": "38_senior_book.pdf:p4:疑問詞",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/38_senior_book.pdf#page=4",
+      "status": "pending"
+    },
+    {
+      "asset": "39_senior_book.pdf:p3:疑問詞",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/39_senior_book.pdf#page=3",
+      "status": "pending"
+    },
+    {
+      "asset": "41_senior_book.pdf:p4:疑問詞",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/41_senior_book.pdf#page=4",
+      "status": "pending"
+    },
+    {
+      "asset": "ToMxjnaC6wI影音",
+      "source_url": "https://www.youtube.com/watch?v=ToMxjnaC6wI",
+      "status": "pending"
+    },
+    {
+      "asset": "121000000995描述",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000995&indexCode=MOCCOLLECTIONS",
+      "status": "existing_license_search_index_recheck",
+      "license_raw": "OGDL 1.0",
+      "license_uri": "https://data.gov.tw/license",
+      "badge_source_uri": null,
+      "notes": "既有索引複驗，不視為全部權利清除；不新增資產。"
+    },
+    {
+      "asset": "121000000995數位物件",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000995&indexCode=MOCCOLLECTIONS",
+      "status": "existing_license_search_index_recheck",
+      "license_raw": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "既有索引複驗，不視為全部權利清除；不新增資產。"
+    },
+    {
+      "asset": "2259772描述",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2259772&indexCode=Culture_Media",
+      "status": "existing_license_search_index_recheck",
+      "license_raw": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "既有索引複驗，不視為全部權利清除；不新增資產。"
+    },
+    {
+      "asset": "2259772數位物件",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2259772&indexCode=Culture_Media",
+      "status": "existing_license_search_index_recheck",
+      "license_raw": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "既有索引複驗，不視為全部權利清除；不新增資產。"
+    }
+  ],
+  "corrections": [
+    {
+      "prior": "R196",
+      "source_identifier": "M0000078",
+      "change": "臺灣音樂館分站直接讀取仍失敗，但開放博物館同件完整目錄已核讀。"
+    }
+  ],
+  "dedup": {
+    "new_youtube_candidates": 1,
+    "new_song_catalog_ids": [
+      "117-040302-0090-010-001s"
+    ],
+    "existing_source_ids": [
+      "M0000078",
+      "dacm201401_sr08",
+      "M0000440",
+      "121000000995",
+      "2259772"
+    ],
+    "method": "根索引與GitHub精確搜尋；非全庫內容去重。1967年盤帶是整批典藏而非單曲；M0000440與南王錄音是否同件仍待查。另發現ROh32woMTkI第三方整張唱片上傳，權利不明，不新增為可用影音候選。"
+  },
+  "open_questions": [
+    "各版本除草歌是否同曲調與來源錄音；不依題名合併",
+    "新影音個別授權、嵌入及實際聽辨",
+    "2014高中教材與2026詞表、合法真人音文比對",
+    "今日原視節目原始清單仍未列12月13日；待核實",
+    "2026各部落年祭正式日程"
+  ],
+  "checked_at": "2026-12-13T17:03:43+08:00"
+}
