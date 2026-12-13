@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/PVC/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R210",
+  "base_commit": "af55d2f5da56f8545b9a5bf98dc74a60a7003a39",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "dialect": null,
+      "period": "1980",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "S-TELDAP-117-040302-0090-012-001s",
+      "category": "songs",
+      "title": "英雄凱旋歌〖temilratrilaw傳統舞蹈歌謠〗",
+      "institution": "數位典藏聯合目錄／許常惠音樂資料典藏數位化計畫Ⅲ",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/bf.html",
+      "source_identifier": "117-040302-0090-012-001s",
+      "record_type": "historical_audio_catalog_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "context": "傳統舞蹈歌謠；館載特定祭儀時節",
+      "summary": "陸森寶演唱、許常惠採錄之南王錄音；館方列temilratrilaw及muwarak詞形與演唱場合限制。須和R201同名婦女群錄音及其他凱旋歌版本分開。",
+      "evidence_status": "catalog_page_read_audio_not_observed",
+      "notes": "原頁L43–65；典藏號5095359；數位版權國史館、國立臺灣師範大學民族音樂研究所；未取得使用許可。只保存最小公開目錄索引，不重述限制性程序。"
+    },
+    {
+      "dialect": null,
+      "period": "1978-08-08",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "S-TMI-tmi202005-sr024-01-04",
+      "category": "songs",
+      "title": "跳舞歡樂歌",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/9a23f358e2e5ea524ed0defa6a4ddefb",
+      "source_identifier": "tmi202005-sr024-01-04.mp3",
+      "record_type": "historical_audio_catalog_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "context": "舞蹈歌謠，依機構搜尋索引",
+      "summary": "1978年南王錄音索引，屬許常惠錄音轉製與著錄計畫；與1980年同類題名錄音分開，曲目關係未核。",
+      "evidence_status": "institution_search_index_only",
+      "notes": "直接原頁轉至人機驗證，未繞過；索引列演唱者不詳、中華民俗藝術基金會提供。未取得錄音或權利證據。"
+    },
+    {
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "YT-M1Bvxzy8alA",
+      "category": "culture_yt",
+      "title": "金山高中藝能班公演 「一封情書」述說南王故事",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=M1Bvxzy8alA",
+      "source_identifier": "M1Bvxzy8alA",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "context": "跨族群文化教育與現代劇場改編；非部落原始祭儀",
+      "summary": "2024年金山高中第22屆原住民藝能班畢業展演，以南王歌謠為題材結合現代劇場。原視報導與原民會新聞稿互證展演事件，不以此作傳統服飾或原生祭儀的直接證據。",
+      "evidence_status": "public_search_index_and_institution_page_read",
+      "notes": "原視新聞原頁L53–88，2024-05-30發布；YouTube搜尋索引2024-05-29；原民會2024-05-27新聞稿文字層可讀，PDF圖版擷取失敗。兩者日期不同，未核影片內容完全一致。",
+      "video_id": "M1Bvxzy8alA",
+      "canonical_url": "https://www.youtube.com/watch?v=M1Bvxzy8alA",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": null,
+      "published_date": "2024-05-29",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠",
+        "陸森寶",
+        "南王"
+      ],
+      "playlist": null,
+      "institution_page": "https://news.ipcf.org.tw/126491",
+      "metadata_access": false,
+      "metadata_search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "availability": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use_scope": "public_reference_index_only",
+      "open_questions": [
+        "個別影片授權與第三方權利",
+        "頻道ID、時長、嵌入與播放狀態",
+        "演出使用語別與實際曲目"
+      ]
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_identifier": "117-040302-0090-012-001s",
+      "asset": "description",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "https://catalog.digitalarchives.tw/item/00/4d/bf/bf.html",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "117-040302-0090-012-001s",
+      "asset": "recording",
+      "observed_license": null,
+      "license_status": "rights_holder_identified_permission_pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "https://catalog.digitalarchives.tw/item/00/4d/bf/bf.html",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "tmi202005-sr024-01-04.mp3",
+      "asset": "description",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "https://openmuseum.tw/muse/digi_object/9a23f358e2e5ea524ed0defa6a4ddefb",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "tmi202005-sr024-01-04.mp3",
+      "asset": "recording",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "https://openmuseum.tw/muse/digi_object/9a23f358e2e5ea524ed0defa6a4ddefb",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "M1Bvxzy8alA",
+      "asset": "video",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "https://www.youtube.com/watch?v=M1Bvxzy8alA",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "M1Bvxzy8alA",
+      "asset": "institution_article",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "https://news.ipcf.org.tw/126491",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "同名英雄凱旋歌不合併",
+      "related_ids": [
+        "117-040302-0091-013-001s",
+        "117-040302-0090-012-001s"
+      ],
+      "note": "R201婦女群、知本陳實詞曲館載與本輪陸森寶演唱傳統舞蹈歌謠是不同錄音；未比對音源，不確定作品關係。"
+    }
+  ],
+  "crosschecks": [
+    {
+      "source_identifier": "19920500103001",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MSMIMLM2",
+      "note": "既有初鹿護腳布與19920500103002成對；短護腳布不可等同成年男性長褲片。描述CC BY、兩圖CC BY-NC，版本未明；圖檔讀取受阻，不重複入庫。"
+    }
+  ],
+  "dedup": {
+    "method": "根索引與GitHub精確ID搜尋；指定R197、R201直接回讀；尚未全歷史逐檔",
+    "existing_song_ids": [
+      "117-040302-0090-010-001s",
+      "117-040302-0090-009-001s",
+      "M0000078",
+      "M0904304",
+      "dacm201401_sr08"
+    ],
+    "existing_video_ids": [
+      "MeAj1Sg7lnY",
+      "LhDBdx76SV0",
+      "1zzErxgP2Uk",
+      "Q25IR0hqjAY",
+      "6iQiKtBKx9g"
+    ]
+  },
+  "open_questions": [
+    "兩筆歷史錄音的合法音源及音樂比較",
+    "temilratrilaw與muwarak現行正字、部落核定及文化限制",
+    "YouTube個別授權、實際播放及語別",
+    "全歷史去重仍待完成"
+  ]
+}
