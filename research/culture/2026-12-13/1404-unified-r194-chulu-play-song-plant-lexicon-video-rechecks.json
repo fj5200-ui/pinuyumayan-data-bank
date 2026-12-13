@@ -1,0 +1,247 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R194",
+  "base_commit": "76d20ca721837f1bd328f9b4295998f3751fff59",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "S-TMI-M0000085-R194-EVIDENCE",
+      "category": "songs",
+      "title": "溜樹皮之歌（既有候選證據補充）",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/8161a41e11e68f3734967b719d0f0b04",
+      "source_identifier": "M0000085",
+      "record_type": "catalog_evidence_supplement",
+      "tribes": [],
+      "period": "1993年出版",
+      "context": "初鹿村採集；非儀式童謠",
+      "summary": "館方搜尋索引記載歌謠isubai與兒童利用樹皮滑行的遊戲有關，列halivan、olosanni詞形及LA調式五聲音階描述。演唱者為初鹿村卑南族婦女，吳榮順錄製，風潮出版。",
+      "evidence_status": "institution_search_excerpt_only",
+      "notes": "R193已收候選，非新增曲目。直接原頁及備援未讀得內容，Z1 HTTP 200實為驗證頁，未繞過。音階屬館述，未聽辨；詞義、植物種類、現行語別及權利待核。",
+      "related_sources": [
+        "https://openmuseum.tw/objects/ascdc%40sinica.edu.tw?f%5B0%5D=f_type%3Aaudio&f%5B1%5D=geoname%3A%22%E5%8F%B0%E6%9D%B1%E7%B8%A3%22&f%5B2%5D=class%3Amusic&page=13"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "PYL-INDIGENAPEDIA-9625-R194",
+      "category": "language",
+      "title": "構樹地域詞形及童謠材料待查",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9625&race=19&search=&writer=",
+      "source_identifier": "9625",
+      "record_type": "ethnobotanical_lexicon_candidate",
+      "tribes": [],
+      "period": null,
+      "context": "部落詞形與植物材料研究",
+      "summary": "事典列構樹學名Broussonetia papyrifera，知本vuang與’alivun分別指雌雄株，下賓朗、利嘉記’arivun，普悠瑪部落記lau、elraw；頁首另標南王ellaw，另列未注明部落的halibun。",
+      "evidence_status": "institution_page_read",
+      "notes": "保留原始拼寫、部落與詞義標籤；不將halibun與童謠halivan認定為同詞或同種植物。2026官方詞表及真人發音未核。文字/圖片權利待查。",
+      "related_sources": [
+        "https://tmi.openmuseum.tw/muse/digi_object/8161a41e11e68f3734967b719d0f0b04",
+        "https://catalog.digitalarchives.tw/Catalog/List.jsp?CID=55842&CShowPage=1&ShowPage=7"
+      ],
+      "open_questions": [
+        "構樹與童謠樹皮植物是否相同？",
+        "elraw/ellaw是否屬正字或詞形差異？"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "H-TELDAP-8943-R194",
+      "category": "history",
+      "title": "構樹民俗利用來源差異",
+      "institution": "數位典藏與學習聯合目錄／台灣原住民族文化園區",
+      "source_url": "https://catalog.digitalarchives.tw/Catalog/List.jsp?CID=55842&CShowPage=1&ShowPage=7",
+      "source_identifier": "8943",
+      "record_type": "catalog_evidence_comparison",
+      "tribes": [],
+      "period": null,
+      "context": "民俗植物生活用途",
+      "summary": "聯合目錄8943的摘要記載卑南族不食用構樹果實，與事典9625所載食用情形不同。保留來源差異，不推定全族一致，也不提供採食建議。",
+      "evidence_status": "institution_listing_read_item_unavailable",
+      "notes": "單件原頁https://catalog.digitalarchives.tw/item/00/45/bb/51.html讀取失敗，部落、採集年代及權利待查。",
+      "related_sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9625&race=19&search=&writer="
+      ]
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "M0000085描述文字",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/8161a41e11e68f3734967b719d0f0b04",
+      "status": "pending"
+    },
+    {
+      "asset": "M0000085錄音",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/8161a41e11e68f3734967b719d0f0b04",
+      "status": "pending"
+    },
+    {
+      "asset": "9625事典文字",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9625&race=19&search=&writer=",
+      "status": "pending"
+    },
+    {
+      "asset": "8943目錄文字",
+      "source_url": "https://catalog.digitalarchives.tw/Catalog/List.jsp?CID=55842&CShowPage=1&ShowPage=7",
+      "status": "pending"
+    },
+    {
+      "asset": "121000000992描述文字",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000992&indexCode=MOCCOLLECTIONS",
+      "raw_license": "OGDL 1.0",
+      "license_uri": "https://data.gov.tw/license",
+      "attribution": "文化部典藏網",
+      "evidence_location": "內容描述引用資訊",
+      "status": "existing_label_reverified"
+    },
+    {
+      "asset": "121000000992數位物件",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000992&indexCode=MOCCOLLECTIONS",
+      "raw_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "文化部典藏網",
+      "evidence_location": "數位物件引用資訊",
+      "status": "existing_label_reverified"
+    },
+    {
+      "asset": "ly2FUh_IkZA",
+      "source_url": "https://www.youtube.com/watch?v=ly2FUh_IkZA",
+      "status": "pending"
+    },
+    {
+      "asset": "jmBj-rXWS5Y",
+      "source_url": "https://www.youtube.com/watch?v=jmBj-rXWS5Y",
+      "status": "pending"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "video_id": "ly2FUh_IkZA",
+      "title": "【看見族語－卑南族語】20260719｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "program_date": "2026-07-19",
+      "institution_source_url": "https://news.ipcf.org.tw/program-category/ethnic-language-news?_lang=pinuyumayan",
+      "checked_at": "2026-12-13T14:03:03.873637+08:00",
+      "prior": "R188",
+      "canonical_url": "https://www.youtube.com/watch?v=ly2FUh_IkZA",
+      "channel_id": null,
+      "published_at": null,
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "初鹿",
+        "歌謠",
+        "族語新聞"
+      ],
+      "playlist": null,
+      "tribes": [],
+      "dialect": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "metadata_only",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "license_status": "pending",
+      "allowed_use": "public source reference only; reuse not cleared",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "media_saved": false
+    },
+    {
+      "video_id": "jmBj-rXWS5Y",
+      "title": "107原村-歌謠採集：【Mulivelivek初鹿部落】我們的部落",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "program_date": null,
+      "institution_source_url": null,
+      "checked_at": "2026-12-13T14:03:52.347694+08:00",
+      "prior": "R92/R155/R179",
+      "canonical_url": "https://www.youtube.com/watch?v=jmBj-rXWS5Y",
+      "channel_id": null,
+      "published_at": null,
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "初鹿",
+        "歌謠",
+        "族語新聞"
+      ],
+      "playlist": null,
+      "tribes": [],
+      "dialect": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "metadata_only",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "license_status": "pending",
+      "allowed_use": "public source reference only; reuse not cleared",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "media_saved": false
+    }
+  ],
+  "corrections": [
+    "R188最後1部影音中繼資料核驗成功；全批17/17中繼資料，非播放或授權驗收。",
+    "R193 M0000085補充館藏搜尋索引資訊，不改為原頁或聲音驗證。",
+    "保留halivan/halibun及構樹果實用途來源差異，不擅合併。"
+  ],
+  "open_questions": [
+    "R188全批個別授權及嵌入待核",
+    "初鹿童謠植物鑑定、現行詞表與真人音文待核",
+    "既有研究成果保留待審；無產品交接或寫入。"
+  ],
+  "checkpoint": {
+    "new_youtube": 0,
+    "metadata_rechecks": 2,
+    "duplicate_video_search_hits": 2,
+    "r188_metadata_verified": 17,
+    "r188_total": 17,
+    "r188_license_verified": 0,
+    "root_modified": false
+  }
+}
