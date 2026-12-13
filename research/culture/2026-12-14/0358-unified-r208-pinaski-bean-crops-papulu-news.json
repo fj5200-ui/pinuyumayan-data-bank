@@ -1,0 +1,302 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R208",
+  "base_commit": "e6cacb0115b524986ac7850b259c578c5fc57bf2",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "H-HW-575779dd58c29a8a27adb2c6f057c151",
+      "category": "history",
+      "title": "鵲豆常拿來煮湯食用",
+      "institution": "臺東區農業改良場",
+      "source_url": "https://harvestwisdom.openmuseum.tw/muse/digi_object/575779dd58c29a8a27adb2c6f057c151",
+      "source_identifier": "575779dd58c29a8a27adb2c6f057c151",
+      "record_type": "foodways_or_agricultural_catalog_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "context": "民族植物與農耕",
+      "summary": "館載下賓朗鵲豆的飲食用途及地方詞形 kulaoàn；原頁為照片目錄，未目視原圖。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "notes": "L2–58；與開放博物館同一物件識別碼，不另計。",
+      "related_institution_page": "https://harvestwisdom.openmuseum.tw/hw/community/ecebd43f36d0af7da793e3c5a7ba3de0"
+    },
+    {
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "H-HW-cf5848d6e041abdd6ca59f70cb9d9f48",
+      "category": "history",
+      "title": "芋頭為部落主食之一",
+      "institution": "臺東區農業改良場",
+      "source_url": "https://harvestwisdom.openmuseum.tw/muse/digi_object/cf5848d6e041abdd6ca59f70cb9d9f48",
+      "source_identifier": "cf5848d6e041abdd6ca59f70cb9d9f48",
+      "record_type": "foodways_or_agricultural_catalog_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "context": "民族植物與農耕",
+      "summary": "部落總覽列出芋頭照片，供傳統主食研究；原始物件頁未能讀取。",
+      "evidence_status": "institution_community_index_only",
+      "notes": "部落總覽L39–41；原頁待查。",
+      "related_institution_page": "https://harvestwisdom.openmuseum.tw/hw/community/ecebd43f36d0af7da793e3c5a7ba3de0"
+    },
+    {
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "H-HW-5807d1aedfb2cefd1009b80c33e41c98",
+      "category": "history",
+      "title": "使用防鳥網的小米田",
+      "institution": "臺東區農業改良場",
+      "source_url": "https://harvestwisdom.openmuseum.tw/muse/digi_object/5807d1aedfb2cefd1009b80c33e41c98",
+      "source_identifier": "5807d1aedfb2cefd1009b80c33e41c98",
+      "record_type": "foodways_or_agricultural_catalog_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "context": "民族植物與農耕",
+      "summary": "部落總覽列出防鳥網小米田照片，供當代農耕研究；不推定使用年代或傳統性。",
+      "evidence_status": "institution_community_index_only",
+      "notes": "部落總覽L71–73；原頁待查。",
+      "related_institution_page": "https://harvestwisdom.openmuseum.tw/hw/community/ecebd43f36d0af7da793e3c5a7ba3de0"
+    },
+    {
+      "dialect": "南王（事典標示）",
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "PYL-INDIGENAPEDIA-9566-PUYUMA-KUBAY",
+      "category": "language",
+      "title": "鵲豆（南王卑南語 kubay）",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9566&race=0&search=Be&writer=",
+      "source_identifier": "9566",
+      "record_type": "lexical_evidence_candidate",
+      "tribes": [],
+      "context": "民族植物詞彙",
+      "summary": "事典搜尋索引列南王語 kubay 對應鵲豆（Lablab purpureus）；下賓朗農改場目錄另載 kulaoàn。保存原始詞形，不推定其詞根、語別對應或現行正字。",
+      "evidence_status": "institution_search_index_only",
+      "notes": "原頁讀取失敗；索引作者林志忠、編輯部。下賓朗記錄ID 575779dd58c29a8a27adb2c6f057c151。"
+    },
+    {
+      "dialect": null,
+      "period": "2023-06-26 原視新聞網報導；影片首次發布日期待核",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "YT-_UOtcaZTDSQ",
+      "category": "history",
+      "title": "卑南族飲食習作工作坊 台東民眾學做abay｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=_UOtcaZTDSQ",
+      "source_identifier": "_UOtcaZTDSQ",
+      "record_type": "youtube_reference_candidate",
+      "tribes": [
+        "寶桑"
+      ],
+      "context": "飲食文化教育",
+      "summary": "原視新聞網報導寶桑阿粨工作坊；題名及頻道已透過公開中繼資料核驗。與工作坊主辦方影片建立可能同活動關聯，不視為同一影音。",
+      "evidence_status": "public_oembed_metadata_and_related_publisher_article_verified",
+      "notes": "YouTube直接觀看頁讀取失敗；原視新聞原頁L53–79已讀。原頁未提供可核對的相同影片識別碼，故僅列相關發布頁。",
+      "video_id": "_UOtcaZTDSQ",
+      "canonical_url": "https://www.youtube.com/watch?v=_UOtcaZTDSQ",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_date": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 傳統飲食 阿粨 寶桑"
+      ],
+      "playlist": null,
+      "related_institution_page": "https://news.ipcf.org.tw/83304",
+      "related_video_ids": [
+        "RJCF6kWM-Z8"
+      ],
+      "availability": null,
+      "embeddable": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": "原視新聞網 TITV News（發布者；個別權利未確認）",
+      "third_party_rights": "未核",
+      "cultural_restrictions": "待核",
+      "allowed_use": "最小公開來源索引；嵌入、重製、改作、商用、再發布及AI用途未確認",
+      "metadata_checked_at": "2026-12-14T03:57:50.130883+08:00"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "575779dd58c29a8a27adb2c6f057c151 描述文字",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/575779dd58c29a8a27adb2c6f057c151",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "未見可確認個別授權；若原頁受阻則僅總覽索引。"
+    },
+    {
+      "asset": "575779dd58c29a8a27adb2c6f057c151 照片",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/575779dd58c29a8a27adb2c6f057c151",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "未取得原始圖檔及個別授權。"
+    },
+    {
+      "asset": "cf5848d6e041abdd6ca59f70cb9d9f48 描述文字",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/cf5848d6e041abdd6ca59f70cb9d9f48",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "未見可確認個別授權；若原頁受阻則僅總覽索引。"
+    },
+    {
+      "asset": "cf5848d6e041abdd6ca59f70cb9d9f48 照片",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/cf5848d6e041abdd6ca59f70cb9d9f48",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "未取得原始圖檔及個別授權。"
+    },
+    {
+      "asset": "5807d1aedfb2cefd1009b80c33e41c98 描述文字",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/5807d1aedfb2cefd1009b80c33e41c98",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "未見可確認個別授權；若原頁受阻則僅總覽索引。"
+    },
+    {
+      "asset": "5807d1aedfb2cefd1009b80c33e41c98 照片",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/5807d1aedfb2cefd1009b80c33e41c98",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "未取得原始圖檔及個別授權。"
+    },
+    {
+      "asset": "9566 事典文字",
+      "source": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9566&race=0&search=Be&writer=",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "搜尋索引無可確認個別授權。"
+    },
+    {
+      "asset": "_UOtcaZTDSQ 影音",
+      "source": "https://www.youtube.com/watch?v=_UOtcaZTDSQ",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "中繼資料未揭露授權或嵌入狀態。"
+    },
+    {
+      "asset": "RJCF6kWM-Z8 影音",
+      "source": "https://www.youtube.com/watch?v=RJCF6kWM-Z8",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "既有影片複驗；中繼資料未提供個別授權。"
+    },
+    {
+      "asset": "83304 新聞文字",
+      "source": "https://news.ipcf.org.tw/83304",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "頁尾標示財團法人原住民族文化事業基金會版權所有，未取得個別開放再利用權利。"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "R206/R207 下賓朗傳統飲食",
+      "summary": "補入鵲豆地方詞形與南王事典詞形對照；兩者不可自動統一。鵲豆 Lablab purpureus 與樹豆不同；不因中文豆名而合併。"
+    }
+  ],
+  "open_questions": [
+    "鵲豆兩詞形的語別、現行正字及真人發音",
+    "芋頭及防鳥網原始物件頁、圖片與個別授權",
+    "寶桑工作坊新聞影片與主辦方影片的事件關聯、影片發布日期、權利與可嵌入狀態"
+  ],
+  "checkpoint": {
+    "queries": [
+      "下賓朗 鵲豆 芋頭 小米田",
+      "卑南族 飲食習作工作坊 台東民眾學做abay",
+      "卑南族 胸兜 刺繡",
+      "卑南族 木雕 工藝"
+    ],
+    "dedup_method": "根索引與指定識別碼、題名搜尋；未完整逐檔比對全部歷史JSON",
+    "known_video_rechecks": [
+      {
+        "video_id": "RJCF6kWM-Z8",
+        "metadata_access": true,
+        "checked_at": "2026-12-14T03:57:23.826890+08:00",
+        "playback_verified": false,
+        "visual_observed": false,
+        "audio_observed": false,
+        "license_status": "pending"
+      },
+      {
+        "video_id": "LO6t5d4afk0",
+        "status": "existing_search_index"
+      },
+      {
+        "video_id": "7-Cb9gERNWQ",
+        "status": "existing_official_page_link"
+      },
+      {
+        "video_id": "VO9QYOUtuwI",
+        "status": "existing_search_index"
+      },
+      {
+        "video_id": "u9Fzk67bpRI",
+        "status": "existing_search_index"
+      },
+      {
+        "video_id": "TOsyJCw7q5c",
+        "status": "existing_search_index"
+      }
+    ],
+    "excluded": "既有服飾、木雕及影音不重複收錄；族群未明不納入"
+  },
+  "root_update": "no change; independent research candidates; full historical deduplication incomplete"
+}
