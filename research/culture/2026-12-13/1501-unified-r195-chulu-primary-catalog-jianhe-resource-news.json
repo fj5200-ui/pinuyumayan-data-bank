@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R195",
+  "base_commit": "1c7d7e7d91e4725a67863a7b25032c34cee1216d",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "period": "1993年出版",
+      "context": "初鹿採集；非儀式童謠",
+      "id": "S-TMI-M0000085-R195-PRIMARY",
+      "category": "songs",
+      "title": "溜樹皮之歌（原始典藏頁補證）",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/8161a41e11e68f3734967b719d0f0b04",
+      "source_identifier": "M0000085",
+      "record_type": "catalog_evidence_supplement",
+      "summary": "本輪原始館頁可讀，確認isubai、初鹿婦女演唱、吳榮順錄製及風潮出版。館述將歌曲連結兒童以樹皮滑行的遊戲。",
+      "evidence_status": "institution_page_read",
+      "notes": "R193、R194既有曲目；補正先前僅搜尋索引狀態。館頁引用資訊不是個別錄音授權；未取得錄音、未聽辨；樹種及語別未核定。",
+      "related_sources": [
+        "https://catalog.digitalarchives.tw/item/00/45/bb/51.html"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": "建和",
+      "tribes": [],
+      "period": "2024-06-06（資源頁日期）",
+      "context": null,
+      "id": "PYL-MOE-TSMhiResource-002630",
+      "category": "language",
+      "title": "建和卑南語第一階學習手冊",
+      "institution": "教育部本土語言數位教材專區／政治大學原住民族研究中心",
+      "source_url": "https://mhi.moe.edu.tw/eduCloud/learning-resource/TSMhiResource-002630/?lang=/001/",
+      "source_identifier": "TSMhiResource-002630",
+      "record_type": "official_teaching_resource_index",
+      "summary": "官方資源頁列為第一學習階段，重點包括日常用語與問候語，並指向電子書及逐詞逐句學習資源。",
+      "evidence_status": "institution_page_read",
+      "notes": "電子書連結本輪讀取失敗；未核讀完整課文、發音或再利用條款。只收錄公開書目與摘要。",
+      "related_sources": [
+        "https://ebook.alcd.center/ebooks?id=5&view=adm_ebook"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "period": "2026-12-13（搜尋索引日期）",
+      "context": null,
+      "id": "YT-VL36pnk6oA4",
+      "category": "language",
+      "title": "【族語新聞－卑南族語】20261213｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "source_identifier": "VL36pnk6oA4",
+      "record_type": "youtube_index_candidate",
+      "summary": "原視頻道同日族語新聞的公開搜尋索引候選。",
+      "evidence_status": "public_search_index_only",
+      "notes": "直接影片頁不可讀；機構清單所讀版本最新至12月6日，尚未確認12月13日節目實際播出、影片時長、嵌入與個別權利；語別未核。",
+      "video_id": "VL36pnk6oA4",
+      "canonical_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": null,
+      "published_at": "2026-12-13",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族語",
+        "族語新聞",
+        "20261213"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/program-category/ethnic-language-news?_lang=pinuyumayan",
+      "metadata_access": false,
+      "search_metadata_access": true,
+      "availability": "unknown",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp": null,
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": null,
+      "license_status": "pending",
+      "allowed_use": "research_index_only",
+      "third_party_rights": "pending",
+      "culture_rights": "pending"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "M0000085描述文字",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/8161a41e11e68f3734967b719d0f0b04",
+      "status": "pending"
+    },
+    {
+      "asset": "M0000085錄音",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/8161a41e11e68f3734967b719d0f0b04",
+      "status": "pending"
+    },
+    {
+      "asset": "TSMhiResource-002630教材",
+      "source_url": "https://mhi.moe.edu.tw/eduCloud/learning-resource/TSMhiResource-002630/?lang=/001/",
+      "status": "pending"
+    },
+    {
+      "asset": "VL36pnk6oA4影音",
+      "source_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "status": "pending"
+    },
+    {
+      "asset": "R188原視節目清單網站文字",
+      "source_url": "https://news.ipcf.org.tw/program-category/ethnic-language-news?_lang=pinuyumayan",
+      "status": "all_rights_reserved_site_notice",
+      "notes": "不推及個別YouTube授權；正式權利請求入口存在但說明有占位文字，未送出。",
+      "permission_request_url": "https://news.ipcf.org.tw/requesting-copyright-permission"
+    }
+  ],
+  "corrections": [
+    {
+      "prior": "R194",
+      "source_identifier": "M0000085",
+      "change": "原始典藏頁已核讀，不再僅為搜尋摘要；仍未聽辨。"
+    }
+  ],
+  "dedup": {
+    "new_youtube_candidates": 1,
+    "existing_video_ids": [
+      "MrHhHJluRRw",
+      "5R6EPhgK58Q",
+      "QVAoCV4eMd0"
+    ],
+    "new_source_ids": [
+      "TSMhiResource-002630",
+      "VL36pnk6oA4"
+    ],
+    "method": "GitHub精確搜尋、根索引回讀、R194回讀；非全庫內容比對。"
+  },
+  "open_questions": [
+    "原視12月13日節目實際上傳與播出時間、個別授權和嵌入狀態",
+    "初鹿童謠材料植物與語別",
+    "建和教材全文及再利用權利",
+    "R188影音個別權利仍待核"
+  ],
+  "checked_at": "2026-12-13T07:01:14.827Z"
+}
