@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R209",
+  "base_commit": "8ec5371083028780355fd2f30a232d53a1ba41d4",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": "CC BY-NC（版本及地區未載明；三張圖各自標示）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "C-NMP-19940200101",
+      "category": "clothing",
+      "title": "男子短褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAxMDE%3D&SYSUID=16",
+      "source_identifier": "19940200101",
+      "record_type": "garment_catalog_candidate",
+      "tribes": [],
+      "context": "男性服飾、刺繡短褲",
+      "summary": "館方描述黑棉布短褲、背側繡飾及歷史腰部固定方式的變化；與外穿護腿褲片分列。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "notes": "L6–24；部落、實物年代、穿戴資格未明。不可覆蓋使用者核定的當代穿法。參照既有19940900071；不合併藏品。"
+    },
+    {
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "H-HW-4b21cdc26d28e373736d84e3fce5e680",
+      "category": "history",
+      "title": "白花草為部落製作雞酒料理kisyu的原料之一",
+      "institution": "臺東區農業改良場",
+      "source_url": "https://harvestwisdom.openmuseum.tw/muse/digi_object/4b21cdc26d28e373736d84e3fce5e680",
+      "source_identifier": "4b21cdc26d28e373736d84e3fce5e680",
+      "record_type": "ethnobotany_photo_catalog_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "context": "民族植物與飲食",
+      "summary": "下賓朗照片目錄將白花草列入地方雞酒飲食文化；保留館載料理詞形 kisyu，不推定植物學名或療效。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "notes": "原頁L12–44；僅索引，未取得原圖；植物學鑑定與食用安全未核定。",
+      "related_institution_page": "https://harvestwisdom.openmuseum.tw/hw/community/ecebd43f36d0af7da793e3c5a7ba3de0"
+    },
+    {
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "H-HW-6eb8df95d67fd2546e940c3e7e18e4da",
+      "category": "history",
+      "title": "假川牛膝為部落製作雞酒料理kisyu的原料",
+      "institution": "臺東區農業改良場",
+      "source_url": "https://harvestwisdom.openmuseum.tw/muse/digi_object/6eb8df95d67fd2546e940c3e7e18e4da",
+      "source_identifier": "6eb8df95d67fd2546e940c3e7e18e4da",
+      "record_type": "ethnobotany_photo_catalog_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "context": "民族植物與飲食",
+      "summary": "下賓朗照片目錄記錄假川牛膝與雞酒飲食文化的關聯；未驗證植物種類及使用安全。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "notes": "原頁L12–44；僅索引，未取得原圖；植物學鑑定與食用安全未核定。",
+      "related_institution_page": "https://harvestwisdom.openmuseum.tw/hw/community/ecebd43f36d0af7da793e3c5a7ba3de0"
+    },
+    {
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "H-TCMB-568030",
+      "category": "history",
+      "title": "Kasavakan部落傳統食材芋頭梗_應用_酒釀芋頭梗",
+      "institution": "財團法人東台灣研究會文化藝術基金會",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568030&indexCode=Culture_Invisible",
+      "source_identifier": "568030",
+      "record_type": "foodways_catalog_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "context": "傳統作物與飲食保存",
+      "summary": "搜尋索引記載建和的芋梗食物利用及酒釀保存記憶；僅作地方生活史索引。",
+      "evidence_status": "institution_search_index_only",
+      "notes": "個別原頁兩次讀取受阻；索引載撰寫者卓幸君、文字CC BY 3.0 TW +、數位物件CC BY-NC 3.0 TW +；權利正式欄暫空，非食品安全指引。"
+    },
+    {
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "id": "YT-Xagqi8UY6O4",
+      "category": "culture_yt",
+      "title": "不加一滴水的雞酒-卑南族養生雞酒kisiw",
+      "institution": "美哉Pinuyumayan",
+      "source_url": "https://www.youtube.com/watch?v=Xagqi8UY6O4",
+      "source_identifier": "Xagqi8UY6O4",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "context": "地方飲食文化、文化教育",
+      "summary": "發布者描述普悠瑪部落的雞酒及家庭飲食差異；料理詞形 kisiw 與下賓朗館載 kisyu 分開記錄，未核定語別或語音。",
+      "evidence_status": "public_search_index_and_oembed_metadata_verified",
+      "notes": "公開搜尋列2023-10-11發布；直接影片頁未讀取；未取得個別授權、文化限制及第三方權利。僅公開來源索引。",
+      "video_id": "Xagqi8UY6O4",
+      "canonical_url": "https://www.youtube.com/watch?v=Xagqi8UY6O4",
+      "channel_id": null,
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_date": "2023-10-11",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "雞酒",
+        "植物"
+      ],
+      "playlist": null,
+      "institution_page": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "availability": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use_scope": "public_reference_index_only",
+      "open_questions": [
+        "精確授權、影片長度及頻道ID",
+        "文化與第三方權利",
+        "實際語別及語音"
+      ]
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_identifier": "19940200101",
+      "asset": "description",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "典藏頁L21",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "19940200101",
+      "asset": "19940200101_0001.JPG",
+      "observed_license": "CC BY-NC",
+      "license_status": "version_unconfirmed",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "典藏頁L8–16",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "19940200101",
+      "asset": "19940200101_0002.jpg",
+      "observed_license": "CC BY-NC",
+      "license_status": "version_unconfirmed",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "典藏頁L8–16",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "19940200101",
+      "asset": "19940200101_0003.jpg",
+      "observed_license": "CC BY-NC",
+      "license_status": "version_unconfirmed",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "典藏頁L8–16",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "4b21cdc26d28e373736d84e3fce5e680",
+      "asset": "description",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "原始典藏L12–44",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "4b21cdc26d28e373736d84e3fce5e680",
+      "asset": "photo",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "原始典藏L20–44",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "6eb8df95d67fd2546e940c3e7e18e4da",
+      "asset": "description",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "原始典藏L12–44",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "6eb8df95d67fd2546e940c3e7e18e4da",
+      "asset": "photo",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "原始典藏L20–44",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "568030",
+      "asset": "description",
+      "observed_license": "CC BY 3.0 TW +",
+      "license_status": "search_index_only",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "機構搜尋索引引用資訊，原頁未讀",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "568030",
+      "asset": "digital_object",
+      "observed_license": "CC BY-NC 3.0 TW +",
+      "license_status": "search_index_only",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "機構搜尋索引引用資訊，原頁未讀",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "Xagqi8UY6O4",
+      "asset": "video",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "公開搜尋及中繼資料；無個別授權",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "GYEvv22Qcyc",
+      "asset": "video",
+      "observed_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_location": "既有R57等；公開搜尋複核，未取得權利",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "language_notes": [
+    {
+      "terms": [
+        {
+          "form": "kisyu",
+          "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/4b21cdc26d28e373736d84e3fce5e680",
+          "tribe": "下賓朗"
+        },
+        {
+          "form": "kisiw",
+          "source": "https://www.youtube.com/watch?v=Xagqi8UY6O4",
+          "tribe": "南王（發布者所述）"
+        }
+      ],
+      "meaning": "雞酒（來源所載）",
+      "dialect": null,
+      "analysis": "保留原詞形；未核定正字、同源、語音。",
+      "audio_observed": false
+    },
+    {
+      "forms": [
+        "paketu",
+        "katring"
+      ],
+      "source": "https://www.youtube.com/watch?v=GYEvv22Qcyc",
+      "source_dialect": "南王（發布者自述）",
+      "analysis": "發布者文字區分短繡褲及護腿褲片；既有來源複核，不另計新影音。"
+    }
+  ],
+  "dedup": {
+    "root_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+    "root_records": 276,
+    "exact_id_search_no_match": [
+      "19940200101",
+      "568030",
+      "4b21cdc26d28e373736d84e3fce5e680",
+      "6eb8df95d67fd2546e940c3e7e18e4da",
+      "Xagqi8UY6O4"
+    ],
+    "known_existing": [
+      "19940900071",
+      "GYEvv22Qcyc"
+    ],
+    "coverage": "根索引與GitHub指定ID搜尋；非全歷史逐檔去重"
+  },
+  "youtube_checkpoint": {
+    "new_candidates": 1,
+    "known_duplicates": 1,
+    "metadata_verified": 1,
+    "playback_verified": 0,
+    "embeddable_confirmed": 0,
+    "cc_confirmed": 0,
+    "standard_confirmed": 0,
+    "other_license_confirmed": 0,
+    "rights_pending": 2,
+    "restricted_confirmed": 0
+  },
+  "corrections": [],
+  "open_questions": [
+    "取得原始服飾圖並確認年代、部落與逐圖授權精確版本",
+    "建和芋梗原頁及個別資產證據",
+    "雞酒詞形四語別官方詞表及真人語音",
+    "研究候選全庫逐檔去重及文化審核"
+  ],
+  "public_scope": "僅公開來源索引與原創短摘要；未保存第三方媒體或私人資料；不允許自動產品匯入。"
+}
