@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R205",
+  "base_commit": "36395455ee5a15816ec7bc7cdaaf3d01d82d3218",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-568150",
+      "category": "history",
+      "title": "Kasavakan部落傳統食譜_味噌醃肉linungun",
+      "institution": "財團法人東台灣研究會文化藝術基金會／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568150&indexCode=Culture_Invisible",
+      "source_identifier": "568150",
+      "record_type": "foodways_catalog_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "period": null,
+      "context": "家傳食物保存與生活詞彙",
+      "summary": "建和家傳食物保存的再現記錄，口述記憶指出調味材料及儲藏容器曾隨時代變化；不作食品安全操作指引。",
+      "evidence_status": "catalog_page_and_license_labels_read",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "notes": "卓幸君撰寫，高玉春為保存者。引用資訊L130–140，個別原圖未取得，文化權利待核。與514936同主題不同資產。",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=514936&indexCode=Culture_Object",
+        "https://www.youtube.com/watch?v=csplgnuPEUQ"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-514936",
+      "category": "history",
+      "title": "Kasavakan部落傳統飲食記憶_味噌醃肉linungun",
+      "institution": "財團法人東台灣研究會文化藝術基金會／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514936&indexCode=Culture_Object",
+      "source_identifier": "514936",
+      "record_type": "foodways_photo_catalog_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "period": "2019-11-14（館載採訪日期）",
+      "context": "家戶飲食與保存技術",
+      "summary": "以高玉春的飲食記憶記錄家戶珍惜肉品及保存食材的生活背景。此為照片典藏索引，非另一項獨立文化習俗。",
+      "evidence_status": "catalog_page_and_license_labels_read",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "notes": "館載創作者高玉春Api、撰寫者卓幸君，引用資訊L95–105，照片未目視或下載。",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=568150&indexCode=Culture_Invisible"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-csplgnuPEUQ",
+      "category": "history",
+      "title": "112社造：卑南族飲食習作工作坊-醃肉nirudan",
+      "institution": "美哉Pinuyumayan（影片發布頻道）",
+      "source_url": "https://www.youtube.com/watch?v=csplgnuPEUQ",
+      "source_identifier": "csplgnuPEUQ",
+      "record_type": "youtube_reference_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2023-06-10（發布者描述活動）；2023-08-30（搜尋索引發布）",
+      "context": "社區飲食文化教育",
+      "summary": "發布者介紹傳統醃製食品工作坊，並列南王、建和醃肉詞形。建和詞形另有文化記憶庫典藏佐證；實際影音語別未辨讀。",
+      "evidence_status": "public_search_index_and_oembed_metadata_verified",
+      "text_license": null,
+      "media_license": null,
+      "notes": "直接觀看頁受阻；Z1低負載中繼資料工具核驗題名與發布者。未播放或聽辨，不推定影片所有內容的語別。",
+      "video_id": "csplgnuPEUQ",
+      "canonical_url": "https://www.youtube.com/watch?v=csplgnuPEUQ",
+      "channel_id": null,
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_date": "2023-08-30",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 建和 小米 傳統飲食 YouTube 族語"
+      ],
+      "playlist": null,
+      "related_institution_page": null,
+      "availability": null,
+      "embeddable": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": "美哉Pinuyumayan（發布者，權利人未確認）",
+      "third_party_rights": "未核",
+      "cultural_restrictions": "待核",
+      "allowed_use": "最小公開來源索引候選；嵌入、重製、改作、商用、公開再發布、AI用途未確認",
+      "metadata_checked_at": "2026-12-14T00:58:48.236134+08:00"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "568150描述文字",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=568150&indexCode=Culture_Invisible",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "卓幸君／財團法人東台灣研究會文化藝術基金會",
+      "status": "label_verified_cultural_review_pending"
+    },
+    {
+      "asset": "568150數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=568150&indexCode=Culture_Invisible",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "高玉春（保存者）／財團法人東台灣研究會文化藝術基金會",
+      "status": "label_verified_individual_asset_scope_pending"
+    },
+    {
+      "asset": "514936描述文字",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=514936&indexCode=Culture_Object",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "卓幸君／財團法人東台灣研究會文化藝術基金會",
+      "status": "label_verified_cultural_review_pending"
+    },
+    {
+      "asset": "514936數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=514936&indexCode=Culture_Object",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "高玉春Api（館載創作者）／財團法人東台灣研究會文化藝術基金會",
+      "status": "label_verified_individual_asset_scope_pending"
+    },
+    {
+      "asset": "csplgnuPEUQ影音",
+      "source": "https://www.youtube.com/watch?v=csplgnuPEUQ",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "南王與建和醃肉詞形",
+      "summary": "工作坊發布者使用南王nirudan、建和linungun；建和兩個典藏亦記linungun。南王僅有發布者文字證據，不能確認兩詞只是發音差異或詞根相同。未聽辨或查到現行官方詞表條目。",
+      "sources": [
+        "https://www.youtube.com/watch?v=csplgnuPEUQ",
+        "https://tcmb.culture.tw/zh-tw/detail?id=568150&indexCode=Culture_Invisible",
+        "https://tcmb.culture.tw/zh-tw/detail?id=514936&indexCode=Culture_Object"
+      ]
+    },
+    {
+      "topic": "既有小米搖搖飯詞彙",
+      "summary": "R70及根索引已含568157、630050，不重複入庫。本輪核讀568157之食材與器具詞形：dawa（小米）、lrikecan（稻米）、meci（龍葵）、’ateri（鹽）、vulrawan（湯鍋）、karayup（湯匙）。為館載建和語境，未核定正字及真人發音。",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568157&indexCode=Culture_Invisible"
+    },
+    {
+      "topic": "R204猴祭報導",
+      "summary": "同機構中英文路徑搜尋索引可讀，直接原頁仍受阻；未取得2026正式逐日行程。",
+      "source_url": "https://index.ipcf.org.tw/zh-TW/Radio/Radio_News_Page?newsId=26121118364600564"
+    }
+  ],
+  "open_questions": [
+    "完整歷史JSON逐檔去重未完成；指定ID、題名關鍵詞搜尋與根索引未命中三筆候選。",
+    "影音授權版本及嵌入狀態未取得，無實際影像或音訊觀察。",
+    "個別圖檔授權、文化權利及現行正字仍需核對；不提供未驗證食品保存操作指引。"
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族 建和 小米 傳統飲食 YouTube 族語",
+      "卑南族 建和 linungun 南王 nirudan 醃肉"
+    ],
+    "dedup_existing_ids": [
+      "630050",
+      "568157",
+      "MrHhHJluRRw"
+    ],
+    "search_candidate_ids": [
+      "568150",
+      "514936",
+      "csplgnuPEUQ"
+    ],
+    "full_history_dedup": false
+  },
+  "root_update": "not_attempted_pending_candidate_dedup_and_review"
+}
