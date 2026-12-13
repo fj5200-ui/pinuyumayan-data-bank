@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R211",
+  "base_commit": "716e8368d6b112eb3a7e4cd5aee9503819a78100",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": "CC BY-NC; version pending",
+      "id": "C-NMP-19920100247",
+      "category": "clothing",
+      "title": "後敞褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAxMDAyNDc&SYSUID=16",
+      "source_identifier": "19920100247",
+      "record_type": "museum_catalog_candidate",
+      "tribes": [],
+      "context": "部落、階級及製作年代未核",
+      "summary": "成對布片，腰帶154×8.5cm，夾織布71×10cm，下方兩處繫帶；藍白格布底。與19920100246分開。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "notes": "L8–25個別圖檔權利；L29–35結構。圖檔讀取失敗。不能以底色推定階級。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "dialect": "建和",
+      "period": "2019-06-03",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC; version pending",
+      "id": "H-TCMB-514962",
+      "category": "history",
+      "title": "Kasavakan部落傳統飲食記憶_冰鎮酸辣湯vinaleng",
+      "institution": "國家文化記憶庫／財團法人東台灣研究會文化藝術基金會",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514962&indexCode=Culture_Object",
+      "source_identifier": "514962",
+      "record_type": "oral_life_history_catalog_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "context": "季節飲食、民族植物",
+      "summary": "建和飲食記憶及植物利用與環境變遷；不是醫療或食品安全指引。",
+      "evidence_status": "catalog_page_read_photo_not_observed",
+      "notes": "L44、64–66、79–95；文字卓幸君、林慧珍；創作者曾玉鳳Kimlian Adaudan。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-f-Ix9nAAJpI",
+      "category": "culture_yt",
+      "title": "【熱門回顧】對偶歌之—卑南族南王部落傳統歌謠之旅",
+      "institution": "國科會人文沙龍計畫",
+      "source_url": "https://www.youtube.com/watch?v=f-Ix9nAAJpI",
+      "source_identifier": "f-Ix9nAAJpI",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "context": "學術講座回顧，非獨立祭儀錄音",
+      "summary": "介紹對句與領唱答唱；與既有講座片段分列，不重複計為新曲目。",
+      "evidence_status": "search_index_related_institution_page_read",
+      "notes": "直接影片頁受阻；國科會2025-08-20新聞稿只證實相關講座。",
+      "video_id": "f-Ix9nAAJpI",
+      "canonical_url": "https://www.youtube.com/watch?v=f-Ix9nAAJpI",
+      "channel_id": null,
+      "channel_name": "國科會人文沙龍計畫",
+      "channel_url": null,
+      "published_date": "2025-09-08",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "南王",
+        "對偶歌"
+      ],
+      "playlist": null,
+      "institution_page": "https://www.nstc.gov.tw/folksonomy/detail/d6d0bea3-85b7-40a8-8f13-3008782030f9?l=ch",
+      "metadata_access": false,
+      "metadata_search_index_access": true,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "allowed_use_scope": "public_reference_index_only",
+      "related_videos": [
+        "Bf_-bLmaQU4",
+        "3nDb0EbHVyA"
+      ],
+      "open_questions": [
+        "個別授權、第三方權利、播放及內容關聯"
+      ]
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "19920100247_0001.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAxMDAyNDc&SYSUID=16",
+      "source_label": "CC BY-NC",
+      "version": null,
+      "license_uri": null,
+      "license_status": "version_pending",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19920100247_0002.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAxMDAyNDc&SYSUID=16",
+      "source_label": "CC BY-NC",
+      "version": null,
+      "license_uri": null,
+      "license_status": "version_pending",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19920100247_0003.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAxMDAyNDc&SYSUID=16",
+      "source_label": "CC BY-NC",
+      "version": null,
+      "license_uri": null,
+      "license_status": "version_pending",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19920100247_0004.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAxMDAyNDc&SYSUID=16",
+      "source_label": "CC BY-NC",
+      "version": null,
+      "license_uri": null,
+      "license_status": "version_pending",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19920100247_0005.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAxMDAyNDc&SYSUID=16",
+      "source_label": "CC BY-NC",
+      "version": null,
+      "license_uri": null,
+      "license_status": "version_pending",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19920100247_0006.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAxMDAyNDc&SYSUID=16",
+      "source_label": "CC BY-NC",
+      "version": null,
+      "license_uri": null,
+      "license_status": "version_pending",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19920100247_0007.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAxMDAyNDc&SYSUID=16",
+      "source_label": "CC BY-NC",
+      "version": null,
+      "license_uri": null,
+      "license_status": "version_pending",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19920100247_0008.jpg",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAxMDAyNDc&SYSUID=16",
+      "source_label": "CC BY-NC",
+      "version": null,
+      "license_uri": null,
+      "license_status": "version_pending",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "19920100247-description",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAxMDAyNDc&SYSUID=16",
+      "source_label": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "514962-description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514962&indexCode=Culture_Object",
+      "source_label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "license_status": "marked_not_culturally_cleared",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "514962-photo",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514962&indexCode=Culture_Object",
+      "source_label": "CC BY-NC",
+      "version": null,
+      "license_uri": null,
+      "license_status": "version_pending",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "f-Ix9nAAJpI",
+      "source_url": "https://www.youtube.com/watch?v=f-Ix9nAAJpI",
+      "source_label": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-14",
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "language_notes": {
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514962&indexCode=Culture_Object",
+    "dialect": "建和",
+    "terms": [
+      [
+        "vinaleng",
+        "冰鎮酸辣湯"
+      ],
+      [
+        "tumatu",
+        "野生小番茄"
+      ],
+      [
+        "magapailang",
+        "麻竹筍"
+      ],
+      [
+        "gawayan",
+        "刺竹"
+      ],
+      [
+        "magavasigau",
+        "無刺竹筍（原頁描述）"
+      ],
+      [
+        "tala'esus",
+        "野生小辣椒"
+      ]
+    ],
+    "status": "source_spelling_only_no_audio"
+  },
+  "corrections": [
+    {
+      "subject": "歷史褲片",
+      "related_ids": [
+        "19920100246",
+        "20010200014"
+      ],
+      "note": "歷史藏品與2001南王成年紅褲片分開，維持已核定穿法。"
+    }
+  ],
+  "search_checkpoint": {
+    "dedup_scope": "root and code search; not exhaustive",
+    "existing_video_ids": [
+      "kEYCIZqPke0",
+      "LhDBdx76SV0",
+      "Bf_-bLmaQU4",
+      "sHmKVkdxDeo"
+    ],
+    "existing_catalog_ids": [
+      "19920100246",
+      "20010200014",
+      "568159",
+      "568165"
+    ]
+  },
+  "open_questions": [
+    "原圖",
+    "正字及真人語音",
+    "影音授權",
+    "全歷史去重"
+  ],
+  "notes": "僅保存公開索引及原創摘要，不修改根索引或產品。"
+}
