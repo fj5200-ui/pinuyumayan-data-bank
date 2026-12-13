@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R201",
+  "base_commit": "95d5a8a4a4c179cbf6660c92b0c1e393ceea1a9d",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "S-TELDAP-117-040302-0091-013-001s",
+      "category": "songs",
+      "title": "英雄凱旋歌",
+      "institution": "數位典藏與數位學習聯合目錄",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/cd.html",
+      "source_identifier": "117-040302-0091-013-001s",
+      "record_type": "historical_recording_catalog",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1980錄製",
+      "context": "歷史錄音索引",
+      "summary": "館載婦女群演唱、許常惠採錄；將詞曲歸於知本陳實，記述日治時期青年從軍送別。另有2025年地方文化計畫記錄南王護鄉兵歌及陳實增編版本，兩者歷史解釋與作品範圍需比對。",
+      "evidence_status": "catalog_page_read",
+      "notes": "演出地不等於演唱語別；未取得錄音。館載數位版權為國史館、國立臺灣師範大學民族音樂研究所，個別使用權待查。",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=2260673&indexCode=Culture_Media"
+      ],
+      "creator_as_cataloged": "陳實（知本）"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "S-TELDAP-117-040302-0090-008-001s",
+      "category": "songs",
+      "title": "情歌",
+      "institution": "數位典藏與數位學習聯合目錄",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/bb.html",
+      "source_identifier": "117-040302-0090-008-001s",
+      "record_type": "historical_recording_catalog",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1980錄製",
+      "context": "歷史錄音索引",
+      "summary": "搜尋索引記載曾秀花演唱、許常惠採錄，屬可依情境填詞的古調；直接頁面讀取失敗。",
+      "evidence_status": "search_index_only",
+      "notes": "演出地不等於演唱語別；未取得錄音。館載數位版權為國史館、國立臺灣師範大學民族音樂研究所，個別使用權待查。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "dialect": null,
+      "id": "PVC-R201-TCMB-16000001299-EXCLUSION",
+      "category": "clothing",
+      "title": "臀鈴跨族形制排除及名稱證據",
+      "institution": "國家文化記憶庫；國立臺灣史前文化博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000001299&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "16000001299",
+      "record_type": "cross_ethnic_reference_exclusion",
+      "tribes": [],
+      "period": null,
+      "context": "避免跨族服飾誤用",
+      "summary": "目錄所述13顆鈴的形制以阿美族地區為主，並提及卑南族相似配件；不得據此核定卑南族人物配件。事典使用singsingan、臺南館使用sinsingan，原始詞形保留，未核定現行正字。",
+      "evidence_status": "catalog_page_read",
+      "notes": "僅保存排除證據，不收作卑南族服飾資產。",
+      "related_sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10047&race=7",
+        "https://openmuseum.tw/muse/digi_object/e306d4706908078a88b7c678c1ab1390"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-VL36pnk6oA4",
+      "category": "history",
+      "title": "【族語新聞－卑南族語】20261213｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "source_identifier": "VL36pnk6oA4",
+      "record_type": "video_playback_recheck",
+      "tribes": [],
+      "period": null,
+      "context": "族語新聞",
+      "summary": "21:01中繼資料取得題名、發布者；21:05正常公開播放器在30秒定位後兩次取樣相差4.009143秒，解碼影格255至374；機構清單仍未顯示該日節目，未確認實際電視播出時間。",
+      "evidence_status": "metadata_and_browser_playback_verified",
+      "notes": "未直接聽辨或目視影片內容；個別授權及嵌入待核。",
+      "video_id": "VL36pnk6oA4",
+      "canonical_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_date": "2026-12-13",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族語 20261213 原視"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/program-category/ethnic-language-news?_lang=pinuyumayan",
+      "video_available": true,
+      "embeddable": null,
+      "metadata_access": true,
+      "playback_verified": true,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [
+        35.042971,
+        39.052114
+      ],
+      "original_license_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "license_status": "pending",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "pending_review",
+      "allowed_use": "公開來源索引；未確認其他用途",
+      "playback_evidence": {
+        "checked_at": "2026-12-13T21:05:07.479937+08:00",
+        "requested_timestamp_s": 30,
+        "video_width": 854,
+        "video_height": 480,
+        "decoded_frames": [
+          255,
+          374
+        ],
+        "ad_showing": false,
+        "player_error": null,
+        "timestamp_verified": true,
+        "media_saved": false
+      }
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-NjViP1WRIDM",
+      "category": "history",
+      "title": "【眼鏡熊波波:波波探險號】S2 第四集｜把愛串起來！將大自然戴在頭上! 認識卑南族傳達心意的「花環 aputr」！",
+      "institution": "原視 TITV+",
+      "source_url": "https://www.youtube.com/watch?v=NjViP1WRIDM",
+      "source_identifier": "NjViP1WRIDM",
+      "record_type": "video_index_candidate",
+      "tribes": [],
+      "period": null,
+      "context": "兒童文化教育與花環工藝",
+      "summary": "原視節目表索引列花環主題，公開影音中繼資料21:06確認題名及發布者；尚未觀看。",
+      "evidence_status": "metadata_read",
+      "notes": "未直接聽辨或目視影片內容；個別授權及嵌入待核。",
+      "video_id": "NjViP1WRIDM",
+      "canonical_url": "https://www.youtube.com/watch?v=NjViP1WRIDM",
+      "channel_id": null,
+      "channel_name": "原視 TITV+",
+      "channel_url": "https://www.youtube.com/@titv8932",
+      "published_date": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 花環 aputr 原視 波波探險號"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://index.ipcf.org.tw/zh-TW/Home/ProgramList?programType=Program",
+      "video_available": null,
+      "embeddable": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "license_status": "pending",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "pending_review",
+      "allowed_use": "公開來源索引；未確認其他用途",
+      "metadata_checked_at": "2026-12-13T21:06:25.291541+08:00"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_identifier": "117-040302-0091-013-001s",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/cd.html",
+      "asset": "catalog_text",
+      "license_status": "pending"
+    },
+    {
+      "source_identifier": "117-040302-0091-013-001s",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/cd.html",
+      "asset": "recording",
+      "license_status": "rights_holder_identified_permission_pending"
+    },
+    {
+      "source_identifier": "117-040302-0090-008-001s",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/bb.html",
+      "asset": "catalog_text",
+      "license_status": "pending"
+    },
+    {
+      "source_identifier": "117-040302-0090-008-001s",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/bb.html",
+      "asset": "recording",
+      "license_status": "rights_holder_identified_permission_pending"
+    },
+    {
+      "source_identifier": "VL36pnk6oA4",
+      "source_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "asset": "video",
+      "license_status": "pending"
+    },
+    {
+      "source_identifier": "NjViP1WRIDM",
+      "source_url": "https://www.youtube.com/watch?v=NjViP1WRIDM",
+      "asset": "video",
+      "license_status": "pending"
+    },
+    {
+      "source_identifier": "16000001299",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000001299&indexCode=MOCCOLLECTIONS",
+      "asset": "catalog_text",
+      "original_license_label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_cultural_review_pending"
+    },
+    {
+      "source_identifier": "16000001299",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000001299&indexCode=MOCCOLLECTIONS",
+      "asset": "digital_object",
+      "original_license_label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_cultural_review_pending"
+    },
+    {
+      "source_identifier": "2260673",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2260673&indexCode=Culture_Media",
+      "asset": "catalog_text",
+      "original_license_label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_cultural_review_pending"
+    },
+    {
+      "source_identifier": "2260673",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2260673&indexCode=Culture_Media",
+      "asset": "video",
+      "original_license_label": "CC BY-NC-ND 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-nd/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "label_verified_cultural_review_pending"
+    }
+  ],
+  "corrections": [
+    "R195-R200今日新聞候選：更新為播放器已驗證，不等於授權或內容核定。",
+    "凱旋歌1980典藏與2025地方資料的作者、歷史背景解釋分列；不合併錄音。",
+    "16000001299 不作卑南族配件形制參考。"
+  ],
+  "open_questions": [
+    "1980情歌原頁、初鹿學牛叫原頁、凱旋歌歷史原始文獻、現行族語正字、個別影音授權與嵌入、合法音訊及文化核定。"
+  ],
+  "dedup": {
+    "existing_video_ids": [
+      "VL36pnk6oA4",
+      "CuJbS92psQc",
+      "pKaq1kx84UQ",
+      "qtvyMIyQdPA"
+    ],
+    "candidate_search_no_hit": [
+      "NjViP1WRIDM",
+      "117-040302-0091-013-001s",
+      "117-040302-0090-008-001s"
+    ],
+    "related_existing_catalog": "117-040302-0090-009-001s"
+  },
+  "query_checkpoint": {
+    "keywords": [
+      "卑南族 2026 年祭",
+      "卑南族 臀鈴",
+      "卑南族 許常惠 情歌",
+      "卑南族 英雄凱旋歌",
+      "卑南族 花環 aputr"
+    ],
+    "checked_on": "2026-12-13"
+  }
+}
