@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R200",
+  "base_commit": "da2edff97b31afb08c324725ab754b3924d41e5f",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "S-TELDAP-117-040302-0091-007-001s",
+      "category": "songs",
+      "title": "慶祝生子歌",
+      "institution": "數位典藏與數位學習聯合目錄",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/c7.html",
+      "source_identifier": "117-040302-0091-007-001s",
+      "record_type": "historical_recording_catalog",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1980錄製",
+      "context": "館載聚會性古調",
+      "summary": "館載李春花、林福妹演唱，許常惠採錄，於南王錄製；目錄指曲調可依聚會情境填詞，並記有部分詞句無法解釋。",
+      "evidence_status": "catalog_page_read",
+      "notes": "未取得錄音，不能推定專用生育儀式、實際語別或詞句語言；館載國史館及國立臺灣師範大學民族音樂研究所為數位版權單位，未取得個別許可。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "S-TELDAP-117-040302-0090-005-001s",
+      "category": "songs",
+      "title": "豐年祭歡樂歌",
+      "institution": "數位典藏與數位學習聯合目錄",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/b8.html",
+      "source_identifier": "117-040302-0090-005-001s",
+      "record_type": "historical_recording_catalog",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1980錄製",
+      "context": "館載近代聚會歌謠",
+      "summary": "館載李春花、林福妹演唱，許常惠採錄，於南王錄製；目錄將其列作近代歌謠，描述聚會唱舞及情境填詞。",
+      "evidence_status": "catalog_page_read",
+      "notes": "中文題名不可單獨證明是小米收穫祭限定祭歌或無名古調；未取得錄音，語別及權利待核。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-VL36pnk6oA4",
+      "category": "history",
+      "title": "【族語新聞－卑南族語】20261213｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "source_identifier": "VL36pnk6oA4",
+      "record_type": "video_metadata_recheck",
+      "tribes": [],
+      "period": "2026-12-13發布索引",
+      "context": "族語新聞候選",
+      "summary": "本輪公開搜尋索引顯示題名、原視新聞網頻道與發布日期，較前輪空值查詢取得更多中繼證據；機構整節清單尚未顯示12月13日項目。",
+      "evidence_status": "search_metadata_read_direct_page_unavailable",
+      "notes": "R195既有候選，不新增影片；實際播放、語別、時長、授權及嵌入仍未核驗。",
+      "video_id": "VL36pnk6oA4",
+      "canonical_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_date": "2026-12-13",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族語 20261213 原視 族語新聞"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/program-category/ethnic-language-news?_lang=pinuyumayan",
+      "video_available": null,
+      "embeddable": null,
+      "metadata_access": true,
+      "metadata_scope": "public_search_index_only",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": null,
+      "license_status": "pending",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "pending_review",
+      "allowed_use": "公開來源索引，未確認其他用途"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "PVC-R200-AGE-ACCESSORY-TERMS-CROSSCHECK",
+      "category": "clothing",
+      "title": "南王年齡階級與足飾、臀鈴的來源層級比較",
+      "institution": "國立臺灣史前文化博物館；臺南市原住民文物館；原住民族文化發展中心",
+      "source_url": "https://openmuseum.tw/muse/digi_object/e306d4706908078a88b7c678c1ab1390",
+      "source_identifier": "2004.080299.010; 20010200015",
+      "record_type": "cross_source_recheck",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2001委製足飾；2004入藏腰飾；2021攝影",
+      "context": "特定男性階級與女性盛裝配件",
+      "summary": "史前館足飾記載malatawan與bansalan；臺南館臀鈴記載malatawan與bansalang及現代少女以上女性；文化園區會所介紹採六年級歷史框架，把malatawan對應四至六年級。各館分類單位及歷史背景不同，不能以第二階層或年級數直接互換。",
+      "evidence_status": "catalog_and_public_institution_pages_read",
+      "notes": "R188已有年齡及歷史正字比較，R54已有腰飾權利，本輪僅作來源分類粒度補證，不新增藏品或詞形核定；當代穿著依使用者核定與部落實穿。",
+      "related_sources": [
+        "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+        "https://www.tacp.gov.tw/cultural-park/introduction/17"
+      ]
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_identifier": "117-040302-0091-007-001s",
+      "asset": "catalog_text",
+      "license_status": "pending",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/c7.html"
+    },
+    {
+      "source_identifier": "117-040302-0091-007-001s",
+      "asset": "recording",
+      "license_status": "rights_holder_identified_permission_pending",
+      "rights_holder_as_listed": "國史館、國立臺灣師範大學民族音樂研究所",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/c7.html"
+    },
+    {
+      "source_identifier": "117-040302-0090-005-001s",
+      "asset": "catalog_text",
+      "license_status": "pending",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/b8.html"
+    },
+    {
+      "source_identifier": "117-040302-0090-005-001s",
+      "asset": "recording",
+      "license_status": "rights_holder_identified_permission_pending",
+      "rights_holder_as_listed": "國史館、國立臺灣師範大學民族音樂研究所",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/b8.html"
+    },
+    {
+      "source_identifier": "VL36pnk6oA4",
+      "asset": "video",
+      "license_status": "pending",
+      "source_url": "https://www.youtube.com/watch?v=VL36pnk6oA4"
+    },
+    {
+      "source_identifier": "20010200015",
+      "asset": "catalog_text",
+      "original_label": "CC BY",
+      "license_version": null,
+      "license_uri": null,
+      "license_status": "previous_label_rechecked_version_pending",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW"
+    },
+    {
+      "source_identifier": "20010200015",
+      "asset": "image_group_label",
+      "original_label": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "license_status": "previous_group_label_rechecked_not_per_image",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW"
+    },
+    {
+      "source_identifier": "2004.080299.010",
+      "asset": "catalog_and_image_authorization_contact",
+      "license_status": "previous_contact_rechecked_no_specific_license",
+      "source_url": "https://openmuseum.tw/muse/digi_object/e306d4706908078a88b7c678c1ab1390"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "歌謠分類",
+      "finding": "慶祝生子歌館載傳統古調、豐年祭歡樂歌館載近代歌謠；不按中文題名推定祭儀專用歌曲。"
+    },
+    {
+      "target": "PVC",
+      "finding": "階層與年級不同分類粒度；bansalan、bansalang保留原文，不自動正字化。"
+    },
+    {
+      "target": "CULTURE-YT",
+      "finding": "搜尋索引有題名與頻道不代表直接播放或嵌入已驗證；不新增重複影片。"
+    }
+  ],
+  "video_discovery": {
+    "new": 0,
+    "existing_ids": [
+      "VL36pnk6oA4",
+      "UICTXw6o1tc",
+      "3nDb0EbHVyA",
+      "Bf_-bLmaQU4",
+      "6iQiKtBKx9g"
+    ],
+    "exact_github_search_confirmed": [
+      "VL36pnk6oA4",
+      "UICTXw6o1tc",
+      "3nDb0EbHVyA"
+    ],
+    "new_metadata_recheck": 1,
+    "playback_verified": 0,
+    "confirmed_license": 0,
+    "confirmed_embeddable": 0
+  },
+  "open_questions": [
+    "初鹿學牛叫原始典藏頁仍無法讀取。",
+    "兩筆1980錄音的實際聲音、演唱語別、詞曲及錄音權利待核。",
+    "2026-12-13新聞直接頁、時長及個別授權待核。",
+    "四語別階級詞形與當代配件資格仍待原始詞表及部落證據。",
+    "各部落2026年祭正式日期尚無新可核公告。"
+  ]
+}
