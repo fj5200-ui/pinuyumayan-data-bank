@@ -1,0 +1,243 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R207",
+  "base_commit": "618cfc229fcc2d62dc70a6232160cc66984c57a8",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "id": "H-HW-6f0db1f1fe9049b6542f31b74aab99a0",
+      "category": "history",
+      "title": "dinukerl為部落傳統美食之一",
+      "institution": "臺東區農業改良場",
+      "source_url": "https://harvestwisdom.openmuseum.tw/muse/digi_object/6f0db1f1fe9049b6542f31b74aab99a0",
+      "source_identifier": "6f0db1f1fe9049b6542f31b74aab99a0",
+      "record_type": "foodways_or_agricultural_catalog_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "糯米加工與節慶飲食",
+      "summary": "館載糯米搗製食品，於傳統慶典或喪事製作；僅保留公開文化索引。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "notes": "L2–46"
+    },
+    {
+      "id": "H-HW-327c0e8b027d939696537c0f034542a8",
+      "category": "history",
+      "title": "參與式保種圃—下賓朗部落",
+      "institution": "臺東區農業改良場",
+      "source_url": "https://harvestwisdom.openmuseum.tw/muse/digi_object/327c0e8b027d939696537c0f034542a8",
+      "source_identifier": "327c0e8b027d939696537c0f034542a8",
+      "record_type": "foodways_or_agricultural_catalog_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "農耕知識及種原保存",
+      "summary": "照片目錄記錄部落參與式保種圃；社區總覽說明其保存傳統植物種原目的。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "notes": "L2–44"
+    },
+    {
+      "id": "H-HW-580eb04cb7a1a701ec66336aa7d21ed8",
+      "category": "history",
+      "title": "族人採集假酸漿葉",
+      "institution": "臺東區農業改良場",
+      "source_url": "https://harvestwisdom.openmuseum.tw/muse/digi_object/580eb04cb7a1a701ec66336aa7d21ed8",
+      "source_identifier": "580eb04cb7a1a701ec66336aa7d21ed8",
+      "record_type": "foodways_or_agricultural_catalog_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "傳統植物利用",
+      "summary": "照片目錄記錄下賓朗採集假酸漿葉的活動，與前輪葉包食品研究建立關聯。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "notes": "L2–44"
+    },
+    {
+      "id": "H-TCMB-567817",
+      "category": "history",
+      "title": "Kasavakan部落傳統食材糯米_應用_麻糬tinugerl",
+      "institution": "國家文化記憶庫／財團法人東台灣研究會文化藝術基金會",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=567817&indexCode=Culture_Invisible",
+      "source_identifier": "567817",
+      "record_type": "foodways_or_agricultural_catalog_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "節慶飲食與社會生活",
+      "summary": "館載糯米經舂搗製作麻糬，並記錄節慶分享及昔日青年共同參與的情境；與下賓朗dinukerl保留獨立詞形。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "notes": "L23–95；作者卓幸君"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "6f0db1f1fe9049b6542f31b74aab99a0 描述文字",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/6f0db1f1fe9049b6542f31b74aab99a0",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "6f0db1f1fe9049b6542f31b74aab99a0 數位物件",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/6f0db1f1fe9049b6542f31b74aab99a0",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "327c0e8b027d939696537c0f034542a8 描述文字",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/327c0e8b027d939696537c0f034542a8",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "327c0e8b027d939696537c0f034542a8 數位物件",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/327c0e8b027d939696537c0f034542a8",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "580eb04cb7a1a701ec66336aa7d21ed8 描述文字",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/580eb04cb7a1a701ec66336aa7d21ed8",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "580eb04cb7a1a701ec66336aa7d21ed8 數位物件",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/580eb04cb7a1a701ec66336aa7d21ed8",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "567817 描述文字",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=567817&indexCode=Culture_Invisible",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "source_label_verified_cultural_review_pending"
+    },
+    {
+      "asset": "567817 數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=567817&indexCode=Culture_Invisible",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "source_label_verified_cultural_review_pending"
+    },
+    {
+      "asset": "VO9QYOUtuwI 影音",
+      "source": "https://www.youtube.com/watch?v=VO9QYOUtuwI",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "45zn_3_QGHw 影音",
+      "source": "https://www.youtube.com/watch?v=45zn_3_QGHw",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "7yP-6xVOB04 影音",
+      "source": "https://www.youtube.com/watch?v=7yP-6xVOB04",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "csplgnuPEUQ 影音",
+      "source": "https://www.youtube.com/watch?v=csplgnuPEUQ",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "糯米搗製食品詞形",
+      "summary": "下賓朗dinukerl與建和tinugerl均有典藏文字支持，不推定同一詞根或現行標準正字；不同文化情境分開。",
+      "sources": [
+        "https://harvestwisdom.openmuseum.tw/muse/digi_object/6f0db1f1fe9049b6542f31b74aab99a0",
+        "https://tcmb.culture.tw/zh-tw/detail?id=567817&indexCode=Culture_Invisible"
+      ]
+    },
+    {
+      "topic": "既有影音去重及授權",
+      "summary": "VO9QYOUtuwI、45zn_3_QGHw、7yP-6xVOB04、csplgnuPEUQ皆已存在；公開搜尋未確認個別授權，未進行播放、嵌入或影音內容核驗。",
+      "sources": [
+        "https://news.ipcf.org.tw/156215",
+        "https://news.pts.org.tw/video/9037"
+      ]
+    }
+  ],
+  "open_questions": [
+    "四個新典藏ID及根索引查詢無命中，未完成全歷史逐檔去重。",
+    "下賓朗與建和兩詞的官方詞表、實際語別及真人發音待核。",
+    "原始照片未目視，三項農改場典藏未見個別權利標示。",
+    "2026年各部落正式年祭逐日行程仍未取得。"
+  ],
+  "checkpoint": {
+    "keywords": [
+      "下賓朗 dinukerl 糯米",
+      "建和 tinugerl 麻糬",
+      "下賓朗 保種圃",
+      "卑南族 下賓朗 農耕 YouTube",
+      "2026 卑南族年祭 正式公告"
+    ],
+    "dedup_existing_ids": [
+      "VO9QYOUtuwI",
+      "45zn_3_QGHw",
+      "7yP-6xVOB04",
+      "csplgnuPEUQ",
+      "156215",
+      "11348"
+    ],
+    "full_history_dedup": false
+  },
+  "root_update": "not_attempted_pending_full_dedup_and_review"
+}
