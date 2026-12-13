@@ -1,0 +1,325 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R192",
+  "base_commit": "cfed1752e074374b4e5450e9e565bee2bfe28cd6",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R192-BIB-2026-THREE-DIALECTS",
+      "category": "language",
+      "title": "2026公告詞表女用擋胸布三語別對照",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E(1).pdf#page=40",
+      "source_identifier": "ILRDF:2026:18-27:38,39,41",
+      "record_type": "lexical_evidence_supplement",
+      "tribes": [],
+      "dialect": "南王、知本、建和",
+      "period": "2026年公告版",
+      "context": "R184、R190胸兜詞形研究",
+      "summary": "三份2026詞表文字層第561項：南王pakellep（同肚兜）、知本kelrep（備註pukelrep穿上肚兜）、建和pakelrep。均18-27、高級。館藏名稱不得直接套用所有語別，服飾形制及穿戴須另核。",
+      "related_sources": [
+        "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E(1).pdf#page=40",
+        "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=39"
+      ],
+      "evidence_status": "official_pdf_text_layer_read",
+      "notes": "南王、知本第40頁，建和第39頁；圖版擷取失敗，西群現行PDF未讀取；未驗真人發音。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R192-RIANUM-BOTANICAL-CROSSCHECK",
+      "category": "language",
+      "title": "野莧菜詞形與植物學名稱補證",
+      "institution": "農業部農業知識入口網／臺灣原住民族事典／原視",
+      "source_url": "https://kmweb.moa.gov.tw/subject/subject.php?id=39523",
+      "source_identifier": "moa:39523+indigenapedia:9218+ipcf:210895",
+      "record_type": "ethnobotanical_lexical_evidence",
+      "tribes": [
+        "建和（訪談地）",
+        "南王（事典標示）"
+      ],
+      "dialect": null,
+      "period": "2016–2026來源",
+      "context": "R124語境缺口補證",
+      "summary": "農業部將rianum列為卑南語野莧別名並列學名Amaranthus viridis L.；事典亦載rianum並另列南王tipatipayan。原視2026-09-14引述建和族人使用rianum。不能據此認定四語別均同、報導現場植物經標本鑑定或具醫療療效。",
+      "related_sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9218&race=0&search=%E9%98%BF%E7%BE%8E%E6%97%8F&writer=",
+        "https://news.ipcf.org.tw/210895"
+      ],
+      "evidence_status": "multiple_public_sources_read",
+      "notes": "僅詞義與來源索引，未聽辨或核對植物標本。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "H-R192-ISBN-9786267318607",
+      "category": "history",
+      "title": "原來，你醫植都在：臺東縣原住民族傳統醫療保健經驗專書",
+      "institution": "臺東縣政府原住民族行政處（出版）",
+      "source_url": "https://isbn.tw/9786267318607",
+      "source_identifier": "ISBN:9786267318607",
+      "record_type": "bibliographic_reference_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026",
+      "context": "民俗植物與文化照護；R124相關出版物",
+      "summary": "ISBN書目列出版日期2026-04-01；縣府發稿載新書發表2026-05-11，四族群50種植物、100位長者、16文健站參與。屬跨族出版物，不能全數歸為卑南族。",
+      "related_sources": [
+        "https://www.cna.com.tw/postwrite/chi/433157",
+        "https://news.pts.org.tw/article/808779",
+        "https://news.ipcf.org.tw/210895"
+      ],
+      "evidence_status": "bibliographic_index_and_public_reports_read",
+      "notes": "書目及發表日期分開；未取得原書、版權頁或個別部落知識再利用許可；非醫療建議。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset_id": "ilrdf:2026:38",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E(1).pdf#page=40",
+      "original_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "ilrdf:2026:39",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E(1).pdf#page=40",
+      "original_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "ilrdf:2026:41",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=39",
+      "original_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "moa:39523:text",
+      "source_url": "https://kmweb.moa.gov.tw/subject/subject.php?id=39523",
+      "original_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "indigenapedia:9218:text",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9218&race=0&search=%E9%98%BF%E7%BE%8E%E6%97%8F&writer=",
+      "original_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "isbn:9786267318607:book",
+      "source_url": "https://isbn.tw/9786267318607",
+      "original_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "cna:433157:text",
+      "source_url": "https://www.cna.com.tw/postwrite/chi/433157",
+      "original_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "pts:808779:text",
+      "source_url": "https://news.pts.org.tw/article/808779",
+      "original_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "ipcf:210895:text",
+      "source_url": "https://news.ipcf.org.tw/210895",
+      "original_label": "All Rights Reserved",
+      "license_status": "restricted_pending_permission",
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "youtube:Goh1Y_9kn0Q",
+      "source_url": "https://www.youtube.com/watch?v=Goh1Y_9kn0Q",
+      "original_label": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "youtube:DIrM0D_pYd0",
+      "source_url": "https://www.youtube.com/watch?v=DIrM0D_pYd0",
+      "original_label": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "asset_id": "youtube:6-ayNkABOLA",
+      "source_url": "https://www.youtube.com/watch?v=6-ayNkABOLA",
+      "original_label": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "video_rechecks": [
+    {
+      "video_id": "Goh1Y_9kn0Q",
+      "canonical_url": "https://www.youtube.com/watch?v=Goh1Y_9kn0Q",
+      "program_date": "2026-08-30",
+      "publication_date": null,
+      "title": "【看見族語－卑南族語】20260830｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "checked_at": "2026-12-13T12:01:17.278899+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "duration_seconds": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_scope": "research index only"
+    },
+    {
+      "video_id": "DIrM0D_pYd0",
+      "canonical_url": "https://www.youtube.com/watch?v=DIrM0D_pYd0",
+      "program_date": "2026-08-23",
+      "publication_date": null,
+      "title": "【看見族語－卑南族語】20260823｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "checked_at": "2026-12-13T12:01:17.520632+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "duration_seconds": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_scope": "research index only"
+    },
+    {
+      "video_id": "6-ayNkABOLA",
+      "canonical_url": "https://www.youtube.com/watch?v=6-ayNkABOLA",
+      "program_date": "2026-08-16",
+      "publication_date": null,
+      "title": "【看見族語－卑南族語】20260816｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "checked_at": "2026-12-13T12:01:17.789462+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "duration_seconds": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_scope": "research index only"
+    }
+  ],
+  "corrections": [
+    "R184/R190館藏pakelrep不等同三語別現行詞形；現行PDF文字層非圖版驗證。",
+    "R124 rianum 已增加農業部及事典來源，植物現場鑑定與語別仍待確認。",
+    "ISBN出版年月與新書發表日分開，跨族出版資料不可全歸卑南族。"
+  ],
+  "dedup_checkpoint": {
+    "new_video_candidates": 0,
+    "existing_video_metadata_rechecks": 3,
+    "existing_institution_embed_rechecks": [
+      {
+        "video_id": "ydyGqCkcarI",
+        "source_url": "https://news.ipcf.org.tw/210895",
+        "existing_batch": "R124",
+        "http_status": 200
+      },
+      {
+        "video_id": "QM8j68lnZC4",
+        "source_url": "https://news.ipcf.org.tw/214821",
+        "existing_batch": "R127",
+        "http_status": 200
+      }
+    ],
+    "r188_metadata_verified_after_this_batch": 13,
+    "r188_pending": 4,
+    "search_note": "精確GitHub檢索ISBN無命中；rianum及既有影音已存在，僅補證。未重算全庫影音數。"
+  },
+  "open_questions": [
+    "西群2026詞表及原始PDF圖版",
+    "三語別胸兜詞音文及實穿",
+    "原書權利、個別文化及植物標本",
+    "影音授權與嵌入",
+    "2026各部落正式年祭公告"
+  ]
+}
