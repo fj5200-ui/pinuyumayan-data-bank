@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/PVC/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R203",
+  "base_commit": "9b1c020ed073b6c26b431a3486c0d7780087ac27",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "dialect": null,
+      "tribes": [],
+      "period": null,
+      "id": "PVC-TCMB-13000037494",
+      "category": "clothing",
+      "title": "男子著卑南族盛裝",
+      "institution": "國立臺灣博物館；國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=13000037494&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "13000037494",
+      "related_source_identifier": "AT003245-010（原館連結RNO解碼所得，未核讀原頁）",
+      "record_type": "historical_image_catalog_candidate",
+      "context": "實穿參考候選",
+      "summary": "典藏聚合頁列男子盛裝題名、臺博館及五個圖像連結；無足夠描述確認部落、年代、階級或各部件穿戴。原館及第一個圖像連結讀取失敗。",
+      "evidence_status": "aggregator_page_read_original_catalog_and_image_unavailable",
+      "visual_observed": false,
+      "notes": "聚合頁整件權利標示，不等同五張個別圖檔授權。根索引與精確識別碼、題名搜尋未命中；完整歷史庫去重仍待核。不作人物核定。",
+      "original_source_url": "https://collections.culture.tw/Object.aspx?RNO=QVQwMDMyNDUtMDEw&SYSUID=13"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "dialect": "建和卑南語（來源明載）",
+      "tribes": [
+        "建和"
+      ],
+      "period": null,
+      "id": "H-TCMB-568152",
+      "category": "history",
+      "title": "Kasavakan部落傳統食材小米_應用_小米月子粥cinapa",
+      "institution": "財團法人東台灣研究會文化藝術基金會；國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568152&indexCode=Culture_Invisible",
+      "source_identifier": "568152",
+      "record_type": "food_culture_lexicon_catalog",
+      "context": "產後飲食文化",
+      "summary": "卓幸君著錄建和cinapa為小米月子粥，記述地方產後飲食傳統。與煙燻豬肉及烘培小米相關詞組的形式相似，但單詞義和詞根分析尚待官方辭典與真人語料證據。",
+      "evidence_status": "catalog_page_and_lexical_label_read",
+      "notes": "只保存文化與詞義索引，不採用傳統食療效果作醫療主張；未聽辨、未取得圖檔及文化核定。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": "建和卑南語（搜尋索引所載）",
+      "tribes": [
+        "建和"
+      ],
+      "period": null,
+      "id": "H-TCMB-568155",
+      "category": "history",
+      "title": "Kasavakan部落傳統食材豬肉_應用_豬肉乾",
+      "institution": "財團法人東台灣研究會文化藝術基金會；國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568155&indexCode=Culture_Invisible",
+      "source_identifier": "568155",
+      "record_type": "food_culture_lexicon_search_candidate",
+      "context": "傳統食物保存",
+      "summary": "機構搜尋索引將cinapa a tiwngan對應煙燻豬肉；與568152及2022競賽題名cinapa a dawa形成詞義比較線索。原頁讀取失敗，不能核定詞根或翻譯規則。",
+      "evidence_status": "institution_search_index_only",
+      "notes": "搜尋索引列描述CC BY 3.0 TW +、數位物件CC BY-NC 3.0 TW +，原頁未驗，正式欄位留空。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "dialect": null,
+      "tribes": [],
+      "period": null,
+      "id": "R-TCMB-107000032068",
+      "category": "rituals",
+      "title": "卑南族人面銅鈴",
+      "institution": "國史館臺灣文獻館；國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000032068&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "107000032068",
+      "record_type": "ritual_object_catalog_candidate",
+      "context": "祭儀器物與服飾配件分類",
+      "summary": "館載屬巫師儀式法器，非日常腰後臀鈴；作者、年代不詳。僅存最小公開目錄索引與排除製圖用途的分類證據。",
+      "evidence_status": "catalog_page_read_cultural_review_pending",
+      "notes": "不保存儀式細節、原始圖像或衍生造型；部落及傳統文化權利待核。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "period": "2026-07-09",
+      "id": "R-CIP-1150028707-R203-report-correction",
+      "category": "rituals",
+      "title": "2026年歲時祭儀休假新制：回報修正及原始圖版複驗",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/F898AF3809E5CD9E/C782A9E0C4FE437EDAFFA5ED88C834AE-info.html",
+      "source_identifier": "原民綜字第1150028707號",
+      "record_type": "existing_notice_reporting_correction",
+      "context": "R180既有公告證據複驗",
+      "summary": "公告正本第1頁及附表第2頁原始圖版重新核讀：祭儀假3日；公告日期及前後一日工作日可申請；卑南族年祭分列1/1–1/5與12/15–12/31。原視舊表的12/31單日欄不是現行唯一休假日。各部落活動及觀禮日程仍待正式公告。",
+      "evidence_status": "official_notice_and_table_visual_verified_existing_record",
+      "notes": "本筆修正R193–R201回報沿用舊單日欄的錯誤；R180已收錄新制，不計新增法規。非CC授權推定。",
+      "related_sources": [
+        "https://www.cip.gov.tw/data/news/202607/T-63148607.pdf?c=73187196B504317174C8AEECCC3415F8&fn=6650D72E0C97122406B448181B79B73793980448F78D7554A852238F00A7C162&s=99C88F95EA51650A",
+        "https://www.cip.gov.tw/data/news/202607/T-85922528.pdf?c=73187196B504317174C8AEECCC3415F8&fn=14FCD33E2F7C413CD0636733C6861689&s=A4491B65F15756B5",
+        "https://law.cip.gov.tw/NewsContent.aspx?id=616",
+        "https://www.beinan.gov.tw/%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E6%AD%B2%E6%99%82%E7%A5%AD%E5%84%80%E6%94%BE%E5%81%87%E6%97%A5%E6%9C%9F%E5%85%AC%E5%91%8A/",
+        "https://index.ipcf.org.tw/zh-TW/Festival/List"
+      ]
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "13000037494 描述",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=13000037494&indexCode=MOCCOLLECTIONS",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "文化部典藏網",
+      "status": "label_verified_asset_level_pending"
+    },
+    {
+      "asset": "13000037494 數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=13000037494&indexCode=MOCCOLLECTIONS",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "文化部典藏網",
+      "status": "label_verified_asset_level_pending"
+    },
+    {
+      "asset": "568152 描述",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=568152&indexCode=Culture_Invisible",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "卓幸君；財團法人東台灣研究會文化藝術基金會",
+      "status": "label_verified_cultural_review_pending"
+    },
+    {
+      "asset": "568152 數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=568152&indexCode=Culture_Invisible",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "財團法人東台灣研究會文化藝術基金會",
+      "status": "label_verified_cultural_review_pending"
+    },
+    {
+      "asset": "568155 描述",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=568155&indexCode=Culture_Invisible",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "卓幸君；財團法人東台灣研究會文化藝術基金會",
+      "status": "search_label_only"
+    },
+    {
+      "asset": "568155 數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=568155&indexCode=Culture_Invisible",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "財團法人東台灣研究會文化藝術基金會",
+      "status": "search_label_only"
+    },
+    {
+      "asset": "107000032068 描述",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=107000032068&indexCode=MOCCOLLECTIONS",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "文化部典藏網",
+      "status": "label_verified_cultural_review_pending"
+    },
+    {
+      "asset": "107000032068 數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=107000032068&indexCode=MOCCOLLECTIONS",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "文化部典藏網",
+      "status": "label_verified_cultural_review_pending"
+    },
+    {
+      "asset": "u9YH-wUJH9s",
+      "source": "https://www.youtube.com/watch?v=u9YH-wUJH9s",
+      "label": null,
+      "status": "public_metadata_seen_individual_license_pending"
+    },
+    {
+      "asset": "pKaq1kx84UQ",
+      "source": "https://www.youtube.com/watch?v=pKaq1kx84UQ",
+      "label": null,
+      "status": "public_metadata_seen_individual_license_pending"
+    },
+    {
+      "asset": "8XRPdtynyHY",
+      "source": "https://www.youtube.com/watch?v=8XRPdtynyHY",
+      "label": null,
+      "status": "public_metadata_seen_individual_license_pending"
+    },
+    {
+      "asset": "u9Fzk67bpRI",
+      "source": "https://www.youtube.com/watch?v=u9Fzk67bpRI",
+      "label": null,
+      "status": "public_metadata_seen_individual_license_pending"
+    },
+    {
+      "asset": "6q2oy5yeKR8",
+      "source": "https://www.youtube.com/watch?v=6q2oy5yeKR8",
+      "label": null,
+      "status": "public_metadata_seen_individual_license_pending"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "R-CIP-1150028707-holiday-scope",
+      "finding": "R180已核定行政新制；修正近期回報沿用原視舊表單日欄。新制休假範圍與實際祭儀日期分列。",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/F898AF3809E5CD9E/C782A9E0C4FE437EDAFFA5ED88C834AE-info.html"
+    },
+    {
+      "related_id": "H-TCMB-568152",
+      "finding": "2022年全國語文競賽題名表第9頁搜尋文字列建和cinapa a dawa（烘培小米）；PDF圖版擷取失敗。與cinapa、cinapa a tiwngan比較只為詞義研究候選，不拆解詞根。",
+      "source_url": "https://ws.hl.gov.tw/Download.ashx?n=MTEx5bm05YWo5ZyL6Kqe5paH56u26LO95Y6f5L2P5rCR5peP6Kqe5pyX6K6A5paH56ug6aGM55uu5LiA6Ka96KGoLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDIwL3JlbGZpbGUvOTgwOC8xMjUyMjIvZTRkNjE1MGUtZDU2NS00MWQ5LWFiNjktZjhmMThhZmMwYjliLnBkZg%3D%3D#page=9",
+      "evidence_status": "pdf_text_search_page_screenshot_failed"
+    }
+  ],
+  "discovery": {
+    "keywords": [
+      "卑南族 知本 花環",
+      "卑南族 建和 小米",
+      "卑南族 建和 木雕 哈古",
+      "卑南族 2026年12月 年祭"
+    ],
+    "existing_video_ids": [
+      "u9YH-wUJH9s",
+      "pKaq1kx84UQ",
+      "8XRPdtynyHY",
+      "u9Fzk67bpRI",
+      "6q2oy5yeKR8"
+    ],
+    "new_video_ids": [],
+    "deep_playback_count": 0,
+    "root_index_update": "none; independent research records",
+    "dedup_status": "root and targeted GitHub search, not exhaustive full-history audit"
+  },
+  "open_questions": [
+    "AT003245-010原館、個別圖檔與實穿照片",
+    "cinapa詞根、2026詞表及真人發音",
+    "1925曲譜原始圖像仍無法讀取",
+    "2026各部落正式年祭公告",
+    "影音個別授權與嵌入"
+  ],
+  "scope": "僅公開索引及原創短摘要；不包含原始影音、受限文化內容、私人主機資料或產品整合"
+}
