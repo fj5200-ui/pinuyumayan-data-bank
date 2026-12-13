@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-13",
+  "batch_id": "R196",
+  "base_commit": "32adecaf78523b07134d1e31054fc653f9afe90d",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": null,
+      "id": "S-TMI-M0000078",
+      "category": "songs",
+      "title": "除草時工作歌",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/b9d24bf3a25190b51de0652a2f50c9e5",
+      "source_identifier": "M0000078",
+      "record_type": "catalog_search_candidate",
+      "period": "1993年出版",
+      "context": "初鹿村採集；館載非儀式工作歌",
+      "summary": "搜尋所收錄館頁記載原題awadanan za snay、王玉朱演唱、吳榮順錄製及風潮出版；館方描述為以聲詞演唱的工作歌，與特定祭儀歌曲分列。",
+      "evidence_status": "institution_search_index_only",
+      "notes": "直接館頁讀取失敗，未取得錄音、未聽辨。採集地不等同演唱語別。館述音域不作本輪聲學實測。根索引及館號、網址、題名精確搜尋未命中。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": "西群",
+      "id": "PYL-XIQUN-2014-QUANTITY-R196",
+      "category": "language",
+      "title": "西群卑南語詢問數量：人物與時間／物件",
+      "institution": "原住民族委員會／原語會認證教材入口",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/40_senior_book.pdf#page=3",
+      "source_identifier": "40_senior_book.pdf#pp3,10",
+      "record_type": "language_evidence_supplement",
+      "period": "2014-09-01",
+      "context": "基本疑問詞、生活會話2-3至2-3b",
+      "summary": "印刷第3頁目視核對：papida用於人的數量，pidaya／manueman用於時間或物的數量。印刷第10頁文字層的家人、手足及朋友數量問句支持前者。不是全部語別的通用規則。",
+      "evidence_status": "page3_image_verified_page10_text_read",
+      "notes": "第10頁圖版擷取失敗；未驗證現行正字、構詞或真人發音。保留最小詞義摘要，不重製教材頁面。R150曾核讀第3頁但重點為格位及指示詞，本次補數量問句。"
+    },
+    {
+      "source_checked_on": "2026-12-13",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "tribes": [],
+      "dialect": null,
+      "id": "YT-VL36pnk6oA4-R196-RECHECK",
+      "category": "language",
+      "title": "2026-12-13原視卑南族語新聞候選複驗",
+      "institution": "原視新聞網 TITV News（前輪搜尋索引）",
+      "source_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "source_identifier": "VL36pnk6oA4",
+      "record_type": "youtube_metadata_recheck",
+      "period": "2026-12-13（R195搜尋索引日期）",
+      "context": null,
+      "summary": "官方節目清單本次可讀版本仍只列至12月6日；12月13日影片直接頁不可讀。中繼資料工具回應HTTP 200但題名、作者欄均空，不能升級為已驗證可用。",
+      "evidence_status": "http_response_without_identifying_metadata",
+      "notes": "既有R195候選，不增加影片計數。不保存未授權影音。",
+      "video_id": "VL36pnk6oA4",
+      "canonical_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "channel_id": null,
+      "channel_name": null,
+      "channel_url": null,
+      "published_at": null,
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族語",
+        "族語新聞",
+        "20261213"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/program-category/ethnic-language-news?_lang=pinuyumayan",
+      "metadata_access": false,
+      "http_status": 200,
+      "availability": "unknown",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp": null,
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": null,
+      "license_status": "pending",
+      "allowed_use": "research_index_only",
+      "third_party_rights": "pending",
+      "culture_rights": "pending"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "M0000078描述文字",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/b9d24bf3a25190b51de0652a2f50c9e5",
+      "status": "pending"
+    },
+    {
+      "asset": "M0000078錄音",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/b9d24bf3a25190b51de0652a2f50c9e5",
+      "status": "pending"
+    },
+    {
+      "asset": "西群2014高中句型教材",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/bookSystem/book/40_senior_book.pdf",
+      "status": "pending"
+    },
+    {
+      "asset": "VL36pnk6oA4影音",
+      "source_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "status": "pending"
+    },
+    {
+      "asset": "sHmKVkdxDeo影音（既有）",
+      "source_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "status": "copyright_notice_reverified_platform_license_unknown",
+      "notes": "發布描述標示版權歸臺東縣原住民族教育資源中心；不推定YouTube標準授權或可嵌入。"
+    }
+  ],
+  "corrections": [
+    {
+      "prior": "R195",
+      "source_identifier": "VL36pnk6oA4",
+      "change": "HTTP回應成功但無題名及作者，不等同中繼資料或播放確認。"
+    }
+  ],
+  "dedup": {
+    "new_youtube_candidates": 0,
+    "existing_video_ids": [
+      "VL36pnk6oA4",
+      "Bf_-bLmaQU4",
+      "6iQiKtBKx9g",
+      "FWo-Ji_kGJc",
+      "sHmKVkdxDeo",
+      "WIfX46vcS9A"
+    ],
+    "new_source_ids": [
+      "M0000078"
+    ],
+    "method": "根索引及GitHub精確搜尋；不宣稱全庫內容去重。"
+  },
+  "open_questions": [
+    "M0000078直接館頁與錄音權利",
+    "西群數量疑問詞現行正字與真人音文",
+    "今日原視節目個別授權、題名及可用性",
+    "2026年個別部落年祭正式日程"
+  ],
+  "checked_at": "2026-12-13T16:00:07+08:00"
+}
