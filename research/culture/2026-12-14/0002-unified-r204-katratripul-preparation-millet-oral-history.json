@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R204",
+  "base_commit": "479594b3bd1297715d5907775bdef9486750c8d6",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "R-IPCF-26121118364600564",
+      "category": "rituals",
+      "title": "台東卡大地布部落舉辦猴祭 部落青年帶領孩子傳承文化",
+      "institution": "原住民族文化事業基金會／Alian原住民族廣播電台",
+      "source_url": "https://index.ipcf.org.tw/en-US/Radio/Radio_News_Page?newsId=26121118364600564",
+      "source_identifier": "26121118364600564",
+      "record_type": "contemporary_news_index_candidate",
+      "tribes": [
+        "知本（卡大地布）"
+      ],
+      "period": "2026-12-12",
+      "context": "少年會所與文化傳承",
+      "summary": "原廣台報導索引記錄猴祭前青年帶領孩童學習族語、歌舞與工藝，並轉述部落青年會限制外人於12月進入山林傳統領域的提醒。報導沒有列出本年度猴祭確切日期。",
+      "evidence_status": "institution_search_index_read_direct_page_unavailable",
+      "notes": "只保存公開索引，不保存報導全文、圖片、未成年人姓名或受限儀式細節。2025-12-12同機構準備周報導可作跨年度互參，不是獨立機構驗證。",
+      "related_sources": [
+        "https://www.ipcf.org.tw/-/Radio/Radio_News_Page?newsId=25121217400730383"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "id": "H-TCMB-568175",
+      "category": "history",
+      "title": "Kasavakan部落動植物文化傳說_小米的由來",
+      "institution": "財團法人東台灣研究會文化藝術基金會／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568175&indexCode=Culture_Invisible",
+      "source_identifier": "568175",
+      "record_type": "oral_history_bibliographic_catalog_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "period": "1987-08-18（口述）；2012（所引書目）",
+      "context": "小米來源傳說與口述文學",
+      "summary": "原頁載有1987年建和口述採錄資料及2012年《臺灣卑南族民間故事》書目。此為口述傳說，不是作物引入年代的考古證據。",
+      "evidence_status": "catalog_page_and_license_labels_read",
+      "notes": "館載撰寫者卓幸君，講述洪玉蘭、口譯曾建次、整理金榮華。引用資訊位於原頁L114–124。僅存最小公開索引，原書、錄音及圖像未取得，文化權利及被引原作的權利另核。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-8wsrDelI08M",
+      "category": "rituals",
+      "title": "卡大地布猴祭13號登場 少年勤練傳統歌舞 2019-12-11 IPCF-TITV 原文會 原視新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=8wsrDelI08M",
+      "source_identifier": "8wsrDelI08M",
+      "record_type": "youtube_reference_candidate",
+      "tribes": [
+        "知本（卡大地布）"
+      ],
+      "period": "2019-12-10（搜尋索引發布日期）；2019-12-11（題名日期）",
+      "context": "少年文化教育歷史報導",
+      "summary": "原視歷史報導描述祭前歌舞練習，來源保留Takuvakuvan及Mangayangayaw詞形。不可用2019年題名中的日期推定2026年日程。",
+      "evidence_status": "public_search_index_and_oembed_metadata_verified",
+      "notes": "直接觀看頁未能核讀，經既有Z1中繼資料工具核得題名與頻道。未聽辨或目視。部落明載，實際語別未知。與2026年報導互參，不推定同內容。",
+      "video_id": "8wsrDelI08M",
+      "canonical_url": "https://www.youtube.com/watch?v=8wsrDelI08M",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_date": "2019-12-10",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卡大地布 猴祭 青年 帶領 孩子"
+      ],
+      "playlist": null,
+      "related_institution_page": null,
+      "availability": null,
+      "embeddable": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": "原住民族文化事業基金會",
+      "license_version": null,
+      "third_party_rights": "未核",
+      "cultural_restrictions": "待核；不保存受限內容或未成年人影像",
+      "allowed_use": "僅公開來源索引候選；嵌入、重製、改作、商用、再發布及AI用途未確認",
+      "metadata_checked_at": "2026-12-14T00:01:37.736641+08:00"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "568175 描述文字",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=568175&indexCode=Culture_Invisible",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "卓幸君／財團法人東台灣研究會文化藝術基金會／國家文化記憶庫",
+      "status": "label_verified_underlying_quoted_work_and_cultural_rights_pending"
+    },
+    {
+      "asset": "568175 數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=568175&indexCode=Culture_Invisible",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "財團法人東台灣研究會文化藝術基金會／國家文化記憶庫",
+      "status": "label_verified_asset_scope_pending"
+    },
+    {
+      "asset": "2026原廣台報導文字",
+      "source": "https://index.ipcf.org.tw/en-US/Radio/Radio_News_Page?newsId=26121118364600564",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "2026原廣台報導照片",
+      "source": "https://index.ipcf.org.tw/en-US/Radio/Radio_News_Page?newsId=26121118364600564",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "2025原廣台報導文字",
+      "source": "https://www.ipcf.org.tw/-/Radio/Radio_News_Page?newsId=25121217400730383",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    },
+    {
+      "asset": "8wsrDelI08M影音",
+      "source": "https://www.youtube.com/watch?v=8wsrDelI08M",
+      "label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "會所與階級名稱",
+      "summary": "2026原廣台索引使用Takuban（少年會所）、Palakuwan（青年會所）；2019影音發布說明使用Takuvakuvan（少年階級）、Mangayangayaw（猴祭）。分開保存，不把場所與階級名稱或不同部落正字混同。未完成現行官方詞表或實際發音驗證。"
+    }
+  ],
+  "open_questions": [
+    "2026知本正式猴祭日程與公開場次未取得；新聞索引非正式日期公告。",
+    "568175被引原作及個別圖像文化權利尚待審核。",
+    "影音status.license及status.embeddable未取得。",
+    "全歷史JSON逐檔去重尚待完成；精確ID查詢與根索引無命中只足以列候選。"
+  ],
+  "youtube_checkpoint": {
+    "date": "2026-12-14",
+    "queries": [
+      "卡大地布 猴祭 青年 帶領 孩子",
+      "建和 卑南族 小米 飲食 Kasavakan"
+    ],
+    "candidate_count": 1,
+    "metadata_verified": 1,
+    "duplicates": [
+      "BpPtQ7bJJeo"
+    ],
+    "playback_verified": 0,
+    "license_confirmed": 0,
+    "embeddable_confirmed": 0
+  },
+  "notes": "只保存公開來源索引及原創短摘要，沒有媒體、完整口述文本或正式產品變更。"
+}
