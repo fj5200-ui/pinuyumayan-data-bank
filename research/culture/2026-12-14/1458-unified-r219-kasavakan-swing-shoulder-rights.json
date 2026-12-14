@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R219",
+  "base_commit": "e1b370168062d12d3391ec45ccaa9cdfc8991147",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": null,
+      "id": "H-TCMB-514888",
+      "category": "history",
+      "title": "再現傳統飲食記憶者_Kasavakan部落古金木",
+      "institution": "財團法人東台灣研究會文化藝術基金會",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514888&indexCode=Culture_People",
+      "source_identifier": "514888",
+      "record_type": "oral_history_catalog",
+      "tribes": [
+        "建和"
+      ],
+      "period": "2019年春季",
+      "context": "生活記憶與年祭技藝傳承",
+      "summary": "典藏記載建和族人以田野生活及飲食記憶連結傳統技藝，也記錄其參與年祭鞦韆的維護工作。",
+      "evidence_status": "source_page_read",
+      "notes": "撰寫者卓幸君。原頁文字精確授權；媒體原頁僅見CC BY-NC，搜尋索引列3.0 TW +，精確版待原頁核實。未聽取口述錄音或保存照片。地方名Lakulaku保留來源拼法。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-TF5eWgkpMdk",
+      "category": "rituals",
+      "title": "建和年祭高潮 88歲嬤盪鞦韆憶少女 2015-01-01 TITV 原視新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=TF5eWgkpMdk",
+      "source_identifier": "TF5eWgkpMdk",
+      "record_type": "youtube_reference_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "period": "2015-01-01",
+      "context": "年祭、長者參與與文化傳承",
+      "summary": "發布者公開說明描述建和年祭鞦韆活動與不同世代共同參與。僅保存新聞入口，不推定實際畫面或歌曲內容。",
+      "video_id": "TF5eWgkpMdk",
+      "canonical_url": "https://www.youtube.com/watch?v=TF5eWgkpMdk",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": null,
+      "published_at": "2015-01-01",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "建和",
+        "鞦韆",
+        "年祭",
+        "tikelruwan"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "availability": null,
+      "embeddable": null,
+      "metadata_access": false,
+      "search_metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原住民族文化事業基金會（發布者）",
+      "third_party_rights": "not_cleared",
+      "cultural_rights": "review_required; related registration 1090805000007",
+      "allowed_use": "public reference link only",
+      "evidence_status": "public_search_index_read_watch_page_failed",
+      "notes": "未使用YouTube Data API；主機資源門檻未通過，不執行深度核驗。影片早於2022登記，不能據此推定當前再利用權利。"
+    }
+  ],
+  "lexeme_evidence": [
+    {
+      "form": "rekerekepan",
+      "meaning": "建和、卡大地布未婚少女肩掛飾，事典描述為藤與織物組合",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10047&race=7&search=&writer=",
+      "evidence_status": "source_text_only",
+      "dialect": null,
+      "notes": "指定詞形搜尋無命中；未證明歷史全庫無重複。非一般貝片肩帶或披肩的同義詞。"
+    },
+    {
+      "form": "sinilretrav",
+      "meaning": "服飾布片（館方知本語名）",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1039",
+      "evidence_status": "existing_source_and_photo_reverified",
+      "dialect": "知本（館方標示）"
+    },
+    {
+      "form": "Lakulaku",
+      "meaning": "建和口述紀錄中的地方名",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514888&indexCode=Culture_People",
+      "evidence_status": "source_text_only",
+      "dialect": null
+    },
+    {
+      "form": "tikelruwan",
+      "meaning": "建和鞦韆文化（公告用字）",
+      "source_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028095/ch02/type3/gov13/num3/Eg.htm",
+      "evidence_status": "existing_registration_search_index_reverified",
+      "dialect": null
+    }
+  ],
+  "supplements": [
+    {
+      "source_identifier": "M119500",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1039",
+      "photo_url": "https://museum.org.tw/uploads/collections_files/202209250106505974.jpg",
+      "visual_observed": true,
+      "summary": "複驗R06既有照片：紅色接布與棕黃色外緣、中央黑色相連幾何紋、下段兩道帶狀紋。館方推測可能屬披肩或無袖上衣邊緣；來源社未載，不作完整服飾或身分定稿。",
+      "rights": "未見個別授權，不複製照片"
+    },
+    {
+      "source_identifier": "107000032063",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000032063&indexCode=MOCCOLLECTIONS",
+      "summary": "R189既有肩飾，圓貝片與織紋，不能直接認定為rekerekepan。原館頁仍不可讀。"
+    },
+    {
+      "source_identifier": "1090805000007",
+      "source_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028095/ch02/type3/gov13/num3/Eg.htm",
+      "related_law": "https://law.cip.gov.tw/LawContent.aspx?id=FL044875",
+      "summary": "R13既有登記，2022-05-23公告、卑IJ000083、建和部落為權人；法規第13條授權範圍不明推定未授權，第16條公開發表內容必要研究使用等例外有條件。不得把媒體CC授權當作文化專用權授權。"
+    },
+    {
+      "source_identifier": "H-TCMB-272163",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272163&indexCode=Culture_Object",
+      "summary": "原始頁兩層引用欄皆標CC0，根索引文字授權原為null，宜CAS補證，保留歷史值與審核狀態。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=514888&indexCode=Culture_People",
+      "asset": "text",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "attribution": "卓幸君／財團法人東台灣研究會文化藝術基金會",
+      "evidence": "原頁描述文字引用欄"
+    },
+    {
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=514888&indexCode=Culture_People",
+      "asset": "media",
+      "label": "CC BY-NC（原頁）；CC BY-NC 3.0 TW +（搜尋索引）",
+      "license_uri": null,
+      "evidence": "精確版原頁未核定"
+    },
+    {
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=107000032063&indexCode=MOCCOLLECTIONS",
+      "asset": "text",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "attribution": "文化部典藏網"
+    },
+    {
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=107000032063&indexCode=MOCCOLLECTIONS",
+      "asset": "media",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "attribution": "文化部典藏網"
+    },
+    {
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=272163&indexCode=Culture_Object",
+      "asset": "text",
+      "label": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "邱泰嘉／國立臺東生活美學館"
+    },
+    {
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=272163&indexCode=Culture_Object",
+      "asset": "media",
+      "label": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "郭俊麟／國立臺東生活美學館"
+    },
+    {
+      "source": "https://museum.org.tw/collection_detail.php?id=1039",
+      "asset": "text",
+      "label": null
+    },
+    {
+      "source": "https://museum.org.tw/collection_detail.php?id=1039",
+      "asset": "photo",
+      "label": null
+    },
+    {
+      "source": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10047&race=7&search=&writer=",
+      "asset": "text",
+      "label": null
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=TF5eWgkpMdk",
+      "asset": "video",
+      "label": null
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "asset": "video",
+      "label": null
+    }
+  ],
+  "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+  "dedup": {
+    "new_candidate_ids": [
+      "514888",
+      "TF5eWgkpMdk"
+    ],
+    "method": "root and targeted GitHub searches; full historical scan not completed",
+    "existing_video": "Ewz0n2UUdbE",
+    "existing_sources": [
+      "M119500",
+      "107000032063",
+      "1090805000007",
+      "272163",
+      "10047"
+    ]
+  },
+  "corrections": [
+    "肩掛飾名稱與不詳部落之貝片肩飾不得直接等同。",
+    "傳統智慧創作登記與個別攝影/文字/影片授權分開。",
+    "272163根索引文字授權待CAS補證；原值null，媒體原已有CC0。"
+  ],
+  "open_questions": [
+    "514888媒體精確授權版本與文化使用限制",
+    "rekerekepan實物、穿戴結構及方言正字",
+    "影片授權、可嵌入、播放與時間碼",
+    "2026年度正式各部落祭儀公告",
+    "真人音訊合法獨立研究通道"
+  ],
+  "scope": "only research; no product changes"
+}
