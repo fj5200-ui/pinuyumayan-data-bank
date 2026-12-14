@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R216",
+  "base_commit": "bc59c97528929e613fb717b6854bf17a7f4f9350",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-R216-KATRATRIPULR-TOURISM",
+      "category": "history",
+      "title": "卡地布文化園區",
+      "institution": "臺東縣政府交通及觀光發展處／觀光署",
+      "source_url": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376540000A_000463",
+      "source_identifier": "Attraction_376540000A_000463",
+      "record_type": "institutional_public_reference",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "當代會所與文化園區",
+      "summary": "2026-06-23更新的官方目錄分列青年會所、少年聚會所與祖靈屋，並明示傳統建築非遊客自由進入場所。",
+      "evidence_status": "source_page_read",
+      "text_license": null,
+      "media_license": null,
+      "notes": "一般園區開放不等於各建築可進入；未核定個別圖片授權，不保存座標或原圖。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-R216-KATRATRIPULR-WOMEN",
+      "category": "history",
+      "title": "卡大地布部落女路走讀",
+      "institution": "台灣國家婦女館／臺東縣婦女福利服務中心",
+      "source_url": "https://www.taiwanwomencenter.org.tw/zh-tw/Travel/travel/Content/1/Taitung/travel_taitung/taitung_katratripulr",
+      "source_identifier": "taitung_katratripulr",
+      "record_type": "institutional_public_reference",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "當代會所與文化園區",
+      "summary": "地方文化介紹描述知本少年會所的高架平台與雙坡屋頂，以及青年會所的竹木茅草材料與教育功能。",
+      "evidence_status": "source_page_read",
+      "text_license": null,
+      "media_license": null,
+      "notes": "不以此推定其他部落建築；未直接目視圖像或確認尺寸。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-a1Vxkng_xe4",
+      "category": "history",
+      "record_type": "youtube_index",
+      "video_id": "a1Vxkng_xe4",
+      "canonical_url": "https://www.youtube.com/watch?v=a1Vxkng_xe4",
+      "source_url": "https://www.youtube.com/watch?v=a1Vxkng_xe4",
+      "source_identifier": "a1Vxkng_xe4",
+      "title": "卡大地布修集會所 芒草難取成困擾 2014-07-07 TITV 原視新聞",
+      "institution": "原住民族文化事業基金會",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "channel_id": null,
+      "published_at": "2014-07-07",
+      "duration_seconds": null,
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "2014",
+      "context": "小米收穫祭前建築維護",
+      "summary": "發布者說明記錄青年與長者共同維護會所屋面，以及野生芒草取得不易的問題。僅據文字與中繼資料，不是影像辨讀。",
+      "discovery_keywords": [
+        "卑南族",
+        "知本",
+        "卡大地布",
+        "巴拉冠",
+        "會所"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-14T12:04:20.293357+08:00",
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "音樂、影像、肖像及傳統智慧創作待查",
+      "license_status": "pending",
+      "allowed_use": "公開索引及正常連結；重製、改作、再發布、商用、AI訓練未核准；嵌入待核",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "publisher_description_and_metadata_verified",
+      "notes": "指定識別碼搜尋無命中，未完成全歷史逐檔去重；未取得影片原始頁完整讀取。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-R216-KATRATRIPULR-HOUSE-TERMS",
+      "record_type": "lexeme_evidence",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "source_urls": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=551491&indexCode=Culture_Event",
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11334&race=0",
+        "https://www.taiwanwomencenter.org.tw/zh-tw/Travel/travel/Content/1/Taitung/travel_taitung/taitung_katratripulr",
+        "https://index.ipcf.org.tw/en-US/Radio/Radio_News_Page?newsId=26121118364600564"
+      ],
+      "terms": [
+        {
+          "form": "palakuwan",
+          "gloss": "青年會所",
+          "source": "https://tcmb.culture.tw/zh-tw/detail?id=551491&indexCode=Culture_Event"
+        },
+        {
+          "form": "dakuvan",
+          "gloss": "少年會所",
+          "source": "https://tcmb.culture.tw/zh-tw/detail?id=551491&indexCode=Culture_Event"
+        },
+        {
+          "form": "Takuvakuvan",
+          "gloss": "少年會所",
+          "source": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11334&race=0"
+        },
+        {
+          "form": "Takuban",
+          "gloss": "少年會所",
+          "source": "https://index.ipcf.org.tw/en-US/Radio/Radio_News_Page?newsId=26121118364600564"
+        },
+        {
+          "form": "Palakuwan",
+          "gloss": "青年會所",
+          "source": "https://index.ipcf.org.tw/en-US/Radio/Radio_News_Page?newsId=26121118364600564"
+        }
+      ],
+      "notes": "保留來源大小寫及拼寫；與R215 trakuvan、trakuwan比較，非新詞數；原廣台2026-12-12搜尋索引可讀，直接原頁未成功；均無真人發音與官方正字核定。",
+      "audio_observed": false,
+      "orthography_verified": false,
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-R216-KATRATRIPULR-HOUSE-CHRONOLOGY",
+      "record_type": "historical_crosscheck",
+      "tribes": [
+        "知本"
+      ],
+      "source_urls": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=551491&indexCode=Culture_Event",
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11334&race=0",
+        "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=Wen-Te-24_20120111_20121218104104_20210119100347..pdf&Siteid=530167135246736660&fd=ResearcherPublication"
+      ],
+      "summary": "陳文德2011研究與事典就農會使用原會所的日期分別記1954、1956，可能所指事件不同，待原始史料釐清。1962天主堂青年館成立與1993傳統會所重建不應合為同一建築；事典另載1998成人會所改建及2002少年會所興建。青年館所涉教會青年組織不直接等同傳統會所制度。",
+      "evidence_status": "source_text_crosscheck_pdf_screenshot_failed",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376540000A_000463",
+      "asset": "官方目錄文字",
+      "status": "待查",
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/attraction_376540000A_000463",
+      "asset": "園區照片",
+      "status": "待查",
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source": "https://www.taiwanwomencenter.org.tw/zh-tw/Travel/travel/Content/1/Taitung/travel_taitung/taitung_katratripulr",
+      "asset": "婦女館文章文字",
+      "status": "待查",
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source": "https://www.taiwanwomencenter.org.tw/zh-tw/Travel/travel/Content/1/Taitung/travel_taitung/taitung_katratripulr",
+      "asset": "婦女館照片",
+      "status": "待查",
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source": "https://www.youtube.com/watch?v=a1Vxkng_xe4",
+      "asset": "2014原視影音",
+      "status": "待查",
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=Wen-Te-24_20120111_20121218104104_20210119100347..pdf&Siteid=530167135246736660&fd=ResearcherPublication",
+      "asset": "陳文德2011論文文字",
+      "status": "待查",
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=551491&indexCode=Culture_Event",
+      "asset": "551491描述文字",
+      "status": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "author": "莫崢",
+      "existing": true
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=551491&indexCode=Culture_Event",
+      "asset": "551491照片",
+      "status": "PDM（非授權契約）",
+      "license_uri": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "existing": true,
+      "notes": "攝影者及文化與肖像權待核"
+    }
+  ],
+  "deduplication": {
+    "existing_source_ids": [
+      "551491",
+      "11334",
+      "Wen-Te-24_20120111"
+    ],
+    "candidate_queries_no_hit": [
+      "a1Vxkng_xe4",
+      "Attraction_376540000A_000463",
+      "taitung_katratripulr"
+    ],
+    "full_history_scan": false
+  },
+  "corrections": [
+    "區別知本教會青年館、歷史青年會所、1990年代重建與當代園區；不套用南王縮尺建築手冊。"
+  ],
+  "open_questions": [
+    "1954與1956事件差異",
+    "知本會所實物圖面與尺寸",
+    "詞形與官方正字及真人發音",
+    "個別影音授權及嵌入"
+  ]
+}
