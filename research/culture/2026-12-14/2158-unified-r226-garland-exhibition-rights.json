@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R226",
+  "base_commit": "c4af0e5570c3f7dc81bcd2b35715d4c47d16a46b",
+  "root_baseline_sha": "79a57923635ad17560ab641a6892b765beafe941",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-TCMB-721749",
+      "category": "clothing",
+      "title": "彰化館-重頭開始特展展示作品-卑南族花環",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=721749&indexCode=Culture_Object",
+      "source_identifier": "721749",
+      "record_type": "exhibition_photo_catalog_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2022-07-11至2022-10-21",
+      "context": "跨族群帽飾展覽中的卑南族展件",
+      "summary": "展覽索引可補充當代文化展示史，不能據此推定花環的原始製作者、部落或特定階級。",
+      "evidence_status": "direct_public_catalog_read",
+      "text_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "notes": "撰寫者及創作者：彰化縣政府、彰化縣原住民生活館。原始CMS連結讀取失敗；年代、尺寸文字疑義不作定稿。未取得圖像重製許可；根索引及指定ID搜尋未命中，未完成全歷史逐檔比對。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PVC-R226-GARLAND-NC-ND",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=270486&indexCode=Culture_Object",
+      "record_type": "asset_rights_recheck",
+      "summary": "1995年彩墨畫集作品與典藏描述為不同權利客體，畫作不可據其描述文字的CC0推定得改作。",
+      "text_license": "CC0",
+      "media_license": "CC BY-NC-ND 3.0 TW +",
+      "attribution": {
+        "text": "吳光婷",
+        "media": "林建成",
+        "institution": "國立臺東生活美學館"
+      },
+      "media_license_uri": "https://creativecommons.org/licenses/by-nc-nd/3.0/tw/",
+      "text_license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "R42已有，不重複入庫；圖像為藝術創作，非實物照片。不得以其作為3D復原的唯一證據。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PVC-PYL-R226-APUTR",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS",
+      "record_type": "catalog_form_and_rights_recheck",
+      "dialect": "Zhiben (source description)",
+      "tribes": [
+        "知本"
+      ],
+      "indigenous_term": "aputr",
+      "summary": "館藏描述所載花環詞形；有關階級佩戴的概括記述不替代使用者已指示的南王苦行青年服飾規範。",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "attribution": "文化部典藏網；國立臺灣史前文化博物館",
+      "text_license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "media_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "同館藏原始頁20010200034可核對，不當作獨立田野證據；未驗證真人發音。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-MeAj1Sg7lnY-R226-recheck",
+      "video_id": "MeAj1Sg7lnY",
+      "canonical_url": "https://www.youtube.com/watch?v=MeAj1Sg7lnY",
+      "source_url": "https://www.youtube.com/watch?v=MeAj1Sg7lnY",
+      "title": "保存族服製作技術 卑南原教中心規劃系列課程",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_date": "2019-08-29",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "下賓朗",
+        "服飾",
+        "刺繡"
+      ],
+      "playlist": null,
+      "institutional_source_url": null,
+      "tribes": [
+        "下賓朗（活動地點）"
+      ],
+      "dialect": null,
+      "category": "clothing",
+      "summary": "發布者描述地方服飾課程結合傳統工藝及當代製衣方式；不將課程製品視為歷史原件。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "availability": null,
+      "timestamps": [],
+      "original_license_mark": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "allowed_use": "來源索引及正常連結候選；其他用途未核准",
+      "notes": "R62、R76等已收錄；本輪公開中繼資料核驗成功，未取得個別權利與實際播放證據。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "展覽照片、畫作與館藏實物",
+      "finding": "三種證據分開，不由圖像標題或藝術詮釋推定文化規格；有限度瀏覽與ND均不得視為開放改作授權。"
+    },
+    {
+      "topic": "知本與南王花環",
+      "finding": "館藏文字不得覆蓋已核定的南王苦行青年不配花環規則；保留地方、時期及身分差異待核。"
+    }
+  ],
+  "open_questions": [
+    "721749原始CMS頁、部落與展件來源及圖像授權",
+    "知本aputr現行正字及真人發音",
+    "南王、知本、西群新增3筆S3物件索引匹配待低負載窗口",
+    "各部落2026年正式年祭逐日公告",
+    "YouTube個別授權與全歷史去重"
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族 巴布麓 寶桑 花環",
+      "卑南族 下賓朗 服飾 刺繡"
+    ],
+    "existing_video_ids": [
+      "qtvyMIyQdPA",
+      "u9YH-wUJH9s",
+      "MeAj1Sg7lnY",
+      "kEYCIZqPke0"
+    ],
+    "new_video_count": 0,
+    "scope": "指定ID搜尋，非全庫掃描"
+  }
+}
