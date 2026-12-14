@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R215",
+  "base_commit": "0ccdecc5beffe417a6b8d37e37a8263cb0fc28d7",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-R215-TTAKUBAN-COMPONENTS",
+      "record_type": "lexeme_evidence",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "source_urls": [
+        "https://www.lizenfdt.org/pdf/ttakuban/%E6%9D%90%E6%96%99%E9%85%8D%E7%BD%AE%E3%80%81%E5%B9%B3%E5%89%96%E9%9D%A2%E5%9C%96%E5%8F%8A%E5%9C%96%E8%A7%A3%E5%B7%A5%E5%BA%8F.pdf",
+        "https://www.lizenfdt.org/pdf/ttakuban/4_binalaubaw%E5%8D%8A%E5%9C%93%E5%BC%A7%E6%96%9C%E5%B1%8B%E9%A0%82.pdf"
+      ],
+      "terms": [
+        {
+          "form": "saub",
+          "gloss": "屋頂",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        },
+        {
+          "form": "emara",
+          "gloss": "平斜屋頂",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        },
+        {
+          "form": "binalaubaw",
+          "gloss": "半圓弧斜屋頂",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        },
+        {
+          "form": "ddeker",
+          "gloss": "繫梁",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        },
+        {
+          "form": "ttekipan",
+          "gloss": "屋面板",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        },
+        {
+          "form": "takar",
+          "gloss": "樓板",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        },
+        {
+          "form": "temakar",
+          "gloss": "鋪樓板面",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        },
+        {
+          "form": "sunay",
+          "gloss": "縱梁",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        },
+        {
+          "form": "barat",
+          "gloss": "橫梁",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        },
+        {
+          "form": "turak",
+          "gloss": "樓板下柱",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        },
+        {
+          "form": "libeng",
+          "gloss": "二樓牆面",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        },
+        {
+          "form": "raripaan",
+          "gloss": "樓梯",
+          "dialect": null,
+          "audio_observed": false,
+          "orthography_verified": false
+        }
+      ],
+      "notes": "手冊分檔文字及圖面擷取結果；直接截圖三次失敗，詞義及拼寫待圖版、詞表與族人核定。emara、binalaubaw搜尋未命中既有檔案，不代表全歷史去重。其餘詞形未逐項比對全庫，僅列補證。無原音。",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-R215-TTAKUBAN-SCALE",
+      "record_type": "architecture_scale_correction",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "source_urls": [
+        "https://www.lizenfdt.org/pdf/ttakuban/%E6%9D%90%E6%96%99%E9%85%8D%E7%BD%AE%E3%80%81%E5%B9%B3%E5%89%96%E9%9D%A2%E5%9C%96%E5%8F%8A%E5%9C%96%E8%A7%A3%E5%B7%A5%E5%BA%8F.pdf",
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=26&id=10041&race=0&search=&writer="
+      ],
+      "summary": "分檔剖面說明明載工作坊實作尺寸約正式工程一半，因現場高度調整。擷取圖面候選：樓板下平面總寬550cm、平台205cm、總高456cm。不得當作正式會所通用尺寸或直接倍乘。事典另載南王案例平台外徑約11m、室內約7m；青年會所形制不同。",
+      "evidence_status": "pdf_extracted_text_and_encyclopedia_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "分檔手冊文字",
+      "source": "https://www.lizenfdt.org/pdf/ttakuban/%E6%9D%90%E6%96%99%E9%85%8D%E7%BD%AE%E3%80%81%E5%B9%B3%E5%89%96%E9%9D%A2%E5%9C%96%E5%8F%8A%E5%9C%96%E8%A7%A3%E5%B7%A5%E5%BA%8F.pdf",
+      "status": "待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "分檔手冊圖版",
+      "source": "https://www.lizenfdt.org/pdf/ttakuban/%E6%9D%90%E6%96%99%E9%85%8D%E7%BD%AE%E3%80%81%E5%B9%B3%E5%89%96%E9%9D%A2%E5%9C%96%E5%8F%8A%E5%9C%96%E8%A7%A3%E5%B7%A5%E5%BA%8F.pdf",
+      "status": "待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "半圓弧屋架分檔文字",
+      "source": "https://www.lizenfdt.org/pdf/ttakuban/4_binalaubaw%E5%8D%8A%E5%9C%93%E5%BC%A7%E6%96%9C%E5%B1%8B%E9%A0%82.pdf",
+      "status": "待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "半圓弧屋架分檔圖版",
+      "source": "https://www.lizenfdt.org/pdf/ttakuban/4_binalaubaw%E5%8D%8A%E5%9C%93%E5%BC%A7%E6%96%9C%E5%B1%8B%E9%A0%82.pdf",
+      "status": "待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "J8pO6pNlKzM",
+      "source": "https://www.youtube.com/watch?v=J8pO6pNlKzM",
+      "status": "待查",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset": "50SNFGSk7DQ",
+      "source": "https://www.youtube.com/watch?v=50SNFGSk7DQ",
+      "status": "待查；轉錄者聲明不等同原作者授權",
+      "license_uri": null
+    }
+  ],
+  "existing_rights_rechecks": [
+    {
+      "source": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME",
+      "source_identifier": "AT003245-028",
+      "image_ordinals_cc_by_nc": [
+        1,
+        2
+      ],
+      "image_ordinals_browse_only": [
+        3,
+        4,
+        5
+      ],
+      "license_version": null,
+      "notes": "既有典藏；非新資產，僅複驗。"
+    },
+    {
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=288648&indexCode=Culture_Object",
+      "source_identifier": "288648",
+      "text_license": "OGDL 1.0",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "J8pO6pNlKzM",
+      "canonical_url": "https://www.youtube.com/watch?v=J8pO6pNlKzM",
+      "title": "第五季原住民族傳統文化智慧講座 卑南族 洪崇維、卓奕婷 「trakuban-Puyuma部落少年會所」",
+      "channel_name": "國立清華大學原住民族科學發展中心",
+      "channel_url": "https://www.youtube.com/@%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E5%8E%9F%E4%BD%8F-q9u",
+      "channel_id": null,
+      "published_at": "2024-05-13",
+      "duration_seconds": null,
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-14T11:04:51+08:00",
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "license_status": "pending",
+      "allowed_use": "最小公開索引及正常連結；其他用途未核准",
+      "third_party_rights": "待查",
+      "discovery_keywords": [
+        "卑南族",
+        "會所",
+        "竹構",
+        "trakuban"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "notes": "既有R61、R181等紀錄，僅複驗。"
+    }
+  ],
+  "deduplication": {
+    "existing_source_ids": [
+      "10041",
+      "288648",
+      "AT003245-028",
+      "EJournalCat/721"
+    ],
+    "existing_video_ids": [
+      "J8pO6pNlKzM",
+      "50SNFGSk7DQ"
+    ],
+    "full_history_scan": false
+  },
+  "corrections": [
+    "R214圖面尚未直接目視；新增分檔證據釐清工作坊與正式工程尺寸層級。"
+  ],
+  "open_questions": [
+    "原始圖版目視",
+    "精確正字與發音",
+    "手冊圖文權利",
+    "個別影音授權及嵌入"
+  ]
+}
