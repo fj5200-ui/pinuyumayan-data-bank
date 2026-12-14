@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R218",
+  "base_commit": "5eb057a121ce957ae89048918cad0558757627c2",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-R218-CNA-202005300138",
+      "category": "history",
+      "title": "70年等待 台東卑南利嘉部落巴拉冠動土",
+      "institution": "中央通訊社",
+      "source_url": "https://www.cna.com.tw/news/acul/202005300138.aspx",
+      "source_identifier": "CNA-202005300138",
+      "record_type": "news_reference",
+      "period": "2020-05-30",
+      "context": "會所重建",
+      "summary": "當日報導記載利嘉傳統會所開始興建，地方文化工作者說明採用木竹及藤材的計畫，並以文化教育為重建目的。",
+      "evidence_status": "source_page_read",
+      "notes": "記者盧太城；新聞文字及影像未見開放授權。規劃材料不代表實際完工構造已驗證。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-R218-NEXTAPPLE-20221219",
+      "category": "history",
+      "title": "等了1甲子！台東利嘉部落巴拉冠完工啟用",
+      "institution": "壹蘋新聞網",
+      "source_url": "https://news.nextapple.com/life/20221219/65094118D309137BBC80CD35D24D520B",
+      "source_identifier": "65094118D309137BBC80CD35D24D520B",
+      "record_type": "news_reference",
+      "period": "2022-12-17",
+      "context": "會所落成與文化教育",
+      "summary": "12月19日報導回顧12月17日新會所啟用，並說明重建與部落公共文化生活的關係。",
+      "evidence_status": "public_search_index_read",
+      "notes": "照片有讀者提供等不同來源，未取得再利用權利。事件日期與刊載日期分開。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-rniOxOpRvLQ",
+      "category": "history",
+      "record_type": "youtube_index",
+      "video_id": "rniOxOpRvLQ",
+      "source_identifier": "rniOxOpRvLQ",
+      "canonical_url": "https://www.youtube.com/watch?v=rniOxOpRvLQ",
+      "source_url": "https://www.youtube.com/watch?v=rniOxOpRvLQ",
+      "title": "利嘉跨部落參訪行程 拚重建傳統建築2019-11-17 Pinuyumayan IPCF-TITV 原文會 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "channel_id": null,
+      "published_at": "2019-11-17",
+      "duration_seconds": null,
+      "period": "2019-11-09",
+      "context": "傳統建築復振、跨部落交流",
+      "summary": "發布說明記載利嘉族人赴下賓朗觀摩會所建築，目的是尋找地方適用的傳統建築技藝。",
+      "discovery_keywords": [
+        "利嘉",
+        "Likavung",
+        "會所",
+        "傳統建築"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-14T14:03:15+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "availability": null,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原住民族文化事業基金會",
+      "third_party_rights": "not_cleared",
+      "cultural_rights": "review_required",
+      "allowed_use": "public reference link only",
+      "evidence_status": "metadata_verified",
+      "notes": "HTTP 200 metadata only; direct watch-page fetch failed. Public product catalog also references this ID; no product changes. Actual dialect and audio not verified."
+    }
+  ],
+  "lexeme_evidence": [
+    {
+      "form": "parakuwan",
+      "meaning": "利嘉傳統聚會所（書籍章名）",
+      "source_url": "https://www.kingstone.com.tw/basic/2025360122108/",
+      "status": "existing_form_recheck"
+    },
+    {
+      "form": "talaviyaw",
+      "meaning": "工寮（事典利嘉歷史敘述）",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11347&race=0&search=&writer=",
+      "status": "source_text_only"
+    },
+    {
+      "form": "kavung",
+      "meaning": "帽子（地名傳說）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272058&indexCode=Culture_Object",
+      "status": "source_text_only"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "利嘉會所年代",
+      "summary": "2019-11-09參訪（11-17發布）、2020-05-30動土新聞、事典記載2020-05-31開始興建、2022-12-17落成；動土與開始興建不必然相同。中斷長度有60、70、71年不同公開說法，不推算精確起年。",
+      "sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11347&race=0&search=&writer=",
+        "https://tw.news.yahoo.com/%E5%8F%B0%E6%9D%B1%E5%8D%91%E5%8D%97%E6%97%8F%E5%88%A9%E5%98%89%E9%83%A8%E8%90%BD-%E5%B7%B4%E6%8B%89%E5%86%A0%E5%95%9F%E7%94%A8-201000157.html",
+        "https://www.cna.com.tw/news/acul/202005300138.aspx",
+        "https://news.nextapple.com/life/20221219/65094118D309137BBC80CD35D24D520B",
+        "https://www.youtube.com/watch?v=rniOxOpRvLQ"
+      ]
+    },
+    {
+      "topic": "建築形制",
+      "summary": "288657記錄初鹿與南王部分成年會所建材現代化，仍有部分傳統內部構件。利嘉復振不能直接套南王縮尺少年會所模型。",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=288657&indexCode=Culture_Object"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_identifier": "272058",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272058&indexCode=Culture_Object",
+      "asset_layer": "text",
+      "license_original": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "劉莒安",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原始頁授權欄；個別文化及第三方權利仍待核，+標示保留。"
+    },
+    {
+      "source_identifier": "272058",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272058&indexCode=Culture_Object",
+      "asset_layer": "media",
+      "license_original": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "郭俊麟",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原始頁授權欄；個別文化及第三方權利仍待核，+標示保留。"
+    },
+    {
+      "source_identifier": "272365",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272365&indexCode=Culture_Object",
+      "asset_layer": "text",
+      "license_original": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "劉莒安",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原始頁授權欄；個別文化及第三方權利仍待核，+標示保留。"
+    },
+    {
+      "source_identifier": "272365",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272365&indexCode=Culture_Object",
+      "asset_layer": "media",
+      "license_original": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "吳光婷、陳羿如",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原始頁授權欄；個別文化及第三方權利仍待核，+標示保留。"
+    },
+    {
+      "source_identifier": "272360",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272360&indexCode=Culture_Object",
+      "asset_layer": "text",
+      "license_original": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "劉莒安",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原始頁授權欄；個別文化及第三方權利仍待核，+標示保留。"
+    },
+    {
+      "source_identifier": "272360",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272360&indexCode=Culture_Object",
+      "asset_layer": "media",
+      "license_original": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "吳光婷、陳羿如",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原始頁授權欄；個別文化及第三方權利仍待核，+標示保留。"
+    },
+    {
+      "source_identifier": "288657",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=288657&indexCode=Culture_Object",
+      "asset_layer": "text",
+      "license_original": "OGDL 1.0",
+      "license_uri": "https://data.gov.tw/license",
+      "badge_source_uri": null,
+      "attribution": "陳叔倬",
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原始頁授權欄；個別文化及第三方權利仍待核，+標示保留。"
+    },
+    {
+      "source_identifier": "288657",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=288657&indexCode=Culture_Object",
+      "asset_layer": "media",
+      "license_original": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": null,
+      "checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原始頁授權欄；個別文化及第三方權利仍待核，+標示保留。"
+    },
+    {
+      "source_identifier": "CNA-202005300138",
+      "source_url": "https://www.cna.com.tw/news/acul/202005300138.aspx",
+      "asset_layer": "text",
+      "license_original": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "CNA-202005300138",
+      "source_url": "https://www.cna.com.tw/news/acul/202005300138.aspx",
+      "asset_layer": "media",
+      "license_original": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "65094118D309137BBC80CD35D24D520B",
+      "source_url": "https://news.nextapple.com/life/20221219/65094118D309137BBC80CD35D24D520B",
+      "asset_layer": "text",
+      "license_original": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "65094118D309137BBC80CD35D24D520B",
+      "source_url": "https://news.nextapple.com/life/20221219/65094118D309137BBC80CD35D24D520B",
+      "asset_layer": "media",
+      "license_original": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "rniOxOpRvLQ",
+      "source_url": "https://www.youtube.com/watch?v=rniOxOpRvLQ",
+      "asset_layer": "media",
+      "license_original": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "checkpoint": {
+    "queries": [
+      "利嘉 會所 重建",
+      "初鹿 會所 建築",
+      "利嘉 巴拉冠 落成 2022"
+    ],
+    "existing_video_ids": [
+      "pGy2nMGEIeQ",
+      "ICAGzRlMZ2M"
+    ],
+    "new_candidate_ids": [
+      "rniOxOpRvLQ"
+    ],
+    "dedup_scope": "root and targeted GitHub search; historical exhaustive scan not performed"
+  },
+  "open_questions": [
+    "利嘉會所原始圖面及完工尺寸",
+    "地方族語正字與發音",
+    "影音個別權利及嵌入",
+    "全文及圖片權利未核",
+    "全歷史去重"
+  ]
+}
