@@ -2058,10 +2058,10 @@
     "source_identifier": "272163",
     "year": "2018",
     "indigenous_term": null,
-    "text_license": null,
+    "text_license": "CC0",
     "media_license": "CC0（頁面數位物件標示）",
-    "notes": "名稱語源保留為該來源說法；未獨立核對語言學證據。",
-    "source_checked_on": "2026-12-05",
+    "notes": "名稱語源保留為該來源說法；未獨立核對語言學證據。\n2026-12-14 R219：原始典藏頁描述文字引用欄標示CC0（撰寫者邱泰嘉），數位物件引用欄同為CC0（創作者郭俊麟）；建檔國立臺東生活美學館。原文字授權欄null，現補證；文化及AI審核不變。https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_checked_on": "2026-12-14",
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
