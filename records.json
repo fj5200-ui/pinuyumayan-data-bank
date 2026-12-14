@@ -5991,5 +5991,25 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "C-TCMB-107000032063",
+    "category": "clothing",
+    "title": "卑南族織紋肩飾",
+    "institution": "國史館臺灣文獻館／文化部典藏網",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000032063&indexCode=MOCCOLLECTIONS",
+    "record_type": "museum_catalog",
+    "summary": "館藏索引描述以多色繡線及圓形貝片組成的肩飾；具體部落、身分及穿戴方式未確認。",
+    "tribes": [],
+    "source_identifier": "107000032063",
+    "year": null,
+    "indigenous_term": null,
+    "text_license": "CC BY 3.0 TW +",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "notes": "R189及R219已有獨立研究，R236直接核讀國家文化記憶庫引用欄；原始館藏頁及照片未取得。作者年代不詳，授權人文化部典藏網。不得認定為rekerekepan。文化與權利仍須審核。",
+    "source_checked_on": "2026-12-15",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
