@@ -1,0 +1,370 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R225",
+  "base_commit": "1b4373d7ab50ea0b59ee19e768c6b889ffaec276",
+  "root_baseline_sha": "67f0534e8cd74dbafe799f22b6ed99b2675973dc",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TTCITY-20230309-PAPULU-PUSONG-SPACE",
+      "category": "history",
+      "title": "布頌部落聚會所規劃設計案協調會議",
+      "institution": "臺東市公所",
+      "source_url": "https://www.taitungcity.gov.tw/news/%E7%87%9F%E9%80%A0%E9%83%A8%E8%90%BD%E5%8F%8B%E5%96%84%E7%92%B0%E5%A2%83%E5%B8%83%E9%A0%8C%E9%83%A8%E8%90%BD%E8%81%9A%E6%9C%83%E6%89%80%E8%A6%8F%E5%8A%83%E8%A8%AD%E8%A8%88%E6%A1%88",
+      "source_identifier": "TTCITY:2023-03-09:meeting-space",
+      "record_type": "official_news_research_candidate",
+      "tribes": [
+        "巴布麓"
+      ],
+      "dialect": null,
+      "period": "2023-03-08會議；2023-03-09發布",
+      "summary": "公所紀錄兩部落代表討論分設聚會空間的計畫。新建計畫對象是阿美族布頌，不是卑南族巴布麓；既有共用活動中心和傳統會所不得混同。",
+      "evidence_status": "direct_public_page_read",
+      "text_license": "公所網站開放聲明，個別適用待審",
+      "media_license": null,
+      "notes": "指定題名搜尋無結果；未全歷史逐檔去重；計畫非完工。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "epark:jiu_jie_jiao_cai_nine_level_materials:Nanwang:0",
+      "record_type": "public_audio_integrity_and_xml_pointer",
+      "dialect": "Nanwang",
+      "tribes": [],
+      "unit_type": "sentence",
+      "source_url": "https://huggingface.co/datasets/FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials/resolve/c5e3f2d27af80a75520df1645762b3a3c5ba7468/Puyuma/Nanwang_Puyuma/jiu_jie_jiao_cai_nine_level_materials_Nanwang_Puyuma_0.wav",
+      "source_revision": "c5e3f2d27af80a75520df1645762b3a3c5ba7468",
+      "xml_source": "https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Nanwang_Puyuma.xml",
+      "xml_blob_sha": "9737db22162887038d8067f60dea8dd8b7d1ecc2",
+      "xml_sentence_id": "0",
+      "original_audio_url": "https://web.klokah.tw/ninew/sound/03/01/01-B-1.mp3",
+      "xml_interval": {
+        "start": 0,
+        "end": 2.04
+      },
+      "meaning_summary": "集體問候",
+      "bytes": 66918,
+      "sha256": "5d1a5545259c9e6a4589bb3899ab56134d680e58f176de357248ddde85f76e71",
+      "http_status": 200,
+      "sample_rate": 16000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 33437,
+      "duration_seconds": 2.0898125,
+      "decoded_bytes": 66874,
+      "pcm_length_match": true,
+      "xml_duration_difference_seconds": 0.0498125,
+      "license": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_source": "https://web.klokah.tw/creativeCommons/",
+      "attribution_candidate": "原住民族語E樂園／財團法人原住民族語言研究發展基金會；FormosanBank",
+      "evidence_status": "public_source_bytes_hashed_and_pcm_decoded_xml_filename_matched",
+      "audio_observed": false,
+      "asr_performed": false,
+      "notes": "公開固定音訊版本與目前XML檔名相符；XML歷史匯入版本尚未核定。未實際聽辨、不宣稱S3個別物件匹配、不用相同id推定不同語別句子等義；未保存原始媒體。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "epark:jiu_jie_jiao_cai_nine_level_materials:Zhiben:0",
+      "record_type": "public_audio_integrity_and_xml_pointer",
+      "dialect": "Zhiben",
+      "tribes": [],
+      "unit_type": "sentence",
+      "source_url": "https://huggingface.co/datasets/FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials/resolve/c5e3f2d27af80a75520df1645762b3a3c5ba7468/Puyuma/Zhiben_Puyuma/jiu_jie_jiao_cai_nine_level_materials_Zhiben_Puyuma_0.wav",
+      "source_revision": "c5e3f2d27af80a75520df1645762b3a3c5ba7468",
+      "xml_source": "https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Zhiben_Puyuma.xml",
+      "xml_blob_sha": "ea76557c0d08cd9c450ef343fd64967f9ac610e2",
+      "xml_sentence_id": "0",
+      "original_audio_url": "https://web.klokah.tw/ninew/sound/02/01/01-B-1.mp3",
+      "xml_interval": {
+        "start": 0,
+        "end": 2.64
+      },
+      "meaning_summary": "對教師問候",
+      "bytes": 86060,
+      "sha256": "f5c03c6d811852348319a10d54fc2b16eaee1b8a05caf251166922d212b09897",
+      "http_status": 200,
+      "sample_rate": 16000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 43008,
+      "duration_seconds": 2.688,
+      "decoded_bytes": 86016,
+      "pcm_length_match": true,
+      "xml_duration_difference_seconds": 0.048,
+      "license": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_source": "https://web.klokah.tw/creativeCommons/",
+      "attribution_candidate": "原住民族語E樂園／財團法人原住民族語言研究發展基金會；FormosanBank",
+      "evidence_status": "public_source_bytes_hashed_and_pcm_decoded_xml_filename_matched",
+      "audio_observed": false,
+      "asr_performed": false,
+      "notes": "公開固定音訊版本與目前XML檔名相符；XML歷史匯入版本尚未核定。未實際聽辨、不宣稱S3個別物件匹配、不用相同id推定不同語別句子等義；未保存原始媒體。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "epark:jiu_jie_jiao_cai_nine_level_materials:Xiqun:0",
+      "record_type": "public_audio_integrity_and_xml_pointer",
+      "dialect": "Xiqun",
+      "tribes": [],
+      "unit_type": "sentence",
+      "source_url": "https://huggingface.co/datasets/FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials/resolve/c5e3f2d27af80a75520df1645762b3a3c5ba7468/Puyuma/Xiqun_Puyuma/jiu_jie_jiao_cai_nine_level_materials_Xiqun_Puyuma_0.wav",
+      "source_revision": "c5e3f2d27af80a75520df1645762b3a3c5ba7468",
+      "xml_source": "https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Xiqun_Puyuma.xml",
+      "xml_blob_sha": "2b3651d1cf5a7634200e9b360a8294d785216e4b",
+      "xml_sentence_id": "0",
+      "original_audio_url": "https://web.klokah.tw/ninew/sound/01/01/01-B-1.mp3",
+      "xml_interval": {
+        "start": 0,
+        "end": 3.22
+      },
+      "meaning_summary": "對教師問候",
+      "bytes": 102956,
+      "sha256": "a12f788357b7c1926683c08132817d5854923c1095e33e150b54a6e76bdb4945",
+      "http_status": 200,
+      "sample_rate": 16000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 51456,
+      "duration_seconds": 3.216,
+      "decoded_bytes": 102912,
+      "pcm_length_match": true,
+      "xml_duration_difference_seconds": -0.004,
+      "license": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_source": "https://web.klokah.tw/creativeCommons/",
+      "attribution_candidate": "原住民族語E樂園／財團法人原住民族語言研究發展基金會；FormosanBank",
+      "evidence_status": "public_source_bytes_hashed_and_pcm_decoded_xml_filename_matched",
+      "audio_observed": false,
+      "asr_performed": false,
+      "notes": "公開固定音訊版本與目前XML檔名相符；XML歷史匯入版本尚未核定。未實際聽辨、不宣稱S3個別物件匹配、不用相同id推定不同語別句子等義；未保存原始媒體。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-qtvyMIyQdPA",
+      "video_id": "qtvyMIyQdPA",
+      "canonical_url": "https://www.youtube.com/watch?v=qtvyMIyQdPA",
+      "source_url": "https://www.youtube.com/watch?v=qtvyMIyQdPA",
+      "title": "卑南花環與鼓 寶桑部落 | 行走TIT 第249集",
+      "channel_name": "公視新聞網",
+      "channel_url": "https://www.youtube.com/@PNNPTS",
+      "channel_id": null,
+      "published_at": "2023-04-14",
+      "checked_at": "2026-12-14T20:57:28.510522+08:00",
+      "prior_batch": "R68/R86/R201",
+      "record_type": "youtube_metadata_reverification",
+      "duration_seconds": null,
+      "tribes": [
+        "巴布麓"
+      ],
+      "dialect": null,
+      "playlist_url": null,
+      "discovery_keywords": [
+        "寶桑",
+        "巴布麓",
+        "文化空間"
+      ],
+      "metadata_access": true,
+      "http_status": 200,
+      "availability_status": "metadata_available_playback_unknown",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "公視新聞網",
+      "third_party_rights": "待查",
+      "license_status": "pending_individual_license",
+      "allowed_use": "最小公開索引及原始連結候選；未核准重製、公開發布、改作或AI使用"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-ChZXisHTu-o",
+      "video_id": "ChZXisHTu-o",
+      "canonical_url": "https://www.youtube.com/watch?v=ChZXisHTu-o",
+      "source_url": "https://www.youtube.com/watch?v=ChZXisHTu-o",
+      "title": "實現多年盼望！ 布頌部落聚會所正式動土｜每日熱點新聞｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_at": "2025-07-16",
+      "checked_at": "2026-12-14T20:58:28.372367+08:00",
+      "prior_batch": "R184",
+      "record_type": "youtube_metadata_reverification",
+      "duration_seconds": null,
+      "tribes": [
+        "巴布麓"
+      ],
+      "dialect": null,
+      "playlist_url": null,
+      "discovery_keywords": [
+        "寶桑",
+        "巴布麓",
+        "文化空間"
+      ],
+      "metadata_access": true,
+      "http_status": 200,
+      "availability_status": "metadata_available_playback_unknown",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原視新聞網 TITV News",
+      "third_party_rights": "待查",
+      "license_status": "pending_individual_license",
+      "allowed_use": "最小公開索引及原始連結候選；未核准重製、公開發布、改作或AI使用"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-272159",
+      "record_type": "catalog_rights_reverification",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272159&indexCode=Culture_Object",
+      "summary": "R68既有研究，館載地名解釋與題名拼寫分列；獨立數位物件，不與272460混同。",
+      "text_license": "CC0",
+      "media_license": "CC0",
+      "attribution": {
+        "text": "邱泰嘉",
+        "media": "郭俊麟",
+        "institution": "國立臺東生活美學館"
+      },
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-272460",
+      "record_type": "catalog_rights_reverification",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272460&indexCode=Culture_Object",
+      "text_license": "CC0",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "attribution": {
+        "text": "邱泰嘉",
+        "media": "吳光婷、陳羿如",
+        "institution": "國立臺東生活美學館"
+      },
+      "summary": "與272159同名但不同資產，既有根索引權利相符。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-ALCD-11337",
+      "record_type": "catalog_context_reverification",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=29&id=11337&race=0&search=&writer=",
+      "summary": "來源所載部落使用南王卑南語；不能推定所有影音語別。部落行政鄰界、遷移年代與不同事件分開，避免歷史資料當現況。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "TTCITY-PAPULU-20230311",
+      "record_type": "ritual_context_reverification",
+      "source_url": "https://www.taitungcity.gov.tw/news/%E5%8D%91%E5%8D%97%E6%97%8F%E5%B7%B4%E5%B8%83%E9%BA%93%E9%83%A8%E8%90%BD112%E5%B9%B4%E5%A9%A6%E5%A5%B3%E9%99%A4%E8%8D%89%E5%AE%8C%E5%B7%A5%E6%85%B6",
+      "summary": "公所3月13日發布3月11日巴布麓婦女除草完工慶紀錄，歷史活動不推定今年日期。",
+      "text_license": "公所網站開放聲明，個別適用待審",
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "TTCITY-PUSONG-20250702",
+      "record_type": "event_context_reverification",
+      "source_url": "https://www.taitungcity.gov.tw/news/%E5%B8%83%E9%A0%8C%E9%83%A8%E8%90%BD%E9%9B%86%E6%9C%83%E6%89%80%E5%8B%95%E5%9C%9F%E5%95%9F%E5%BB%BA%E3%80%80%E9%96%8B%E5%95%9F%E9%83%A8%E8%90%BD%E6%96%87%E5%8C%96%E7%A9%BA%E9%96%93%E6%96%B0%E7%AF%87%E7%AB%A02025070214",
+      "summary": "2025年動土公告證明計畫對象為阿美族布頌，不能推定完工或當代使用狀態。",
+      "text_license": "公所網站開放聲明，個別適用待審",
+      "media_license": null
+    }
+  ],
+  "rights_evidence": [
+    {
+      "source": "https://www.taitungcity.gov.tw/page/%E6%94%BF%E5%BA%9C%E7%B6%B2%E7%AB%99%E8%B3%87%E6%96%99%E9%96%8B%E6%94%BE%E5%AE%A3%E5%91%8A",
+      "classification": "網站資料開放聲明；原頁未直接標示OGDL精確版本，不自行指定CC或OGDL版本",
+      "notes": "署名、第三方、個別影音與肖像另審。"
+    },
+    {
+      "source": "https://web.klokah.tw/creativeCommons/",
+      "classification": "CC BY-NC-SA 4.0；原頁有例外類型"
+    },
+    {
+      "source": "https://huggingface.co/datasets/FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials",
+      "classification": "CC BY-NC-SA 4.0；AI用途附加條款 https://github.com/FormosanBank/FormosanBank/blob/main/AI-USE-ADDENDUM.md"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "四語別音文對應",
+      "finding": "南王0號為集體問候，知本及西群0號為教師問候；序號不能直接作跨語別等義鍵。原始XML的0號錄音各自指向獨立音檔。"
+    },
+    {
+      "topic": "錄音時長",
+      "finding": "南王、知本WAV比XML所載時長多約50、48毫秒；西群約少4毫秒。保留兩數，未確認轉檔或版本差異，不一律視為四捨五入，也不能推定詞界。"
+    },
+    {
+      "topic": "文化空間",
+      "finding": "布頌與巴布麓是不同族群的部落。區別共用活動中心、布頌新建聚會所與巴布麓歷史成年會所。"
+    },
+    {
+      "topic": "同名典藏",
+      "finding": "272159與272460分開保存；前者R68既有研究候選，根索引尚無該ID，建議符合schema後同步而非重複計為新文化事實。"
+    }
+  ],
+  "checkpoint": {
+    "youtube_candidates_new": 0,
+    "youtube_existing_dedup": 3,
+    "youtube_metadata_reverified": 2,
+    "youtube_existing_unverified_this_round": [
+      "XajqPXdNIuA"
+    ],
+    "youtube_individual_license_pending": 3,
+    "youtube_full_history_dedup": false,
+    "public_audio_new_verified": 3,
+    "source_query_keywords": [
+      "寶桑 巴布麓 文化空間",
+      "布頌 巴布麓 聚會所",
+      "寶桑 花環 鼓",
+      "2026年祭"
+    ],
+    "last_research_batch": "R224"
+  },
+  "open_questions": [
+    "個別S3物件與新增三筆公開音訊匹配；未核驗儲存物件內容。",
+    "現行正字、實際聽辨、句內詞界及ASR研究權限，XML匯入版本。",
+    "部落2026年逐日年祭公告未取得；12月12日卡大地布公開搜尋索引為準備活動，原始頁直接讀取失敗。",
+    "兩部影音已複驗metadata但未核定授權、嵌入、播放。",
+    "原始館藏圖片文化及再利用權利仍待審。"
+  ]
+}
