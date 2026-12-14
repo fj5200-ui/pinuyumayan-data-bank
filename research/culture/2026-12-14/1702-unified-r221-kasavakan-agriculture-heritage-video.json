@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R221",
+  "base_commit": "07ecee15528c667eb5f77f90f15b2fb46f345ff9",
+  "root_baseline_sha": "67f0534e8cd74dbafe799f22b6ed99b2675973dc",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-SUBJECT-129",
+      "category": "history",
+      "title": "射馬干部落",
+      "institution": "國家文化記憶庫專案推動中心／財團法人東台灣研究會文化藝術基金會",
+      "source_url": "https://tcmb.culture.tw/zh-tw/subject/129",
+      "source_identifier": "subject/129",
+      "record_type": "curated_topic_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2022-09-19編輯；1935及1980年代歷史敘述",
+      "context": "聚落與產業變遷",
+      "summary": "主題頁記錄建東舊社的殖民期農業實驗背景及1980年代作物轉型，後者與2018年部落典藏272163相符。主題頁不是單一原始媒體，不能推定其收錄資產具統一授權。",
+      "evidence_status": "source_page_read_related_catalog_crosschecked_partial_dedup",
+      "text_license": null,
+      "media_license": null,
+      "notes": "兩來源可能共享地方歷史資料，不視為完全獨立田野互證；保留土地及產業史，未收錄操作性或敏感內容。",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=272163&indexCode=Culture_Object"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-RezwD1YU1nc",
+      "category": "songs",
+      "title": "2010年卑南族聯合豐年祭 ｜神鹿與公主｜建和部落｜射馬干部落",
+      "institution": "Marty（YouTube發布者）",
+      "source_url": "https://www.youtube.com/watch?v=RezwD1YU1nc",
+      "source_identifier": "RezwD1YU1nc",
+      "record_type": "youtube_metadata_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2010年（題名標示，實際活動日期待查）",
+      "context": "公開展演候選，非直接祭儀實證",
+      "summary": "題名標示建和部落2010年聯合活動神鹿與公主展演。未觀看或聽辨，不能判定舞步、服飾、歌曲版本、語別或是否為傳統祭儀。",
+      "evidence_status": "metadata_verified_partial_dedup",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "RezwD1YU1nc",
+      "canonical_url": "https://www.youtube.com/watch?v=RezwD1YU1nc",
+      "channel_name": "Marty",
+      "channel_url": "https://www.youtube.com/@marty089",
+      "channel_id": null,
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "射馬干",
+        "卑南族",
+        "歌謠",
+        "建和"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "discovery_reference": "https://pinuyumayan.tw/collections/song-youtube-rezwd1yu1nc",
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-14T17:01:32+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": null,
+      "third_party_rights": "歌舞、影像、音樂、肖像及傳統智慧創作權利待查",
+      "license_status": "pending",
+      "allowed_use": "最小公開研究索引與來源連結；未核准嵌入、重製、改作、商用、再發布或訓練",
+      "notes": "已存在公開平台目錄；研究庫根索引、兩份既有影音清冊及指定GitHub搜尋未命中；尚未全歷史逐檔比對，不宣稱首次發現。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "第1652期",
+      "source_url": "https://newsletter.sinica.edu.tw/reviews/file/file/144/14445.pdf",
+      "summary": "重新目視第2、3頁，驗證R03及R170既有領屬差異；泰安地方變體在處所句的後置屬格可涵蓋一般名詞，作者所列被動句則不允許後置。不可視為全部西群、建和或南王通用。",
+      "evidence_status": "pages_2_3_visual_recheck_page_1_text_only",
+      "notes": "第1頁截圖失敗。既有來源補證，未保存完整例句或PDF。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "514976",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514976&indexCode=Culture_Object",
+      "summary": "建和糯米飯詞形及日常飲食與文化場合關聯；R162既有來源，原頁確認2019年4月8日訪談及分層權利。",
+      "evidence_status": "source_page_read_existing_R162"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "568056",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568056&indexCode=Culture_Invisible",
+      "summary": "記錄1973年洪水後形成的跨族群地方信仰活動，勿泛稱為全體卑南族古老祭儀。R103既有來源。",
+      "evidence_status": "source_page_read_existing_R103"
+    }
+  ],
+  "lexeme_evidence": [
+    {
+      "form": "kinavulas",
+      "dialect": "建和（來源明示）",
+      "meaning": "糯米飯",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514976&indexCode=Culture_Object",
+      "evidence_status": "existing_text_rechecked",
+      "audio_observed": false
+    },
+    {
+      "form": "-lri",
+      "dialect": "南王、知本、泰安（文獻地方分類）",
+      "meaning": "後置單數領屬形式之一，適用範圍依語別與句法",
+      "source_url": "https://newsletter.sinica.edu.tw/reviews/file/file/144/14445.pdf",
+      "evidence_status": "existing_pdf_visual_rechecked",
+      "audio_observed": false
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://tcmb.culture.tw/zh-tw/subject/129",
+      "asset": "主題編輯文字",
+      "original_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution_candidate": null,
+      "evidence_status": "source_page_read_individual_rights_required"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://www.youtube.com/watch?v=RezwD1YU1nc",
+      "asset": "影片",
+      "original_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution_candidate": null,
+      "evidence_status": "metadata_only"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://newsletter.sinica.edu.tw/reviews/file/file/144/14445.pdf",
+      "asset": "文章文字及例句",
+      "original_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution_candidate": "鄧芳青",
+      "evidence_status": "pdf_read_reuse_pending"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514976&indexCode=Culture_Object",
+      "asset": "描述文字",
+      "original_label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "卓幸君；財團法人東台灣研究會文化藝術基金會",
+      "evidence_status": "original_page_citation"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514976&indexCode=Culture_Object",
+      "asset": "數位照片",
+      "original_label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "古阿花Sangpuy Kadangilran；財團法人東台灣研究會文化藝術基金會",
+      "evidence_status": "original_page_citation"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568056&indexCode=Culture_Invisible",
+      "asset": "描述文字",
+      "original_label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "卓幸君；財團法人東台灣研究會文化藝術基金會",
+      "evidence_status": "original_page_citation"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568056&indexCode=Culture_Invisible",
+      "asset": "數位物件",
+      "original_label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "財團法人東台灣研究會文化藝術基金會",
+      "evidence_status": "original_page_citation"
+    }
+  ],
+  "dedup_checkpoint": {
+    "query": [
+      "subject/129",
+      "RezwD1YU1nc",
+      "14445.pdf",
+      "514976",
+      "568056",
+      "CuJbS92psQc",
+      "XajqPXdNIuA"
+    ],
+    "historical_video_inventory_blobs": [
+      "91dd8873f0f6e2f7272ec83866c91528eefe9e41",
+      "69211e3dc1d7ce081d2290a6130c7165fa1270e3"
+    ],
+    "new_video_matches": 0,
+    "root_target_matches": 0,
+    "full_history_rechecked": false,
+    "existing_videos": [
+      "CuJbS92psQc",
+      "XajqPXdNIuA"
+    ]
+  },
+  "corrections": [
+    "射馬干與建和是本來源對同一部落的名稱，不當作兩部落或西群語別。",
+    "公開平台收錄不代表獨立研究庫已收錄或個別影片取得授權。",
+    "泰安領屬構式有句型限制，不能套用全部西群。"
+  ],
+  "open_questions": [
+    "候選全歷史逐檔去重",
+    "影片實際上傳日期、時長、文化及再利用權利",
+    "主題頁個別素材授權",
+    "真人音訊合法分析及音文對照"
+  ]
+}
