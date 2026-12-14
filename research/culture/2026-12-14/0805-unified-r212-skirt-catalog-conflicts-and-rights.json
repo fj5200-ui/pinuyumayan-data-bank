@@ -68,8 +68,24 @@
       "record_type": "museum_catalog_candidate",
       "context": "館載服飾系統偏南王，語別及穿著者身分未核",
       "summary": "伍貴枝製作；144.6×69.8cm，兩片深藍印花布中央接縫、兩側淺藍布。館載內外裙開口相反；保存原詞形lrabitdrababayan。",
-      "evidence_status": "catalog_page_read_image_not_observed",
-      "notes": "L22–35；原頁未見個別授權。不能將館藏地名等同語別。"
+      "evidence_status": "catalog_page_read_single_photo_observed",
+      "notes": "L22–35；館方公開藏品照片已實際目視，深藍底白色花形與方格、兩側亮藍長布；單幅照片不足以確認完整繫帶、背面或穿戴次序。未下載保存；原頁未見個別授權。不能將館藏地名等同語別。",
+      "visual_evidence": {
+        "source_url": "https://www.museum.org.tw/uploads/collections_files/202209201030464956.jpg",
+        "visual_observed": true,
+        "source_checked_on": "2026-12-14",
+        "asset_saved": false,
+        "observed_features": [
+          "深藍方格印花",
+          "白花及枝葉",
+          "兩側亮藍布條"
+        ],
+        "not_observed": [
+          "實穿",
+          "背面",
+          "繫帶固定方式"
+        ]
+      }
     },
     {
       "publication_status": "review_required",
@@ -541,7 +557,8 @@
       "license_uri": null,
       "badge_source_uri": null,
       "publication_status": "review_required",
-      "ai_training_status": "not_cleared"
+      "ai_training_status": "not_cleared",
+      "evidence": "館方公開圖像已目視；沒有個別授權證據，不重製或發布"
     },
     {
       "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=509872&indexCode=Culture_Event",
