@@ -1,0 +1,377 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R217",
+  "base_commit": "157a0a64921266713b51d84893e2f3c8dc1cc238",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "id": "H-R217-TACP-1332",
+      "category": "history",
+      "title": "娜麓灣樂舞劇團115年6月13日《Saliyaliyan─印象Kasavakan》臺東建和部落巡演",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_url": "https://www.tacp.gov.tw/news/latest/1332",
+      "source_identifier": "TACP-1332",
+      "record_type": "institutional_public_reference",
+      "period": "2026-06-13",
+      "context": "當代文化展演與文化教育",
+      "summary": "公告記載2025年首演作品預定在2026年6月13日回到建和多功能聚會所展演；以地方文化及青年教育為創作背景。",
+      "evidence_status": "source_page_read",
+      "text_license": "OGDL 1.0（機關自有網站公告文字；依網站開放宣告，個別例外及第三方權利另核）",
+      "media_license": null,
+      "notes": "權利依據 https://www.tacp.gov.tw/open-data；海報、照片、節目單、音樂、舞蹈與演出未獨立清權。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "id": "H-R217-IPCF-188906",
+      "category": "history",
+      "title": "製作Kasavakan樂舞展 娜麓灣樂舞劇團首演",
+      "institution": "原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/188906",
+      "source_identifier": "IPCF-188906",
+      "record_type": "institutional_public_reference",
+      "period": "2025-11-22",
+      "context": "當代文化展演與文化教育",
+      "summary": "原視報導證實2025年11月22日首演，作品由部落文化田野素材發展成當代舞臺表演。",
+      "evidence_status": "source_page_read",
+      "text_license": null,
+      "media_license": null,
+      "notes": "原頁署名 Nabu（孫俊憲）；頁尾版權所有，僅索引及原創短摘要。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "id": "H-R217-IPCF-204236",
+      "category": "history",
+      "title": "娜麓灣劇團返鄉巡演 部落公演綻放生命力",
+      "institution": "原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/204236",
+      "source_identifier": "IPCF-204236",
+      "record_type": "institutional_public_reference",
+      "period": "2026-06-13",
+      "context": "當代文化展演與文化教育",
+      "summary": "2026年6月14日報導確認前一晚建和部落多功能聚會所的返鄉演出已舉行，與官方事前公告形成事件日期交叉佐證。",
+      "evidence_status": "source_page_read",
+      "text_license": null,
+      "media_license": null,
+      "notes": "原頁署名 Bunkiatr Katatrepan（陸浩銘）；頁尾版權所有，未證實與YouTube相同剪輯。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "id": "YT-OCdenIE3ssU",
+      "category": "history",
+      "record_type": "youtube_index",
+      "video_id": "OCdenIE3ssU",
+      "source_identifier": "OCdenIE3ssU",
+      "canonical_url": "https://www.youtube.com/watch?v=OCdenIE3ssU",
+      "source_url": "https://www.youtube.com/watch?v=OCdenIE3ssU",
+      "title": "【kai試英雄之kivavange】建和卑南語｜Palakuwan巴拉冠文化｜EP26",
+      "institution": "原視 TITV+",
+      "channel_name": "原視 TITV+",
+      "channel_url": null,
+      "channel_id": null,
+      "published_at": "2023-09-29",
+      "duration_seconds": null,
+      "period": "2023",
+      "context": "當代文化教育／展演",
+      "summary": "節目索引標明以建和卑南語介紹男性會所文化，屬語言教育候選；未播放確認語別或內容。",
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "Kasavakan",
+        "巴拉冠",
+        "Saliyaliyan"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "metadata_access": false,
+      "metadata_checked_at": "2026-12-14T13:01:36+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "availability": null,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視 TITV+",
+      "third_party_rights": "not_cleared",
+      "cultural_rights": "review_required",
+      "allowed_use": "public reference link only, subject to source availability",
+      "evidence_status": "public_search_index_only",
+      "notes": "公開搜尋索引；Z1 HTTP 401，未繞過。節目所稱年齡與進入資格不可推廣至各部落。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "id": "YT-IUEQwuuYhP0",
+      "category": "history",
+      "record_type": "youtube_index",
+      "video_id": "IUEQwuuYhP0",
+      "source_identifier": "IUEQwuuYhP0",
+      "canonical_url": "https://www.youtube.com/watch?v=IUEQwuuYhP0",
+      "source_url": "https://www.youtube.com/watch?v=IUEQwuuYhP0",
+      "title": "娜麓灣樂舞劇團2025年新樂舞製作《Saliyaliyan－印象Kasavakan》正式預告",
+      "institution": "娜麓灣樂舞劇團",
+      "channel_name": "娜麓灣樂舞劇團",
+      "channel_url": "https://www.youtube.com/@%E5%A8%9C%E9%BA%93%E7%81%A3%E6%A8%82%E8%88%9E%E5%8A%87%E5%9C%98",
+      "channel_id": null,
+      "published_at": "2025-11-19",
+      "duration_seconds": null,
+      "period": "2025",
+      "context": "當代文化教育／展演",
+      "summary": "劇團預告為當代創作而非原始祭儀紀錄；與首演新聞及後續巡演公告建立作品關聯。",
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "Kasavakan",
+        "巴拉冠",
+        "Saliyaliyan"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://news.ipcf.org.tw/188906",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-14T13:01:36+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "availability": null,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "娜麓灣樂舞劇團",
+      "third_party_rights": "not_cleared",
+      "cultural_rights": "review_required",
+      "allowed_use": "public reference link only, subject to source availability",
+      "evidence_status": "metadata_verified",
+      "notes": "HTTP 200；相關機構頁不是相同影音或授權證明。原始來源描述的人名拼寫仍待核對。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "id": "YT-tZnyrNA7EHo",
+      "category": "history",
+      "record_type": "youtube_index",
+      "video_id": "tZnyrNA7EHo",
+      "source_identifier": "tZnyrNA7EHo",
+      "canonical_url": "https://www.youtube.com/watch?v=tZnyrNA7EHo",
+      "source_url": "https://www.youtube.com/watch?v=tZnyrNA7EHo",
+      "title": "娜麓灣劇團返鄉巡演 部落公演綻放生命力｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_at": "2026-06-18",
+      "duration_seconds": null,
+      "period": "2026",
+      "context": "當代文化教育／展演",
+      "summary": "返鄉巡演新聞候選；事件日6月13日、原視中文新聞6月14日、此YouTube索引6月18日分別記錄。",
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "Kasavakan",
+        "巴拉冠",
+        "Saliyaliyan"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://news.ipcf.org.tw/204236",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-14T13:02:34+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "availability": null,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News",
+      "third_party_rights": "not_cleared",
+      "cultural_rights": "review_required",
+      "allowed_use": "public reference link only, subject to source availability",
+      "evidence_status": "metadata_verified",
+      "notes": "HTTP 200；相關原視文章與影片未確認為相同剪輯。"
+    }
+  ],
+  "supplementary_research": [
+    {
+      "existing_record_id": "R-NTUGITL-PINASKI-20260416",
+      "source_url": "https://gitl.ntu.edu.tw/%E3%80%90%E5%B0%88%E9%A1%8C%E6%BC%94%E8%AC%9B%EF%BC%9A%E8%B3%B4%E9%9D%88%E6%81%A9__%E5%8F%B0%E6%9D%B1%E5%8D%91%E5%8D%97%E6%97%8F%E4%B8%8B%E8%B3%93%E6%9C%97pinaski%E9%83%A8%E8%90%BD/",
+      "source_checked_on": "2026-12-14",
+      "lecture_date": "2026-04-16",
+      "article_date": "2026-06-16",
+      "evidence_status": "source_page_read",
+      "summary": "講座報告記載下賓朗少年養成具有地方性的階級名稱；會所稱呼及建築的歷史性使用方式不可直接套用南王、知本的分類。只保存最小詞形索引，不保存祭詞、祭儀流程或限制知識。",
+      "lexemes": [
+        {
+          "form": "balaguwan",
+          "gloss": "該講座文中指少年會所；與其他來源常將巴拉冠指成人會所的用法分開待核"
+        },
+        {
+          "form": "malalakan",
+          "gloss": "少年階級名稱之一"
+        },
+        {
+          "form": "ngauanguwai",
+          "gloss": "少年階級名稱之一"
+        },
+        {
+          "form": "ripatukan",
+          "gloss": "少年階級名稱之一"
+        },
+        {
+          "form": "maradawan",
+          "gloss": "具領導角色的少年階級"
+        }
+      ],
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "existing_record_id": "H-TCMB-272055",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272055&indexCode=Culture_Object",
+      "summary": "重新核對描述及數位物件兩個獨立CC0標示。",
+      "source_checked_on": "2026-12-14",
+      "text_license": "CC0",
+      "media_license": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "text_credit": "劉莒安",
+      "media_credit": "郭俊麟",
+      "institution": "國立臺東生活美學館",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "當代展演與原始文化證據",
+      "note": "首演、預告、返鄉演出與新聞剪輯分開保存；不能用舞臺服飾、歌謠改編、舞蹈或神話詮釋直接替代傳統文化證據。"
+    }
+  ],
+  "open_questions": [
+    "各影片原始授權、嵌入、實際語別及時間碼待查。",
+    "官方公告文字開放政策不延伸至海報、影音或傳統智慧創作。",
+    "下賓朗會所詞義、階級名稱與現行官方正字需地方人工核定。",
+    "全歷史研究JSON逐檔去重未完成；獨立批次保存，不寫根索引。"
+  ],
+  "dedup": {
+    "method": "main records.json精確字串檢查與GitHub搜尋Video ID、作品名、頁面識別碼；無命中仍僅候選",
+    "root_matches": [],
+    "existing_rechecks": [
+      "R-NTUGITL-PINASKI-20260416",
+      "H-TCMB-272055"
+    ],
+    "query_checkpoint": {
+      "keywords": [
+        "建和 會所",
+        "Kasavakan Saliyaliyan",
+        "下賓朗 少年會所"
+      ],
+      "checked_on": "2026-12-14"
+    }
+  },
+  "rights_audit": [
+    {
+      "asset": "TACP-1332文字",
+      "status": "OGDL 1.0 conditional",
+      "evidence": "https://www.tacp.gov.tw/open-data",
+      "license_uri": "https://data.gov.tw/license"
+    },
+    {
+      "asset": "TACP-1332海報／照片（尚未逐圖辨別）",
+      "status": "pending"
+    },
+    {
+      "asset": "IPCF-188906文字",
+      "status": "copyright_notice_no_reuse_permission"
+    },
+    {
+      "asset": "IPCF-204236文字",
+      "status": "copyright_notice_no_reuse_permission"
+    },
+    {
+      "asset": "OCdenIE3ssU",
+      "status": "pending"
+    },
+    {
+      "asset": "IUEQwuuYhP0",
+      "status": "pending"
+    },
+    {
+      "asset": "tZnyrNA7EHo",
+      "status": "pending"
+    },
+    {
+      "asset": "TCMB-272055文字",
+      "status": "CC0 recheck"
+    },
+    {
+      "asset": "TCMB-272055數位物件",
+      "status": "CC0 recheck"
+    },
+    {
+      "asset": "NTUGITL演講文章",
+      "status": "pending"
+    }
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
