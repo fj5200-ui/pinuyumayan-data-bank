@@ -5969,5 +5969,27 @@
     "status": "source_verified",
     "publication_status": "review_required",
     "ai_training_status": "not_cleared"
+  },
+  {
+    "id": "H-TCMB-272159",
+    "category": "history",
+    "title": "巴布麓部落（Papulu）",
+    "institution": "國立臺東生活美學館（國家文化記憶庫）",
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272159&indexCode=Culture_Object",
+    "record_type": "local_history_catalog",
+    "summary": "館藏地名來源條目保留Papulu、Pabulu及跨語言地名解釋；詞源、正字與部落邊界仍待核定。",
+    "tribes": [
+      "巴布麓"
+    ],
+    "source_identifier": "272159",
+    "year": "2018-06-01",
+    "indigenous_term": "Papulu（館載題名）；Pabulu（描述）",
+    "text_license": "CC0（描述文字）",
+    "media_license": "CC0（數位物件）",
+    "notes": "R68既有獨立研究來源，本輪核讀原頁補同步根索引；撰寫者邱泰嘉、創作者郭俊麟、建檔單位國立臺東生活美學館。與272460同名但為不同來源物件，權利不得互套。僅索引，未核定圖片內容、文化公開與AI訓練。授權 https://creativecommons.org/publicdomain/zero/1.0/ ；官方標章 https://wiki.creativecommons.org/wiki/CC_markers",
+    "source_checked_on": "2026-12-14",
+    "status": "source_verified",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
   }
 ]
