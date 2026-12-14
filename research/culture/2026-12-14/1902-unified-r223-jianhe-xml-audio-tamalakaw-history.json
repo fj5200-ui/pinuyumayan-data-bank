@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R223",
+  "base_commit": "95e925a5fd398df7f589c832808320b18dc2cf38",
+  "root_baseline_sha": "67f0534e8cd74dbafe799f22b6ed99b2675973dc",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-Id1hINxwO8o",
+      "category": "history",
+      "record_type": "youtube_research_candidate",
+      "source_identifier": "Id1hINxwO8o",
+      "video_id": "Id1hINxwO8o",
+      "title": "巴代寫大巴六九歷史 培訓解說員",
+      "institution": "原住民族文化事業基金會",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "source_url": "https://www.youtube.com/watch?v=Id1hINxwO8o",
+      "canonical_url": "https://www.youtube.com/watch?v=Id1hINxwO8o",
+      "published_at": "2013-01-20",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "大巴六九",
+        "泰安",
+        "部落文化"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "tribes": [
+        "大巴六九"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "公開發布描述；實際內容待核",
+      "summary": "新聞發布說明記載部落以自身文史研究培養文化解說人員，反映地方知識傳承與自我詮釋。",
+      "evidence_status": "publisher_search_and_oembed_metadata_verified",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "rights_holder": null,
+      "attribution_candidate": "原住民族文化事業基金會",
+      "third_party_rights": "音樂、影像、肖像及部落文化權利待查",
+      "license_status": "pending",
+      "allowed_use": "最小研究索引及原始連結",
+      "notes": "根索引與指定ID搜尋無命中；未完成歷史全庫逐檔去重。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-6mDMtIb3DmM",
+      "category": "history",
+      "record_type": "youtube_research_candidate",
+      "source_identifier": "6mDMtIb3DmM",
+      "video_id": "6mDMtIb3DmM",
+      "title": "大巴六九／泰安村／豐年祭／婦女會（上傳題名關鍵詞）",
+      "institution": "朱道祥-拉馬耀",
+      "channel_name": "朱道祥-拉馬耀",
+      "channel_id": null,
+      "channel_url": null,
+      "source_url": "https://www.youtube.com/watch?v=6mDMtIb3DmM",
+      "canonical_url": "https://www.youtube.com/watch?v=6mDMtIb3DmM",
+      "published_at": "2026-02-04",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "大巴六九",
+        "泰安",
+        "部落文化"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "公開發布描述；實際內容待核",
+      "summary": "題名指涉地方婦女舞蹈展演，但描述包含不同族群的音樂舞蹈標籤，不能確定演出者、曲目、語別及祭儀屬性。活動日期未知。",
+      "evidence_status": "publisher_search_index_only",
+      "metadata_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "rights_holder": null,
+      "attribution_candidate": "朱道祥-拉馬耀",
+      "third_party_rights": "音樂、影像、肖像及部落文化權利待查",
+      "license_status": "pending",
+      "allowed_use": "最小研究索引及原始連結",
+      "notes": "根索引與指定ID搜尋無命中；未完成歷史全庫逐檔去重。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "epark:jiu_jie_jiao_cai_nine_level_materials:Jianhe",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Jianhe_Puyuma.xml",
+      "record_type": "public_xml_audio_reference_crosscheck",
+      "xml_blob": "565b507d36ff866ac6832754f7868777a575aa2b",
+      "xml_ref": "main (blob fixed; historical XML commit not established)",
+      "dialect": "Jianhe",
+      "license": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "original_rights_notice": "https://web.klokah.tw/creativeCommons/",
+      "attribution": "原住民族語E樂園／財團法人原住民族語言研究發展基金會；FormosanBank",
+      "public_audio_references": [
+        {
+          "file": "jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0-1.wav",
+          "xml_node": "S[id=0]/W[id=0-1]/AUDIO",
+          "start": 0,
+          "end": 2.59,
+          "unit_type": "word"
+        },
+        {
+          "file": "jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0.wav",
+          "xml_node": "S[id=0]/AUDIO",
+          "start": 0,
+          "end": 6.6,
+          "unit_type": "sentence"
+        }
+      ],
+      "summary": "公開XML表頭權利、語別及個別AUDIO檔名與公開來源索引比對；時間是各自錄音區間而非句內強制對齊。未取得音訊、未核對歷史XML版本及實際發音。",
+      "evidence_status": "public_xml_header_and_audio_reference_verified"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "epark:xue_xi_ci_biao_learning_vocabulary:Jianhe",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml",
+      "record_type": "public_xml_audio_reference_crosscheck",
+      "xml_blob": "dd3e4d72e13ba0a772e2dfe260694ff4b5110b2e",
+      "xml_ref": "main (blob fixed; historical XML commit not established)",
+      "dialect": "Jianhe",
+      "license": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "original_rights_notice": "https://web.klokah.tw/creativeCommons/",
+      "attribution": "原住民族語E樂園／財團法人原住民族語言研究發展基金會；FormosanBank",
+      "public_audio_references": [
+        {
+          "file": "xue_xi_ci_biao_learning_vocabulary_Jianhe_Puyuma_0.wav",
+          "xml_node": "S[id=0]/AUDIO",
+          "start": 0,
+          "end": 0.99,
+          "unit_type": "dictionary_entry"
+        }
+      ],
+      "summary": "公開XML表頭權利、語別及個別AUDIO檔名與公開來源索引比對；時間是各自錄音區間而非句內強制對齊。未取得音訊、未核對歷史XML版本及實際發音。",
+      "evidence_status": "public_xml_header_and_audio_reference_verified"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "epark-recording-granularity",
+      "source_url": "https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/ePark/README.md",
+      "summary": "上游指出九階教材單詞與整句為分別錄製，非從整句切出；個別單詞錄音仍可能與文本不符。研究須將獨立錄音與句內對齊分欄。原始網站授權聲明另列排除項目。",
+      "related_sources": [
+        "https://web.klokah.tw/creativeCommons/"
+      ],
+      "evidence_status": "upstream_documentation_verified"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "11353",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=11353&race=0&search=Be&writer=",
+      "summary": "既有大巴六九民族事典補證：1936年前後遷居並建成人會所；1945年會所改作倉庫；2003年重建成人會所及祖靈屋；2013年部落名稱登記。起源不同說法保留。",
+      "place_name_forms": [
+        "Alisulay",
+        "Sanunung",
+        "Kandandas",
+        "Turatrunaw",
+        "Duladulaw",
+        "Gazazas"
+      ],
+      "evidence_status": "existing_source_text_rechecked"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "272057",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272057&indexCode=Culture_Object",
+      "summary": "同名典藏272057與272364為不同數位物件；前者文字及媒體皆CC0，後者媒體另有非商業限制。272057原文有光緒二年與1894年對應矛盾，暫不採其年代為確證。",
+      "evidence_status": "existing_source_rights_rechecked"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "建和九階教材XML",
+      "label": "CC BY-NC-SA 4.0",
+      "source": "https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/ePark/XML/jiu_jie_jiao_cai_nine_level_materials/Puyuma/Jianhe_Puyuma.xml"
+    },
+    {
+      "asset": "建和學習詞表XML",
+      "label": "CC BY-NC-SA 4.0",
+      "source": "https://github.com/FormosanBank/FormosanBank/blob/main/Corpora/ePark/XML/xue_xi_ci_biao_learning_vocabulary/Puyuma/Jianhe_Puyuma.xml"
+    },
+    {
+      "asset": "272057文字",
+      "label": "CC0",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=272057&indexCode=Culture_Object"
+    },
+    {
+      "asset": "272057數位物件",
+      "label": "CC0",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=272057&indexCode=Culture_Object"
+    },
+    {
+      "asset": "11353文字",
+      "label": null,
+      "source": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=11353&race=0&search=Be&writer="
+    },
+    {
+      "asset": "Id1hINxwO8o",
+      "label": null,
+      "source": "https://www.youtube.com/watch?v=Id1hINxwO8o"
+    },
+    {
+      "asset": "6mDMtIb3DmM",
+      "label": null,
+      "source": "https://www.youtube.com/watch?v=6mDMtIb3DmM"
+    }
+  ],
+  "corrections": [
+    "九階教材單詞錄音不是整句音檔切片；XML時間不能直接用作逐字高亮。",
+    "272057紀年矛盾待原始歷史文獻查證。"
+  ],
+  "open_questions": [
+    "個別音檔實際取得、雜湊、解碼、聽辨、文化同意及歷史XML對應仍待核。",
+    "影片個別權利及嵌入狀態未確認；第二筆僅搜尋索引。",
+    "未取得2026各部落正式逐日年祭公告。",
+    "全歷史研究去重未完成。"
+  ],
+  "checkpoint": {
+    "youtube_queries": [
+      "卑南族 泰安 大巴六九 部落 工藝 祭儀",
+      "大巴六九 部落 巴代 歷史 解說員"
+    ],
+    "search_candidate_ids": [
+      "Id1hINxwO8o",
+      "6mDMtIb3DmM"
+    ],
+    "related_existing_ids": [
+      "CYQ2QAbBVmY",
+      "zSAiCa1-57U"
+    ],
+    "metadata_checked_ids": [
+      "Id1hINxwO8o"
+    ],
+    "api_used": false
+  }
+}
