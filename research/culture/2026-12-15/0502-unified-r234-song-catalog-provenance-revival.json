@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R234",
+  "root_baseline_sha": "79a57923635ad17560ab641a6892b765beafe941",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0904165",
+      "category": "songs",
+      "title": "卑南鄉賓朗村卑南族年祭歌舞",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/a946b3e279c4cd612ebf4e9eaf2c7895",
+      "source_identifier": "M0904165",
+      "record_type": "audio_catalog_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "年祭歌舞",
+      "summary": "公開館藏索引記載獵後返村集體歌舞，呂炳川錄音、明立國主持數位化計畫。題名為賓朗村，採集地欄為南王里，實際部落及語別保留待查。",
+      "evidence_status": "cached public catalog metadata; direct page human verification required; distinct linked catalog from M0904166",
+      "notes": "根索引同題名已收M0904166，M0904165識別碼與網址搜尋無命中；不能證明不同音源或全歷史無重複。未取得音訊或授權。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0904166-R234",
+      "source_identifier": "M0904166",
+      "source_url": "https://openmuseum.tw/muse/digi_object/1b70576bed7fd4462bb4c5c8be0553da",
+      "summary": "原始館藏頁重新核讀，明列Temiratiraw及歌舞節奏互動，並以相關藏品連結指向M0904165網址；同名不同ID仍可能為相關音源，兩筆均有題名與採集地不一致。",
+      "evidence_status": "catalog page read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S002-R234",
+      "source_identifier": "dacm201401_sr08",
+      "source_url": "https://openmuseum.tw/muse/digi_object/b53f595a20dab8890cce95d31d270f55",
+      "summary": "1967-06-11至17於四維里及初鹿村採集之盤帶，館載十項曲目；提供者為德國波昂東亞研究院。仍為單一載體索引而非十個已驗證錄音。",
+      "evidence_status": "catalog page read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0907617-R234",
+      "source_identifier": "M0907617",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/41a14add272d9b045ae9b7b66ee1a5c6",
+      "summary": "館載puvati為填詞；semasasenay與uwalakanay分別置於歌與舞的語境。建和部落老人會演唱，知本及建和為採集地標引，實際詞形語別與構詞待核。",
+      "evidence_status": "catalog page read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-ALCD-9948-R234",
+      "source_identifier": "9948",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=31&id=9948&race=0&search=&writer=",
+      "summary": "賴靈恩事典區分semenay（唱歌）與senay（歌謠），並區分特定資格情境的專屬祭歌與一般歌謠。不可將通用詞義視為所有祭歌的公開使用許可。",
+      "evidence_status": "article page read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-IPCF-revival-R234",
+      "source_url": "https://news.ipcf.org.tw/195746",
+      "related_sources": [
+        "https://news.ipcf.org.tw/173109",
+        "https://news.ipcf.org.tw/186684"
+      ],
+      "summary": "原視2025-07-10及2026-02-17報導確認五部落合作與館藏選曲。後者區分歷史錄音、現代新填實詞、命名及採譜。成果音樂會日期2025-10-26，不等於報導日期。330為報導所述館藏範圍，不是本庫核定單曲數。",
+      "evidence_status": "two publisher pages read; concert report search index"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-gaHbHezZTyc-R234",
+      "category": "songs",
+      "title": "建和部落歌謠班2026年祭展演（2026.01.02）：臺灣音樂館歌謠復振傳習計畫成果之再詮釋",
+      "institution": "Irina Chao",
+      "source_url": "https://www.youtube.com/watch?v=gaHbHezZTyc",
+      "source_identifier": "gaHbHezZTyc",
+      "record_type": "youtube_reference_recheck",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "video_id": "gaHbHezZTyc",
+      "canonical_url": "https://www.youtube.com/watch?v=gaHbHezZTyc",
+      "channel_id": null,
+      "channel_name": "Irina Chao",
+      "channel_url": "https://www.youtube.com/@irinachao88",
+      "published_at": "2026-01-02",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠復振",
+        "建和",
+        "年祭"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "checked_at": "2026-12-15T05:01:06.053862+08:00",
+      "availability": null,
+      "embeddable": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "license_status": "pending",
+      "allowed_use": [
+        "公開來源研究連結"
+      ],
+      "summary": "既有建和復振展演影音複驗，標題確認為再詮釋；未播放，不以發布者章節當作音文辨讀。",
+      "evidence_status": "metadata HTTP 200; public search index; existing ID"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "M0904165 description",
+      "status": "pending"
+    },
+    {
+      "asset": "M0904165 audio",
+      "status": "pending"
+    },
+    {
+      "asset": "M0904166 audio",
+      "status": "pending"
+    },
+    {
+      "asset": "dacm201401_sr08 audio",
+      "status": "pending"
+    },
+    {
+      "asset": "M0907617 text and recording",
+      "status": "pending"
+    },
+    {
+      "asset": "gaHbHezZTyc video",
+      "status": "pending"
+    },
+    {
+      "asset": "6iQiKtBKx9g video",
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    "同題名不能當同一錄音；同樣不能因不同典藏ID宣稱不同曲目。",
+    "歷史錄音、現代填詞、教材、樂譜及現場演出各自記錄來源及權利。"
+  ],
+  "open_questions": [
+    "M0904165原始頁需正常人工驗證，確認採集地與題名差異、同名音源關係及權利。",
+    "南王真人樣本對接未完成；下輪依既有受控索引續查，不重複計數。",
+    "實際音訊聽辨、ASR及文化核定仍待完成。"
+  ],
+  "youtube_checkpoint": {
+    "queries": [
+      "卑南族傳統歌謠採集",
+      "2026歌謠復振初鹿下賓朗",
+      "建和年祭展演"
+    ],
+    "existing_ids": [
+      "gaHbHezZTyc",
+      "6iQiKtBKx9g",
+      "CuJbS92psQc"
+    ],
+    "new_candidates": 0,
+    "metadata_verified": 1
+  }
+}
