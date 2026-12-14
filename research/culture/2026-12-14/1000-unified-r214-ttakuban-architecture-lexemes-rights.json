@@ -1,0 +1,416 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/PVC/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R214",
+  "base_commit": "1bfb28cffcdbd86ed723f4f795030b2da7fe2cd5",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-MOFA-NGO-84970",
+      "category": "history",
+      "title": "竹家．築鄉　台灣原住民的竹與竹構",
+      "institution": "外交部NGO雙語網站",
+      "source_url": "https://taiwanngo.tw/Post/84970",
+      "source_identifier": "84970",
+      "record_type": "public_article_catalog_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2024-09-20發布",
+      "context": "南王少年會所竹構傳承；文章亦涉及其他族群，不全篇歸為卑南族",
+      "summary": "訪談記錄南王文化工作者與建築師對會所教育、竹構核心架及斜撐的說明。只記書目與部落相關摘要，不轉載圖文或當作現代結構安全認證。",
+      "evidence_status": "source_text_read",
+      "text_license": null,
+      "media_license": null,
+      "notes": "文章第48–51、59–65、89–103行；文李雨莘、圖莊坤儒。部落大學講師簡介補證：https://www.tbc.cip.gov.tw/taitung/Teacher/Index/224?courseid=6297&url=taitung"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-LIZEN-TTAKUBAN-MANUAL",
+      "category": "history",
+      "title": "普悠瑪少年會所施作手冊",
+      "institution": "臺灣竹構學苑",
+      "source_url": "https://www.lizenfdt.org/pdf/ttakuban/Ttakuban%E6%96%BD%E4%BD%9C%E6%89%8B%E5%86%8A%28%E5%85%A8%29.pdf",
+      "source_identifier": "Ttakuban施作手冊(全).pdf",
+      "record_type": "technical_manual_catalog_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "傳統竹構建築及文化教育",
+      "summary": "手冊索引含構件名稱、平面、立面與剖面；可與南王會所訪談交叉比對名稱及空間結構。",
+      "evidence_status": "pdf_extracted_text_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "notes": "印刷頁6–7、8–10；圖版截圖失敗，沒有完成目視、尺寸驗收或工程安全審查；不保存圖版、不推定開放授權。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-R214-TTAKUBAN-TERMS",
+      "record_type": "lexeme_evidence",
+      "source_urls": [
+        "https://taiwanngo.tw/Post/84970",
+        "https://www.lizenfdt.org/pdf/ttakuban/Ttakuban%E6%96%BD%E4%BD%9C%E6%89%8B%E5%86%8A%28%E5%85%A8%29.pdf"
+      ],
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "terms": [
+        {
+          "form": "ttakuban",
+          "gloss": "少年會所"
+        },
+        {
+          "form": "libattubattu",
+          "gloss": "核心基礎架"
+        },
+        {
+          "form": "panubayun",
+          "gloss": "斜撐柱"
+        },
+        {
+          "form": "libattubatu",
+          "gloss": "材料表所載核心基礎柱"
+        },
+        {
+          "form": "panubayung",
+          "gloss": "材料表所載斜撐柱"
+        }
+      ],
+      "notes": "前3項見訪談或手冊圖面文字；後2項為抽取文本異形，截圖失敗，可能為原文差異或抽取誤讀，未定正字、發音與語別；不自行合併。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PVC-R214-BIB-RECHECK",
+      "record_type": "existing_catalog_comparison",
+      "related_identifiers": [
+        "19930200058",
+        "M104100",
+        "M103400",
+        "2003.012.0079"
+      ],
+      "source_urls": [
+        "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M6MGMKM2",
+        "https://museum.org.tw/collection_detail.php?id=1618&lang=zh-tw",
+        "https://www.museum.org.tw/collection_detail.php?id=883",
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0079"
+      ],
+      "notes": "既有來源R122等。歷史館藏描述有背後交叉固定方式；南王胸兜與知本披肩的先後順序另有地方差異。與已核定當代規格分開，不據館藏覆蓋使用者修正。未目視新照片。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "84970-text",
+      "source_url": "https://taiwanngo.tw/Post/84970",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "文章署名可讀；未確認個別再利用許可",
+      "attribution": "李雨莘"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "84970-photographs",
+      "source_url": "https://taiwanngo.tw/Post/84970",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "文章攝影署名；未逐圖確認",
+      "attribution": "莊坤儒"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "ttakuban-manual-text",
+      "source_url": "https://www.lizenfdt.org/pdf/ttakuban/Ttakuban%E6%96%BD%E4%BD%9C%E6%89%8B%E5%86%8A%28%E5%85%A8%29.pdf",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "未見明確開放授權",
+      "attribution": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "ttakuban-manual-figures",
+      "source_url": "https://www.lizenfdt.org/pdf/ttakuban/Ttakuban%E6%96%BD%E4%BD%9C%E6%89%8B%E5%86%8A%28%E5%85%A8%29.pdf",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "PDF截圖失敗，未取得圖版權利",
+      "attribution": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "629844-text",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=629844&indexCode=Culture_Event",
+      "original_license_mark": "CC BY 3.0 TW +",
+      "license_status": "license_mark_observed",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence": "原頁94行",
+      "attribution": "南島之眼文化工作室"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "629844-object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=629844&indexCode=Culture_Event",
+      "original_license_mark": "CC BY-NC 3.0 TW +",
+      "license_status": "license_mark_observed",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence": "原頁88行",
+      "attribution": "南島之眼文化工作室"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "CuJbS92psQc",
+      "source_url": "https://www.youtube.com/watch?v=CuJbS92psQc",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "公開搜尋索引或Z1中繼資料；未核驗個別授權或嵌入",
+      "attribution": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "-65BbCprQzQ",
+      "source_url": "https://www.youtube.com/watch?v=-65BbCprQzQ",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "公開搜尋索引或Z1中繼資料；未核驗個別授權或嵌入",
+      "attribution": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "olR7lAUwvaY",
+      "source_url": "https://www.youtube.com/watch?v=olR7lAUwvaY",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "公開搜尋索引或Z1中繼資料；未核驗個別授權或嵌入",
+      "attribution": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "3nOALFutc54",
+      "source_url": "https://www.youtube.com/watch?v=3nOALFutc54",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "公開搜尋索引或Z1中繼資料；未核驗個別授權或嵌入",
+      "attribution": null
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "CuJbS92psQc",
+      "canonical_url": "https://www.youtube.com/watch?v=CuJbS92psQc",
+      "title": "卑南族凱旋歌 (公播版) Pinuyumayan Song of Triumphant Return",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_date": "2025-09-28",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 竹構 鄭浩祥",
+        "凱旋歌 田調"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "tribes": [],
+      "dialect": null,
+      "category": "research_reference",
+      "dedup_reference": "R57/R130/R132等",
+      "metadata_access": true,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "embeddable": null,
+      "availability": null,
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": "unverified",
+      "allowed_uses": "source link only; no reuse clearance",
+      "notes": "Z1 09:59:57 HTTP 200；公播版題名不等於開放重製許可"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "-65BbCprQzQ",
+      "canonical_url": "https://www.youtube.com/watch?v=-65BbCprQzQ",
+      "title": "114原村-訪談布卡．蔴旮旮菉灣(嘉蘭部落)",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_date": "2025-10-17",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 竹構 鄭浩祥",
+        "凱旋歌 田調"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "tribes": [],
+      "dialect": null,
+      "category": "research_reference",
+      "dedup_reference": "R146/R147/R184",
+      "metadata_access": null,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "embeddable": null,
+      "availability": null,
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": "unverified",
+      "allowed_uses": "source link only; no reuse clearance",
+      "notes": "跨族比較訪談，不列原生卑南族歌謠；直接觀看頁受阻"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "olR7lAUwvaY",
+      "canonical_url": "https://www.youtube.com/watch?v=olR7lAUwvaY",
+      "title": "傳統工法搭涼亭 花環實小重現竹構建物",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": null,
+      "published_date": "2024-06-15",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 竹構 鄭浩祥",
+        "凱旋歌 田調"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "tribes": [],
+      "dialect": null,
+      "category": "research_reference",
+      "dedup_reference": "R169/R170/R184",
+      "metadata_access": null,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "embeddable": null,
+      "availability": null,
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": "unverified",
+      "allowed_uses": "source link only; no reuse clearance",
+      "notes": "既有影音，未重複入庫"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "3nOALFutc54",
+      "canonical_url": "https://www.youtube.com/watch?v=3nOALFutc54",
+      "title": "從泥土裡長出來的故事 EP.05 卑南族 Kawayan刺竹篇",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": null,
+      "published_date": "2024-06-29",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 竹構 鄭浩祥",
+        "凱旋歌 田調"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "tribes": [],
+      "dialect": null,
+      "category": "research_reference",
+      "dedup_reference": "R101/R163/R180",
+      "metadata_access": null,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "embeddable": null,
+      "availability": null,
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": "unverified",
+      "allowed_uses": "source link only; no reuse clearance",
+      "notes": "既有影音，未重複入庫"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "手冊圖版與原始拼寫核對",
+    "S3合法獨立唯讀音訊通道",
+    "全歷史逐檔去重",
+    "個別影音授權及文化核定"
+  ],
+  "checkpoint": {
+    "new_catalog_candidates": 2,
+    "existing_video_dedup": 4,
+    "new_video_candidates": 0,
+    "root_merge": false,
+    "reason": "根索引與指定關鍵字已去重，未完成歷史全庫逐檔比對；只保存獨立索引及原創摘要"
+  }
+}
