@@ -1,0 +1,523 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R220",
+  "base_commit": "0464cac36d2cbe52c9109fff75d770aac9d99609",
+  "root_baseline_sha": "67f0534e8cd74dbafe799f22b6ed99b2675973dc",
+  "records": [
+    {
+      "id": "C-NTM-AT001154",
+      "category": "clothing",
+      "title": "佩飾",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "source_identifier": "AT001154",
+      "record_type": "catalog_conflict_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "歷史服飾分類衝突",
+      "summary": "同一館藏登錄為排灣族，說明則指為初鹿社男子佩帶；不可據此定稿卑南族或排灣族服飾。",
+      "evidence_status": "source_page_read_conflicting_attribution",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "notes": "館載長105.6cm、寬6.6cm。27張圖片中2–9標示CC BY-NC但版本未知，第1張僅限公開瀏覽，10–27未見個別標示。未目視原始照片；不得作人物圖紋或身分依據。"
+    }
+  ],
+  "lexeme_evidence": [
+    {
+      "form": "talraping",
+      "dialect": null,
+      "meaning": "館方作佩帶；舊初鹿詞表第27頁09-57作攜帶，18-22另作揹小孩的背帶",
+      "source_urls": [
+        "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+        "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_3.pdf"
+      ],
+      "evidence_status": "text_only_conflicting_gloss",
+      "notes": "詞義與詞類待語者核定；2022西群詞表文本搜尋未命中，不能推定已刪除。"
+    },
+    {
+      "form": "rutu",
+      "dialect": null,
+      "meaning": "館方作佩帶；舊初鹿詞表09-57作攜帶",
+      "source_urls": [
+        "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+        "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_3.pdf"
+      ],
+      "evidence_status": "text_only_conflicting_gloss"
+    },
+    {
+      "form": "misa’ur",
+      "dialect": null,
+      "meaning": "初鹿婦女工團換工",
+      "source_url": "https://news.ipcf.org.tw/120582",
+      "evidence_status": "existing_source_reverified"
+    }
+  ],
+  "supplements": [
+    {
+      "source_identifier": "19940200100",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAxMDA&SYSUID=16",
+      "summary": "館方對用途、尺寸及身分有疑義；不作標準裙裝。兩張照片標示CC BY-NC，版本未知。",
+      "evidence_status": "source_page_read"
+    },
+    {
+      "source_identifier": "272053",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272053&indexCode=Culture_Object",
+      "summary": "初鹿部落既有索引文字及數位物件均標CC0，根索引已一致。",
+      "evidence_status": "source_page_read"
+    },
+    {
+      "source_identifier": "120582",
+      "source_url": "https://news.ipcf.org.tw/120582",
+      "summary": "2024年初鹿共耕復振報導指出實際勞作情境有助於長者回想族語；不能由此推定所有語言素材授權。",
+      "evidence_status": "source_page_read_existing_R104_R105"
+    },
+    {
+      "source_identifier": "dacm201401_sr08",
+      "source_url": "https://openmuseum.tw/muse/digi_object/b53f595a20dab8890cce95d31d270f55",
+      "summary": "1967年初鹿及四維里歌謠盤帶為合輯，非每首曲目的獨立已取得音訊；權利未見個別明示。",
+      "evidence_status": "source_page_read_existing_S002"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "video_id": "gYmtHiOGWCw",
+      "canonical_url": "https://www.youtube.com/watch?v=gYmtHiOGWCw",
+      "title": "卑南族最北端的部落 | 行走TIT 第52集",
+      "channel_name": "公視新聞網",
+      "channel_url": "https://www.youtube.com/@PNNPTS",
+      "published_at": "2023-05-13",
+      "duration_seconds": null,
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "checked_at": "2026-12-14T15:56:48+08:00",
+      "allowed_use": "reference link only",
+      "existing": true
+    },
+    {
+      "video_id": "jmBj-rXWS5Y",
+      "canonical_url": "https://www.youtube.com/watch?v=jmBj-rXWS5Y",
+      "channel_name": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "published_at": "2019-03-24",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "search_metadata_access": true,
+      "metadata_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "embeddable": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "existing": true,
+      "allowed_use": "reference link only"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-1",
+      "asset_type": "image",
+      "original_label": "僅限公開瀏覽",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "restricted",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-2",
+      "asset_type": "image",
+      "original_label": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "version_pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-3",
+      "asset_type": "image",
+      "original_label": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "version_pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-4",
+      "asset_type": "image",
+      "original_label": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "version_pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-5",
+      "asset_type": "image",
+      "original_label": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "version_pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-6",
+      "asset_type": "image",
+      "original_label": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "version_pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-7",
+      "asset_type": "image",
+      "original_label": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "version_pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-8",
+      "asset_type": "image",
+      "original_label": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "version_pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-9",
+      "asset_type": "image",
+      "original_label": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "version_pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-10",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-11",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-12",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-13",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-14",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-15",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-16",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-17",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-18",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-19",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-20",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-21",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-22",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-23",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-24",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-25",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-26",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-image-27",
+      "asset_type": "image",
+      "original_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "status": "pending",
+      "notes": "依個別圖片標籤；未取得原始圖像。"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDExNTQ&SYSUID=13",
+      "asset_id": "AT001154-text",
+      "asset_type": "text",
+      "status": "pending",
+      "original_label": null
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAxMDA&SYSUID=16",
+      "asset_id": "19940200100-image-1",
+      "original_label": "CC BY-NC",
+      "status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAxMDA&SYSUID=16",
+      "asset_id": "19940200100-image-2",
+      "original_label": "CC BY-NC",
+      "status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    },
+    {
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272053&indexCode=Culture_Object",
+      "asset_id": "272053-text",
+      "asset_type": "text",
+      "original_label": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "劉莒安",
+      "status": "source_label_verified"
+    },
+    {
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272053&indexCode=Culture_Object",
+      "asset_id": "272053-media",
+      "asset_type": "media",
+      "original_label": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "郭俊麟",
+      "status": "source_label_verified"
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=gYmtHiOGWCw",
+      "asset_type": "video",
+      "original_label": null,
+      "status": "pending"
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=jmBj-rXWS5Y",
+      "asset_type": "video",
+      "original_label": null,
+      "status": "pending"
+    },
+    {
+      "source_url": "https://news.ipcf.org.tw/120582",
+      "asset_type": "text",
+      "original_label": "網站版權所有",
+      "status": "restricted_reuse_not_granted"
+    },
+    {
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_3.pdf",
+      "asset_type": "document",
+      "original_label": null,
+      "status": "pending"
+    },
+    {
+      "source_url": "https://openmuseum.tw/muse/digi_object/b53f595a20dab8890cce95d31d270f55",
+      "asset_type": "text",
+      "original_label": null,
+      "status": "pending"
+    },
+    {
+      "source_url": "https://openmuseum.tw/muse/digi_object/b53f595a20dab8890cce95d31d270f55",
+      "asset_type": "audio",
+      "original_label": null,
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    "AT001154不得作為已確定族群或階級的服飾證據；詞形不同用法保持獨立。"
+  ],
+  "open_questions": [
+    "原館分類及採集資料待釐清。",
+    "詞表圖版、真人發音及文化權利待查。",
+    "當年度部落正式祭儀日程未取得。",
+    "全歷史去重尚未完成。"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
