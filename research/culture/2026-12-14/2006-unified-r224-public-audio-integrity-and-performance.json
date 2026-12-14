@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R224",
+  "base_commit": "4431587d135cb278a6f51387a86a5d1f3cf01f44",
+  "root_baseline_sha": "67f0534e8cd74dbafe799f22b6ed99b2675973dc",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-TKCLy6AzGTc",
+      "category": "songs",
+      "record_type": "youtube_research_candidate",
+      "source_identifier": "TKCLy6AzGTc",
+      "video_id": "TKCLy6AzGTc",
+      "canonical_url": "https://www.youtube.com/watch?v=TKCLy6AzGTc",
+      "source_url": "https://www.youtube.com/watch?v=TKCLy6AzGTc",
+      "title": "原住民文化園區-101/4/8下午2:00卑南族-懷念年祭篇-木盾舞-HTC手機版本",
+      "institution": "jenny641116（上傳者）",
+      "channel_name": "jenny641116",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@jenny641116",
+      "published_at": "2012-04-08",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "懷念年祭",
+        "卑南族",
+        "木盾舞"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "related_source": "https://www.tacp.gov.tw/performance/dance-detail/36?date=2026-12-31&time=10%3A30",
+      "tribes": [],
+      "dialect": null,
+      "period": "2012（上傳日期；演出日期依標題）",
+      "context": "公開展演片段候選，非已查證的部落祭儀",
+      "summary": "上傳者稱為文化園區展演的短片。官方節目索引有同名舞作，但本片與官方版本的直接關聯未核實；不能據此推定部落、傳統舞步或服飾。",
+      "evidence_status": "publisher_search_and_oembed_metadata_verified",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "rights_holder": null,
+      "attribution_candidate": "jenny641116（上傳者，非確認權利人）",
+      "third_party_rights": "表演、音樂、影像、肖像與文化權利待查",
+      "license_status": "pending",
+      "allowed_use": "最小公開研究索引及原始連結",
+      "notes": "根索引及指定ID搜尋無命中；未完成歷史全庫去重。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "epark:jiu_jie_jiao_cai_nine_level_materials:Jianhe:0-1",
+      "record_type": "public_audio_integrity_and_decode",
+      "dialect": "Jianhe",
+      "file": "jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0-1.wav",
+      "source_url": "https://huggingface.co/datasets/FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials/resolve/c5e3f2d27af80a75520df1645762b3a3c5ba7468/Puyuma/Jianhe_Puyuma/jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0-1.wav",
+      "source_revision": "c5e3f2d27af80a75520df1645762b3a3c5ba7468",
+      "unit_type": "word",
+      "bytes": 82988,
+      "sha256": "223ecd86467a1925e49cf3b4ced032e7bdae43bbadae5b596b0a073f4563f4a9",
+      "http_status": 200,
+      "sample_rate": 16000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 41472,
+      "duration_seconds": 2.592,
+      "decoded_bytes": 82944,
+      "xml_interval": {
+        "start": 0,
+        "end": 2.59
+      },
+      "license": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "原住民族語E樂園／財團法人原住民族語言研究發展基金會；FormosanBank",
+      "rights_source": "https://web.klokah.tw/creativeCommons/",
+      "evidence_status": "public_source_bytes_hashed_and_pcm_decoded",
+      "audio_observed": false,
+      "asr_performed": false,
+      "summary": "固定公開版本音檔以記憶體限量讀取，實算雜湊及PCM解碼；未進行語音聽辨、語義驗證或句內對齊。無原始媒體入庫。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "epark:xue_xi_ci_biao_learning_vocabulary:Jianhe:0",
+      "record_type": "public_audio_integrity_and_decode",
+      "dialect": "Jianhe",
+      "file": "xue_xi_ci_biao_learning_vocabulary_Jianhe_Puyuma_0.wav",
+      "source_url": "https://huggingface.co/datasets/FormosanBank/ePark_xue_xi_ci_biao_learning_vocabulary/resolve/b3369e611afe7a82903cb3bf396006b442676945/Puyuma/Jianhe_Puyuma/xue_xi_ci_biao_learning_vocabulary_Jianhe_Puyuma_0.wav",
+      "source_revision": "b3369e611afe7a82903cb3bf396006b442676945",
+      "unit_type": "dictionary_entry",
+      "bytes": 92002,
+      "sha256": "6701f7200f8709193e84d2996a41539781f59b1bc1be711fabdcd0d9ebc7e906",
+      "http_status": 200,
+      "sample_rate": 44100,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 43507,
+      "duration_seconds": 0.986553,
+      "decoded_bytes": 87014,
+      "xml_interval": {
+        "start": 0,
+        "end": 0.99
+      },
+      "license": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "原住民族語E樂園／財團法人原住民族語言研究發展基金會；FormosanBank",
+      "rights_source": "https://web.klokah.tw/creativeCommons/",
+      "evidence_status": "public_source_bytes_hashed_and_pcm_decoded",
+      "audio_observed": false,
+      "asr_performed": false,
+      "summary": "固定公開版本音檔以記憶體限量讀取，實算雜湊及PCM解碼；未進行語音聽辨、語義驗證或句內對齊。無原始媒體入庫。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "epark:jiu_jie_jiao_cai_nine_level_materials:Jianhe:0",
+      "record_type": "public_audio_integrity_and_decode",
+      "dialect": "Jianhe",
+      "file": "jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0.wav",
+      "source_url": "https://huggingface.co/datasets/FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials/resolve/c5e3f2d27af80a75520df1645762b3a3c5ba7468/Puyuma/Jianhe_Puyuma/jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0.wav",
+      "source_revision": "c5e3f2d27af80a75520df1645762b3a3c5ba7468",
+      "unit_type": "sentence",
+      "bytes": 211244,
+      "sha256": "8849eadd31e5cf47ce2e3bfaf4b03e23a8b7c0639d2275ddf9399c0f332e7411",
+      "http_status": 200,
+      "sample_rate": 16000,
+      "channels": 1,
+      "sample_width_bytes": 2,
+      "frames": 105600,
+      "duration_seconds": 6.6,
+      "decoded_bytes": 211200,
+      "xml_interval": {
+        "start": 0,
+        "end": 6.6
+      },
+      "license": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution_candidate": "原住民族語E樂園／財團法人原住民族語言研究發展基金會；FormosanBank",
+      "rights_source": "https://web.klokah.tw/creativeCommons/",
+      "evidence_status": "public_source_bytes_hashed_and_pcm_decoded",
+      "audio_observed": false,
+      "asr_performed": false,
+      "summary": "固定公開版本音檔以記憶體限量讀取，實算雜湊及PCM解碼；未進行語音聽辨、語義驗證或句內對齊。無原始媒體入庫。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "799",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/799",
+      "record_type": "existing_journal_context_crosscheck",
+      "summary": "陳俊斌第65期（2025/10）文章指出各部落樂舞形式有差別；tremilratilraw與泰安著作中的demaladilaw保留來源拼寫。文章區分聲音與身體的回應，並討論節慶展演，不能由同名舞作推定相同文化程序。已有H009，不新增根索引。",
+      "evidence_status": "existing_source_read"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "tacp:dance:36",
+      "source_url": "https://www.tacp.gov.tw/performance/dance-detail/36?date=2026-12-31&time=10%3A30",
+      "record_type": "institution_performance_search_candidate",
+      "summary": "官方搜尋索引有同名展演；直接讀取僅取得頁面架構，不能確認所選日期有演出，亦不能將舞台編排等同部落年祭。",
+      "evidence_status": "search_index_only",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0-1.wav",
+      "label": "CC BY-NC-SA 4.0",
+      "source": "https://huggingface.co/datasets/FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials/resolve/c5e3f2d27af80a75520df1645762b3a3c5ba7468/Puyuma/Jianhe_Puyuma/jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0-1.wav",
+      "scope": "公開來源非商業研究；文化及個別再發布/AI權利未解除"
+    },
+    {
+      "asset": "xue_xi_ci_biao_learning_vocabulary_Jianhe_Puyuma_0.wav",
+      "label": "CC BY-NC-SA 4.0",
+      "source": "https://huggingface.co/datasets/FormosanBank/ePark_xue_xi_ci_biao_learning_vocabulary/resolve/b3369e611afe7a82903cb3bf396006b442676945/Puyuma/Jianhe_Puyuma/xue_xi_ci_biao_learning_vocabulary_Jianhe_Puyuma_0.wav",
+      "scope": "公開來源非商業研究；文化及個別再發布/AI權利未解除"
+    },
+    {
+      "asset": "jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0.wav",
+      "label": "CC BY-NC-SA 4.0",
+      "source": "https://huggingface.co/datasets/FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials/resolve/c5e3f2d27af80a75520df1645762b3a3c5ba7468/Puyuma/Jianhe_Puyuma/jiu_jie_jiao_cai_nine_level_materials_Jianhe_Puyuma_0.wav",
+      "scope": "公開來源非商業研究；文化及個別再發布/AI權利未解除"
+    },
+    {
+      "asset": "799學術文章",
+      "label": null,
+      "source": "https://ihc.cip.gov.tw/EJournal/EJournalCat/799"
+    },
+    {
+      "asset": "TKCLy6AzGTc",
+      "label": null,
+      "source": "https://www.youtube.com/watch?v=TKCLy6AzGTc"
+    },
+    {
+      "asset": "官方展演頁文字",
+      "label": "OGDL 1.0 general policy, individual applicability pending",
+      "source": "https://www.tacp.gov.tw/open-data"
+    },
+    {
+      "asset": "官方展演圖片及影音",
+      "label": null,
+      "source": "https://www.tacp.gov.tw/open-data"
+    }
+  ],
+  "corrections": [
+    "公開原始錄音內容雜湊與格式驗證已完成三筆；不能等同S3物件重新讀取驗證、實際聽辨或ASR。",
+    "九階教材與學習詞表有不同原始取樣率；保留原音格式，不以重採樣取代來源雜湊。",
+    "展演與部落實際年祭須分開。"
+  ],
+  "open_questions": [
+    "個別音文對齊、直接聽辨、S3物件內容重算雜湊、文化同意及AI權利尚未核定。",
+    "新影音個別授權、嵌入及全歷史去重待完成。",
+    "未取得2026各部落正式逐日年祭公告。"
+  ],
+  "checkpoint": {
+    "youtube_queries": [
+      "大巴六九 卑南族 文化 工藝",
+      "懷念年祭 高雄場 卑南"
+    ],
+    "candidate_ids": [
+      "TKCLy6AzGTc"
+    ],
+    "existing_ids": [
+      "948XLbYsNBc",
+      "Id1hINxwO8o"
+    ],
+    "dedup_scope": "root and specified GitHub code search; not exhaustive",
+    "raw_media_committed": false
+  }
+}
