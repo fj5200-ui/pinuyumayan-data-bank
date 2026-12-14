@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R231",
+  "root_baseline_sha": "79a57923635ad17560ab641a6892b765beafe941",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TFM-20170010675",
+      "category": "history",
+      "title": "籐編背袋",
+      "institution": "臺中市纖維工藝博物館",
+      "source_url": "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=MEM1M8ME",
+      "source_identifier": "20170010675",
+      "record_type": "museum_object_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "日常編器",
+      "summary": "館載40×20×36.5公分，0.76公斤；扁盒形、可覆口的編片與雙肩麻繩。不可與側背女用籃混同。",
+      "evidence_status": "direct_public_catalog_html_read",
+      "text_license": "網站版權所有；個別再利用待查",
+      "media_license": "兩張各自標示僅限公開瀏覽",
+      "notes": "館載卑南族；未目視原始圖片，不推定部落或文化使用資格。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TFM-20170010374",
+      "category": "history",
+      "title": "藤編盒",
+      "institution": "臺中市纖維工藝博物館",
+      "source_url": "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=MYMAMHMD",
+      "source_identifier": "20170010374",
+      "record_type": "museum_object_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "日常編器",
+      "summary": "館載21.5×22.3×11.3公分，0.21公斤；有蓋、方底圓口、四提環、紅黃黑色裝飾；館方推測用於收納，非確證使用身分。",
+      "evidence_status": "direct_public_catalog_html_read",
+      "text_license": "網站版權所有；個別再利用待查",
+      "media_license": "兩張各自標示僅限公開瀏覽",
+      "notes": "館載卑南族；未目視原始圖片，不推定部落或文化使用資格。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-NMP-19940200178-R231",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MAMSMCMD",
+      "source_identifier": "19940200178",
+      "summary": "南王採集的淺碟形藤籃，四提耳與加固口緣。既有R23、R164；文字及三張圖各自核權。",
+      "text_license": "CC BY，版本未知",
+      "media_license": "3張 CC BY-NC，版本未知",
+      "evidence_status": "direct_catalog_text_read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-NMP-19940200138-R231",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MDMGMNMD",
+      "source_identifier": "19940200138",
+      "summary": "南王採集的深籃，方底圓身，四提耳與著色花卉裝飾。既有R11/R115/R164，不等同淺碟籃。",
+      "text_license": "CC BY，版本未知",
+      "media_license": "3張 CC BY-NC，版本未知",
+      "evidence_status": "direct_catalog_text_read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-NANWANG-ADV-BASKET-R231",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf",
+      "source_identifier": "2022-04詞彙附錄;印刷頁81,82,84;48,53,115",
+      "dialect": "南王",
+      "summary": "原語會高級指南附錄列basikaw（竹子）、darungen（藤類）、kamuu（穀物籃）。附錄自標2022年4月版，不把整本較新檔案日期當成全部詞彙已改正的新制版本。",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "pdf_text_read; vocabulary page screenshot unavailable; example page printed p10 observed"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-BASKET-R38-R231",
+      "source_url": "https://github.com/fj5200-ui/pinuyumayan-data-bank/blob/main/research/language/2026-12-07/0258-unified-r38-four-dialect-basket-lexicon.json",
+      "source_identifier": "R38",
+      "summary": "既有四語別女用揹籃詞表與2026初鹿部落大學課程8731相互參照，區分側背vakar、雙肩背袋及收納盒，形制及語義不能互推。課程原頁本輪直接讀取失敗，僅搜尋索引。",
+      "evidence_status": "prior_research_read_and_course_search_index",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-Q25IR0hqjAY-R231",
+      "video_id": "Q25IR0hqjAY",
+      "canonical_url": "https://www.youtube.com/watch?v=Q25IR0hqjAY",
+      "source_url": "https://www.youtube.com/watch?v=Q25IR0hqjAY",
+      "title": "第七季 原住民族傳統文化智慧講座－卑南族陳登財「初鹿部落年祭」",
+      "channel_name": "國立清華大學原住民族科學發展中心",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E5%8E%9F%E4%BD%8F-q9u",
+      "published_date": "2026-04-20",
+      "duration_seconds": null,
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "category": "rituals",
+      "summary": "既有影片，發布者介紹初鹿年祭與生命教育；不是2026年12月逐日行程公告。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "availability": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "rights_evidence": "公開中繼資料HTTP 200，未見個別授權；2026-12-15",
+      "third_party_rights": "待查",
+      "allowed_use": "最小索引及正常連結候選",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "編器構造與用途",
+      "finding": "側背、雙肩背負、手提及收納容器須分開，不能按外觀推定為vakar或指定部落服飾配件。"
+    },
+    {
+      "topic": "教材版本",
+      "finding": "高級指南附錄明載2022年4月版；正文可見ll拼寫，但不得以正文或檔名日期自動推定附錄所有拼寫已更新。"
+    }
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族藤編",
+      "竹編",
+      "背袋",
+      "藤編盒",
+      "初鹿年祭",
+      "南王高級詞彙"
+    ],
+    "new_video_ids": [],
+    "existing_video_ids": [
+      "Q25IR0hqjAY",
+      "3nOALFutc54",
+      "u9Fzk67bpRI"
+    ],
+    "excluded_video_ids": [
+      "BQI8V70Ed2M"
+    ],
+    "excluded_reason": "原始影片明列魯凱族，非卑南族候選",
+    "dedup_scope": "根索引及指定GitHub識別碼搜尋，非全歷史逐檔",
+    "source_ids_no_search_hit": [
+      "20170010675",
+      "20170010374"
+    ]
+  },
+  "open_questions": [
+    "兩件臺中館藏的部落、製作年代、實物圖像與再利用權利",
+    "南王詞彙頁原始圖版及新制正字",
+    "影音授權、嵌入、視聽",
+    "各部落2026年祭正式日程"
+  ]
+}
