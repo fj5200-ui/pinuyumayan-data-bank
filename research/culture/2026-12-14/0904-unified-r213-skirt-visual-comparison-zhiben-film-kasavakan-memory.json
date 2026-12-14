@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R213",
+  "base_commit": "aada543c1f0560285e4a9d7c47bf0cb5614fbf93",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-753900",
+      "category": "history",
+      "title": "台東縣知本溫泉",
+      "institution": "國家電影及視聽文化中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=753900&indexCode=Culture_Media",
+      "source_identifier": "753900",
+      "record_type": "historical_film_catalog_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "1969拍攝；1969-10-01放映",
+      "context": "觀光新聞片；拍攝地不等於表演者部落",
+      "summary": "館藏描述記載1969年知本溫泉觀光新聞短片含卑南族衣飾及歌舞表演，宜供觀光史與歷史服飾研究；非原始祭儀證據。",
+      "evidence_status": "catalog_and_rights_read_player_access_denied",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "notes": "原頁39–44、65–100行；館載片長60秒、製作者台灣電影文化公司、採訪攝影白毅。官方iMedia回應未經授權存取，未重試繞過。表演者、歌謠、語別、服飾及時間碼待核。",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-514895",
+      "category": "history",
+      "title": "再現傳統飲食記憶者_Kasavakan部落古金全",
+      "institution": "財團法人東台灣研究會文化藝術基金會",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514895&indexCode=Culture_People",
+      "source_identifier": "514895",
+      "record_type": "oral_history_catalog_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和（來源文字標示）",
+      "period": "2019春",
+      "context": "口述生活史、河流文化及技藝傳承",
+      "summary": "典藏記錄建和族人於2019年重現傳統漁撈知識並分享家族飲食記憶。只保存公開索引，不重製口述原文或實作流程。",
+      "evidence_status": "catalog_and_text_license_read_media_license_index_confirmed",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "notes": "原頁55–79行、描述引用資訊；媒體精確授權見機構搜尋索引引用資訊，原頁只見CC BY-NC圖標；保留此證據差異。撰寫者卓幸君；攝影者及文化權利待核。詞形padawak、dinanuman i ’eving保留原寫法；語音未確認。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PVC-R213-SY-1990-LAYER-COMPARE",
+      "record_type": "comparative_visual_evidence",
+      "related_identifiers": [
+        "M104500",
+        "M104600",
+        "M104400"
+      ],
+      "source_urls": [
+        "https://museum.org.tw/collection_detail.php?id=1621",
+        "https://museum.org.tw/collection_detail.php?id=1622",
+        "https://www.museum.org.tw/collection_detail.php?id=888"
+      ],
+      "visual_evidence": [
+        {
+          "asset": "M104500",
+          "source_url": "https://museum.org.tw/uploads/collections_files/202211060224013754.jpg",
+          "visual_observed": true,
+          "observed_features": [
+            "黑色方布",
+            "中央下方獨立繡片",
+            "下緣白色蕾絲",
+            "左右上角兩條印花繫帶"
+          ],
+          "asset_saved": false
+        },
+        {
+          "asset": "M104600",
+          "source_url": "https://museum.org.tw/uploads/collections_files/202211060225311141.jpg",
+          "visual_observed": true,
+          "observed_features": [
+            "中央黑布接縫",
+            "雙側水藍布",
+            "外緣深藍白點布",
+            "下方橫向花形與相連人形刺繡"
+          ],
+          "asset_saved": false
+        }
+      ],
+      "notes": "兩件均為既有根索引；M104600在R83已觀察，本輪複驗。與R212所讀同製作者印花外裙M104400比較；同製作者與年代不等於成套。館方年輕/年長分類不等於婚姻身分。內裙繫帶和外裙側布屬不同結構，不用平鋪圖推定真人覆蓋及背面。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-R213-KASAVAKAN-RIVER-LEXEMES",
+      "record_type": "lexeme_evidence",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514895&indexCode=Culture_People",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和（語境）",
+      "terms": [
+        {
+          "form": "padawak",
+          "gloss": "魚藤捕撈（來源義）"
+        },
+        {
+          "form": "dinanuman i ’eving",
+          "gloss": "知本溪傳統地名（來源義）"
+        }
+      ],
+      "notes": "未核定官方正字、構詞或真人發音；地名不當作詞根翻譯。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "753900-description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=753900&indexCode=Culture_Media",
+      "original_license_mark": "CC BY 3.0 TW +",
+      "license_status": "license_mark_observed",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence": "原頁98–100行",
+      "attribution": "國家電影及視聽文化中心"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "753900-film",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=753900&indexCode=Culture_Media",
+      "original_license_mark": "CC BY-NC 3.0 TW +",
+      "license_status": "license_mark_observed",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence": "原頁92–94行；播放器拒絕存取",
+      "attribution": "台灣電影文化公司；國家電影及視聽文化中心"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "514895-description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514895&indexCode=Culture_People",
+      "original_license_mark": "CC BY 3.0 TW +",
+      "license_status": "license_mark_observed",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence": "原頁60–64行",
+      "attribution": "卓幸君；財團法人東台灣研究會文化藝術基金會"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "514895-photo",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=514895&indexCode=Culture_People",
+      "original_license_mark": "CC BY-NC 3.0 TW +",
+      "license_status": "exact_version_index_only",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原頁46行CC BY-NC圖示；機構搜尋索引引用資訊載精確版本",
+      "attribution": "財團法人東台灣研究會文化藝術基金會；攝影者待核"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "M104500-description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001155&indexCode=MOCCOLLECTIONS",
+      "original_license_mark": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原頁87–89行",
+      "attribution": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "M104500-digital-object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001155&indexCode=MOCCOLLECTIONS",
+      "original_license_mark": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "原頁81–83行；不移轉到館方另一張照片",
+      "attribution": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "M104600-museum-photo",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1622",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "館方原圖已目視；未確認個別再利用許可",
+      "attribution": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "jvxS-t394BU",
+      "source_url": "https://www.youtube.com/watch?v=jvxS-t394BU",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "公開索引；未取得status.license或書面許可",
+      "attribution": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "TDM1VL1EhcE",
+      "source_url": "https://www.youtube.com/watch?v=TDM1VL1EhcE",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "公開索引；未取得status.license或書面許可",
+      "attribution": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "u9YH-wUJH9s",
+      "source_url": "https://www.youtube.com/watch?v=u9YH-wUJH9s",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "公開索引；未取得status.license或書面許可",
+      "attribution": null
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_identifier": "VL36pnk6oA4",
+      "source_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence": "公開索引；未取得status.license或書面許可",
+      "attribution": null
+    }
+  ],
+  "youtube_checkpoint": {
+    "queries": [
+      "卑南族 知本 工藝 花環 youtube 卑南語",
+      "清華大學 原住民族科學發展中心 林進星 美麗花環 傳統文化智慧 講座 2024",
+      "卑南族 知本 卑南語 族語 2026 12月 YouTube"
+    ],
+    "dedup_existing_video_ids": [
+      "jvxS-t394BU",
+      "TDM1VL1EhcE",
+      "u9YH-wUJH9s",
+      "VL36pnk6oA4"
+    ],
+    "new_video_ids": [],
+    "rechecked": [
+      {
+        "source_checked_on": "2026-12-14",
+        "publication_status": "review_required",
+        "ai_training_status": "not_cleared",
+        "video_id": "VL36pnk6oA4",
+        "canonical_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+        "title": "【族語新聞－卑南族語】20261213｜原住民族電視台",
+        "channel_name": "原視新聞網 TITV News",
+        "channel_url": "https://www.youtube.com/@TITVNews16",
+        "channel_id": null,
+        "published_at": "2026-12-13",
+        "duration_seconds": null,
+        "tribes": [],
+        "dialect": null,
+        "metadata_access": true,
+        "http_status": 200,
+        "checked_at": "2026-12-14T09:02:50+08:00",
+        "playback_verified": false,
+        "visual_observed": false,
+        "audio_observed": false,
+        "embeddable": null,
+        "license_status": "pending",
+        "license_uri": null
+      }
+    ]
+  },
+  "corrections": [
+    {
+      "target": "C-SY-M104500",
+      "action": "新增本輪館方單幅照片觀察；保留原始館藏與既有R84權利限制，不新增根索引。"
+    }
+  ],
+  "open_questions": [
+    "兩件裙裝實穿背面及交疊",
+    "歷史影片合法播放器與歌謠、表演者辨識",
+    "建和詞形官方正字及真人發音",
+    "個別影音授權",
+    "全歷史逐檔去重未完成"
+  ]
+}
