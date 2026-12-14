@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R228",
+  "root_baseline_sha": "79a57923635ad17560ab641a6892b765beafe941",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-NKsJpn2Th6I",
+      "category": "history",
+      "title": "【第九屆 蹲點‧台灣】阿類阿奈-台東知本 卡大地布部落",
+      "institution": "中華電信基金會（發布者）",
+      "source_identifier": "NKsJpn2Th6I",
+      "source_url": "https://www.youtube.com/watch?v=NKsJpn2Th6I",
+      "record_type": "documentary_index_candidate",
+      "tribes": [
+        "知本（發布者題名）"
+      ],
+      "dialect": null,
+      "period": "2017（發布年）",
+      "context": "地方青年文化教育紀錄片",
+      "summary": "發布者簡介以青年與下一代的文化傳承及部落認同為主；不以文字簡介推定影片實際歌舞及服飾。",
+      "evidence_status": "public_search_and_metadata_http_200",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "NKsJpn2Th6I",
+      "canonical_url": "https://www.youtube.com/watch?v=NKsJpn2Th6I",
+      "channel_id": null,
+      "channel_name": "中華電信基金會",
+      "channel_url": "https://www.youtube.com/@clicktaiwan",
+      "published_date": "2017-12-17",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卡大地布",
+        "少年會所",
+        "文化傳承",
+        "知本"
+      ],
+      "playlist": null,
+      "institutional_source_url": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "發布者中華電信基金會；導演曾馨儀、陳嘉萱（發布者描述）",
+      "rights_evidence": "公開搜尋描述及2026-12-14T23:56:58+08:00中繼資料回讀；未取得個別授權",
+      "third_party_rights": "音樂、肖像及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小公開來源索引、正常連結候選",
+      "notes": "指定Video ID GitHub搜尋未命中且根索引無命中；非歷史逐檔去重。未下載或錄製串流。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-IHC-721-R228",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+      "pdf_source_url": "https://ihc.cip.gov.tw/ihcfile/EJournals/58/Vol058.pdf#page=51",
+      "source_identifier": "721；第58期；2024/04；註3–6",
+      "summary": "HTML正文及註3採trakuvan；PDF檢索文字註3採trakuwan。保留兩版本，不以解析文字直接確認排印字形。文獻區分不同部落的會所結業、青年組織與女性參與方式；註4區分南王misaur及知本misa’ur。PDF截圖失敗。",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "html_direct_read_pdf_text_only",
+      "notes": "既有H-IHC-721，非新入庫。正字需核官方文件。",
+      "attribution": "林頌恩，原住民族文獻第58期"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-272055-R228",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272055&indexCode=Culture_Object",
+      "source_identifier": "272055",
+      "summary": "原頁再次確認下賓朗地名Pinaski及描述文字、數位物件各自CC0，與根索引一致。",
+      "text_license": "CC0",
+      "media_license": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "劉莒安（文字）、郭俊麟（數位物件）、國立臺東生活美學館",
+      "notes": "不下載媒體，不解除文化審核。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "正字版本差異",
+      "finding": "同一文獻HTML與PDF解析詞形不一致；PDF圖版未讀，不能定為作者錯字。保留原文版本及證據層級。"
+    }
+  ],
+  "open_questions": [
+    "官方現行正字及PDF原始圖版",
+    "紀錄片個別授權、嵌入、實際視聽與完整歷史去重",
+    "各部落2026年年祭逐日正式公告"
+  ],
+  "checkpoint": {
+    "keywords": [
+      "知本 少年會所 文化傳承",
+      "下賓朗 竹編 工藝",
+      "2026 卑南族年祭"
+    ],
+    "new_video_ids": [
+      "NKsJpn2Th6I"
+    ],
+    "existing_video_ids": [
+      "3nOALFutc54"
+    ],
+    "dedup_scope": "指定GitHub搜尋及根索引，非全庫逐檔"
+  }
+}
