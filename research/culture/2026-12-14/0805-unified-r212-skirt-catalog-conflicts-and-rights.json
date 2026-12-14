@@ -1,0 +1,676 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R212",
+  "base_commit": "418adeb2dee04c9bff7a562946a2a49a76d48a1a",
+  "root_baseline_sha": "98424565e00e5670482f69d0ccbda21faf33c0d5",
+  "records": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "dialect": null,
+      "period": "1927–1929入藏，製作年代未知",
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "id": "C-NTM-AT001723",
+      "category": "clothing",
+      "title": "女子長裙",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "source_identifier": "AT001723",
+      "record_type": "museum_catalog_conflict_candidate",
+      "context": "跨族流通可能性；登錄分類非文化核定",
+      "summary": "館方登錄由不明族改卑南族，研究描述指出裙面橫向繡線近鄒族形式，來源部落未載；不宜作卑南族代表性圖紋。",
+      "evidence_status": "catalog_page_read_attribution_uncertain",
+      "notes": "原頁L152–193；尺寸730×723mm；圖片權利混合；未目視。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "dialect": null,
+      "period": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "id": "C-NTM-AT000164",
+      "category": "clothing",
+      "title": "長裙",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "source_identifier": "AT000164",
+      "record_type": "museum_catalog_conflict_candidate",
+      "context": "族群、性別、服飾分類欄位互相衝突",
+      "summary": "結構欄位標阿美族女子長裙；描述首段標卑南上賓朗男子短裙，後段又稱女子內裙。保留矛盾，不採為製圖或詞義證據。",
+      "evidence_status": "catalog_page_read_conflicting_metadata",
+      "notes": "L39–67；6張TIF有CC BY-NC標示，8張未見授權；未目視。不得自行裁定族群。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "dialect": null,
+      "period": "1990製作、1995收藏",
+      "tribes": [
+        "賓朗村（上下賓朗未細分）"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "id": "C-SY-M104400",
+      "category": "clothing",
+      "title": "女子外裙",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=888",
+      "source_identifier": "M104400",
+      "record_type": "museum_catalog_candidate",
+      "context": "館載服飾系統偏南王，語別及穿著者身分未核",
+      "summary": "伍貴枝製作；144.6×69.8cm，兩片深藍印花布中央接縫、兩側淺藍布。館載內外裙開口相反；保存原詞形lrabitdrababayan。",
+      "evidence_status": "catalog_page_read_image_not_observed",
+      "notes": "L22–35；原頁未見個別授權。不能將館藏地名等同語別。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-14",
+      "dialect": null,
+      "period": null,
+      "tribes": [
+        "知本（相關研究）"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "id": "H-TCMB-509872",
+      "category": "history",
+      "title": "白冷會費道宏神父與吳博滿神父在「台灣山地人祖先發祥地」紀念碑合影",
+      "institution": "國家文化記憶庫／國立東華大學人文社會科學院大眾史學研究中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=509872&indexCode=Culture_Event",
+      "source_identifier": "509872",
+      "record_type": "historical_catalog_candidate",
+      "context": "口述歷史保存與學前教育史",
+      "summary": "機構目錄記載知本口述資料保存工作及1968年起籌辦幼兒教育；只保存書目入口，未取得錄音、照片或原文。",
+      "evidence_status": "institution_search_index_only",
+      "notes": "原始頁讀取受阻；搜尋標示描述CC BY 3.0 TW +、數位物件CC BY-NC 3.0 TW +，正式權利欄保留未知。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:1",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:2",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:3",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:4",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:5",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:6",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:7",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:8",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:9",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:10",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:11",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:12",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:13",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:14",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:15",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:16",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:17",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:18",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:19",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:20",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:21",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:22",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:gallery:23",
+      "original_license_mark": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "原館圖片序號及權利標示L11–146；未取得圖檔"
+    },
+    {
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MHMEMZMLMD",
+      "asset_identifier": "AT001723:description",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:D001.TIF",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L8–23"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:D002.TIF",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L8–23"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:D003.TIF",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L8–23"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:D004.TIF",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L8–23"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:D005.TIF",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L8–23"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:D006.TIF",
+      "original_license_mark": "CC BY-NC",
+      "license_status": "version_pending",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L8–23"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:U-AA.jpg",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L14–36未標示"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:U-AB.jpg",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L14–36未標示"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:x-001-d.jpg",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L14–36未標示"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:x-002-d.jpg",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L14–36未標示"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:y-001-d.jpg",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L14–36未標示"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:y-002-d.jpg",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L14–36未標示"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:y-003-d.jpg",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L14–36未標示"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:y-004-d.jpg",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence": "L14–36未標示"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "asset_identifier": "AT000164:description",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=888",
+      "asset_identifier": "M104400:description",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=888",
+      "asset_identifier": "M104400:photo",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=509872&indexCode=Culture_Event",
+      "asset_identifier": "509872:description",
+      "original_license_mark": "CC BY 3.0 TW +",
+      "license_status": "search_index_pending",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=509872&indexCode=Culture_Event",
+      "asset_identifier": "509872:digital_object",
+      "original_license_mark": "CC BY-NC 3.0 TW +",
+      "license_status": "search_index_pending",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=x-Exs9ITzOs",
+      "asset_identifier": "x-Exs9ITzOs",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=lBgYMKk6KdY",
+      "asset_identifier": "lBgYMKk6KdY",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "asset_identifier": "sHmKVkdxDeo",
+      "original_license_mark": "發布者說明版權所有",
+      "license_status": "restricted_reuse_not_granted",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=FWo-Ji_kGJc",
+      "asset_identifier": "FWo-Ji_kGJc",
+      "original_license_mark": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "language_research": [
+    {
+      "term": "lrabitdrababayan",
+      "meaning": "女子外裙",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=888",
+      "tribes": [
+        "賓朗村"
+      ],
+      "dialect": null,
+      "evidence_status": "catalog_text_only",
+      "audio_observed": false
+    },
+    {
+      "term": "tubilr",
+      "meaning": "貼身裙",
+      "source_url": "https://openmuseum.tw/muse/digi_object/1ced4c7692e1aed72e44a978d56645f2",
+      "evidence_status": "existing_catalog_text_rechecked",
+      "audio_observed": false
+    }
+  ],
+  "corrections": [
+    {
+      "source_identifier": "AT000164",
+      "action": "quarantine_candidate",
+      "reason": "原館分類與描述不一致；不得據此核定族群、性別或betan詞義"
+    },
+    {
+      "source_identifier": "AT001723",
+      "action": "exclude_as_representative_visual_reference",
+      "reason": "館方提出跨族流通可能性，未經核定"
+    }
+  ],
+  "culture_yt": {
+    "discovery_keywords": [
+      "西群卑南語",
+      "族語短片",
+      "卑南語教學法",
+      "知本工藝"
+    ],
+    "new_candidates": 0,
+    "deduplicated_video_ids": [
+      "x-Exs9ITzOs",
+      "lBgYMKk6KdY",
+      "sHmKVkdxDeo",
+      "FWo-Ji_kGJc"
+    ],
+    "metadata_rechecks": [
+      {
+        "video_id": "FWo-Ji_kGJc",
+        "checked_at": "2026-12-14T08:05:03+08:00",
+        "metadata_access": false,
+        "metadata_search_index_access": true,
+        "metadata_error": "HTTP 401",
+        "playback_verified": false,
+        "visual_observed": false,
+        "audio_observed": false,
+        "embeddable": null,
+        "license_status": "pending"
+      }
+    ],
+    "new_cc": 0,
+    "standard_license_confirmed": 0,
+    "embeddable_confirmed": 0
+  },
+  "open_questions": [
+    "全歷史研究JSON逐檔去重未完成；根索引未修改",
+    "原圖與真人語音未辨讀",
+    "需館方釐清AT000164、AT001723分類；所有候選保留審核狀態"
+  ]
+}
