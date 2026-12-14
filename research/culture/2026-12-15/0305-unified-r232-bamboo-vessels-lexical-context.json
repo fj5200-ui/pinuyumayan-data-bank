@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R232",
+  "root_baseline_sha": "79a57923635ad17560ab641a6892b765beafe941",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "H-IOE-2813",
+      "category": "history",
+      "title": "提水竹桶",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://irp.openmuseum.tw/muse/digi_object/79c1e753abf675109d71c63174721772",
+      "source_identifier": "2813",
+      "record_type": "museum_object_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "1957-03 蒐藏及入藏",
+      "context": "日用盛水器",
+      "summary": "南王採集；長62公分、周長31公分，帶長50.2公分。竹質容器、藤皮提帶及出入水孔。李亦園蒐藏。",
+      "evidence_status": "direct_catalog_text_read; public HTML HTTP 200",
+      "notes": "採集地不等同製作地；未目視原始圖片；個別授權尚未取得。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "H-IOE-5240",
+      "category": "history",
+      "title": "竹食桶",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://mioe.openmuseum.tw/muse/digi_object/fa326e634355b029c654d4a75c52ebae",
+      "source_identifier": "5240",
+      "record_type": "museum_object_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "1963-09 蒐藏及入藏",
+      "context": "食物容器",
+      "summary": "南王採集；長26.7公分、直徑6.7公分，蓋長8.5公分、套部長2.9公分。兩段竹材構成套蓋及器身；宋龍生蒐藏。",
+      "evidence_status": "direct_catalog_text_read; additional VPS HTML request HTTP 403",
+      "notes": "未目視原始圖片；個別授權未確認，不繞過403。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "H-SHUNGYE-M132100",
+      "category": "history",
+      "title": "刻花紋飾水壺",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1142&lang=zh-tw",
+      "source_identifier": "M132100",
+      "record_type": "museum_object_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2004 購藏",
+      "context": "竹水壺及彩繪工藝",
+      "summary": "館載林清美製作，尺寸39.5×6.5×6.5公分；兩竹節構成，麻繩帶與出水孔，紅色底及幾何裝飾。館載名稱lawas。",
+      "evidence_status": "direct_catalog_text_read",
+      "notes": "館方指出部分裝飾近似知本、建和服飾紋樣，不代表物件採集地、製作部落或全部卑南族皆採同樣紋飾。未目視原始照片；個別授權待查。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-NANWANG-BAMBOO-R232",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf",
+      "source_identifier": "高級詞彙附錄，PDF第85頁／印刷第83頁，序號79",
+      "dialect": "南王",
+      "summary": "原始PDF目視複驗R180：lawas大竹筒、taulung中竹筒、putut小竹筒；順益M132100亦載lawas，支持竹製容器語義關聯，不能按尺寸直接為2813及5240指派族語名。",
+      "evidence_status": "original_pdf_page_visual_verified; prior R180 read",
+      "notes": "附錄歷史詞形，不宣稱2024後正字核定；未聽辨。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "RIGHTS-OPENMUSEUM-R232",
+      "source_url": "https://openmuseum.tw/howto",
+      "source_identifier": "授權與使用說明／如何使用",
+      "summary": "平台說明數位檔案與後設資料分開，且每個檔案具有個別權利宣告；不以平台名稱或一般政策推定2813、5240取得CC。",
+      "evidence_status": "direct_policy_read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-lr_k1dmo1MM-R232",
+      "video_id": "lr_k1dmo1MM",
+      "canonical_url": "https://www.youtube.com/watch?v=lr_k1dmo1MM",
+      "source_url": "https://www.youtube.com/watch?v=lr_k1dmo1MM",
+      "title": "2023 11 12 部落走讀 卑南族飲食文化小旅行",
+      "channel_name": "利貞傳播台東所在",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E5%88%A9%E8%B2%9E%E5%82%B3%E6%92%AD%E5%8F%B0%E6%9D%B1%E6%89%80%E5%9C%A8",
+      "published_date": "2023-11-12",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "釀酒",
+        "飲食文化"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "tribes": [],
+      "dialect": null,
+      "category": "history",
+      "summary": "既有R161/R184/R206；發布者介紹飲食文化走讀及食物製作教育，不能推定全部食譜及各部落傳統用法相同。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "availability": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "rights_evidence": "公開中繼資料HTTP 200，個別權利未見；2026-12-15 03:04:40+08:00",
+      "third_party_rights": "待查",
+      "allowed_use": "最小來源索引及正常連結候選"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "竹器名稱及形制",
+      "finding": "區分提水桶、套蓋食桶與彩繪水壺；尺寸分類詞不能替未命名館藏直接命名，採集地與製作者部落分開。"
+    }
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族竹水壺",
+      "竹食桶",
+      "lawas",
+      "taulung",
+      "putut",
+      "飲食文化走讀",
+      "2026年祭"
+    ],
+    "new_video_ids": [],
+    "existing_video_ids": [
+      "lr_k1dmo1MM"
+    ],
+    "dedup_scope": "根索引及指定識別碼/題名搜尋，非全歷史逐檔",
+    "source_ids_no_search_hit": [
+      "79c1e753abf675109d71c63174721772",
+      "fa326e634355b029c654d4a75c52ebae",
+      "M132100"
+    ]
+  },
+  "open_questions": [
+    "三件館藏個別圖像及文字權利、原始照片與製作部落",
+    "竹器詞彙地方語者聽辨及正字",
+    "影音授權與嵌入",
+    "各部落年度年祭正式逐日公告"
+  ]
+}
