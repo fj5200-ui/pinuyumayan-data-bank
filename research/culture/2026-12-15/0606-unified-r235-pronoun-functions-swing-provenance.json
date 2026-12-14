@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/PVC/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R235",
+  "base_commit": "76a56235100e01bdfe987af8021fe6dca63e9692",
+  "root_baseline_sha": "79a57923635ad17560ab641a6892b765beafe941",
+  "records": [],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-TENG2008-61-64-R235",
+      "category": "language",
+      "title": "南王人稱標記的功能區別",
+      "institution": "Pacific Linguistics",
+      "source_identifier": "Teng 2008 pp.61–64, tables 4.4–4.5, example 64",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": "南王",
+      "period": "2008",
+      "summary": "附著式主格、主語名詞的領有者和動詞屬格不宜合併；相同ku=可具不同句法功能。第一人稱排除複數在主語領有者與屬格的形態不同。中性自由代詞的分布不能直接當作主格。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "notes": "原版版權頁列Pacific Linguistics；公開PDF非開放授權證明。既有語法來源，本輪功能補證，非新文獻。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "R235-CHULU-SWING-HISTORICAL",
+      "category": "rituals",
+      "title": "初鹿夏祭鞦韆歷史類型",
+      "institution": "中央研究院民族學研究所／東台灣研究",
+      "source_identifier": "笠原政治等，2009，第13期，印刷頁120",
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=100208_Pinuyumayan_20210119100347..pdf&Siteid=530167135246736660&fd=ResearcherPublication",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "period": "1977年田野；1980原文；2009中譯",
+      "summary": "初鹿歷史田野將竹架及樹上懸掛的鞦韆區分，且有不同歷史解釋。不得把初鹿夏祭直接視同建和冬季鞦韆活動或2027年現況。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "CRAFT-KMFA-02992-R235",
+      "category": "craft",
+      "title": "卑南族鞦韆祭",
+      "institution": "高雄市立美術館",
+      "source_identifier": "02992",
+      "source_url": "https://collections.culture.tw/kmfa_collectionsweb/Collection?GID=M4MRM7ME",
+      "tribes": [],
+      "dialect": null,
+      "period": "1997",
+      "summary": "既有R35浮雕作品；另核對南島藝術專頁與館藏頁，圖片限公開瀏覽，藝術詮釋不等於各部落當代實況。",
+      "evidence_status": "two_same_institution_pages_read_not_visual_observed",
+      "text_license": null,
+      "media_license": "view_only",
+      "notes": "初光復創作；吳慧芳撰文。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "R235-KASAVAKAN-RIGHTS",
+      "category": "rituals",
+      "title": "建和鞦韆文化登記",
+      "institution": "原住民族委員會",
+      "source_identifier": "1090805000007／卑IJ000083",
+      "source_url": "https://www.titic.cip.gov.tw/public/order/1090805000007/text/%E8%AD%89%E6%9B%B8.pdf",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2022-05-23",
+      "summary": "官方證書文字確認登記類型為民俗技藝及其他文化成果表達，專用權人為建和部落；內容公開與任意改作是不同權利。",
+      "evidence_status": "certificate_pdf_text_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "R235-FESTIVAL-CALENDAR",
+      "category": "rituals",
+      "title": "織・時臺東行事曆",
+      "institution": "臺東縣政府原住民族行政處",
+      "source_identifier": "calendar",
+      "source_url": "https://festival.taitung.gov.tw/calendar",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026-12-15",
+      "summary": "公開頁面確認由縣府維護、資料由各公所提供；本次文字回傳未含各部落逐日活動，不能據此確認實際行程。",
+      "evidence_status": "page_shell_read",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "lexeme_evidence": [
+    {
+      "form": "taita",
+      "meaning": "第一人稱複數包含式中性自由代詞",
+      "dialect": "南王",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+      "locator": "p.63 table 4.5"
+    },
+    {
+      "form": "mimi",
+      "meaning": "第一人稱複數排除式中性自由代詞",
+      "dialect": "南王",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+      "locator": "p.63 table 4.5"
+    },
+    {
+      "form": "niam=",
+      "meaning": "第一人稱複數排除式、主語名詞的領有者",
+      "dialect": "南王",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+      "locator": "p.61 table 4.4"
+    },
+    {
+      "form": "mi=",
+      "meaning": "第一人稱複數排除式屬格附著語",
+      "dialect": "南王",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+      "locator": "p.61 table 4.4"
+    },
+    {
+      "form": "tiyakeLuwan",
+      "meaning": "初鹿鞦韆歷史文獻轉寫",
+      "dialect": null,
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=100208_Pinuyumayan_20210119100347..pdf&Siteid=530167135246736660&fd=ResearcherPublication",
+      "locator": "p.120",
+      "notes": "指定詞形搜尋無命中但不代表全庫無重複；不轉成當代正字"
+    },
+    {
+      "form": "sinarapung",
+      "meaning": "初鹿歷史文獻的竹架鞦韆類型",
+      "dialect": null,
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=100208_Pinuyumayan_20210119100347..pdf&Siteid=530167135246736660&fd=ResearcherPublication",
+      "locator": "p.120"
+    },
+    {
+      "form": "inirisi",
+      "meaning": "初鹿歷史文獻的樹上懸掛鞦韆類型",
+      "dialect": null,
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?Menuid=530167136416504370&Pname=100208_Pinuyumayan_20210119100347..pdf&Siteid=530167135246736660&fd=ResearcherPublication",
+      "locator": "p.120"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "sHmKVkdxDeo",
+      "canonical_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "title": "卑南族語教學 自我介紹篇",
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "published_at": "2021-09-07",
+      "dialect": "西群（發布者標示）",
+      "tribes": [],
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "copyright_notice_reuse_not_cleared",
+      "original_license_notice": "版權所有：臺東縣原住民族教育資源中心",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public reference link only",
+      "duration_seconds": null,
+      "channel_id": null,
+      "playlist_url": null,
+      "timestamps": [],
+      "notes": "既有R73等；本輪公開說明與中繼資料核對，未使用Data API，不推定平台license欄位。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "EXpbdzG3xnM",
+      "canonical_url": "https://www.youtube.com/watch?v=EXpbdzG3xnM",
+      "title": "卑南族語教學 家中常見物品篇",
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "published_at": "2021-06-29",
+      "dialect": "西群（發布者標示）",
+      "tribes": [],
+      "metadata_access": false,
+      "search_metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "copyright_notice_reuse_not_cleared",
+      "original_license_notice": "版權所有：臺東縣原住民族教育資源中心",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public reference link only",
+      "notes": "既有R73等，僅公開搜尋說明"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "x-Exs9ITzOs",
+      "canonical_url": "https://www.youtube.com/watch?v=x-Exs9ITzOs",
+      "title": "聽說教學法以卑南語為例",
+      "channel_name": "財團法人原住民族語言研究發展基金會",
+      "published_at": "2025-07-30",
+      "dialect": null,
+      "tribes": [],
+      "metadata_access": false,
+      "search_metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public reference link only",
+      "notes": "既有R57等；發布者提示字幕可能需修正，未把字幕視為核定語料。"
+    }
+  ],
+  "corrections": [
+    "按句法功能而非字串等同處理同形附著式；保留語別、包含性、宿主類型及文獻版本。",
+    "初鹿歷史夏祭、建和冬季鞦韆、當代雕塑及登記權利分開。",
+    "公開影片版權聲明與YouTube平台授權類型分欄；不可因政府教學而推定CC。"
+  ],
+  "open_questions": [
+    "四語別同義及同功能人稱語料與真人語音複驗。",
+    "初鹿歷史轉寫當代正字及部落確認。",
+    "官方登記權利範圍與具體用途許可；尚未取得雕塑改作權。",
+    "個別影片嵌入、平台授權類型、第三方及文化權利仍待查。"
+  ],
+  "checkpoint": {
+    "youtube_new": 0,
+    "youtube_deduplicated": 3,
+    "youtube_metadata_verified": 1,
+    "root_update": false
+  }
+}
