@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R230",
+  "root_baseline_sha": "79a57923635ad17560ab641a6892b765beafe941",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-NTM-AT003092-010",
+      "category": "history",
+      "title": "木匙",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDMwOTItMDEw&SYSUID=13",
+      "source_identifier": "AT003092-010",
+      "record_type": "museum_object_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "1949年移交入藏，製作年代未知",
+      "context": "飲食器物與木雕文化",
+      "summary": "館載卑南族木匙，柄端具人像雕飾。館方比較排灣群雕刻風格，實際製作者、部落與使用身分未明，不能作全族標準造型。",
+      "evidence_status": "direct_catalog_text_read",
+      "text_license": null,
+      "media_license": "mixed: first image viewing only; images 2–4 CC BY-NC version unknown; 5–7 unknown",
+      "notes": "館載族語 iros；未目視原圖。僅最小索引。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-NMP-19930100133",
+      "category": "history",
+      "title": "木匙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAxMDAxMzM%3D&SYSUID=16",
+      "source_identifier": "19930100133",
+      "record_type": "museum_object_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "日常飲食、木作",
+      "summary": "館載素面葉狀匙部與燻黑木材；描述並列兩個名稱，另提供木作植物詞研究線索。",
+      "evidence_status": "direct_catalog_text_read",
+      "text_license": null,
+      "media_license": "兩張均標示 CC BY-NC，版本未明",
+      "notes": "未目視圖片，部落、語別和使用資格不推定。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-SPOON-R230",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MDMR0BM6",
+      "source_identifier": "AT003997",
+      "summary": "既有R23/R24/R37；知本採集記錄的欄位 iros 與敘述 idrus 應分欄保留。新史前館物件另列 idrus、karayup；植物名稱 alitungatun（山柑）、kamura（柚子）為館載候選，不推定語別或同義詞完全等價。",
+      "evidence_status": "direct_catalog_text_read",
+      "text_license": null,
+      "media_license": "第1張 CC BY-NC 版本未知，其餘3張僅限公開瀏覽"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-BOCH-20260522000001-R230",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20260522000001&indexCode=BOCH_CountryCulture_42",
+      "source_identifier": "20260522000001",
+      "summary": "既有資料；國家級登錄2026-05-08。公報文字另有建和族語木作名稱 dinaway da kawi，已見R152。區別歷史線雕、淺浮雕、當代圓雕，不套用當代人物作品作全族服飾原型。",
+      "text_license": "OGDL 1.0",
+      "media_license": "僅限平台有限度公開瀏覽",
+      "license_uri": "https://data.gov.tw/license",
+      "evidence_status": "direct_source_read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-BOCH-20240112000001-R230",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20240112000001&indexCode=BOCH_CountryCulture_42",
+      "source_identifier": "20240112000001",
+      "summary": "既有縣級登錄；與國家級為兩個登錄層級。",
+      "text_license": "OGDL 1.0",
+      "media_license": "僅限平台有限度公開瀏覽",
+      "license_uri": "https://data.gov.tw/license",
+      "evidence_status": "direct_source_read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-QM8j68lnZC4-R230",
+      "source_url": "https://www.youtube.com/watch?v=QM8j68lnZC4",
+      "source_identifier": "QM8j68lnZC4",
+      "video_id": "QM8j68lnZC4",
+      "canonical_url": "https://www.youtube.com/watch?v=QM8j68lnZC4",
+      "title": "卑南族哈古獲雙殊榮 成首位原民工藝成就獎｜每日熱點新聞｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_date": null,
+      "duration_seconds": null,
+      "tribes": [],
+      "dialect": null,
+      "summary": "既有R127、R182、R192，複驗發布者與題名。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "原視新聞網 TITV News（發布者）",
+      "rights_evidence": "2026-12-15T01:00:01+08:00 中繼資料HTTP 200，未見個別授權",
+      "third_party_rights": "待查",
+      "allowed_use": "最小索引與正常連結候選",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "木匙形制與文化資格",
+      "finding": "素面日常食具及有雕飾的器物需分開；不同館藏語形及文化身分不可互推。"
+    }
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族木雕",
+      "木匙",
+      "建和工藝",
+      "2026年祭"
+    ],
+    "new_video_ids": [],
+    "existing_video_ids": [
+      "gKQELG5EJjo",
+      "QM8j68lnZC4",
+      "6q2oy5yeKR8"
+    ],
+    "dedup_scope": "指定GitHub識別碼搜尋，非全歷史逐檔",
+    "source_ids_no_search_hit": [
+      "AT003092-010",
+      "19930100133"
+    ]
+  },
+  "open_questions": [
+    "木匙個別圖像版本、部落與使用資格",
+    "2026年祭各部落正式公告",
+    "公報PDF截圖失敗，文字可讀",
+    "影音權利、嵌入、視聽",
+    "真人發音與語義核定"
+  ]
+}
