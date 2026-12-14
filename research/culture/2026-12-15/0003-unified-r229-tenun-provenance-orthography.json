@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/PVC/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R229",
+  "root_baseline_sha": "79a57923635ad17560ab641a6892b765beafe941",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-IPCF-182085",
+      "category": "history",
+      "title": "卑南織布登文資 孫菊花獲封新科「人間國寶」",
+      "institution": "原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/182085",
+      "source_identifier": "182085",
+      "record_type": "news_index_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "period": "2025-09-19",
+      "context": "傳統織布技藝傳承與文化資產認定",
+      "summary": "報導提供保存者改良織機及將織紋整理為教學系統的線索，並區別歷史織造褲片與當代刺繡技術。",
+      "evidence_status": "direct_source_read",
+      "text_license": null,
+      "media_license": null,
+      "attribution": "Bunkiatr Katatrepan（陸浩銘）",
+      "notes": "根索引及指定識別碼搜尋無命中，非歷史逐檔去重。只保存最小索引及原創摘要；文章、照片、影片個別再利用權未核。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-IPCF-185069-R229",
+      "source_url": "https://news.ipcf.org.tw/185069",
+      "source_identifier": "185069",
+      "summary": "2025-10-12授證典禮與9月登錄屬不同事件，勿以授證日期替代登錄日期。既有R60。",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "direct_source_read",
+      "attribution": "Bunkiatr Katatrepan（陸浩銘）"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-CIP-11300502531-R229",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/964B9BFAAA44B32A/B2B42DBDE795CEE4F1902311059684DE-info.html",
+      "source_identifier": "原民教字第11300502531號；核定附件第46–47頁",
+      "summary": "複驗R22：2024-10-21正式生效，三年緩衝期。南王lr改ll，其他三語別保留lr，建和保留tr及c。對照表與核定表的音標表述應分開紀錄，勿跨語別批量替換。",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "official_final_pdf_pages_46_47_visually_verified",
+      "notes": "另目視2024-03-25草案附件PDF第49–50頁及正式附件對照表第11–12頁；草案不得替代核定版本。未聽辨。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-LhDBdx76SV0-R229",
+      "source_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "source_identifier": "LhDBdx76SV0",
+      "video_id": "LhDBdx76SV0",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "title": "臺東縣文化資產─卑南族傳統織布技藝(tenun)",
+      "channel_name": "東縣文化處文資科",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E6%9D%B1%E7%B8%A3%E6%96%87%E5%8C%96%E8%99%95%E6%96%87%E8%B3%87%E7%A7%91",
+      "published_date": "2025-12-17",
+      "duration_seconds": null,
+      "tribes": [
+        "下賓朗（發布者描述）"
+      ],
+      "dialect": null,
+      "summary": "發布者描述保存者的織布教學與織機改良；既有根索引，不重複新增。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "發布者東縣文化處文資科；影像製作李科模、尤毓翔（描述）",
+      "rights_evidence": "2026-12-15T00:02:39+08:00中繼資料HTTP 200；未取得個別權利",
+      "third_party_rights": "待核",
+      "allowed_use": "最小索引及正常連結候選",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-IOE-FM29-01-R229",
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?CN=PCID&CNV=PDF&MSID=1&Menuid=530404247153600426&Pname=FM29-01.pdf&Siteid=530164240637641451&TB=PeriodicalsContent&fd=Periodicals_PDF#page=11",
+      "source_identifier": "民族學研究所資料彙編29:1–68, 2023，第11頁",
+      "summary": "文獻記載截至2019年7月的傳習關係及2003年高織機技法研發；不將歷史調查視作當前織者清冊。",
+      "attribution": "余明旂",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "pdf_text_read_screenshot_failed"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "工藝時間與材料",
+      "finding": "分開登錄、授證及歷史技法研發；織造和刺繡不得視為相同結構。"
+    }
+  ],
+  "checkpoint": {
+    "keywords": [
+      "下賓朗 織布 工藝",
+      "建和 木雕",
+      "卑南語 2024 書寫系統",
+      "2026 卑南族年祭"
+    ],
+    "new_video_ids": [],
+    "existing_video_ids": [
+      "LhDBdx76SV0",
+      "u9Fzk67bpRI",
+      "6q2oy5yeKR8"
+    ],
+    "dedup_scope": "指定GitHub搜尋及根索引，非全庫逐檔"
+  },
+  "open_questions": [
+    "個別影音及照片權利、嵌入、實際視聽",
+    "各部落2026年正式逐日祭儀行程",
+    "逐詞正字及真人發音核定",
+    "歷史織品實物結構與傳承工法的對應"
+  ]
+}
