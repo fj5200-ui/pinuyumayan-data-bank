@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R222",
+  "base_commit": "867d16d3a71adb8d6de7ff175f113e30eebab66d",
+  "root_baseline_sha": "67f0534e8cd74dbafe799f22b6ed99b2675973dc",
+  "records": [],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "epark-nine-level",
+      "source_url": "https://huggingface.co/datasets/FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials",
+      "record_type": "public_dataset_permission_revision_crosscheck",
+      "summary": "公開資料卡、來源清單與授權清單相互核對：集合為public，CC BY-NC-SA 4.0，非商業AI另有條件；清單固定revision與既有研究候選的來源版本一致。未取得個別錄音及XML，不解除個別權利審查。",
+      "dataset": "FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials",
+      "public_revision": "c5e3f2d27af80a75520df1645762b3a3c5ba7468",
+      "permission_id": "epark-nine-level",
+      "canonical_file_count": 144441,
+      "license": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "manifest_url": "https://github.com/FormosanBank/FormosanBank/blob/main/audio_sources.json",
+      "manifest_blob": "f13fa9432ad078dbd17b187ab237649cf9f62763",
+      "permission_url": "https://github.com/FormosanBank/FormosanBank/blob/main/audio_permissions.json",
+      "permission_blob": "6c1c0318ef234eae61494d2ba6058e4237027b35",
+      "related_sources": [
+        "https://github.com/FormosanBank/FormosanBank/blob/main/AUDIO-PERMISSIONS.md",
+        "https://github.com/FormosanBank/FormosanBank/blob/main/AI-USE-ADDENDUM.md"
+      ],
+      "evidence_status": "public_dataset_card_and_pinned_manifest_verified_individual_audio_unverified"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "epark-vocabulary",
+      "source_url": "https://huggingface.co/datasets/FormosanBank/ePark_xue_xi_ci_biao_learning_vocabulary",
+      "record_type": "public_dataset_permission_revision_crosscheck",
+      "summary": "公開資料卡、來源清單與授權清單相互核對：集合為public，CC BY-NC-SA 4.0，非商業AI另有條件；清單固定revision與既有研究候選的來源版本一致。未取得個別錄音及XML，不解除個別權利審查。",
+      "dataset": "FormosanBank/ePark_xue_xi_ci_biao_learning_vocabulary",
+      "public_revision": "b3369e611afe7a82903cb3bf396006b442676945",
+      "permission_id": "epark-vocabulary",
+      "canonical_file_count": 45690,
+      "license": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "manifest_url": "https://github.com/FormosanBank/FormosanBank/blob/main/audio_sources.json",
+      "manifest_blob": "f13fa9432ad078dbd17b187ab237649cf9f62763",
+      "permission_url": "https://github.com/FormosanBank/FormosanBank/blob/main/audio_permissions.json",
+      "permission_blob": "6c1c0318ef234eae61494d2ba6058e4237027b35",
+      "related_sources": [
+        "https://github.com/FormosanBank/FormosanBank/blob/main/AUDIO-PERMISSIONS.md",
+        "https://github.com/FormosanBank/FormosanBank/blob/main/AI-USE-ADDENDUM.md"
+      ],
+      "evidence_status": "public_dataset_card_and_pinned_manifest_verified_individual_audio_unverified"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "CYQ2QAbBVmY",
+      "video_id": "CYQ2QAbBVmY",
+      "source_url": "https://www.youtube.com/watch?v=CYQ2QAbBVmY",
+      "canonical_url": "https://www.youtube.com/watch?v=CYQ2QAbBVmY",
+      "title": "看見族語 -【族語歌在唱】卑南族｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_at": "2025-02-09",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "大巴六九",
+        "Tamalrakaw",
+        "卑南族歌謠"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "tribes": [
+        "大巴六九（發布者描述）"
+      ],
+      "dialect": null,
+      "category": "songs",
+      "record_type": "existing_video_metadata_enrichment",
+      "summary": "發布者描述指出大巴六九長輩以歌謠表達對離鄉學子的思念；與2025-02-05預告zSAiCa1-57U為同一節目不同影音物件。補R96未填發布日期與部落來源欄，非新增影音，未聽辨。",
+      "related_video_id": "zSAiCa1-57U",
+      "metadata_access": true,
+      "checked_at": "2026-12-14T18:25:34+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "發布者非必然權利人",
+      "third_party_rights": "音樂、表演、影像與傳統文化權利待查",
+      "license_status": "pending",
+      "allowed_use": "最小研究索引及連結",
+      "evidence_status": "publisher_search_description_and_metadata_verified"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "272364/630080",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272364&indexCode=Culture_Object",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=630080&indexCode=Culture_Place",
+        "https://www.youtube.com/watch?v=CYQ2QAbBVmY"
+      ],
+      "summary": "對照既有大巴六九歷史、教堂改作文化聚會所及2025年歌謠節目；來源拼寫Tamalakaw與Tamalrakaw分別保留。不能由節目推定現行正字、演唱語別或特定會所內錄製。",
+      "evidence_status": "existing_catalog_text_rechecked"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "1150028707",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/6EBE68EA8288674E/C782A9E0C4FE437EDAFFA5ED88C834AE-info.html",
+      "summary": "再次目視正式公告附表第2頁，年祭分列1月1–5日及12月15–31日；為休假日期範圍而非部落活動行程。延續R180/R203，不新增法規。",
+      "evidence_status": "official_table_page_2_visual_recheck"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials",
+      "source": "https://huggingface.co/datasets/FormosanBank/ePark_jiu_jie_jiao_cai_nine_level_materials",
+      "label": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "dataset_level_verified_individual_pending"
+    },
+    {
+      "asset": "FormosanBank/ePark_xue_xi_ci_biao_learning_vocabulary",
+      "source": "https://huggingface.co/datasets/FormosanBank/ePark_xue_xi_ci_biao_learning_vocabulary",
+      "label": "CC BY-NC-SA 4.0",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "dataset_level_verified_individual_pending"
+    },
+    {
+      "asset": "272364文字",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=272364&indexCode=Culture_Object",
+      "label": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "劉莒安；國立臺東生活美學館"
+    },
+    {
+      "asset": "272364數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=272364&indexCode=Culture_Object",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "attribution": "吳光婷、陳羿如；國立臺東生活美學館"
+    },
+    {
+      "asset": "630080文字",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=630080&indexCode=Culture_Place",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "attribution": "盧詩雨；國立東華大學人文社會科學院大眾史學研究中心"
+    },
+    {
+      "asset": "630080數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=630080&indexCode=Culture_Place",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/"
+    },
+    {
+      "asset": "CYQ2QAbBVmY",
+      "source": "https://www.youtube.com/watch?v=CYQ2QAbBVmY",
+      "label": null,
+      "status": "pending"
+    },
+    {
+      "asset": "zSAiCa1-57U",
+      "source": "https://www.youtube.com/watch?v=zSAiCa1-57U",
+      "label": null,
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    "R96影片資料的發布日期、發布者所述部落補充；不覆寫已保存歷史紀錄。",
+    "Tamalakaw/Tamalrakaw依來源保存，不推定語音及官方正字。"
+  ],
+  "open_questions": [
+    "個別公開XML與錄音路徑、授權及文化限制尚待驗證。",
+    "原始音訊取得、解碼、聽辨與ASR均未執行。",
+    "兩部影音授權及嵌入狀態未明；各部落年祭逐日公告未取得。"
+  ],
+  "query_checkpoint": {
+    "keywords": [
+      "大巴六九",
+      "Tamalrakaw",
+      "FormosanBank ePark",
+      "歲時祭儀"
+    ],
+    "duplicate_video_ids": [
+      "CYQ2QAbBVmY",
+      "zSAiCa1-57U"
+    ],
+    "new_video_count": 0
+  }
+}
