@@ -50,7 +50,7 @@
       "summary": "典藏記錄建和族人於2019年重現傳統漁撈知識並分享家族飲食記憶。只保存公開索引，不重製口述原文或實作流程。",
       "evidence_status": "catalog_and_text_license_read_media_license_index_confirmed",
       "text_license": "CC BY 3.0 TW +",
-      "media_license": "CC BY-NC 3.0 TW +",
+      "media_license": null,
       "notes": "原頁55–79行、描述引用資訊；媒體精確授權見機構搜尋索引引用資訊，原頁只見CC BY-NC圖標；保留此證據差異。撰寫者卓幸君；攝影者及文化權利待核。詞形padawak、dinanuman i ’eving保留原寫法；語音未確認。"
     }
   ],
@@ -312,6 +312,10 @@
     {
       "target": "C-SY-M104500",
       "action": "新增本輪館方單幅照片觀察；保留原始館藏與既有R84權利限制，不新增根索引。"
+    },
+    {
+      "target": "H-TCMB-514895",
+      "action": "精確媒體授權版本目前僅搜尋索引明示，正式media_license維持null；原始頁圖示CC BY-NC另保留於權利證據。"
     }
   ],
   "open_questions": [
