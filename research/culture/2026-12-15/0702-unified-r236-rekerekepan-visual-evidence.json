@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R236",
+  "base_commit": "be29381fcbaf25084dd5e8636c8f073975c05c8d",
+  "root_baseline_sha": "79a57923635ad17560ab641a6892b765beafe941",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "C-CHTF-17806",
+      "category": "clothing",
+      "title": "卡大地布的呼吸｜貳．學",
+      "institution": "中華電信基金會蹲點台灣",
+      "source_url": "https://youth.chtf.org.tw/node/17806",
+      "source_identifier": "17806",
+      "record_type": "community_education_report",
+      "tribes": [
+        "知本",
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2026-08-01（頁面所載數字日期；星期標示有疑義）",
+      "context": "卡大地布青年會教育營；地方工藝傳承",
+      "summary": "參與者紀錄引述授課者介紹未婚女子肩掛飾rekerekepan，描述知本與建和的造型差異及傳統與當代材料。已目視公開課堂板書、族語字卡及材料照片，未驗證完整成品、實穿或地方歷史敘述的獨立證據。",
+      "evidence_status": "source_page_and_three_public_images_observed",
+      "text_license": null,
+      "media_license": null,
+      "notes": "僅索引與原創摘要；個別照片、文化權利及詞形待核；全歷史去重未完成。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PVC-R236-TCMB-107000032063",
+      "category": "clothing",
+      "title": "卑南族織紋肩飾",
+      "institution": "國史館臺灣文獻館／文化部典藏網",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000032063&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "107000032063",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "summary": "館載為彩線與圓形貝片組成的肩飾。部落、身分、佩戴法未核，不能認作rekerekepan；原館連結與照片未能開啟。既有R189/R219，根索引未見。",
+      "evidence_status": "original_tcmb_text_and_rights_read",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PVC-R236-M016800",
+      "category": "clothing",
+      "title": "臀鈴",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=215",
+      "source_identifier": "M016800",
+      "tribes": [],
+      "dialect": null,
+      "summary": "本輪直接目視反面：黑底布、外露縫線、兩條繫帶、側布條及七枚銅鈴；館載來源社不詳，不推定全族標準。",
+      "photo_url": "https://museum.org.tw/uploads/collections_files/202208101112099065.jpg",
+      "visual_observed": true,
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PVC-R236-M103800",
+      "category": "clothing",
+      "title": "腰飾",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=887&lang=en-US",
+      "source_identifier": "M103800",
+      "tribes": [],
+      "dialect": null,
+      "summary": "館載賓朗村1990年製作、1995年入藏；目視中央七鈴、兩側白毛與紅黃綠長布條、兩條紅色繫帶。村名不自行推定部落。",
+      "photo_url": "https://www.museum.org.tw/uploads/collections_files/202209201029477360.jpg",
+      "visual_observed": true,
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PVC-R236-NMP-20010200015",
+      "category": "clothing",
+      "title": "兔毛足飾",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4MZMLMW",
+      "source_identifier": "20010200015",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "目視縮圖可見兩件白毛足飾、每件三枚彩色絨球及白繫帶；照片色彩與館載紅黃黑不宜直接當作精確色票。館載2001年委託製作，五張圖均標CC BY-NC、文字CC BY，版本未核。",
+      "photo_url": "https://collections.culture.tw/nmp_collectionsweb/File/16/JPG200/20010200015_0001.JPG",
+      "visual_observed": true,
+      "text_license": "CC BY (version unknown)",
+      "media_license": "CC BY-NC (version unknown)"
+    }
+  ],
+  "lexeme_evidence": [
+    {
+      "form": "rekep",
+      "meaning": "組合（地方課堂教師解釋）",
+      "source_url": "https://youth.chtf.org.tw/node/17806",
+      "dialect": null,
+      "evidence_status": "text_and_blackboard_observed"
+    },
+    {
+      "form": "rekerekepan",
+      "meaning": "組合多種材料的未婚女子肩掛飾；知本、建和",
+      "source_url": "https://youth.chtf.org.tw/node/17806",
+      "corroboration": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=30&id=10047&race=0&search=&writer=",
+      "dialect": null,
+      "evidence_status": "text_and_blackboard_observed"
+    },
+    {
+      "form": "singsingan",
+      "meaning": "臀鈴（南王影片發布者對白）",
+      "source_url": "https://www.youtube.com/watch?v=GYEvv22Qcyc",
+      "dialect": "南王（發布者標示）",
+      "notes": "僅公開描述，不等同聽辨；與館載sinsingan、singesingan分列。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "GYEvv22Qcyc",
+      "canonical_url": "https://www.youtube.com/watch?v=GYEvv22Qcyc",
+      "title": "【112年族語短片】刺繡篇",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_at": "2023-03-17",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "臀鈴",
+        "刺繡",
+        "南王"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "tribes": [],
+      "dialect": "南王（發布者標示）",
+      "category": "language/clothing",
+      "summary": "影片發布說明提供傳統服飾及刺繡的族語教學情境；既有R57/R88/R106等，未重複入庫。",
+      "metadata_access": true,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license_notice": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "美哉Pinuyumayan（發布者）",
+      "third_party_rights": "not_cleared",
+      "cultural_rights": "review_required",
+      "allowed_use": "public reference link only"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "MeAj1Sg7lnY",
+      "canonical_url": "https://www.youtube.com/watch?v=MeAj1Sg7lnY",
+      "title": "保存族服製作技術 卑南原教中心規劃系列課程",
+      "channel_name": "原住民族文化事業基金會",
+      "published_at": "2019-08-29",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "metadata_access": false,
+      "search_metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "allowed_use": "public reference link only",
+      "notes": "R226已有"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source": "https://youth.chtf.org.tw/node/17806",
+      "asset": "text",
+      "label": null
+    },
+    {
+      "source": "https://youth.chtf.org.tw/node/17806",
+      "asset": "three public classroom photos",
+      "label": null,
+      "notes": "僅目視，不保存原圖"
+    },
+    {
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=107000032063&indexCode=MOCCOLLECTIONS",
+      "asset": "text",
+      "label": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "attribution": "文化部典藏網"
+    },
+    {
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=107000032063&indexCode=MOCCOLLECTIONS",
+      "asset": "media",
+      "label": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "attribution": "文化部典藏網"
+    },
+    {
+      "source": "https://museum.org.tw/collection_detail.php?id=215",
+      "asset": "photo",
+      "label": null
+    },
+    {
+      "source": "https://www.museum.org.tw/collection_detail.php?id=887&lang=en-US",
+      "asset": "photo",
+      "label": null
+    },
+    {
+      "source": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4MZMLMW",
+      "asset": "text",
+      "label": "CC BY",
+      "license_uri": null
+    },
+    {
+      "source": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4MZMLMW",
+      "asset": "five photos",
+      "label": "CC BY-NC",
+      "license_uri": null
+    }
+  ],
+  "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+  "corrections": [
+    "知本、建和rekerekepan不得與未核部落的貝片肩飾或一般披肩合併。",
+    "臀鈴側垂布條及鈴數依個別實物，前方只有繫帶、鈴置臀後；不以藏品平放圖代替實穿驗證。",
+    "兔毛足飾圖像與文字權利分開；不以縮圖顏色取代核定色票。"
+  ],
+  "open_questions": [
+    "知本與建和肩掛飾完整實物和前背側實穿",
+    "課程照片及教學資料個別權利",
+    "影音精確授權、嵌入及聽辨",
+    "各部落當年年祭公告"
+  ],
+  "scope": "only research; no product changes; no private operational data or original media"
+}
