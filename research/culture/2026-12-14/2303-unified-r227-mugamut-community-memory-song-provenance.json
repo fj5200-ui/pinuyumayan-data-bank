@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-14",
+  "batch_id": "R227",
+  "root_baseline_sha": "79a57923635ad17560ab641a6892b765beafe941",
+  "records": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "R-TTTELDERART-2026-MUGAMUT-11",
+      "category": "rituals",
+      "title": "Mugamut（婦女除草完工慶）",
+      "institution": "一起憶起；臺東縣政府、社團法人花蓮縣牛犁社區交流協會",
+      "source_url": "https://www.tttelderart.com/yuan-min-chu-115nian-liu-fu-tuan-ch/11",
+      "source_identifier": "115nian/11",
+      "record_type": "community_education_memory_candidate",
+      "tribes": [
+        "南王（內容主題）",
+        "巴布麓（參與文健站）"
+      ],
+      "dialect": null,
+      "period": "2026（頁面標示）",
+      "context": "文健站文化記憶整理",
+      "summary": "南王與巴布麓文健站參與的記憶整理，內容主要介紹南王婦女農務互助及完工慶。參與站點不可當作兩部落祭儀流程相同的證據。",
+      "evidence_status": "direct_public_page_read",
+      "text_license": "頁尾版權所有；未取得個別再利用授權",
+      "media_license": null,
+      "notes": "只保存最小公開索引及原創摘要；未讀取或保存原始圖像，不列參與者姓名。指定網域搜尋及根索引無命中，尚非全歷史逐檔去重。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "R227-PAPULU-MUGAMUT-HISTORY",
+      "source_url": "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=258&nid=969",
+      "issue_index_url": "https://icloud.nmp.gov.tw/Library/EPaper?P=12&a=79",
+      "summary": "史前館第297期（2015-04-15）王勁之文章的搜尋索引記載巴布麓完工慶曾中斷二十餘年、1973年恢復；早期團體合照約1949或1950年，日期未確定。直接開啟文章轉址首頁，證據等級為搜尋索引與期目錄，不當完整原頁讀取。",
+      "text_license": null,
+      "media_license": null,
+      "attribution": "王勁之；歷史合照另由潘高德提供",
+      "notes": "既有2026-12-04研究已收錄nid=969；不重複新增。與現代文健站資料不能視為同一田野樣本。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "S-TMI-M0904164-R227",
+      "source_url": "https://openmuseum.tw/muse/digi_object/6f6089544aa3bc36b6864824276d0d4b",
+      "source_identifier": "M0904164",
+      "tribes": [
+        "下賓朗（館方描述）"
+      ],
+      "dialect": null,
+      "indigenous_term": "Mukamut",
+      "summary": "館方將本件定位為婦女勞作完成後的歌謠，亦可在其他一般情境演唱；此說明僅適用該件，不外推全族祭歌。錄音呂炳川，典藏臺灣音樂館。",
+      "text_license": null,
+      "media_license": null,
+      "notes": "直接讀取目錄；未聽辨錄音，未見個別CC，既有根索引不重複。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "YT-8XRPdtynyHY-R227",
+      "video_id": "8XRPdtynyHY",
+      "canonical_url": "https://www.youtube.com/watch?v=8XRPdtynyHY",
+      "source_url": "https://www.youtube.com/watch?v=8XRPdtynyHY",
+      "title": "完成小米田的除草工作後，還有一場感謝部落婦女辛勞的祭典！",
+      "channel_id": null,
+      "channel_name": "財團法人原住民族語言研究發展基金會",
+      "channel_url": "https://www.youtube.com/@%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E8%AA%9E%E8%A8%80",
+      "published_date": "2026-11-11",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "mugamut",
+        "下賓朗",
+        "婦女除草"
+      ],
+      "playlist": null,
+      "institutional_source_url": null,
+      "tribes": [],
+      "dialect": "南王（發布者標示，未聽辨）",
+      "category": "rituals",
+      "summary": "原語會以南王族語介紹婦女農務互助與完工慶；其描述提供mellatudr、misaur、mugamut、llegiyan等教材詞形。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "availability": null,
+      "timestamps": [],
+      "original_license_mark": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "allowed_use": "最小來源索引與正常連結候選",
+      "notes": "既有根索引R-ILRDF-8XRPdtynyHY；中繼資料HTTP 200；無個別授權證據。"
+    },
+    {
+      "source_checked_on": "2026-12-14",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "R227-KATRATRIPULR-20261212",
+      "source_url": "https://index.ipcf.org.tw/en-US/Radio/Radio_News_Page?newsId=26121118364600564",
+      "summary": "2026-12-12原廣台搜尋索引記載知本青年帶領孩子傳承文化，並請外來者勿進入山林傳統領域。直接頁存取失敗；不推定實際祭期。",
+      "text_license": null,
+      "media_license": null,
+      "notes": "R204等已有；不重複入庫。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "跨部落文化資料",
+      "finding": "文健站參與地點、文章所述部落、歌謠採集地與語別各自獨立。歷史復振年份與當代活動日期不同；Mukamut與mugamut保留來源詞形，不自行統一。"
+    }
+  ],
+  "open_questions": [
+    "文健站作品圖像及文字個別權利、文化核定",
+    "史前館文章直接頁及歷史合照使用權",
+    "歌謠M0904164原始錄音權利及實際聽辨",
+    "YouTube個別授權與全歷史去重",
+    "各部落正式年祭日程"
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族 下賓朗 婦女除草 Mukamut 歌謠",
+      "巴布麓 mugamut",
+      "南王 歌謠",
+      "2026 年祭 卡大地布"
+    ],
+    "existing_video_ids": [
+      "8XRPdtynyHY",
+      "3nDb0EbHVyA",
+      "pHbJ-iyA4wU"
+    ],
+    "new_video_count": 0,
+    "scope": "指定識別碼搜尋，非全庫掃描"
+  }
+}
