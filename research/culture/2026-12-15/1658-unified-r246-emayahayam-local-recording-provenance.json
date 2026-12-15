@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R246",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "公開目錄的 all-rights 篩選命中；個別檔案條款待核",
+      "id": "S-TMI-M0000060",
+      "category": "songs",
+      "title": "除完小米草後聚會歌(一)",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/77dd1fddd850c5f0c93057cc9c10709d",
+      "source_identifier": "M0000060",
+      "record_type": "song_recording_catalog_candidate",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "period": "1993（出版）",
+      "context": "婦女除草完工聚會",
+      "indigenous_term": "emayahayam",
+      "summary": "館藏將本件記為初鹿婦女祭儀歌謠，陳宗珠領唱，吳榮順錄製，風潮有聲出版。與南王版分開建立來源關聯。",
+      "evidence_status": "source_page_read",
+      "notes": "原頁識別碼、年代、採集地與貢獻者欄已讀；未取得或聽辨音訊，錄音日期及實際語別不明。S003可能相關，不宣稱已驗證為同錄音。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "開放博物館 all-rights 篩選命中；個別檔案條款待核",
+      "id": "S-TMI-M0000061",
+      "category": "songs",
+      "title": "除完小米草後聚會歌(二)",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/3bef561417e4f75f8c386f41591859ef",
+      "source_identifier": "M0000061",
+      "record_type": "song_recording_catalog_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "1993（出版）",
+      "context": "婦女除草完工聚會",
+      "indigenous_term": "emayahayam",
+      "summary": "館方搜尋索引將本件記為南王婦女演唱版本，三名婦女輪流領唱，與初鹿版各有獨立館藏識別碼。",
+      "evidence_status": "publisher_search_index_only",
+      "notes": "直接頁面讀取失敗，搜尋索引可讀。吳榮順錄製、風潮有聲出版；未取得錄音、未聽辨、未驗證實際語別。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "S003-R246",
+      "source_identifier": "8327",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/43/49/33.html",
+      "summary": "孫大山署名的舊聯合目錄說明emayahayam與婦女完工聚會的關聯，描述持續低音與領唱形成複音；此為來源所述，不是本輪音訊分析。另載Qemaiaqaiam，暫不與前者視為同詞。",
+      "evidence_status": "source_page_read",
+      "notes": "日期原欄三月-08，不解析為錄製日；原頁列管理權及授權窗口，未見CC。無足夠證據連結兩館藏錄音為同一原始音源。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R246-INITIAL-CHULU-TERMS",
+      "category": "language",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/77dd1fddd850c5f0c93057cc9c10709d",
+      "source_identifier": "M0000060",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "terms": [
+        {
+          "form": "kaporoan",
+          "gloss": "來源對應每年第十個月份、約國曆三月"
+        },
+        {
+          "form": "salaiban",
+          "gloss": "婦女換工隊"
+        },
+        {
+          "form": "mugamut",
+          "gloss": "除草後聚會"
+        },
+        {
+          "form": "emayahayam",
+          "gloss": "除完小米草後聚會歌"
+        }
+      ],
+      "summary": "保留館藏原詞形及初鹿採集地，未核定現行正字與語別，不列首次詞彙發現。事典9948另列emayaayam；須比對地方版本與書寫系統。",
+      "evidence_status": "source_page_read",
+      "notes": "對照 https://indigenapedia-alcd.nccu.edu.tw/detail?cat=31&id=9948&race=0；未聽辨。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-8XRPdtynyHY-R246",
+      "video_id": "8XRPdtynyHY",
+      "canonical_url": "https://www.youtube.com/watch?v=8XRPdtynyHY",
+      "title": "完成小米田的除草工作後，還有一場感謝部落婦女辛勞的祭典！",
+      "channel_id": null,
+      "channel_name": "財團法人原住民族語言研究發展基金會",
+      "channel_url": "https://www.youtube.com/@%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E8%AA%9E%E8%A8%80",
+      "published_date": "2026-11-11",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "婦女除草",
+        "初鹿"
+      ],
+      "playlist": null,
+      "institutional_source_url": null,
+      "tribes": [],
+      "dialect": null,
+      "dialect_publisher_label": "南王",
+      "category": "rituals",
+      "summary": "發布者以南王卑南語教育介紹婦女合作與完工慶，複驗既有影片；非歷史錄音。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "third_party_rights": null,
+      "traditional_cultural_rights": null,
+      "license_status": "pending",
+      "allowed_use": "最小公開索引與正常連結候選",
+      "checked_at": "2026-12-15T16:57:11+08:00",
+      "notes": "HTTP 200中繼資料，既有根索引及R105/R227；未取得個別授權。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "歷史歌謠版本",
+      "finding": "歌名相同不等於錄音、部落版本或旋律相同；保留兩館藏ID和S003關聯候選。出版年不當錄製日期。館方all-rights篩選不是CC，不授予公開重製或AI用途。"
+    }
+  ],
+  "open_questions": [
+    "M0000061原始物件頁回讀",
+    "兩錄音個別權利、原始錄製日期及文化限制",
+    "emayahayam與emayaayam拼寫及地方唱法",
+    "合法真人音文樣本",
+    "各部落2026年正式年祭逐日行程"
+  ],
+  "checkpoint": {
+    "keywords": [
+      "西群 卑南語 小米 歌謠",
+      "除完小米草後聚會歌 初鹿 南王",
+      "卑南族 歌謠復振",
+      "2026 卑南族 年祭"
+    ],
+    "existing_video_ids": [
+      "QE7BXghlsLY",
+      "8XRPdtynyHY",
+      "LO6t5d4afk0"
+    ],
+    "new_video_count": 0,
+    "scope": "指定ID及網址搜尋未命中兩館藏；未全歷史逐檔去重。根索引S003有同名相關紀錄，故僅獨立研究保存。"
+  }
+}
