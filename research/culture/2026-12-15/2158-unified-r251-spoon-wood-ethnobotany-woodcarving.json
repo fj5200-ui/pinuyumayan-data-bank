@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R251-20261215-2158",
+  "base_commit": "0483f0e152a8e70254bf30d0319779459f0c99c2",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": "CC BY（版本未明）",
+      "media_license": "CC BY-NC（版本未明）",
+      "id": "H-NMP-20043000134",
+      "category": "history",
+      "title": "木匙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSM1MQMA",
+      "source_identifier": "NMP:20043000134",
+      "record_type": "museum_object_reference_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "context": "日常飲食木工",
+      "summary": "南王素面木匙由單塊木料製作，匙頭尖、柄收腰，末端圓形且有懸孔，背部有脊。館方區分古稱karayup與現稱idrus；為地方館藏證據，不推定全族一致。",
+      "evidence_status": "institutional_page_read",
+      "rights_evidence": {
+        "image_count": 6,
+        "description_label": "CC BY",
+        "image_label": "CC BY-NC",
+        "license_version": null,
+        "visual_observed": false,
+        "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+      },
+      "notes": "原頁六圖授權標示已讀；前兩圖直接開啟失敗，另一次正常公開圖檔存取亦失敗。未保存照片。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-NMP-20043000135",
+      "category": "history",
+      "title": "木匙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://icloud.nmp.gov.tw/collection/CollectionContent?Type=3&a=182&id=20043000135&p=1464",
+      "source_identifier": "NMP:20043000135",
+      "record_type": "museum_object_reference_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "context": "日常飲食木工",
+      "summary": "公開館藏索引另記南王木匙的長葉形匙頭、微弧收腰柄及末端懸孔，可與20043000134的直柄圓尾形制區別。兩者均有古今名稱記載。",
+      "evidence_status": "institutional_search_index_read",
+      "notes": "原頁直接開啟失敗；個別授權與圖片未核。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-INDIGENAPEDIA-9662",
+      "category": "language",
+      "title": "山柚地方詞形與木工材料比較",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9662&race=0",
+      "source_identifier": "INDIGENAPEDIA:9662",
+      "record_type": "ethnobotany_lexical_evidence_candidate",
+      "tribes": [
+        "南王",
+        "下賓朗",
+        "利嘉",
+        "知本"
+      ],
+      "context": "山柚木材與器物",
+      "summary": "事典將山柚／山柑列為Champereia manillana，記錄多個地方詞形與木匙用途；與史前館19930100133的山柑詞形alitungatun不完全一致，保留各自來源，未核正字或發音。",
+      "evidence_status": "institutional_page_read_cross_source_comparison",
+      "forms": [
+        {
+          "form": "’alidungadung",
+          "tribes": [
+            "南王"
+          ]
+        },
+        {
+          "form": "aidungadung",
+          "tribes": [
+            "南王"
+          ]
+        },
+        {
+          "form": "’alidengadeng",
+          "tribes": [
+            "下賓朗",
+            "利嘉",
+            "知本"
+          ]
+        }
+      ],
+      "notes": "林志忠、編輯部撰寫；圖片署名林志忠2023年9月，個別權利待查。建和詞形未知；不將部落自動等同語別。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "period": "2020-12-08發布",
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-Uy0YwD6OonM",
+      "category": "history",
+      "title": "射馬干雕像翻修計畫 傳承卑南族神話故事 2020-12-08 IPCF-TITV 原文會 原視新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=Uy0YwD6OonM",
+      "source_identifier": "YouTube:Uy0YwD6OonM",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "context": "部落公共木雕與文化傳承",
+      "summary": "發布者描述射馬干部落以公共木雕更新計畫傳承故事及青年工藝學習；計畫所述六件作品不代表已完工或逐件核驗。",
+      "evidence_status": "search_metadata_and_public_oembed_metadata_read",
+      "video_id": "Uy0YwD6OonM",
+      "canonical_url": "https://www.youtube.com/watch?v=Uy0YwD6OonM",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2020-12-08",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "木雕",
+        "傳承"
+      ],
+      "playlist": null,
+      "institutional_source_url": null,
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-15T21:56:50.127916+08:00",
+      "metadata_http_status": 200,
+      "video_availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_original": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原住民族文化事業基金會（發布者）",
+      "third_party_rights": "作品著作權、肖像、音樂及部落文化權利待核",
+      "permitted_scope": {
+        "public_reference": true,
+        "embedding": null,
+        "reproduction": null,
+        "adaptation": null,
+        "commercial": null,
+        "publication": null,
+        "ai_training": false
+      },
+      "notes": "不保存神話內容、影音或原始影格；無法確認精確授權。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_identifier": "NMP:19930100133",
+      "prior_batch": "R230",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAxMDAxMzM%3D&SYSUID=16",
+      "summary": "原頁讀取確認兩張CC BY-NC圖片標示，未取得圖像；與事典9662相互參照山柚木材及不同詞形，非新增器物。"
+    },
+    {
+      "source_identifier": "NMP:19920500335",
+      "prior_batch": "R74",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MRMSM7M2",
+      "summary": "公開索引列下賓朗木匙16×4×5.5公分及無漆外觀，兩圖CC BY-NC，文字CC BY，版本待查；不重複入庫。"
+    },
+    {
+      "source_identifier": "YouTube:7-Cb9gERNWQ",
+      "prior_batches": [
+        "R63",
+        "R96"
+      ],
+      "source_url": "https://www.youtube.com/watch?v=7-Cb9gERNWQ",
+      "institutional_source_url": "https://culture.taitung.gov.tw/voice/%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2%E2%94%80%E5%8D%91%E5%8D%97%E6%97%8F%E5%BB%BA%E5%92%8C%E9%83%A8%E8%90%BD%EF%BC%88kasavakan%EF%BC%89%E6%9C%A8%E9%9B%95",
+      "embedded_reference": "https://www.youtube.com/embed/7-Cb9gERNWQ",
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-15T21:57:26.308711+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "summary": "縣府原頁確實含該嵌入播放器連結；Z1公開中繼資料讀取成功。僅認列機構嵌入候選證據，不等同API embeddable=true或播放成功。"
+    },
+    {
+      "source_identifier": "YouTube:gKQELG5EJjo",
+      "prior_batch": "R63",
+      "source_url": "https://www.youtube.com/watch?v=gKQELG5EJjo",
+      "institutional_source_url": "https://news.ipcf.org.tw/182165",
+      "summary": "原視2025-10-01報導原頁核讀，對照展覽脈絡；原視網頁版權聲明不替代單支影片授權。",
+      "license_status": "pending"
+    }
+  ],
+  "corrections": [
+    "山柑、山柚與柚子樹不可僅以中文近似名稱合併；事典山柚學名與館藏詞形分別保存。",
+    "木匙同一部落亦存在不同柄部、匙部形制；不以一種模型代表所有館藏。",
+    "機構頁內已有嵌入連結、oEmbed HTTP 200、實際播放及API嵌入許可分開。"
+  ],
+  "checkpoint": {
+    "queries": [
+      "卑南族 木匙 idrus kadang",
+      "卑南族 山柚 alidungadung",
+      "卑南族 木雕 工藝 YouTube",
+      "2026 12月 卑南族 年祭 公告"
+    ],
+    "dedup": {
+      "method": "root records plus GitHub code search; historical full-content audit incomplete",
+      "new_identifiers": [
+        "20043000134",
+        "20043000135",
+        "9662",
+        "Uy0YwD6OonM"
+      ],
+      "existing_video_ids": [
+        "gKQELG5EJjo",
+        "7-Cb9gERNWQ"
+      ]
+    },
+    "research_tree_at_base": {
+      "truncated": false,
+      "total_json_files": 374,
+      "counts": {
+        "culture": 249,
+        "language": 88,
+        "clothing": 14,
+        "rituals": 7,
+        "songs": 16
+      },
+      "note": "檔案數非唯一研究紀錄數"
+    },
+    "youtube": {
+      "new_candidates": 1,
+      "existing_duplicates": 2,
+      "metadata_verified": 2,
+      "institutional_embed_candidates": 1,
+      "confirmed_embeddable": 0,
+      "confirmed_cc_by": 0,
+      "confirmed_standard": 0,
+      "other_written_license": 0,
+      "pending": 3,
+      "playback_verified": 0
+    }
+  },
+  "open_questions": [
+    "兩件南王木匙照片與精確授權版本",
+    "山柚各語別官方詞表、真人發音與館藏詞形差異",
+    "射馬干2020木雕計畫完工資料與個別權利",
+    "影片API授權及實際可嵌入狀態",
+    "2026各部落正式年祭行程",
+    "歷史研究JSON全量內容去重及S3合法真人音訊分析"
+  ]
+}
