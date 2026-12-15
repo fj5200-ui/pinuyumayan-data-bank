@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R249",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "period": null,
+      "id": "PYL-INDIGENAPEDIA-9980-CHANT-TERMS",
+      "category": "language",
+      "title": "除喪歌謠與演唱角色詞形補證",
+      "institution": "臺灣原住民族事典",
+      "source_identifier": "9980;10007",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9980&race=0&search=&writer=",
+      "record_type": "lexical_source_candidate",
+      "context": "公開學術詞條之名稱與音樂學角色分類",
+      "summary": "名稱欄明標南王 benaneban，正文使用 venavan。兩者保留原始拼寫與欄位，不推定完全等義或同語別。詞條與同作者大獵祭詞條列出四項演唱角色術語；僅保存最小詞彙索引，不保存祭文、歌詞、旋律、儀式細節。",
+      "lexemes": [
+        {
+          "form": "benaneban",
+          "reported_dialect": "南王",
+          "evidence": "9980名稱欄",
+          "gloss": "除喪吟唱歌謠"
+        },
+        {
+          "form": "umuyauya",
+          "gloss": "引詞者"
+        },
+        {
+          "form": "tematelaw",
+          "gloss": "起調者"
+        },
+        {
+          "form": "tematuvang",
+          "gloss": "應詞者"
+        },
+        {
+          "form": "zemirahon",
+          "gloss": "和腔"
+        }
+      ],
+      "evidence_status": "source_pages_read_same_author_not_independent",
+      "notes": "賴靈恩撰；9980與10007已存在歷史研究；五項詞形的引號搜尋未命中，仍可能存在未索引資料，不作首見或正字定論。其他四詞不推定語別，文化適用、個別權利、真人發音待核。",
+      "related_sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10007&race=0&search=%E7%8B%A9%E7%8D%B5&writer="
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "dialect": null,
+      "tribes": [
+        "建和"
+      ],
+      "period": null,
+      "id": "H-TCMB-568089",
+      "category": "history",
+      "title": "Kasavakan部落傳統食材_青芒果",
+      "institution": "國家文化記憶庫／財團法人東台灣研究會文化藝術基金會",
+      "source_identifier": "568089",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568089&indexCode=Culture_Invisible",
+      "record_type": "food_culture_catalog_candidate",
+      "context": "地方日常飲食",
+      "summary": "來源記載建和青芒果用於鹹味飲食及酸辣湯，與常見甜漬吃法有別。僅代表該來源的地方飲食描述，不泛化至全族。",
+      "evidence_status": "public_search_index_read_direct_page_failed",
+      "notes": "撰寫者卓幸君；直接頁讀取失敗，公開索引含兩類精確授權標示。原圖未取得，附加條件、文化及第三方權利待查。指定ID搜尋無命中，未全歷史去重。",
+      "rights_evidence": {
+        "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+        "media_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+        "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+        "attribution": "卓幸君（描述文字）；財團法人東台灣研究會文化藝術基金會（建檔）",
+        "scope": "公開索引中個別描述文字及數位物件引用資訊；非完整權利清除"
+      }
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "period": null,
+      "source_identifier": "M0904167",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e8097f2ad02a51e1ea8e4329af2d0fa8",
+      "summary": "既有R141直接頁回讀。館方明辨無舞蹈伴隨的Pairairaw類型與年祭歌舞；題名賓朗村與採集地南王里衝突仍未釐清。與M0904165、M0904166保持獨立識別碼，不據此計為不同錄音。",
+      "evidence_status": "source_page_read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "dialect": "建和（來源明標）",
+      "tribes": [
+        "建和"
+      ],
+      "period": null,
+      "source_identifier": "568146",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568146&indexCode=Culture_Invisible",
+      "summary": "原頁回讀確認建和mangayaw大獵祭，’amiyan年祭，2013年復振為來源記載。文字與數位物件權利各自標示，附加條件仍待核。",
+      "evidence_status": "source_page_read",
+      "rights_evidence": {
+        "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+        "media_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+        "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+        "attribution": "卓幸君（文字）；財團法人東台灣研究會文化藝術基金會（建檔）"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [
+        "下賓朗"
+      ],
+      "period": null,
+      "video_id": "xA6RnsI2yzE",
+      "source_identifier": "xA6RnsI2yzE",
+      "source_url": "https://www.youtube.com/watch?v=xA6RnsI2yzE",
+      "canonical_url": "https://www.youtube.com/watch?v=xA6RnsI2yzE",
+      "title": "114原村：日治時期歌謠採集-插秧歌",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_date": "2025-09-01",
+      "duration_seconds": 89,
+      "reported_dialect": null,
+      "discovery_keywords": [
+        "卑南族",
+        "插秧歌",
+        "美哉Pinuyumayan"
+      ],
+      "playlist": null,
+      "institutional_source_url": null,
+      "summary": "既有R81。公開發布說明含日語演唱文字、農作器具詞形及西群語校對職責；校對職責不等於演唱語別，未聽辨。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "美哉Pinuyumayan（上傳者）；孫大山、孫優女、林秋月（發布說明演唱者）",
+      "third_party_rights": null,
+      "traditional_cultural_rights": null,
+      "license_status": "pending",
+      "allowed_use": "最小公開索引、正常連結候選；不核准重製、改作、再發布或AI訓練",
+      "checked_at": "2026-12-15T20:02:18+08:00",
+      "evidence_status": "public_search_and_existing_metadata_tool_http_200",
+      "notes": "片長為頻道索引，未核驗播放；無Data API status。"
+    }
+  ],
+  "corrections": [
+    "祭歌角色術語與歌曲類型分開索引，不將角色名稱當曲目；不把同一作者兩篇詞條當獨立互證。",
+    "年度祭儀與跨部落聯合年聚分列，歷史日期不得當2026年實際行程。"
+  ],
+  "open_questions": [
+    "四角色詞形的語別、當代正字、發音與文化許可",
+    "青芒果來源直接頁、圖像與附加條件",
+    "賓朗村題名與南王里採集地衝突",
+    "西群除草歌Video ID及個別授權",
+    "真人音訊研究需避讓既有工作鎖"
+  ],
+  "checkpoint": {
+    "dedup_video_ids": [
+      "pHbJ-iyA4wU",
+      "Q25IR0hqjAY",
+      "QVAoCV4eMd0",
+      "yZPXMLNAUBg",
+      "-C8f1CKIgDQ",
+      "8XRPdtynyHY",
+      "xA6RnsI2yzE"
+    ],
+    "new_video_ids": [],
+    "direct_metadata_verified": [
+      "xA6RnsI2yzE"
+    ],
+    "full_history_dedup": false,
+    "root_index_changed": false
+  }
+}
