@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R240",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-NMP-2020-HOUSE-RESTORATION-REPORT",
+      "category": "history",
+      "title": "卑南遺址公園卑南族傳統家屋展示修繕及週邊設施整修維護第三階段工作報告書",
+      "institution": "國立臺灣史前文化博物館委託雨耕聯合設計顧問有限公司",
+      "source_url": "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=75&nid=250",
+      "source_identifier": "NMP:EPaper:250:reference:2020",
+      "record_type": "bibliographic_candidate",
+      "tribes": [
+        "下賓朗",
+        "南王",
+        "利嘉"
+      ],
+      "period": "2020",
+      "context": "史前館展示家屋修繕紀錄",
+      "summary": "史前館電子報搜尋索引列出2020年工程報告，並指出曾進行建築測繪和工法記錄。報告全文未取得；可作後續合法查閱實際尺度的入口。",
+      "evidence_status": "institution_search_index_reference_only",
+      "notes": "原電子報直接開啟轉首頁。指定報告名稱與nid=250搜尋無命中，根索引無命中；全歷史逐檔去重未完成。部落為修繕計畫參與者，非每棟建築製作歸屬。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-CNA-202006130070",
+      "category": "history",
+      "title": "與時間賽跑 史前館重修卑南族傳統家屋落成",
+      "institution": "中央通訊社",
+      "source_url": "https://www.cna.com.tw/news/acul/202006130070.aspx",
+      "source_identifier": "202006130070",
+      "record_type": "historical_news_candidate",
+      "tribes": [
+        "下賓朗",
+        "南王",
+        "利嘉"
+      ],
+      "period": "2020-06-13",
+      "context": "博物館展示家屋修繕，非現行部落祭儀公告",
+      "summary": "修繕落成報導記錄跨部落技藝傳承，原展示家屋於2009年2月完工，2020年6月13日重新啟用。下賓朗提供造屋技術指導、利嘉工班執行、普悠瑪協助相關文化活動。",
+      "evidence_status": "news_search_and_museum_search_index_crosscheck",
+      "notes": "指定新聞ID與根索引無命中；全文轉讀僅部分核對。非獨立建築或原始錄音；與報告有關聯。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R240-HOUSE-TERMS",
+      "category": "language",
+      "title": "家屋命名與文化專詞來源補證",
+      "institution": "臺灣原住民族事典；國立臺灣史前文化博物館；中央社",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10062&race=7",
+      "related_sources": [
+        "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=75&nid=250",
+        "https://www.cna.com.tw/news/acul/202006130070.aspx"
+      ],
+      "record_type": "lexical_source_supplement",
+      "tribes": [],
+      "period": null,
+      "summary": "事典提供南王標示的傳統住屋詞組；史前館電子報索引及中央社提供展示家屋名稱與落成歌名的歷史語境。保留原始詞形，不推定其他語別。",
+      "terms": [
+        {
+          "form": "ruma na bulletrenganan",
+          "gloss": "傳統住屋",
+          "dialect": "南王（事典標示）"
+        },
+        {
+          "form": "sapa'",
+          "gloss": "林投；該展示家屋名稱",
+          "dialect": null
+        },
+        {
+          "form": "maresa'ur",
+          "gloss": "家屋落成慶賀歌名",
+          "dialect": null
+        }
+      ],
+      "evidence_status": "encyclopedia_page_and_public_search_indexes_not_audio",
+      "notes": "指定長詞組搜尋零命中；maresaur另有R185歷史紀錄，sapa'已有R168等，僅補證。沒有歌詞、錄音或發音驗收。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-R240-GRANARY-SCOPE",
+      "category": "history",
+      "title": "穀倉行政類型與家屋內配置的差異",
+      "institution": "國家文化記憶庫；臺灣原住民族事典；原民會",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=285107&indexCode=Culture_Object",
+      "related_sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10062&race=7",
+        "https://www.nlma.gov.tw/filesys/file/EMMA/A1110527-2.pdf"
+      ],
+      "record_type": "existing_source_crosscheck",
+      "tribes": [],
+      "period": null,
+      "summary": "既有家屋資料記載室內穀物收納空間，行政手冊則有獨立穀倉通用類型；不能據通用分類將卑南族穀倉一律畫成獨立高架建築。實際部落及時期需核對。",
+      "evidence_status": "catalog_and_encyclopedia_read_prior_manual_reference",
+      "notes": "285107及10062已存在根索引，本輪不重複入庫。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "285107描述文字",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=285107&indexCode=Culture_Object",
+      "status": "OGDL 1.0",
+      "license_uri": "https://data.gov.tw/license",
+      "attribution": "陳叔倬；原住民族委員會原住民族文化發展中心"
+    },
+    {
+      "asset": "285107數位物件",
+      "source": "https://tcmb.culture.tw/zh-tw/detail?id=285107&indexCode=Culture_Object",
+      "status": "CC BY-NC 3.0 TW +（館載；附加條件及個別圖檔待核）",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "創作者不詳；原住民族委員會原住民族文化發展中心",
+      "notes": "六個圖片連結，未逐張讀取，不能宣稱個別授權核定。"
+    },
+    {
+      "asset": "2020修繕報告及工程圖",
+      "status": "待查；未取得全文",
+      "license_uri": null
+    },
+    {
+      "asset": "中央社新聞文字與照片",
+      "status": "個別權利待查",
+      "license_uri": null
+    },
+    {
+      "asset": "原住民族事典10062文字與音訊",
+      "status": "個別權利待查",
+      "license_uri": null
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "video_id": "tB7Xrb7_e3M",
+      "canonical_url": "https://www.youtube.com/watch?v=tB7Xrb7_e3M",
+      "title": "20200613 史前館歷經5個月修復 卑南族傳統家屋修繕落成",
+      "channel_name": "東台有線",
+      "channel_url": "https://www.youtube.com/@%E6%9D%B1%E5%8F%B0%E6%9C%89%E7%B7%9A-r4g",
+      "channel_id": null,
+      "published_date": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 傳統家屋",
+        "穀倉",
+        "史前館 修繕"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=77&nid=260",
+      "tribes": [],
+      "category": "history",
+      "summary": "片名與來源資料對應2020年家屋展示修繕落成事件，未實際觀察影片。",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-15T11:02:42.449745+08:00",
+      "http_status": 200,
+      "video_available": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "rights_evidence": "公開頁讀取失敗；oEmbed metadata成功但未提供個別授權",
+      "third_party_rights": null,
+      "community_restrictions": null,
+      "license_status": "pending",
+      "allowed_use": "最小公開索引及正常連結；其他用途待核",
+      "dedup": "R167、R184已有"
+    }
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族 穀倉",
+      "卑南族 傳統家屋 修繕",
+      "2026年12月年祭"
+    ],
+    "existing_video_ids": [
+      "tB7Xrb7_e3M"
+    ],
+    "new_video_ids": [],
+    "metadata_verified": [
+      "tB7Xrb7_e3M"
+    ],
+    "full_history_scan_complete": false
+  },
+  "corrections": [
+    "行政通用穀倉類別不等於地方實際建築形制。",
+    "報告書、修繕事件、現場影音及歌名分層，不重複計為獨立建築或歌謠。"
+  ],
+  "open_questions": [
+    "2020報告全文與圖面合法取得",
+    "南王詞組真人發音與其他語別",
+    "個別影音授權與嵌入",
+    "正式年祭逐日公告"
+  ]
+}
