@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R245",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-ALCD-9285-PUYUMA-PLANT-VARIANTS",
+      "category": "language",
+      "title": "假酸漿地方詞形與欄位差異",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=37&id=9285&race=0",
+      "source_identifier": "9285",
+      "record_type": "lexical_evidence_candidate",
+      "tribes": [
+        "南王",
+        "下賓朗",
+        "利嘉",
+        "知本"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "民族植物與飲食",
+      "summary": "林志忠、編輯部詞條的詞頭標南王labillu，正文南王labilru、下賓朗與利嘉lavilru、知本lavilruvilru，另載未定地方的lravilru。保留不同欄位及原詞形。",
+      "evidence_status": "source_page_read",
+      "notes": "L59–67、95–102、134–141；原始圖像三件列林志忠2023年9月攝，兩件直接開啟失敗，第三件未取；未見個別授權。指定詞形搜尋未命中，但9285數字有其他命中，未全歷史去重。真人發音、現行正字、建和與西群對應待核。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-ILRDF-1368-KASAVAKAN-PINALEPUK",
+      "category": "language",
+      "title": "建和月桃粿語詞教育資料",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/basic/?mode=detail&node=1368",
+      "source_identifier": "node=1368",
+      "record_type": "lexical_evidence_candidate",
+      "tribes": [],
+      "dialect": "建和",
+      "period": "2026（搜尋索引年份）",
+      "context": "文化飲食詞彙",
+      "summary": "原語會公開搜尋索引將pinalepuk列為建和月桃粿，另列inavuy用法。不可據此排除其他部落同詞或推定所有葉包食品同義。",
+      "evidence_status": "publisher_search_index_only",
+      "notes": "原頁直接開啟失敗；精確出版日、完整原頁及素材權利待查。指定題名及node搜尋無命中。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "H-HW-7e29408d2f56dda77de05227d885296a",
+      "category": "history",
+      "title": "假酸漿是包小米粽(糕)的材料",
+      "institution": "臺東區農業改良場",
+      "source_url": "https://harvestwisdom.openmuseum.tw/muse/digi_object/7e29408d2f56dda77de05227d885296a",
+      "source_identifier": "7e29408d2f56dda77de05227d885296a",
+      "record_type": "ethnobotany_catalog_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "農耕及飲食",
+      "summary": "下賓朗部落典藏總覽列假酸漿食材照片；與植物學詞條及葉包食品照片分開。",
+      "evidence_status": "institution_community_index_only",
+      "related_institution_page": "https://harvestwisdom.openmuseum.tw/hw/community/ecebd43f36d0af7da793e3c5a7ba3de0",
+      "notes": "總覽L78–80，原物件頁失敗；未見個別權利，指定ID搜尋無命中，未全歷史去重。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-2021-READING-CONTEST-PINALEPUK",
+      "category": "language",
+      "title": "110年全國語文競賽月桃粽朗讀篇名",
+      "institution": "花蓮縣政府網站所載全國語文競賽文件",
+      "source_url": "https://ws.hl.gov.tw/Download.ashx?n=MTEw5bm05YWo5ZyL6Kqe5paH56u26LO95Y6f5L2P5rCR5peP6Kqe5pyX6K6A5paH56ug6aGM55uu5LiA6Ka96KGoLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDIwL3JlbGZpbGUvOTgwOC85OTQ4OC9jYjBhNmQ1OC1iZmRlLTQ5OTUtYTk0MS1kNjFjZTU4ZGY5NzEucGRm#page=3",
+      "source_identifier": "2021-06-18;p3;B3",
+      "record_type": "educational_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021-06-18",
+      "context": "朗讀題目",
+      "summary": "國中B組第3題列tu pinalepuk na Pinuyumayan，中文為卑南族的月桃粽。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "PDF第3頁L157–169；語別欄跨頁殘缺，只見和卑南語，故不以此份文件獨立核定語別。全文未取得，題名搜尋未命中。"
+    }
+  ],
+  "supplementary_evidence": [
+    {
+      "source_identifier": "10056",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10056&race=19&search=&writer=",
+      "related_batch": "R206",
+      "summary": "事典區分inavu/inavuy、abay、pinalepuk/pinariyaw及建和tinulre'eva、下賓朗tinulreva。與下賓朗農改場binaluerva及binalubuk不直接合併。",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_identifier": "83304",
+      "source_url": "https://news.ipcf.org.tw/83304",
+      "related_batch": "R208",
+      "summary": "2023年6月26日新聞原頁記錄寶桑飲食工作坊及地方教師對食物情境說明；與主辦者影片建立同活動候選關聯。",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "RJCF6kWM-Z8",
+      "canonical_url": "https://www.youtube.com/watch?v=RJCF6kWM-Z8",
+      "title": "112社造：卑南族飲食習作工作坊-abay 阿粨",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_date": "2023-08-28",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "阿粨",
+        "假酸漿",
+        "寶桑"
+      ],
+      "playlist": null,
+      "related_institution_page": "https://news.ipcf.org.tw/83304",
+      "related_video_ids": [
+        "_UOtcaZTDSQ"
+      ],
+      "tribes": [
+        "寶桑"
+      ],
+      "dialect": null,
+      "category": "foodways",
+      "summary": "發布者標註南王語詞，實際口語未聽辨；活動日期2023-06-24。",
+      "availability": null,
+      "embeddable": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "metadata_checked_at": "2026-12-15T16:05:12.925941+08:00",
+      "original_license": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "attribution": "美哉Pinuyumayan（發布者，權利人待核）",
+      "third_party_rights": "待核",
+      "cultural_restrictions": "待核",
+      "allowed_use": "最小公開索引；嵌入、重製、改作、商用、再發布與AI用途未確認",
+      "related_batch": "R206/R208"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "9285文字",
+      "source": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=37&id=9285&race=0",
+      "label": null,
+      "status": "pending"
+    },
+    {
+      "asset": "9285三張照片",
+      "source": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=37&id=9285&race=0",
+      "label": null,
+      "creator": "林志忠",
+      "period": "2023-09",
+      "status": "pending"
+    },
+    {
+      "asset": "1368教育資料文字與圖片",
+      "source": "https://www.ilrdf.org.tw/basic/?mode=detail&node=1368",
+      "label": null,
+      "status": "pending"
+    },
+    {
+      "asset": "2021朗讀題目及全文",
+      "source": "https://ws.hl.gov.tw/Download.ashx?n=MTEw5bm05YWo5ZyL6Kqe5paH56u26LO95Y6f5L2P5rCR5peP6Kqe5pyX6K6A5paH56ug6aGM55uu5LiA6Ka96KGoLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDIwL3JlbGZpbGUvOTgwOC85OTQ4OC9jYjBhNmQ1OC1iZmRlLTQ5OTUtYTk0MS1kNjFjZTU4ZGY5NzEucGRm#page=3",
+      "label": null,
+      "status": "pending"
+    },
+    {
+      "asset": "下賓朗假酸漿照片及描述",
+      "source": "https://harvestwisdom.openmuseum.tw/muse/digi_object/7e29408d2f56dda77de05227d885296a",
+      "label": null,
+      "status": "pending"
+    },
+    {
+      "asset": "RJCF6kWM-Z8",
+      "source": "https://www.youtube.com/watch?v=RJCF6kWM-Z8",
+      "label": null,
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "詞頭與正文不可直接覆蓋",
+      "summary": "南王labillu與labilru均保留，知本lavilruvilru不能直接改為南王形式。",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=37&id=9285&race=0"
+    },
+    {
+      "topic": "月桃與包葉糕詞義歧異",
+      "summary": "事典9285在植物襯材語境列binariyaw（月桃），R206發布者列binariyaw為包葉糕，10056另列pinariyaw為包葉糕；不先合併詞義。",
+      "sources": [
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=37&id=9285&race=0",
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10056&race=19&search=&writer=",
+        "https://www.youtube.com/watch?v=RJCF6kWM-Z8"
+      ]
+    },
+    {
+      "topic": "語別標籤與拍攝部落分離",
+      "summary": "寶桑拍攝不等同實際口語語別；建和教育資料也不等同唯一使用部落。"
+    }
+  ],
+  "open_questions": [
+    "官方核定正字及四語別真人發音未驗證。",
+    "原語會教育頁、原始照片、PDF圖版及個別權利待查。",
+    "未全歷史逐檔去重；未改根索引。"
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族 阿粨 假酸漿",
+      "建和 月桃粿 pinalepuk",
+      "下賓朗 假酸漿"
+    ],
+    "dedup_existing_ids": [
+      "10056",
+      "83304",
+      "RJCF6kWM-Z8",
+      "_UOtcaZTDSQ"
+    ],
+    "full_history_dedup": false
+  },
+  "root_update": "not_attempted_pending_full_dedup_and_review"
+}
