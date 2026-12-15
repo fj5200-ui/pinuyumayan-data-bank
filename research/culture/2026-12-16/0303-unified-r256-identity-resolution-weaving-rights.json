@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-16",
+  "batch_id": "R256-20261216-0303",
+  "base_commit": "14e159acf1fa542a7df67096d4b3f980d3b28835",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-SY-M124700-COMPARATIVE",
+      "category": "crafts",
+      "title": "鉤線用器具",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=1092",
+      "source_identifier": "M124700",
+      "record_type": "cross_ethnic_comparative_candidate",
+      "tribes": [],
+      "period": "2001購藏",
+      "context": "編網工具跨族比較；族群未明",
+      "summary": "館藏記載長23、寬5、高1.3公分，雙環柄部供繞線，傳統鉤部使用山羊角。此件族群未明，僅作卑南族網袋技術研究的比較索引，不能作為卑南族實物或族語專名證據。",
+      "evidence_status": "institutional_page_read",
+      "notes": "固定379份研究JSON及根索引全文指定編號無命中；未目視實物照片。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-SY-M010200-COMPARATIVE",
+      "category": "crafts",
+      "title": "網袋",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=1352",
+      "source_identifier": "M010200",
+      "record_type": "cross_ethnic_comparative_candidate",
+      "tribes": [],
+      "period": null,
+      "context": "網袋形制跨族比較；族群未明",
+      "summary": "館藏記載42×34公分，麻線網身及約20個藤環，可能出自多個族群；不得因與卑南族sikaw形制相近就核定族群。",
+      "evidence_status": "institutional_public_index_read",
+      "notes": "固定379份研究JSON及根索引全文指定編號無命中；非已確認卑南族文化實物。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "南王",
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "2026:南王:18-26",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=40",
+      "summary": "2026公告詞表第40頁序號560列rutu背袋，備註sikaw小背袋；已在R243收錄，本輪文字複驗，截圖失敗，未聽辨。",
+      "evidence_status": "pdf_text_read_screenshot_failed"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "20040100100",
+      "source_url": "https://plaza.openmuseum.tw/muse/digi_object/3f97c6dd433bc1657f8cb47995814ba8",
+      "summary": "原頁確認南王、2004年入藏、rutu詞形；R243已收錄，不新增。作者欄不能取代原館製作者考證。",
+      "evidence_status": "institutional_page_read"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "20040100099",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwNDAxMDAwOTk&SYSUID=16",
+      "summary": "搜尋索引仍存在棉纖維欄與麻布描述的差異；三張圖CC BY-NC版本未明。直接開啟失敗，不核定材質。",
+      "evidence_status": "public_index_only"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "20240229000001",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20240229000001&indexCode=BOCH_CountryCulture_42",
+      "summary": "2024-02-23地方傳統工藝登錄記錄；R02既有來源。本輪核讀個別文字與數位物件權利分開。",
+      "evidence_status": "institutional_page_read"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "20240229000001",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20240229000001&indexCode=BOCH_CountryCulture_42",
+      "asset": "description",
+      "original_license": "政府資料開放授權條款第1版",
+      "license_uri": "https://data.gov.tw/license",
+      "license_status": "marked_cultural_review_required",
+      "licensor": "國家文化資產網"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "20240229000001",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20240229000001&indexCode=BOCH_CountryCulture_42",
+      "asset": "digital_object",
+      "original_license": "僅限於本平台有限度公開瀏覽",
+      "license_status": "restricted",
+      "licensor": "國家文化資產網"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "20040100099",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwNDAxMDAwOTk&SYSUID=16",
+      "asset": "3 individual images",
+      "count": 3,
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "version_pending",
+      "evidence_status": "public_index_only"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "西群卑南語（發布者標示）",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "sHmKVkdxDeo",
+      "canonical_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "title": "卑南族語教學 自我介紹篇",
+      "channel_id": null,
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "channel_url": "https://www.youtube.com/@%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%94%BF%E5%BA%9C%E6%95%99%E8%82%B2%E8%99%95%E5%8E%9F%E4%BD%8F",
+      "published_date": "2021-09-07",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "西群卑南語",
+        "族語教學"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "tribes": [],
+      "summary": "西群自我介紹教學，R73已收錄。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "http_status": 200,
+      "availability_status": null,
+      "embeddable": null,
+      "timecodes": [],
+      "original_license_mark": "版權所有：臺東縣原住民族教育資源中心",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": "臺東縣原住民族教育資源中心（發布說明）",
+      "attribution": "臺東縣原住民族教育資源中心；教學者Wunzay（陳登財）",
+      "license_status": "copyright_notice_platform_license_unknown",
+      "rights_evidence": {
+        "checked_at": "2026-12-16T03:01:47+08:00",
+        "location": "公開搜尋索引發布說明與直接中繼資料；原影片頁未能直接開啟",
+        "third_party_music": "unknown",
+        "third_party_visuals": "unknown",
+        "portrait_rights": "unknown",
+        "traditional_knowledge": "unknown",
+        "community_restrictions": "unknown"
+      },
+      "allowed_use_scope": "研究索引與原頁連結；嵌入未核，重製、改作、商用、再發布、訓練未核准"
+    }
+  ],
+  "identity_audit": {
+    "snapshot_commit": "14e159acf1fa542a7df67096d4b3f980d3b28835",
+    "files": 379,
+    "parse_errors": 0,
+    "rows": 1628,
+    "root_rows": 278,
+    "root_id_overlap": 260,
+    "root_source_key_overlap": 258,
+    "root_only_ids": [
+      "H001",
+      "H002",
+      "H003",
+      "H004",
+      "H005",
+      "H006",
+      "H007",
+      "R001",
+      "R002",
+      "R003",
+      "R004",
+      "R005",
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "C-TCMB-107000032063"
+    ],
+    "all_arrays_explicit_video_ids": 366,
+    "previous_records_only_video_ids": 358,
+    "duplicate_id_groups": 42,
+    "id_groups_by_primary_difference": {
+      "record_type_difference": [
+        "C-NMP-19920300078",
+        "C-NMH-88-00143",
+        "C-NMP-19940200189",
+        "C-NMP-19950400001",
+        "C-NMP-20043100002",
+        "C-TACP-2008.090207.001",
+        "C-NMP-20043000054",
+        "C005",
+        "C009",
+        "C-NMP-20010200029",
+        "C-NMP-20010200032",
+        "C-NMTH-2003.012.0078",
+        "C-NMP-19930300021",
+        "C-NMP-19930200032",
+        "C-NMP-19930200031",
+        "C-NMH-88-00189",
+        "C-NMH-88-00191",
+        "C-NMH-88-00192",
+        "S-TMI-M0000081",
+        "S-TMI-M0000398",
+        "YT-7-Cb9gERNWQ",
+        "YT-VL36pnk6oA4",
+        "YT-NjViP1WRIDM"
+      ],
+      "same_scope_revision": [
+        "C-NMP-19950400004",
+        "C-NMP-20010200018",
+        "C-NMTH-2003.012.0079",
+        "H-TCMB-272238",
+        "H-TCMB-272055",
+        "H-TCMB-272163",
+        "H-TCMB-272058",
+        "H-TCMB-272057",
+        "H-TCMB-272053",
+        "S-TMI-M0000082"
+      ],
+      "tribe_or_dialect_difference": [
+        "C-CAND-NMTH-2003.012.0052",
+        "YT-ROBkZbfuZsY"
+      ],
+      "different_source": [
+        "C-TN-2004.080299.010",
+        "H-TCMB-288648",
+        "H-TCMB-288657",
+        "H-TCMB-285107",
+        "H-TCMB-288796",
+        "YT-CuJbS92psQc",
+        "YT-CYQ2QAbBVmY"
+      ]
+    },
+    "duplicate_source_groups": 61,
+    "source_group_counts": {
+      "record_type_difference": 43,
+      "same_scope_revision": 10,
+      "tribe_or_dialect_difference": 8
+    },
+    "classification_method": "完整JSON物件相等優先，再比較institution/source_identifier、tribes/dialect、record_type；互斥首要差異，不代表欄位無其他差異；相同來源索引不等同實物相同。",
+    "different_source_followup": {
+      "five_same_url_and_source_id_institution_variant": [
+        "C-TN-2004.080299.010",
+        "H-TCMB-288648",
+        "H-TCMB-288657",
+        "H-TCMB-285107",
+        "H-TCMB-288796"
+      ],
+      "two_same_video_url": [
+        "YT-CuJbS92psQc",
+        "YT-CYQ2QAbBVmY"
+      ],
+      "unresolved_scope": [
+        "C-CAND-NMTH-2003.012.0052",
+        "YT-ROBkZbfuZsY"
+      ],
+      "notes": "7組原始來源字面差異已核對均同URL，其中5組是機構名稱變體、2組是同Video ID；仍保留來源角色及不同語別/部落陳述。胸兜南王歸屬原頁讀取失敗；西群與西群卑南語標籤為標準化候選，不代表聽辨。"
+    },
+    "action": "只建立差異分類及關聯候選，沒有刪除、合併、覆寫原紀錄或根索引。"
+  },
+  "corrections": [
+    "跨族比較器物不計為已確認卑南族實物。",
+    "366是所有JSON巢狀明確video_id去重，不是新增8部影片或已確認播放數。",
+    "同ID歷史版本及權利補證保留，根索引與增量不可直接相加。"
+  ],
+  "open_questions": [
+    "逐組裁定42組重複ID欄位值及61組來源重複的權利與修訂關係。",
+    "兩件比較館藏原圖、族群、個別權利及卑南族鉤針專名。",
+    "胸兜南王來源與西群語別證據。",
+    "YouTube Data API授權及嵌入未核；真人錄音尚未取得授權樣本。",
+    "各部落2026年年祭逐日公告未取得。"
+  ],
+  "checkpoint": {
+    "queries": [
+      "卑南族 羊角鉤 編織工具",
+      "卑南語 sikaw rutu 網袋 詞典",
+      "西群卑南語 族語 教學 youtube",
+      "2026 12月 卑南族 年祭"
+    ],
+    "existing_video_ids": [
+      "sHmKVkdxDeo",
+      "FWo-Ji_kGJc"
+    ],
+    "dedup_scope": "固定快照379份研究JSON及根索引；兩部影音均各出現在12份研究JSON中。"
+  }
+}
