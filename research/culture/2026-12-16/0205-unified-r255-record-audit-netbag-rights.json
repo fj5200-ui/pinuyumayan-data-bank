@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-16",
+  "batch_id": "R255-20261216-0205",
+  "base_commit": "4a579c3e82ceccdbb691d0961a87d3bd52a4f803",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-NTM-AT000582",
+      "category": "history",
+      "title": "網袋",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=M8MAM1MPM2",
+      "source_identifier": "NTM:AT000582",
+      "record_type": "museum_object_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "日用背袋與編網工藝",
+      "summary": "館藏描述為卑南族麻製網袋，34×30公分、重200公克，黑白橫向紋樣，藤圈束口及雙肩背帶；描述記族語sikaw，來源部落未登錄。與中研院2818為不同館藏，不能推定同一部落或原物。",
+      "evidence_status": "institutional_page_read",
+      "text_license": null,
+      "media_license": "mixed: CC BY-NC（版本未明）；僅限公開瀏覽",
+      "notes": "固定基準378份研究JSON的records未命中AT000582，GitHub搜尋及根索引亦未命中；原圖讀取失敗，不核定新造型或實際發音。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "NMP:20040100099",
+      "source_url": "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=20040100099&p=2411",
+      "related_batch": "R243",
+      "dialect": null,
+      "summary": "史前館搜尋索引區分rutu大型或非束口背袋及sikaw小型可束口勾織背袋；本輪與臺博館AT000582館藏描述交叉核對。兩館文獻來源可能相關，仍非獨立語音證據。",
+      "evidence_status": "public_index_only; direct_page_redirect",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "IOE:2818",
+      "source_url": "https://mioe.openmuseum.tw/muse/digi_object/c13417fa906f60f7315ad88472f8a641",
+      "summary": "南王1957年男子網袋與sikaw類型相似，但館藏未直接提供族語專名，僅列詞義關聯候選，不補作確定專名。",
+      "evidence_status": "institutional_index_read",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "NTM:AT000582",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=M8MAM1MPM2",
+      "asset": "image_2, image_3, image_4",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "count": 3,
+      "license_status": "version_pending",
+      "evidence_status": "institutional_page_labels",
+      "notes": "未目視原圖；不可自行指定授權版本。文化與第三方權利未核。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "NTM:AT000582",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=M8MAM1MPM2",
+      "asset": "image_1, image_5–11",
+      "original_license": "僅限公開瀏覽",
+      "count": 8,
+      "license_status": "restricted",
+      "evidence_status": "institutional_page_labels",
+      "notes": "前八張標示與十一張圖目錄，以及後三項標示共同支持此分類；不保存或重製原圖。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "wOQSdqNkeUo",
+      "canonical_url": "https://www.youtube.com/watch?v=wOQSdqNkeUo",
+      "title": "卑南編織工藝家 繩結作品展花原民文化館 2017-09-01 Paiwan TITV 原視族語新聞",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "channel_id": null,
+      "published_date": "2017-09-01",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "編織",
+        "藤編",
+        "工藝"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "tribes": [],
+      "dialect": null,
+      "summary": "當代繩結工藝展覽；R243已收錄。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "http_status": 200,
+      "availability_status": null,
+      "embeddable": null,
+      "timecodes": [],
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "原住民族文化事業基金會（發布者）",
+      "rights_evidence": {
+        "checked_at": "2026-12-16T02:04:40+08:00",
+        "location": "公開搜尋索引與中繼資料未提供個別授權",
+        "third_party_music": "unknown",
+        "third_party_visuals": "unknown",
+        "portrait_rights": "unknown",
+        "traditional_knowledge": "unknown",
+        "community_restrictions": "unknown"
+      },
+      "allowed_use_scope": "研究索引及原始頁連結；其他用途未核准",
+      "notes": "片名標Paiwan，實際口語未核；不計入新增影音。"
+    }
+  ],
+  "research_inventory_audit": {
+    "snapshot_commit": "4a579c3e82ceccdbb691d0961a87d3bd52a4f803",
+    "method": "固定公開GitHub快照唯讀解包，逐份解析research/下JSON，僅統計頂層records陣列；其他陣列獨立計數；不刪除、不合併、不寫原資料。",
+    "files_by_category": {
+      "clothing": 14,
+      "culture": 253,
+      "language": 88,
+      "rituals": 7,
+      "songs": 16
+    },
+    "file_count": 378,
+    "parse_errors": 0,
+    "record_rows": 1627,
+    "unique_nonempty_record_ids": 1582,
+    "missing_id": 0,
+    "duplicate_id_groups": 42,
+    "duplicate_id_excess": 45,
+    "source_id_groups": 1553,
+    "source_id_duplicate_groups": 61,
+    "source_id_key": "institution + literal source_identifier; 不作實物唯一性判定",
+    "record_video_id_count": 358,
+    "video_count_scope": "records內明確11字元video_id，未涵蓋其他陣列",
+    "record_categories": {
+      "clothing": 202,
+      "history": 326,
+      "rituals": 96,
+      "agriculture": 3,
+      "crafts": 18,
+      "craft": 26,
+      "language": 723,
+      "songs": 201,
+      "culture": 2,
+      "food": 1,
+      "culture_youtube": 21,
+      "audiovisual": 5,
+      "culture_yt": 3
+    },
+    "other_array_counts": {
+      "corrections": 741,
+      "open_questions": 1431,
+      "rights_audit": 921,
+      "pyl": 617,
+      "supplements": 145
+    },
+    "limitations": "1582為唯一字面紀錄ID，不是唯一文化資產；來源ID可跨層級重複；未將根索引與研究或其他陣列合併，未將相似詞形或同件實物異號自動去重。"
+  },
+  "corrections": [
+    "R243的rutu/sikaw詞義既有紀錄，本輪以臺博館不同實物補證。",
+    "同一物件的不同圖片權利不相同，不得整件標CC。",
+    "根索引與研究records、pyl及權利稽核陣列須分別統計。"
+  ],
+  "open_questions": [
+    "AT000582個別圖片授權版本、族語語別及來源部落。",
+    "2818的sikaw專名需南王語料確認。",
+    "42組重複ID及61組來源鍵重複需分類，保留歷史補證。",
+    "YouTube個別授權及實際播放未核。"
+  ]
+}
