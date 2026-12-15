@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R250-20261215-2059",
+  "base_commit": "9ddb0cc5125ade41ca1b0e4a155e2307ecc59915",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "CC BY-NC（版本未明）",
+      "dialect": null,
+      "tribes": [],
+      "id": "H-NMP-19940200055",
+      "category": "history",
+      "title": "木匙（館藏分類：木勺）",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAwNTU&SYSUID=16",
+      "source_identifier": "NMP:19940200055",
+      "record_type": "museum_object_reference_candidate",
+      "period": null,
+      "context": "飲食器物與族語分類",
+      "summary": "館藏索引將長柄木勺稱為kadang，與較短的個人木匙idrus區別。此件紅色長柄勺的椀部約占全長四分之一，館方記載椀柄角約130–140度；可供區別器物形制，不作全族固定規格。",
+      "evidence_status": "institutional_search_index_read",
+      "notes": "直接原頁失敗；兩張圖像標示來自索引，未目視，部落及語別待查。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "OGDL 1.0",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "dialect": null,
+      "tribes": [],
+      "id": "H-TCMB-121000001005",
+      "category": "history",
+      "title": "湯匙、木匙",
+      "institution": "原住民族委員會原住民族文化發展中心／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000001005&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "TCMB:121000001005",
+      "record_type": "museum_object_reference_candidate",
+      "period": null,
+      "context": "木工飲食器具與跨族形制比較",
+      "summary": "目錄描述木製匙與卑南族木匙的日常及贈禮用途，但同形制亦見於其他族群；此件本身族群與部落歸屬未獨立核定，不作專屬素材。",
+      "evidence_status": "institutional_search_index_read",
+      "notes": "原頁開啟失敗；授權為索引引用欄證據，附加及文化權利待查。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "id": "YT-m5zvl9vwjlE",
+      "category": "history",
+      "title": "113社造：「2024卑南族の飲食記事工作坊」認識藥草植物暨實地採集",
+      "institution": "美哉Pinuyumayan",
+      "source_url": "https://www.youtube.com/watch?v=m5zvl9vwjlE",
+      "source_identifier": "YouTube:m5zvl9vwjlE",
+      "record_type": "youtube_video_candidate",
+      "period": "2024-10-07發布",
+      "context": "傳統飲食文化教育",
+      "summary": "發布說明記載2024-08-04舉辦生活植物教育活動；社造計畫頁另有跨部落文化傳承脈絡。活動實際語別未聽辨。",
+      "evidence_status": "search_metadata_and_public_oembed_metadata_read",
+      "video_id": "m5zvl9vwjlE",
+      "canonical_url": "https://www.youtube.com/watch?v=m5zvl9vwjlE",
+      "channel_id": null,
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_at": "2024-10-07",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "飲食文化",
+        "工作坊"
+      ],
+      "playlist": null,
+      "institutional_source_url": "https://sites.google.com/slife-taitung.com/taitung-together/%E9%80%A0%E5%8F%A5%E9%80%A0%E8%81%9A/%E7%A4%BE%E9%80%A0%E9%BB%9E%E8%A1%8C%E5%8B%95/2024%E5%B9%B4",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-15T20:58:14.288738+08:00",
+      "metadata_http_status": 200,
+      "video_availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_original": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "美哉Pinuyumayan（發布者）",
+      "third_party_rights": "影音、肖像、傳統知識及第三方權利待核",
+      "permitted_scope": {
+        "public_reference": true,
+        "embedding": null,
+        "reproduction": null,
+        "adaptation": null,
+        "commercial": null,
+        "publication": null,
+        "ai_training": false
+      },
+      "notes": "僅公開中繼資料及搜尋索引；活動與影片版本分開；不收錄配方、原始影音或受限知識。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "id": "YT-VK1DLD45TD8",
+      "category": "history",
+      "title": "部落傳統飲食工坊活動 找回卑南釀酒文化｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=VK1DLD45TD8",
+      "source_identifier": "YouTube:VK1DLD45TD8",
+      "record_type": "youtube_video_candidate",
+      "period": "2024-08-13發布",
+      "context": "傳統飲食文化教育",
+      "summary": "新聞發布說明記載傳統飲食教育及植物知識復振；與社造工作坊主題相關，是否為同一場活動待核。",
+      "evidence_status": "search_metadata_and_public_oembed_metadata_read",
+      "video_id": "VK1DLD45TD8",
+      "canonical_url": "https://www.youtube.com/watch?v=VK1DLD45TD8",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2024-08-13",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "飲食文化",
+        "工作坊"
+      ],
+      "playlist": null,
+      "institutional_source_url": null,
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-15T20:58:29.992952+08:00",
+      "metadata_http_status": 200,
+      "video_availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_original": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原視新聞網 TITV News（發布者）",
+      "third_party_rights": "影音、肖像、傳統知識及第三方權利待核",
+      "permitted_scope": {
+        "public_reference": true,
+        "embedding": null,
+        "reproduction": null,
+        "adaptation": null,
+        "commercial": null,
+        "publication": null,
+        "ai_training": false
+      },
+      "notes": "僅公開中繼資料及搜尋索引；活動與影片版本分開；不收錄配方、原始影音或受限知識。"
+    }
+  ],
+  "supplementary_evidence": [
+    {
+      "source_url": "https://sites.google.com/slife-taitung.com/taitung-together/%E9%80%A0%E5%8F%A5%E9%80%A0%E8%81%9A/%E7%A4%BE%E9%80%A0%E9%BB%9E%E8%A1%8C%E5%8B%95/2024%E5%B9%B4",
+      "summary": "計畫成果頁索引列南王、寶桑、下賓朗參與文化訪談與工作坊，不能據此推定單片語別或拍攝地。權利待查。",
+      "evidence_status": "search_index_read"
+    },
+    {
+      "source_url": "https://ttstylefood-travel.org/9074/",
+      "related_original_url": "https://news.ipcf.org.tw/134531",
+      "summary": "轉載頁連結原視新聞原頁，報導時間與影片發布日期分開；本輪未直接核讀原視原頁。",
+      "evidence_status": "search_index_read"
+    },
+    {
+      "source_url": "https://openmuseum.tw/muse/digi_object/103023e74792e513aecb766883b70501",
+      "source_identifier": "TNIP:2004.080207.002",
+      "summary": "R183已收錄；原頁明示其服飾描述引用史前館，不能算完全獨立佐證。",
+      "evidence_status": "original_catalogue_read"
+    },
+    {
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MDM1MKM2",
+      "source_identifier": "NMP:19930200032",
+      "summary": "既有褲片藏品底色為藍，採集地不詳，不能用來推翻已確認南王當代成年紅褲片規範。原頁五張圖均標CC BY-NC，文字CC BY，精確版未明；原始圖片讀取失敗。",
+      "evidence_status": "original_catalogue_read"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "NMP:19940200055 photos 1–2",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAwNTU&SYSUID=16",
+      "original_mark": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "version_pending_index_only"
+    },
+    {
+      "asset": "TCMB:121000001005 description",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000001005&indexCode=MOCCOLLECTIONS",
+      "original_mark": "OGDL 1.0",
+      "license_uri": "https://data.gov.tw/license",
+      "status": "evidence_only_index"
+    },
+    {
+      "asset": "TCMB:121000001005 digital object",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000001005&indexCode=MOCCOLLECTIONS",
+      "original_mark": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "status": "evidence_only_index"
+    },
+    {
+      "asset": "NMP:19930200032 photos 1–5",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MDM1MKM2",
+      "original_mark": "CC BY-NC",
+      "license_version": null,
+      "status": "existing_recheck"
+    },
+    {
+      "asset": "NMP:19930200032 description",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MDM1MKM2",
+      "original_mark": "CC BY",
+      "license_version": null,
+      "status": "existing_recheck"
+    }
+  ],
+  "corrections": [
+    "館藏總名稱木匙不必然等於族語器物分類idrus；長柄kadang須獨立。",
+    "引用同一館藏文字不算獨立雙證；底色不同的歷史褲片需保留採集地未知。"
+  ],
+  "open_questions": [
+    "全部歷史JSON逐檔去重未完成；精確ID搜尋無命中不保證全庫無重複。",
+    "木勺兩個詞形的四語別、音文對照及原圖待驗證。",
+    "兩部影片的嵌入、權利、實際聲音、第三方與文化限制未核。",
+    "2026年各部落年祭逐日公告未取得。"
+  ],
+  "checkpoint": {
+    "query_terms": [
+      "卑南族 後敞褲",
+      "卑南族 木匙 木勺",
+      "卑南族 傳統 飲食",
+      "卑南族 2026 年祭"
+    ],
+    "youtube_candidates": 2,
+    "existing_video_ids": [
+      "50SNFGSk7DQ",
+      "sWii4bsvh_k"
+    ],
+    "dedup_method": "GitHub精確搜尋及基準根索引；非全歷史逐檔掃描",
+    "root_update": false
+  }
+}
