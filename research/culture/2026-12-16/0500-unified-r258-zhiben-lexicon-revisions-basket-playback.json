@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-16",
+  "batch_id": "R258-20261216-0500",
+  "base_commit": "3b9a52d12b67f5d125303f39495fd95d48a52639",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-TCMB-16000002366-COMPARATIVE",
+      "category": "crafts",
+      "title": "藤籃",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002366&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "16000002366",
+      "record_type": "comparative_museum_catalogue_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "盛具及編織形制比較",
+      "summary": "館藏描述為淺身、四提耳的藤編容器；受訪部落長者對其中透孔技法無地方使用印象，不能據此認定為卑南族典型傳統形制。",
+      "evidence_status": "source_page_read",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "notes": "381份研究JSON及根索引指定記憶庫ID未命中；原館連結指向19940200140，原頁不可讀，GitHub指定搜尋無命中；跨館實物對應及原圖目視仍待核。"
+    }
+  ],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "2020-12:知本:18-31/18-32/18-26/18-30/19-01/19-02",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=40",
+      "related_batch": "R257",
+      "dialect": "知本",
+      "evidence_status": "official_pdf_text_read_screenshot_failed",
+      "entries": [
+        {
+          "code": "18-31",
+          "old": "keriw na walay",
+          "old_gloss": "織布用的素麻線",
+          "current": "walay za keriw",
+          "current_gloss": "素麻線",
+          "page": 40
+        },
+        {
+          "code": "18-32",
+          "old": "trakeris",
+          "old_gloss": "刮苧麻",
+          "current": "kemakeris",
+          "current_gloss": "刮苧麻",
+          "page": 40
+        },
+        {
+          "code": "18-26",
+          "old": "kazay",
+          "old_gloss": "男用背負網袋",
+          "current": "kazay",
+          "current_gloss": "背袋",
+          "page": 39
+        },
+        {
+          "code": "18-30",
+          "old": "pilra",
+          "old_gloss": "女用背籃頭帶",
+          "current": "pilra",
+          "current_gloss": "背籃編帶",
+          "page": 40
+        },
+        {
+          "code": "19-01",
+          "old": "pazekan",
+          "old_gloss": "女用揹籃",
+          "current": "pazekan",
+          "current_gloss": "女用揹籃",
+          "page": 40
+        },
+        {
+          "code": "19-02",
+          "old": "tripe’",
+          "old_gloss": "圓形竹簍",
+          "current": "tripeʼ",
+          "current_gloss": "扁籃",
+          "page": 40
+        }
+      ],
+      "notes": "2026公告版文字抽取有重複前欄；以相同序號及編號配對，仍需目視及真人核定。保存歷史詞形，不推定舊詞錯誤或所有語境等義。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "16000002359",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002359&indexCode=MOCCOLLECTIONS",
+      "summary": "館藏記錄的地方口述區分下賓朗婚聘盛具、利嘉使用衰退、初鹿保留技法的不同情境；不是單件器物採集地證明。已有R163/R164。",
+      "evidence_status": "source_page_read"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "20250912000001",
+      "source_url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/",
+      "summary": "文授資局傳字第11430093342號；藝文平台列2025-09-10，記憶庫列2025-09-11，行政院公報索引發布2025-09-12，原視報導授證2025-10-12。保留不同日期欄位，未取得原始公告PDF，不把授證月份當法定登錄月份。",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=20250912000001&indexCode=BOCH_CountryCulture_42",
+        "https://gazette.nat.gov.tw/egFront/e_detail.do?metaid=160074",
+        "https://news.ipcf.org.tw/185069"
+      ],
+      "evidence_status": "public_sources_crosschecked"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "16000002359",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002359&indexCode=MOCCOLLECTIONS",
+      "asset": "description",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor": "文化部典藏網",
+      "license_status": "marked_cultural_review_required",
+      "evidence_status": "source_page_read",
+      "notes": "原始引用資訊；作者及第三方/文化權利仍待核。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "16000002359",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002359&indexCode=MOCCOLLECTIONS",
+      "asset": "digital_object",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor": "文化部典藏網",
+      "license_status": "marked_cultural_review_required",
+      "evidence_status": "source_page_read",
+      "notes": "原始引用資訊；作者及第三方/文化權利仍待核。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "16000002366",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002366&indexCode=MOCCOLLECTIONS",
+      "asset": "description",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor": "文化部典藏網",
+      "license_status": "marked_cultural_review_required",
+      "evidence_status": "source_page_read",
+      "notes": "原始引用資訊；作者及第三方/文化權利仍待核。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "16000002366",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002366&indexCode=MOCCOLLECTIONS",
+      "asset": "digital_object",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor": "文化部典藏網",
+      "license_status": "marked_cultural_review_required",
+      "evidence_status": "source_page_read",
+      "notes": "原始引用資訊；作者及第三方/文化權利仍待核。"
+    }
+  ],
+  "youtube_audit": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "u9Fzk67bpRI",
+      "canonical_url": "https://www.youtube.com/watch?v=u9Fzk67bpRI",
+      "title": "Mahalinga好好講 第88集 保存傳承卑南織布技藝 孫菊花人間國寶 預告",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_date": "2025-12-28",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "編織",
+        "原視"
+      ],
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "category": "crafts",
+      "summary": "工藝保存者訪談節目預告。",
+      "metadata_access": true,
+      "browser_access": true,
+      "playback_verified": true,
+      "timestamp_verified": true,
+      "visual_observed": false,
+      "audio_observed": false,
+      "media_saved": false,
+      "requested_timestamp_s": 10,
+      "observed_playback_times_s": [
+        14.672364,
+        18.691229
+      ],
+      "checked_at": "2026-12-16T05:00:06.895473+08:00",
+      "http_status": 200,
+      "license_status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "embeddable": null,
+      "related_source": "https://news.ipcf.org.tw/185069",
+      "notes": "固定快照17份文件命中，非新影片；正常播放不證明嵌入及再利用授權。"
+    }
+  ],
+  "coverage": {
+    "snapshot_files": 381,
+    "records": 1633,
+    "unique_record_ids": 1588,
+    "root_records": 278,
+    "root_unique_index_scope": "four categories",
+    "youtube_index_previous": 370,
+    "duplicate_candidate_hits": {
+      "16000002359": 2,
+      "121000000992": 3,
+      "16000002356": 1,
+      "u9Fzk67bpRI": 17,
+      "kEYCIZqPke0": 16
+    }
+  },
+  "open_questions": [
+    "2026知本詞表原始圖版及真人發音",
+    "原始藤籃館藏圖版及族群歸屬",
+    "影片API授權及嵌入欄位",
+    "部落正式年祭行程：縣政府行事曆公開文字未顯示個別日期"
+  ],
+  "checkpoint": {
+    "new_records": 1,
+    "new_video_ids": 0,
+    "verified_existing_video_ids": 1,
+    "prior_video_index_batch": "R257"
+  }
+}
