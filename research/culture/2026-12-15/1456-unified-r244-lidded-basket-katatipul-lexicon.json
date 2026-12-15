@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R244",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "tribes": [
+        "南王"
+      ],
+      "text_license": "CC BY（版本未明）",
+      "media_license": "CC BY-NC（版本未明）",
+      "period": null,
+      "id": "PVC-NMP-19920500024",
+      "category": "crafts",
+      "title": "藤籃",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MA06MB",
+      "source_identifier": "19920500024",
+      "record_type": "catalog_candidate",
+      "context": "可能的珠飾收納容器，用途尚待核",
+      "summary": "有圓木蓋及密編藤身，底面近六角形；蓋和籃體由繩連結。不同於開口背負或頂戴容器。",
+      "evidence_status": "catalog_text_read_images_unavailable",
+      "rights_evidence": {
+        "location": "原館藏頁三張圖檔各自標示及描述授權欄",
+        "image_count": 3,
+        "license_uri": null,
+        "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+        "creator": null,
+        "cultural_rights": "待核"
+      },
+      "notes": "木蓋直徑18.5cm、厚0.7cm，館藏編號另含兩個組件19920500024001及19920500024002，不計三件。指定ID及根索引無命中，未全歷史逐檔去重。三張原圖讀取失敗。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "知本",
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "period": "2026公告版",
+      "id": "PYL-KATATIPUL-2026-18-26-18-30-19-01-19-02",
+      "category": "language",
+      "title": "知本卑南語搬運器物詞項（2026公告版）",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=40",
+      "source_identifier": "p40;18-26;18-30;19-01;19-02",
+      "record_type": "lexical_evidence",
+      "context": "搬運器物",
+      "summary": "背袋 kazay（中級）；背籃編帶 pilra（高級）；女用揹籃 pazekan（中級）；扁籃 tripeʼ（中高級）。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "與R38知本2020版女用揹籃及頭帶用詞比較；2026版以背籃編帶標示pilra。PDF表格文字擷取重複左欄，依各項獨立編號核讀，不推定語義歷史演變。真人發音未核，授權待查。"
+    }
+  ],
+  "supplementary_evidence": [
+    {
+      "source_identifier": "16000002044",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002044&indexCode=MOCCOLLECTIONS",
+      "related_batch": "R38",
+      "summary": "館藏同段使用patrekan及patrakan兩寫法，背帶pilra；材質與用途有時代差異。",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "licensor": "文化部典藏網",
+      "license_uris": [
+        "https://creativecommons.org/licenses/by/3.0/tw/",
+        "https://creativecommons.org/licenses/by-nc/3.0/tw/"
+      ],
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    },
+    {
+      "source_identifier": "19940200138",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MDMGMNMD",
+      "related_batch": "R231",
+      "summary": "南王大型藤籃，方底圓身、四提耳及花卉裝飾；不與有蓋小容器混用。",
+      "text_license": "CC BY（版本未明）",
+      "media_license": "CC BY-NC（版本未明）",
+      "image_count": 3,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "video_id": "u9Fzk67bpRI",
+      "canonical_url": "https://www.youtube.com/watch?v=u9Fzk67bpRI",
+      "title": "【Mahalinga好好講】 第88集｜保存傳承卑南織布技藝 孫菊花人間國寶｜預告｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_date": "2025-12-28",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "編籃",
+        "工藝",
+        "傳承"
+      ],
+      "playlist": null,
+      "institution_page": null,
+      "tribes": [
+        "下賓朗（發布說明）"
+      ],
+      "dialect": null,
+      "category": "crafts",
+      "summary": "傳統織布傳承專訪預告，與正片及精華剪輯分開。",
+      "checked_on": "2026-12-15",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "license_status": "pending",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "third_party_rights": "待核",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_scope": "僅公開來源索引；未核定嵌入、重製、改作或訓練",
+      "dedup": "既有R97/R229等；本輪不新增影音",
+      "evidence": "公開搜尋發布說明及隔離工具HTTP 200中繼資料查證"
+    }
+  ],
+  "corrections": [
+    {
+      "finding": "木蓋與籃身為組件；不得分算獨立完整器物，也不可將館方推測的珠寶用途定為確證。"
+    },
+    {
+      "finding": "R38的歷史詞形與2026知本詞表分版保存；不要從不同拼法推導音變或跨部落通用。"
+    },
+    {
+      "finding": "影音預告、精華及正片可關聯但不以同節目為由合併不同video_id；本輪另核對既有kEYCIZqPke0。"
+    }
+  ],
+  "open_questions": [
+    "館藏原圖與CC精確版本",
+    "四語別真人音文及ASR測試授權",
+    "2026部落逐日年祭公告",
+    "全歷史逐檔去重及文化核定"
+  ]
+}
