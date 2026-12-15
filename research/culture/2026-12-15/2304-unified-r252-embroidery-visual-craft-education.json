@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R252-20261215-2304",
+  "base_commit": "527b0bd35d43bb1e6da042d27466328399cd3382",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PVC-NTCRI-71-58-CHEN",
+      "category": "clothing",
+      "title": "卑南族傳統服飾文化守護者：刺繡工藝師陳秋芳",
+      "institution": "國立臺灣工藝研究發展中心",
+      "source_url": "https://themefile.culture.tw/ntcri/quarterly/files/785697e4-7525-4989-864f-39022a319784.pdf",
+      "source_identifier": "NTCRI:71:58-59:785697e4-7525-4989-864f-39022a319784",
+      "record_type": "craft_article_visual_evidence_candidate",
+      "tribes": [
+        "知本",
+        "建和"
+      ],
+      "period": null,
+      "context": "家族刺繡傳承與服飾製作",
+      "summary": "工藝師訪談區分傳統與西式十字繡的背面針路；圖版提供實穿、男子短褲繡片及針路樣本的來源線索。2012年參與知本與建和服飾傳習。地方差異屬受訪者觀察，不作通用規則。",
+      "evidence_status": "institutional_pdf_text_and_two_page_visual_observed",
+      "rights_evidence": {
+        "author": "林佩君",
+        "image_credit": "林佩君、陳秋芳；逐圖署名依原頁",
+        "printed_pages": [
+          58,
+          59
+        ],
+        "pdf_page_indices": [
+          0,
+          1
+        ],
+        "image_count_observed": 4,
+        "license_status": "pending",
+        "license_uri": null,
+        "badge_source_uri": null
+      },
+      "notes": "未保存原圖、未複製繡紋；照片身分、服飾層次及針路需另核。期刊第71期可由頁腳確認，年份未核定。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "CULTURE-TBC-7758",
+      "category": "history",
+      "title": "卑南服飾–袖套篇：十字繡法基礎、設計與應用",
+      "institution": "原住民族部落大學資訊服務網／新北市部落大學",
+      "source_url": "https://www.tbc.cip.gov.tw/master/Course/Page/7758?url=newtaipei",
+      "source_identifier": "TBC:7758",
+      "record_type": "craft_education_reference_candidate",
+      "tribes": [],
+      "period": "2025-05-18至2025-06-29",
+      "context": "當代刺繡教育",
+      "summary": "陳秋芳教授袖套製作與刺繡設計；課程容許個人紋樣設計，因此不可將學員成品推定為歷史傳統規格。",
+      "evidence_status": "institutional_page_read",
+      "notes": "講師公開資料另列2015與2020年向孫菊花學習織布及地織技法；不保留學員私人資料。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-prh2cjZ603k",
+      "category": "history",
+      "title": "ART Alliance藝術平台-花東藝術工坊拍攝計畫-秋芳工作室(台東)",
+      "institution": "公益平台文化基金會 The Alliance Cultural Foundation",
+      "source_url": "https://www.youtube.com/watch?v=prh2cjZ603k",
+      "source_identifier": "YouTube:prh2cjZ603k",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "知本"
+      ],
+      "period": "2013-08-05發布",
+      "context": "當代刺繡及文化工藝",
+      "summary": "公開發布資訊呈現陳秋芳將刺繡與現代設計結合的工藝紀錄；作品為當代設計，不直接當作傳統服飾定稿。部落由工藝訪談佐證，實際影片地點與語別待查。",
+      "evidence_status": "public_search_and_oembed_metadata_read",
+      "video_id": "prh2cjZ603k",
+      "canonical_url": "https://www.youtube.com/watch?v=prh2cjZ603k",
+      "channel_id": null,
+      "channel_name": "公益平台文化基金會 The Alliance Cultural Foundation",
+      "channel_url": "https://www.youtube.com/@thealliance1228",
+      "published_at": "2013-08-05",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "陳秋芳",
+        "刺繡",
+        "知本"
+      ],
+      "playlist_url": null,
+      "institutional_source_url": "https://themefile.culture.tw/ntcri/quarterly/files/785697e4-7525-4989-864f-39022a319784.pdf",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "embeddable": null,
+      "video_availability": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "待查",
+      "cultural_restrictions": "待查",
+      "allowed_use": [
+        "公開來源最小索引"
+      ],
+      "notes": "公開影片頁直接讀取失敗；既有公開oEmbed工具核對題名與頻道，未驗證正式授權或播放。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_identifier": "YouTube:GYEvv22Qcyc",
+      "source_url": "https://www.youtube.com/watch?v=GYEvv22Qcyc",
+      "evidence_status": "publisher_description_read",
+      "dialect": "南王（發布者標示）",
+      "forms": [
+        {
+          "form": "laluutran",
+          "meaning": "刺繡（發布者標籤及對白語境）"
+        },
+        {
+          "form": "melaluutr",
+          "meaning": "刺繡動作（發布者對白語境）"
+        },
+        {
+          "form": "paketu",
+          "meaning": "短繡褲"
+        },
+        {
+          "form": "singsingan",
+          "meaning": "臀鈴"
+        },
+        {
+          "form": "alas",
+          "meaning": "兔毛踝飾"
+        }
+      ],
+      "audio_observed": false,
+      "notes": "既有R57/R88/R236影音，僅保留個別詞形及最小釋義；非正式正字核定，不重製完整對白。"
+    },
+    {
+      "source_identifier": "YouTube:MeAj1Sg7lnY",
+      "source_url": "https://www.youtube.com/watch?v=MeAj1Sg7lnY",
+      "notes": "既有R62/R226/R236，2019-08-29原視新聞公開說明補證下賓朗服飾教學，非每件族服皆為傳統工法。"
+    },
+    {
+      "source_identifier": "SHUNGYE:M104001",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001149&indexCode=MOCCOLLECTIONS",
+      "notes": "既有R22/R166/R183，原頁文字及數位物件均明列限平台瀏覽；不套CC，不保存圖片。女子護腿布katring與男性褲片同名但須分器物語義。",
+      "license_status": "restricted",
+      "text_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽"
+    },
+    {
+      "source_identifier": "SHUNGYE:M103601-02",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=1614",
+      "notes": "既有R165，館方列1980年代初製作的賓朗村男性alas成對踝飾；本件有彩色絨球與銅鈴，不推及南王當代規範。"
+    }
+  ],
+  "corrections": [
+    "同名katring依性別、實物與部落區分，不將女子護腿布做成男性褲片。",
+    "當代教學、創作設計與歷史傳統繡片分開；目視原圖不表示取得重製權。"
+  ],
+  "open_questions": [
+    "全部歷史JSON尚未逐檔內部去重；本輪3筆候選指定來源搜尋未命中。",
+    "圖版權利與傳統圖紋文化限制待查；四語別正字及真人音訊待核。",
+    "2026部落逐日年祭公告尚未取得。"
+  ],
+  "checkpoint": {
+    "search_terms": [
+      "卑南族 服飾 踝飾 刺繡",
+      "陳秋芳 知本 工藝 影音"
+    ],
+    "new_video_ids": [
+      "prh2cjZ603k"
+    ],
+    "deduplicated_video_ids": [
+      "GYEvv22Qcyc",
+      "MeAj1Sg7lnY"
+    ],
+    "confirmed_cc_video_count": 0,
+    "confirmed_embeddable_count": 0
+  }
+}
