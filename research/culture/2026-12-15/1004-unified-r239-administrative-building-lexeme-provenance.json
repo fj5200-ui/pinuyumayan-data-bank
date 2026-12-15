@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R239",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-NLMA-A1110527-2",
+      "category": "history",
+      "title": "國土計畫之部落環境基本調查、部落溝通及國土功能分區劃設作業操作手冊",
+      "institution": "內政部營建署（2022年出版）",
+      "source_url": "https://www.nlma.gov.tw/filesys/file/EMMA/A1110527-2.pdf",
+      "source_identifier": "A1110527-2.pdf",
+      "record_type": "administrative_reference_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2022-05",
+      "context": "部落環境調查；附件2建築物利用分類、附件3傳統慣俗設施",
+      "summary": "行政調查手冊將祖靈屋、集聚會所、少年會所、男子會所及其他文化設施分項；其中集聚會所00202、少年會所00203、男子會所00204。行政分類不是單一部落的文化分類或現行建築許可依據。",
+      "evidence_status": "official_pdf_text_read_screenshots_failed",
+      "text_license": null,
+      "media_license": null,
+      "notes": "原始PDF封面標2022年5月；指定檔名及題名搜尋零命中、根索引無相同網址；全歷史逐檔去重未完成。個別權利待核。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-R239-NLMA-BUILDING-TERMS",
+      "category": "language",
+      "title": "行政調查手冊的卑南語建築名詞",
+      "institution": "內政部營建署",
+      "source_url": "https://www.nlma.gov.tw/filesys/file/EMMA/A1110527-2.pdf",
+      "source_identifier": "2022-05/pp36-51",
+      "record_type": "lexical_source_supplement",
+      "tribes": [],
+      "dialect": null,
+      "period": "2022-05",
+      "context": "跨族群行政調查手冊；語別未標",
+      "summary": "五個建築詞形可作既有文化專詞的來源補證，不能當作四語別平行核定用詞。",
+      "terms": [
+        {
+          "form": "karumaan",
+          "gloss": "祖靈屋",
+          "page": 43
+        },
+        {
+          "form": "palakuwan",
+          "gloss": "集聚會所",
+          "page": 44
+        },
+        {
+          "form": "trakuban",
+          "gloss": "少年會所",
+          "page": 44
+        },
+        {
+          "form": "alili",
+          "gloss": "穀倉",
+          "page": 37
+        },
+        {
+          "form": "ruma",
+          "gloss": "傳統家屋",
+          "page": 51
+        }
+      ],
+      "evidence_status": "official_pdf_text_read_not_audio",
+      "text_license": null,
+      "media_license": null,
+      "notes": "不是首次取得的五個詞；未逐項全庫去重，正字版本、語別、發音待核。00204所列kuba屬鄒語，不應誤匯入卑南語。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-R239-MEETINGHOUSE-RECORD-TYPES",
+      "category": "history",
+      "title": "南王少年與成人會所模型、歷史會所與當代科普的證據層級",
+      "institution": "中央研究院民族學研究所博物館；原視；清大原住民族科學發展中心",
+      "source_url": "https://mioe.openmuseum.tw/muse/digi_object/5517002281b8d496cce1eaaaed1ffa07",
+      "related_sources": [
+        "https://openmuseum.tw/muse/digi_object/99ed8387c5aeaf72af60b01605568e54",
+        "https://news.ipcf.org.tw/127526",
+        "https://www.ipcf.org.tw/-/News/Detail?newsId=24070114201728150",
+        "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME"
+      ],
+      "source_identifier": "IOE:7243; IOE:7432; AT003245-028",
+      "record_type": "existing_source_crosscheck",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "1989; 2024",
+      "summary": "兩館藏模型底座同為140×140公分，高80與45公分；前者作者陸敏喜，後者作者未列。與2024年原視報導所述構造及清大教學屬不同記錄層級；不能推定模型比例或把工程概念類比當成測試結果。",
+      "evidence_status": "two_catalog_texts_and_news_read_images_not_observed",
+      "text_license": null,
+      "media_license": null,
+      "notes": "R181、R215已有，僅補證。原視網站2024-06-18，基金會另頁2024-06-30，YouTube日期2024-06-17；保存各自發布日期，不推定不同採訪。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "A1110527-2.pdf 文字",
+      "source": "https://www.nlma.gov.tw/filesys/file/EMMA/A1110527-2.pdf",
+      "status": "待查；網站一般宣告不能直接涵蓋個別第三方圖文",
+      "license_uri": null
+    },
+    {
+      "asset": "A1110527-2.pdf 第45頁少年會所照片",
+      "source": "https://www.nlma.gov.tw/filesys/file/EMMA/A1110527-2.pdf#page=45",
+      "status": "待查；頁面標馬昀甄攝及內政部宗教知識來源，原頁不可讀",
+      "license_uri": null,
+      "evidence_position": "第45頁照片署名",
+      "rights_holder": null
+    },
+    {
+      "asset": "AT003245-028圖1、2",
+      "source": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME",
+      "status": "CC BY-NC（版本未知）",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "R181及R215已有；本輪複驗標示，圖片讀取失敗"
+    },
+    {
+      "asset": "AT003245-028圖3–5",
+      "source": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME",
+      "status": "僅限公開瀏覽",
+      "license_uri": null
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "JXhzF0mKEzk",
+      "canonical_url": "https://www.youtube.com/watch?v=JXhzF0mKEzk",
+      "title": "卑南Takuban少年會所 部落建築驚見101抗震概念｜每日熱點新聞｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_date": "2024-06-17",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "會所",
+        "建築"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/127526",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "category": "history",
+      "summary": "報導以南王少年會所為文化與工程教育案例，非實測抗震報告。",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-15T10:04:19.963494+08:00",
+      "http_status": 200,
+      "video_available": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "rights_evidence": "公開發布說明及oEmbed未取得個別授權",
+      "third_party_rights": null,
+      "community_restrictions": null,
+      "license_status": "pending",
+      "allowed_use": "最小公開索引及正常連結；其他用途待核",
+      "dedup": "R61、R86、R181已有"
+    }
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族 會所 建築",
+      "卑南族 祖靈屋",
+      "2026年祭"
+    ],
+    "existing_video_ids": [
+      "J8pO6pNlKzM",
+      "TDM1VL1EhcE",
+      "JXhzF0mKEzk",
+      "aQivU4vKNkE"
+    ],
+    "new_video_ids": [],
+    "metadata_verified": [
+      "JXhzF0mKEzk"
+    ],
+    "full_history_scan_complete": false
+  },
+  "corrections": [
+    "行政設施代碼不是部落內部文化分類；男子會所00204的kuba屬鄒語。",
+    "歷史模型、工作坊模型、實際建築及工程試驗不可混計。",
+    "PDF第44、45頁截圖及館藏圖1、2讀取失敗，不認列目視驗證。"
+  ],
+  "open_questions": [
+    "五詞四語別及核定正字",
+    "個別照片及手冊授權",
+    "影音個別授權及嵌入",
+    "當年度正式年祭行程"
+  ]
+}
