@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R238",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-ZHIBEN-202012-08-53",
+      "category": "language",
+      "title": "知本卑南語：菸草",
+      "institution": "原住民族委員會（公開詞表）",
+      "source_url": "https://www.cip.gov.tw/data/news/document/202101/1610589817817-5.pdf?c=4CD2E1A4B3A4C16DBFBBDCC00CA3C885&fn=EB74AD667E85B2891B2D8F1C8D014D753B91B9DF71659F0C&s=B847D300F059DDA8#page=8",
+      "source_identifier": "2020-12/Zhiben/08-53/304",
+      "record_type": "lexical_reference",
+      "tribes": [],
+      "dialect": "知本",
+      "period": "2020-12",
+      "context": "中高級詞表，植物類",
+      "indigenous_term": "tamaku",
+      "summary": "詞表第8頁序號304列菸草。僅證明2020年版本的詞形與詞義，不能據此重構神話原文或推定其他語別。",
+      "evidence_status": "official_pdf_text_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "notes": "指定詞形搜尋零命中；全歷史逐檔去重未完成。發音、現行版本與個別再利用權利待核。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-R238-9206-9471",
+      "category": "history",
+      "title": "曾建次訪談－卑南的起源傳說",
+      "institution": "原住民族委員會原住民族文化發展中心；數位典藏與學習聯合目錄",
+      "source_url": "https://digitalarchives.tacp.gov.tw/memory/9206",
+      "source_identifier": "9206; linked candidate 9471",
+      "related_sources": [
+        "https://catalog.digitalarchives.tw/item/00/45/bd/60.html"
+      ],
+      "record_type": "oral_history_cross_catalog_recheck",
+      "tribes": [],
+      "dialect": null,
+      "period": "2009",
+      "context": "來源標示2009-11-28；聯合目錄另列2009-10-30、片長177秒",
+      "summary": "兩個目錄有相同描述、權利人及題名，可能對應同一訪談，不能計作兩件已確認錄音。聯合目錄關鍵詞建和而地理欄知本，應保留差異。口傳祖源與歷史語群分類不替換現行四語別。",
+      "evidence_status": "two_catalog_texts_read_media_not_played",
+      "text_license": null,
+      "media_license": "by,nc,nd（原始標示，版本與資產範圍未核）",
+      "notes": "R63已有，僅補證；著作權人張素玢及行政院原住民族委員會文化園區管理局。未聽辨、未下載。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-R238-551474",
+      "category": "history",
+      "title": "山道明神父在高雄文化中心主持有關卑南族文化與族群分布之講座",
+      "institution": "國立東華大學人文社會科學院大眾史學研究中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551474&indexCode=Culture_Event",
+      "source_identifier": "551474",
+      "record_type": "existing_catalog_rights_recheck",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "summary": "目錄照片年代稱1980年代，人物生卒欄則為1910–1974，兩項資料衝突。口述採錄與返臺整理史另行核對，照片與錄音權利不可相互延伸。",
+      "evidence_status": "catalog_text_and_split_rights_read",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "notes": "R63/R187已有，不重複入庫。文字作者莫崢；建檔單位如上，照片原作者及日期未確認。",
+      "rights_evidence_position": "引用資訊：描述文字、數位物件",
+      "license_uris": [
+        "https://creativecommons.org/licenses/by/3.0/tw/",
+        "https://creativecommons.org/licenses/by-nc/3.0/tw/"
+      ],
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-R238-oral-publication-editions",
+      "category": "history",
+      "title": "祖靈的腳步：卑南族石生支系口傳史料",
+      "institution": "東台灣研究會文化藝術基金會；原住民族文獻",
+      "source_url": "https://www.etsa-ac.org.tw/?p=2250",
+      "related_sources": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/74",
+        "https://www.youtube.com/watch?v=-vyA9FmKSaw"
+      ],
+      "source_identifier": "publication edition comparison 1998/2011",
+      "record_type": "bibliographic_provenance_supplement",
+      "tribes": [],
+      "dialect": null,
+      "period": "1998; 2011 report",
+      "summary": "基金會2020年館藏介紹列1998年晨星版本及13位口述者；原住民族文獻2012年文章列1998年版本42則；2011年原視新書報導列48篇。版本、計數範圍與目錄尚待實書核對，不合計。",
+      "evidence_status": "institutional_text_and_news_description_read",
+      "text_license": null,
+      "media_license": null,
+      "notes": "R80已有書名線索；本輪補充來源及數量差異。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "H-YT--vyA9FmKSaw",
+      "category": "history",
+      "video_id": "-vyA9FmKSaw",
+      "canonical_url": "https://www.youtube.com/watch?v=-vyA9FmKSaw",
+      "source_url": "https://www.youtube.com/watch?v=-vyA9FmKSaw",
+      "title": "《祖靈的腳步》卑南神父採集出書 20110925",
+      "institution": "原住民族文化事業基金會",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_date": "2011-09-25",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "祖靈的腳步",
+        "口傳歷史"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "tribes": [],
+      "tribe_candidates": [
+        "知本",
+        "建和",
+        "泰安",
+        "利嘉",
+        "上賓朗",
+        "下賓朗",
+        "初鹿",
+        "龍過脈"
+      ],
+      "dialect": null,
+      "summary": "新聞發布說明涉及口傳史出版及採錄過程，八部落為書籍涵蓋範圍，不代表影音內八部落都有真人語料。R80已記候選ID但因搜尋歧義未完成查證；本輪補足中繼資料。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "video_available": null,
+      "embeddable": null,
+      "timestamps": [],
+      "checked_at": "2026-12-15T09:00:10+08:00",
+      "license_status": "pending",
+      "original_license_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "rights_evidence": "公開發布說明與oEmbed未見明確授權",
+      "third_party_rights": null,
+      "community_restrictions": null,
+      "allowed_use": "最小公開來源索引；嵌入、重製、改作、商用、訓練待核",
+      "dedup": "R80 checkpoint已記ID；精確引號搜尋唯一命中R80，不計新影片。"
+    }
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族 起源傳說",
+      "知本 菸草 族語",
+      "祖靈的腳步",
+      "2026年祭"
+    ],
+    "video_candidates": [
+      "-vyA9FmKSaw",
+      "50SNFGSk7DQ",
+      "Dbx-_QP6swQ"
+    ],
+    "existing_ids": 3,
+    "new_ids": [],
+    "metadata_verified": [
+      "-vyA9FmKSaw"
+    ],
+    "history_scan_complete": false
+  },
+  "corrections": [
+    "2009年歷史語群分類不等同現行四語別。",
+    "1998及2011出版敘述與篇數須核對實書，不直接合計或認定增訂。",
+    "551474照片日期與生卒矛盾保留；不得沿用照片權利至口述錄音。"
+  ],
+  "open_questions": [
+    "查核1998及2011書籍版次、ISBN、目錄與權利",
+    "9206及9471是否同一原音、ND版本及資產範圍",
+    "知本tamaku當代正字及發音",
+    "YouTube平台授權與嵌入",
+    "合法ASR測試樣本",
+    "2026部落逐日行程"
+  ]
+}
