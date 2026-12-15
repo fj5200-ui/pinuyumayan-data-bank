@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-16",
+  "batch_id": "R254-20261216-0100",
+  "base_commit": "9c1d394453ec35ff07e3e119c1b3d17b9de981d4",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "H-IOE-2818",
+      "category": "history",
+      "title": "網袋（男子配用）",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://mioe.openmuseum.tw/muse/digi_object/c13417fa906f60f7315ad88472f8a641",
+      "source_identifier": "IOE:2818",
+      "record_type": "museum_object_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1957-03蒐藏及入藏",
+      "context": "日用盛具及麻編工藝",
+      "summary": "李亦園蒐藏，袋長33公分，上寬26、下寬30.5公分；麻線網身以藤環及長麻繩連結。館方分類為日用容器，不直接認定為漁具。",
+      "evidence_status": "institutional_page_read",
+      "notes": "個別授權未見，未目視圖片。根索引、原始物件UUID、2818及IOE:2818搜尋無命中；全庫逐檔去重未完成。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_identifier": "IOE:2814",
+      "source_url": "https://mioe.openmuseum.tw/muse/digi_object/58a4cae03a2e43b68d05f7c92beb2121",
+      "summary": "1957年3月南王小魚筌與2818同月同採集者，但為不同用途、不同實物；R179已有魚筌記錄。",
+      "evidence_status": "institutional_page_read"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": "南王卑南語",
+      "source_identifier": "Guide:12_20251118_165129.pdf:p83",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=85",
+      "summary": "實際目視PDF第85頁（印刷83頁），83網子tabukulr、85釣具pangasipan、86袋子lubuk；前兩項R180已記，補入袋子作語義比較。不核定2818或2814的專名。",
+      "evidence_status": "pdf_page_visual_verified"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_identifier": "NTM:AT3996",
+      "source_url": "https://content.teldap.tw/main/dc_detail.php?dc_id=20284",
+      "tribes": [
+        "知本"
+      ],
+      "summary": "歷史館藏記pakelep，舊登錄名稱為腰帶，尺寸42×25公分；與2023年余明旂論文表1的pakelrep保留來源差異。既有根索引；不推定新版正字。",
+      "related_source": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?CN=PCID&CNV=PDF&MSID=1&Menuid=530404247153600426&Pname=FM29-01.pdf&Siteid=530164240637641451&TB=PeriodicalsContent&fd=Periodicals_PDF#page=5",
+      "evidence_status": "catalogue_read_pdf_text_only"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "僅限本平台有限度公開瀏覽",
+      "media_license": "僅限本平台有限度公開瀏覽",
+      "dialect": null,
+      "source_identifier": "SY: M104100 / TCMB:108000001151",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1618&lang=zh-tw",
+      "related_source": "https://tcmb.culture.tw/zh-tw/detail?id=108000001151&indexCode=MOCCOLLECTIONS",
+      "license_status": "restricted",
+      "summary": "既有館藏的歷史綁帶描述與使用者已確認的當代南王背面繫法不能直接混用；保留差異，暫不改當代角色規範。",
+      "evidence_status": "institutional_page_read_and_public_rights_index"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "CC0",
+      "dialect": null,
+      "source_identifier": "NMTH:2003.012.0079",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0079",
+      "license_status": "label_rechecked_via_index",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "summary": "既有南王白底胸兜，館方搜尋索引仍列圖片CC0，原頁未成功開啟；不視為新授權或文化許可。",
+      "evidence_status": "public_index_only"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "dialect": null,
+      "source_identifier": "TCMB:16000006629",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000006629&indexCode=MOCCOLLECTIONS",
+      "license_status": "existing_label_recheck",
+      "text_license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder_label": "文化部典藏網",
+      "summary": "對應史前館20043000054；文字及數位物件的不同授權保持分列。",
+      "evidence_status": "institutional_page_read"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_identifier": "YouTube:MeAj1Sg7lnY",
+      "video_id": "MeAj1Sg7lnY",
+      "canonical_url": "https://www.youtube.com/watch?v=MeAj1Sg7lnY",
+      "source_url": "https://www.youtube.com/watch?v=MeAj1Sg7lnY",
+      "title": "保存族服製作技術 卑南原教中心規劃系列課程  2019-08-29 IPCF-TITV 原文會 原視新聞",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "channel_id": null,
+      "published_at": "2019-08-29",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "服飾",
+        "刺繡",
+        "織布"
+      ],
+      "playlist_url": null,
+      "institutional_source_url": null,
+      "tribes": [
+        "下賓朗"
+      ],
+      "summary": "既有R62、R226、R236、R252等紀錄；公開描述記錄傳統服飾製作課程與現代製衣技術。",
+      "checked_at": "2026-12-16T01:00:16+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "embeddable": null,
+      "video_availability": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "發布者，非核定權利人",
+      "third_party_rights": "待查",
+      "cultural_restrictions": "待查",
+      "allowed_use": [
+        "最小公開索引與正常來源連結"
+      ],
+      "notes": "既有影片中繼資料複驗，無新增影音。"
+    }
+  ],
+  "corrections": [
+    "相關藏品連結可能跨族：中研院2156網袋為排灣族，不納入卑南族實物候選。",
+    "網袋、魚筌、網子、釣具及一般袋子應分開，教材詞形不是特定館藏的專名證據。",
+    "歷史館藏綁帶記述不得覆蓋已核定當代南王穿法；保留部落、年代和實穿證據的差異。"
+  ],
+  "open_questions": [
+    "2818個別圖片權利、實物目視及族語專名待查。",
+    "四語別真人發音及當代胸兜正字待核。",
+    "全歷史JSON內容去重未完成。",
+    "2026年各部落正式年祭行程尚未取得。"
+  ],
+  "search_checkpoint": {
+    "queries": [
+      "卑南族 知本 南王 女子 胸兜 服飾 典藏 刺繡 族語",
+      "卑南族 傳統 漁具 族語 魚筌",
+      "卑南族 南王 網袋",
+      "卑南族 2026年12月年祭",
+      "卑南族 胸兜 服飾 織布 刺繡 YouTube"
+    ],
+    "new_candidate_count": 1,
+    "new_video_count": 0,
+    "existing_video_ids": [
+      "MeAj1Sg7lnY",
+      "kEYCIZqPke0"
+    ],
+    "pdf_screenshots": {
+      "success": 1,
+      "failed": 2
+    }
+  }
+}
