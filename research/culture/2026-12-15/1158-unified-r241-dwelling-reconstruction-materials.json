@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R241",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-IOE-625427DF-AD7E-4658-B8E7-D89339AC02EF",
+      "category": "history",
+      "title": "重構與詮釋台灣南島語族居住文化－以卑南族為例",
+      "institution": "中央研究院民族學研究所",
+      "source_url": "https://www.ioe.sinica.edu.tw/Event/Detail?SiteID=6d0e3b6b-4623-45b4-ba6e-395e3b79eae0&filter=045C2DCD-5C79-48FD-89A1-A95DF00CC787&id=625427DF-AD7E-4658-B8E7-D89339AC02EF",
+      "source_identifier": "625427DF-AD7E-4658-B8E7-D89339AC02EF",
+      "record_type": "academic_event_abstract",
+      "tribes": [
+        "下賓朗"
+      ],
+      "period": "2016-07-04",
+      "context": "關華山演講；下賓朗為摘要所述復建參與者",
+      "summary": "演講摘要指出復建家屋與歷史文獻有部分空間記載差異，研究應區別歷史描述、當代重構及學者詮釋。摘要另提及2008年建造及早期文獻未記錄的附屬建築。",
+      "evidence_status": "institution_event_page_read",
+      "notes": "網站明示圖文未經授權請勿使用。僅留書目及原創短摘要；日期是演講日期，不是原始調查時間。指定ID及題名搜尋未命中，全歷史逐檔去重未完成。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R241-MATRINA-RUMA",
+      "category": "language",
+      "title": "房屋模型教材詞形 matrina ruma",
+      "institution": "臺南市原住民族教育資源中心網站（PDF發布端）",
+      "source_url": "https://ierct.tn.edu.tw/wp-content/uploads/2024/05/%E5%B7%A5%E8%97%9D%E7%94%A8%E5%93%81.pdf#page=39",
+      "source_identifier": "工藝用品.pdf:p39:225–231",
+      "record_type": "lexical_candidate",
+      "tribes": [],
+      "period": null,
+      "context": "教材模型標題",
+      "summary": "教材將 matrina ruma 與房屋模型並列，並列舉竹材、白茅及不同木材的建築用途；不由標題推論單詞詞根或正式語別。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "PDF第39頁截圖失敗；未目視模型；教材原編者、館藏號、年代及個別權利待查。詞組與檔名搜尋未命中，全歷史逐檔去重未完成。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R241-LAVUN",
+      "category": "language",
+      "title": "茅草與少年會所詞形複驗",
+      "institution": "原民會Alilin電子書",
+      "source_url": "https://alilin.cip.gov.tw/ebook/6723025451296d55db27/files/basic-html/page202.html",
+      "source_identifier": "6723025451296d55db27:p202",
+      "record_type": "lexical_source_supplement",
+      "tribes": [
+        "知本"
+      ],
+      "period": null,
+      "summary": "電子書印刷頁200提供 lavun（茅草）及 trakuvan（少年會所）原始拼寫，位於卡大地布文化脈絡。正式語別標籤及當代正字未核定，既有R45研究不重複入庫。",
+      "evidence_status": "html_text_read",
+      "notes": "不公開受限祭儀細節。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": "CC0（描述）",
+      "media_license": "CC BY-NC 3.0 TW +（數位物件）",
+      "id": "H-R241-268619-R14",
+      "category": "history",
+      "title": "知本歷史房舍舊族稱與權利複驗",
+      "institution": "國立臺東生活美學館／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=268619&indexCode=Culture_Object",
+      "source_identifier": "268619",
+      "record_type": "existing_catalog_crosscheck",
+      "tribes": [
+        "知本"
+      ],
+      "period": "1931-06-28（出版）",
+      "summary": "館藏現代說明訂正歷史族群分類；出版日不等於拍攝日。原圖本輪仍無法取得。",
+      "evidence_status": "catalog_text_rights_read_image_failed",
+      "notes": "既有根索引H-TCMB-268619；權利無變更，未重新寫入根索引。文字曾乙正，數位物件創作者欄勝山吉作。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-R241-2024-REPAIR",
+      "category": "history",
+      "title": "2024年家屋修繕與建材供應補證",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.ipcf.org.tw/zh-%20TW/News/Detail?newsId=24021421012424712",
+      "source_identifier": "24021421012424712",
+      "record_type": "existing_news_crosscheck",
+      "tribes": [
+        "下賓朗",
+        "南王"
+      ],
+      "period": "2024-02-14",
+      "summary": "2024年再次修繕報導記錄下賓朗與普悠瑪青年合作，指出自然建材劣化與黃藤取得困難，不能把2020年完工誤當後續不需維護。",
+      "evidence_status": "publisher_text_read",
+      "notes": "R166既有紀錄；非工程完工證據。"
+    }
+  ],
+  "youtube": [
+    {
+      "video_id": "MjIEibsJguw",
+      "canonical_url": "https://www.youtube.com/watch?v=MjIEibsJguw",
+      "title": "保存卑南建築工藝智慧 傳統家屋修繕開工｜每日熱點新聞｜原住民族電視台",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2024-02-14",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "傳統家屋",
+        "修繕",
+        "建築工藝"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://www.ipcf.org.tw/zh-%20TW/News/Detail?newsId=24021421012424712",
+      "tribes": [
+        "下賓朗",
+        "南王"
+      ],
+      "dialect": null,
+      "category": "建築工藝",
+      "summary": "報導2024年修繕開工及自然建材供應問題。",
+      "source_checked_on": "2026-12-15",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "available": null,
+      "embeddable": null,
+      "timecodes": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News（發布者）",
+      "evidence": "公開發布索引、機構原始新聞、11:58:00中繼資料HTTP 200；R166/R169/R184已收錄",
+      "third_party_rights": null,
+      "cultural_restrictions": "待部落確認",
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "研究來源索引；不重製或訓練",
+      "notes": "去重補證，非新增影音；未確認播放、授權或嵌入。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "asset": "268619描述文字",
+      "status": "CC0（來源未標版本）",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "曾乙正；國立臺東生活美學館",
+      "notes": "官方CC0工具連結供參考；不推定頁面未列的版本或延伸至原圖。"
+    },
+    {
+      "asset": "268619數位物件",
+      "status": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "勝山吉作（創作者欄）；國立臺東生活美學館",
+      "notes": "附加條件及個別原件待核。"
+    },
+    {
+      "asset": "2016演講摘要",
+      "status": "網站明示圖文未經授權請勿使用；僅保存索引",
+      "license_uri": null
+    },
+    {
+      "asset": "房屋模型教材文字及照片",
+      "status": "個別權利待查",
+      "license_uri": null
+    },
+    {
+      "asset": "2024原視新聞及影片",
+      "status": "個別權利待查",
+      "license_uri": null
+    }
+  ],
+  "corrections": [
+    "家屋復建、歷史描述與研究者解釋分層；2008建造與2009完工不是必然矛盾。",
+    "教材所列木材與事典復建案例用材不同，不能指定全族固定用材。",
+    "同一建築的不同修繕事件、新聞及影音各自保留識別，不能當新建築數量。"
+  ],
+  "open_questions": [
+    "查2008年國科會研究報告、2009年《卑南族的家與植物》與2020年修繕圖面原始來源及個別權利。",
+    "確認matrina ruma的語別與正字、教材來源和模型識別。",
+    "取得合規真人分析樣本及部落正式年祭日程。"
+  ],
+  "dedup": {
+    "new_candidates": 2,
+    "existing_supplements": 3,
+    "video_new": 0,
+    "video_existing": 1,
+    "scope": "根索引及GitHub指定識別碼、詞形、題名搜尋；非全歷史逐檔去重"
+  },
+  "root_update": false
+}
