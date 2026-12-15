@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R247",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "category": "songs",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "song_recording_catalog_candidate",
+      "dialect": null,
+      "period": "1993（出版欄）",
+      "context": "年祭傳統舞",
+      "indigenous_term": "temilatilau",
+      "id": "S-TMI-M0000065",
+      "title": "年祭傳統舞(一)",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e5c8b20de12bad371758f31ce8d5b815",
+      "source_identifier": "M0000065",
+      "tribes": [
+        "初鹿"
+      ],
+      "summary": "初鹿年祭歌舞錄音目錄，館方分述三種舞段；陳金山領唱、吳榮順錄製。與知本慢板紀錄分立。",
+      "evidence_status": "source_page_read",
+      "notes": "未取得或聽辨錄音；個別語別及文化許可未核。頁面同見著作權利所有及CC BY-NC-SA 3.0 TW，檔案對應未完全核明；音訊類型著作權利所有篩選另命中，故保守不核准再利用。",
+      "rights_evidence": {
+        "original_marks": [
+          "著作權利所有",
+          "CC BY-NC-SA 3.0 TW"
+        ],
+        "license_uri": "https://creativecommons.org/licenses/by-nc-sa/3.0/tw/",
+        "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+        "asset_names": [
+          "m0000065_sr01.mp3",
+          "年祭傳統舞(一)（文件）"
+        ],
+        "license_scope": "mixed_unresolved",
+        "evidence_location": "原頁上方檔案標示與下方檔案列表",
+        "audio_filter_url": "https://openmuseum.tw/objects/ascdc%40sinica.edu.tw?f%5B0%5D=geoname%3A%22%E5%8F%B0%E6%9D%B1%E7%B8%A3%22&f%5B1%5D=class%3Amusic&f%5B2%5D=f_licence%3Aall-rights&f%5B3%5D=f_type%3Aaudio&page=11"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "category": "songs",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "record_type": "song_recording_catalog_candidate",
+      "dialect": null,
+      "period": "1993（出版欄）",
+      "context": "年祭傳統舞",
+      "indigenous_term": "temilatilau",
+      "id": "S-TMI-M0000066",
+      "title": "年祭傳統舞(二)",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/58572a6232ae30a616f6de4ecb1d52bb",
+      "source_identifier": "M0000066",
+      "tribes": [
+        "知本"
+      ],
+      "summary": "館方公開索引將本件記為知本年祭傳統舞慢板部分，吳榮順錄製，與初鹿版獨立。",
+      "evidence_status": "publisher_search_index_only",
+      "notes": "兩個館藏站直接頁面均讀取失敗。未取得錄音、未聽辨，個別權利及實際語別待查。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R247-CHULU-DANCE-TERMS",
+      "category": "language",
+      "source_identifier": "M0000065",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e5c8b20de12bad371758f31ce8d5b815",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "terms": [
+        {
+          "form": "temilatilau",
+          "gloss": "年祭傳統舞"
+        },
+        {
+          "form": "mualak",
+          "gloss": "慢板舞"
+        },
+        {
+          "form": "pasdel",
+          "gloss": "間奏舞"
+        },
+        {
+          "form": "pariril",
+          "gloss": "快板舞"
+        }
+      ],
+      "summary": "保留館藏所用四個詞形，不擅套用現代正字或其他語別；與南王講座tremilratilraw拼寫及文化語境待比較。",
+      "evidence_status": "source_page_read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "S-TMI-M0000063-R247",
+      "source_identifier": "M0000063",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/173de96c47d051cbcf2c42f9bf28b7a8",
+      "summary": "既有初鹿年祭之歌parairau來源回讀；館方並載parairauru及輪唱與和腔的複音描述。兩個詞形保留，未直接聽辨。",
+      "evidence_status": "source_page_read"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "TCE-ACD000048-R247",
+      "source_identifier": "卑ACD000048",
+      "source_url": "https://eycc.ey.gov.tw/File/5142B03B6BFE90E4?A=C#page=11",
+      "summary": "既有R59證書重新目視PDF第11頁第48列；下賓朗部落misa’ur、muhamut，核發2019-06-20，A宗教祭儀、C舞蹈、D歌曲。不得以登記題名推定初鹿及南王同名錄音的權利範圍。",
+      "evidence_status": "official_pdf_page_visual_verified"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-jmBj-rXWS5Y-R247",
+      "video_id": "jmBj-rXWS5Y",
+      "canonical_url": "https://www.youtube.com/watch?v=jmBj-rXWS5Y",
+      "title": "107原村-歌謠採集：【Mulivelivek初鹿部落】我們的部落",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_date": "2019-03-24",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "初鹿",
+        "卑南族歌謠",
+        "童謠"
+      ],
+      "playlist": null,
+      "institutional_source_url": null,
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "category": "songs",
+      "summary": "既有R92等影片，發布說明有作詞作曲及演唱者署名；非1993年祭錄音。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "third_party_rights": null,
+      "traditional_cultural_rights": null,
+      "license_status": "pending",
+      "allowed_use": "正常連結候選及最小公開索引",
+      "checked_at": "2026-12-15T17:57:21+08:00",
+      "notes": "Z1 HTTP 200；未證實播放、嵌入或授權；不保存歌詞。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "混合權利",
+      "finding": "同一典藏頁的CC標示不得擴張至所有檔案；M0000065須確認錄音和文件分屬何種條款，文化權利另核。"
+    }
+  ],
+  "open_questions": [
+    "M0000066原頁與個別授權",
+    "M0000065檔案對應授權及文化許可",
+    "四個舞段詞形現行正字及實際語別",
+    "真人音文樣本",
+    "西群版小米除草歌個別ID",
+    "各部落2026年正式年祭行程"
+  ],
+  "checkpoint": {
+    "keywords": [
+      "M0000063 M0000065 M0000066",
+      "初鹿 卑南族 歌謠",
+      "西群 小米除草歌",
+      "2026 卑南族 年祭"
+    ],
+    "existing_video_ids": [
+      "jmBj-rXWS5Y",
+      "3nDb0EbHVyA",
+      "Bf_-bLmaQU4",
+      "6iQiKtBKx9g",
+      "FiO4Hq6HnHY"
+    ],
+    "new_video_count": 0,
+    "scope": "指定館藏ID及根索引未命中M0000065/M0000066；未全歷史逐檔去重。只保存獨立研究批次，不更動根索引。"
+  }
+}
