@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-16",
+  "batch_id": "R260-20261216-0659",
+  "base_commit": "15b30bbe64ffcdff9da081566ff124d2ac65c476",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-ViP22zZTRyo",
+      "category": "songs",
+      "title": "歌謠篇 西群卑南語 09muwazuka ta ziya 再相聚 民歌《傳唱篇》",
+      "institution": "族語數位中心（YouTube發布者）",
+      "source_url": "https://www.youtube.com/watch?v=ViP22zZTRyo",
+      "source_identifier": "ViP22zZTRyo",
+      "record_type": "youtube_video",
+      "declared_dialect": "西群",
+      "normalized_declared_dialect": "西群",
+      "context": "歌謠教材／再相聚／傳唱篇",
+      "summary": "發布者中繼資料確認此教材版本；機構頁連結由公開二手索引發現，直接對應尚待核實。",
+      "evidence_status": "publisher_metadata_verified_secondary_page_link_unverified",
+      "video_id": "ViP22zZTRyo",
+      "canonical_url": "https://www.youtube.com/watch?v=ViP22zZTRyo",
+      "channel_name": "族語數位中心",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "西群卑南語",
+        "初鹿卑南語",
+        "再相聚",
+        "muwazuka ta ziya"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://web.klokah.tw/video/watch.php?vid=4888",
+      "institution_page_verified": false,
+      "related_video_ids": [
+        "ZVepfhCMKho",
+        "sIhCkgO2Q9Q"
+      ],
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-16T06:58:57.442008+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "族語數位中心（發布者，非核定權利人）",
+      "rights_policy_url": "https://web.klokah.tw/creativeCommons/",
+      "rights_policy_evidence": "第九條第二款排除影音中心一般CC授權；個別影片權利待查。",
+      "third_party_rights": "詞曲、演出、錄音與影像待查",
+      "cultural_restrictions": "review_required",
+      "license_status": "individual_youtube_license_unknown",
+      "allowed_uses": [
+        "public_source_link_candidate"
+      ],
+      "notes": "R259固定快照全部JSON及根索引指定ID無命中；來源平台公開搜尋索引提供候選關聯，不作獨立文化證據。2020-06-23公所轉載更名公告支持初鹿語別名稱正規化，不推定採集部落。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-ZVepfhCMKho",
+      "category": "songs",
+      "title": "歌謠篇 初鹿卑南語 09muwazuka ta ziya 再相聚-民歌",
+      "institution": "族語數位中心（YouTube發布者）",
+      "source_url": "https://www.youtube.com/watch?v=ZVepfhCMKho",
+      "source_identifier": "ZVepfhCMKho",
+      "record_type": "youtube_video",
+      "declared_dialect": "初鹿",
+      "normalized_declared_dialect": "西群",
+      "context": "歌謠教材／再相聚／原教材",
+      "summary": "發布者中繼資料確認此教材版本；機構頁連結由公開二手索引發現，直接對應尚待核實。",
+      "evidence_status": "publisher_metadata_verified_secondary_page_link_unverified",
+      "video_id": "ZVepfhCMKho",
+      "canonical_url": "https://www.youtube.com/watch?v=ZVepfhCMKho",
+      "channel_name": "族語數位中心",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "西群卑南語",
+        "初鹿卑南語",
+        "再相聚",
+        "muwazuka ta ziya"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://web.klokah.tw/video/watch.php?vid=1178",
+      "institution_page_verified": false,
+      "related_video_ids": [
+        "ViP22zZTRyo",
+        "sIhCkgO2Q9Q"
+      ],
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-16T06:58:57.697247+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "族語數位中心（發布者，非核定權利人）",
+      "rights_policy_url": "https://web.klokah.tw/creativeCommons/",
+      "rights_policy_evidence": "第九條第二款排除影音中心一般CC授權；個別影片權利待查。",
+      "third_party_rights": "詞曲、演出、錄音與影像待查",
+      "cultural_restrictions": "review_required",
+      "license_status": "individual_youtube_license_unknown",
+      "allowed_uses": [
+        "public_source_link_candidate"
+      ],
+      "notes": "R259固定快照全部JSON及根索引指定ID無命中；來源平台公開搜尋索引提供候選關聯，不作獨立文化證據。2020-06-23公所轉載更名公告支持初鹿語別名稱正規化，不推定採集部落。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "yt-sIhCkgO2Q9Q",
+      "category": "songs",
+      "title": "歌謠篇 西群卑南語 09muwazuka ta ziya 再相聚 民歌《伴唱篇》",
+      "institution": "族語數位中心（YouTube發布者）",
+      "source_url": "https://www.youtube.com/watch?v=sIhCkgO2Q9Q",
+      "source_identifier": "sIhCkgO2Q9Q",
+      "record_type": "youtube_video",
+      "declared_dialect": "西群",
+      "normalized_declared_dialect": "西群",
+      "context": "歌謠教材／再相聚／伴唱篇",
+      "summary": "發布者中繼資料確認此教材版本；機構頁連結由公開二手索引發現，直接對應尚待核實。",
+      "evidence_status": "publisher_metadata_verified_secondary_page_link_unverified",
+      "video_id": "sIhCkgO2Q9Q",
+      "canonical_url": "https://www.youtube.com/watch?v=sIhCkgO2Q9Q",
+      "channel_name": "族語數位中心",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "西群卑南語",
+        "初鹿卑南語",
+        "再相聚",
+        "muwazuka ta ziya"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://web.klokah.tw/video/watch.php?vid=4885",
+      "institution_page_verified": false,
+      "related_video_ids": [
+        "ViP22zZTRyo",
+        "ZVepfhCMKho"
+      ],
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-16T06:58:58.094991+08:00",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "族語數位中心（發布者，非核定權利人）",
+      "rights_policy_url": "https://web.klokah.tw/creativeCommons/",
+      "rights_policy_evidence": "第九條第二款排除影音中心一般CC授權；個別影片權利待查。",
+      "third_party_rights": "詞曲、演出、錄音與影像待查",
+      "cultural_restrictions": "review_required",
+      "license_status": "individual_youtube_license_unknown",
+      "allowed_uses": [
+        "public_source_link_candidate"
+      ],
+      "notes": "R259固定快照全部JSON及根索引指定ID無命中；來源平台公開搜尋索引提供候選關聯，不作獨立文化證據。2020-06-23公所轉載更名公告支持初鹿語別名稱正規化，不推定採集部落。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "1994（出版年）",
+      "text_license": null,
+      "media_license": null,
+      "id": "S-CAND-TMI-M0000395",
+      "category": "songs",
+      "title": "情歌",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/95d8560d5d180a684397ba4075c2ff5e",
+      "source_identifier": "M0000395",
+      "record_type": "music_catalog_record",
+      "context": "非儀式音樂／情歌",
+      "summary": "館方將本件列為南王採集的卑南族非祭儀情歌，公開索引具演出、錄製及出版者資訊；錄音本體及權利未取得。",
+      "evidence_status": "institution_page_read",
+      "license_status": "unknown",
+      "notes": "出版年非採錄年；不推定曲調、歌詞或實際語別。固定快照館藏號及網址無命中。"
+    }
+  ],
+  "language_research": [
+    {
+      "dialect": "西群",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/詞表2022/2022學習詞表-40西群卑南語.pdf#page=3",
+      "edition": "2022-04-01",
+      "page": 3,
+      "items": [
+        {
+          "number": "02-05",
+          "form": "iniyam",
+          "meaning": "我們（排除）"
+        },
+        {
+          "number": "02-13",
+          "form": "mi; mi / niyam",
+          "meaning": "我們（排除）"
+        },
+        {
+          "number": "02-14",
+          "form": "ta; ta",
+          "meaning": "咱們（包含）"
+        },
+        {
+          "number": "02-15",
+          "form": "ninta",
+          "meaning": "咱們的（包含）"
+        }
+      ],
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原詞表版本差異及代詞句法尚待確認，不把舊版當作2026版；短詞形只作來源對照。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_identifier": "M0904304",
+      "source_url": "https://openmuseum.tw/muse/digi_object/9a2af782eaa2a62da8c64dbc05860ffa",
+      "summary": "補充非工作時段演唱之農事題材歌謠的館藏分類，非新曲目。",
+      "license_status": "unknown"
+    },
+    {
+      "source_identifier": "dacm201401_sr08",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/b53f595a20dab8890cce95d31d270f55",
+      "summary": "1967-06-11至17採集的多曲盤帶，四維里與初鹿村均為採集地，不按曲目數計為已取得個別音檔。",
+      "license_status": "unknown"
+    }
+  ],
+  "source_audit": {
+    "research_json_files": 383,
+    "records": 1638,
+    "unique_record_ids": 1593,
+    "root_records": 278,
+    "video_id_matches": [
+      0,
+      0,
+      0
+    ],
+    "institution_pages_checked": [
+      "https://web.klokah.tw/video/watch.php?vid=4673",
+      "https://web.klokah.tw/video/watch.php?vid=1170",
+      "https://web.klokah.tw/video/watch.php?vid=4674"
+    ],
+    "institution_page_notes": "三頁原文已讀但未取得對應YouTube ID；1170於固定快照無命中；不推定ID。",
+    "rights_policy": "https://web.klokah.tw/creativeCommons/"
+  },
+  "corrections": [
+    {
+      "source_url": "https://www.juisui.gov.tw/News_Content.aspx?n=1555&s=67924",
+      "summary": "2020-06-23公所轉載卑南族民族議會審定之初鹿卑南語更名西群卑南語；歷史標題照錄，正規化語別另欄，非部落同義。"
+    }
+  ],
+  "open_questions": [
+    "2026西群詞表原頁未取得；2022版截圖失敗，真人發音與句法未核。",
+    "三部影音個別權利、時長、發布日期、實際播放及機構頁連結未核。",
+    "南王情歌錄音、文字與第三方權利待核。",
+    "2026年祭逐部落正式公告待取得。"
+  ]
+}
