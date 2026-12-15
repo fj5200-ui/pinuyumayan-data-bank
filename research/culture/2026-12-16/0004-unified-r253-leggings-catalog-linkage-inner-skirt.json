@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-16",
+  "batch_id": "R253-20261216-0004",
+  "base_commit": "fe9e84607b655582d6b1ea5e277a84e43e966c8a",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "PVC-IOE-8485",
+      "category": "clothing",
+      "title": "內裙",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://mioe.openmuseum.tw/muse/digi_object/a3fbdae7d7ad51d9806580017d4820dd",
+      "source_identifier": "IOE:8485",
+      "record_type": "museum_object_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2003-12蒐藏；2004-02入藏",
+      "context": "女子內裙結構",
+      "summary": "高春月製作。館錄布片為62×82公分，綁帶約104×4.2公分；右前方為繡片及繫結處，左側開口。此為單件內裙，不能直接泛化為外裙或各婚姻身分服飾。",
+      "evidence_status": "institutional_page_read",
+      "notes": "原始網址未見既有搜尋命中，8485搜尋命中為其他內容；根索引亦無此識別碼。原始照片未目視，個別權利未知。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_identifier": "IOE:5234",
+      "source_url": "https://openmuseum.tw/muse/digi_object/7af8ebaec911c3ba800d3d9725192792",
+      "title": "女用護腿（一對）",
+      "evidence_status": "institutional_page_read_possible_crosswalk",
+      "tribes": [
+        "南王"
+      ],
+      "notes": "R32已列5234與40068關聯待查。館方5234與余明旂2023年論文第38頁40068皆為1958年2月南王、宋龍生蒐藏，黑色繫帶亦相符；館方尺寸28.5×30.4公分、1963年9月入藏。可能同一實物，未有權威編號映射，不算第二件新實物。",
+      "related_source": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?CN=PCID&CNV=PDF&MSID=1&Menuid=530404247153600426&Pname=FM29-01.pdf&Siteid=530164240637641451&TB=PeriodicalsContent&fd=Periodicals_PDF#page=38"
+    },
+    {
+      "source_identifier": "NTM:AT000155-001/002",
+      "source_urls": [
+        "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MLMWMGMHMD",
+        "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MAMI04MG"
+      ],
+      "evidence_status": "classification_conflict_reconfirmed",
+      "media_license": "僅限公開瀏覽",
+      "license_status": "restricted",
+      "image_label_count": 20,
+      "notes": "兩頁各10張圖片標示限平台及受允許平台瀏覽；照片未目視，跨頁圖檔是否重複未知。兩個標本是一對。族群欄排灣族，文字描述卑南族知本群且採集地呂家社；保留衝突，不作定稿及不使用CC標章。既有R08/R21/R237。"
+    },
+    {
+      "source_identifier": "NMP:20010200022",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "media_license": "CC BY-NC（版本未列）",
+      "image_label_count": 6,
+      "license_status": "pending_exact_version",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "2001年南王曾修花製作的一對護腳布；館方列開口朝後。核對6張圖檔標示；不另計新館藏，圖片未目視。"
+    },
+    {
+      "source_identifier": "IOE:FM29-01:5,38,54,61-62",
+      "source_url": "https://www.ioe.sinica.edu.tw/WebTools/FilesDownload.ashx?CN=PCID&CNV=PDF&MSID=1&Menuid=530404247153600426&Pname=FM29-01.pdf&Siteid=530164240637641451&TB=PeriodicalsContent&fd=Periodicals_PDF",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "余明旂2023：女性護腿布南王katring dra babayan、表1另作karting dra babayan，知本tatavu；男性褲片一般列katring dra mainayan，但第54頁40103標成katring dra babayan，需核原始標籤。第61頁小節40099與第62頁標本40112不一致；R21已有後者疑義。不可由文字差異推定語音或改正原文。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "source_identifier": "YouTube:LhDBdx76SV0",
+      "video_id": "LhDBdx76SV0",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "title": "臺東縣文化資產─卑南族傳統織布技藝(tenun)",
+      "channel_name": "東縣文化處文資科",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E6%9D%B1%E7%B8%A3%E6%96%87%E5%8C%96%E8%99%95%E6%96%87%E8%B3%87%E7%A7%91",
+      "published_at": "2025-12-17",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "織布",
+        "tenun",
+        "服飾"
+      ],
+      "playlist_url": null,
+      "institutional_source_url": "https://culture.taitung.gov.tw/voice/%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2%E2%94%80%E5%8D%91%E5%8D%97%E6%97%8F%E5%82%B3%E7%B5%B1%E7%B9%94%E5%B8%83%E6%8A%80%E8%97%9D%EF%BC%88tenun%EF%BC%89",
+      "tribes": [
+        "下賓朗",
+        "南王"
+      ],
+      "context": "傳統織布傳習及工具演變",
+      "summary": "縣府公開頁連到同一Video ID的官方嵌入播放器，並描述南王至下賓朗的傳習關係與地織機至高織機的變化。既有影片，不重新入庫。",
+      "metadata_access": true,
+      "checked_at": "2026-12-16T00:03:19+08:00",
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "embeddable": null,
+      "video_availability": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "發布者與機構頁所列製作單位，權利歸屬仍待查",
+      "third_party_rights": "待查",
+      "cultural_restrictions": "待查",
+      "allowed_use": [
+        "公開最小索引"
+      ],
+      "notes": "R32/R57/R229等既有記錄。Z1公開metadata成功；官方嵌入連結已見，播放器未驗證，非API embeddable證據。"
+    }
+  ],
+  "corrections": [
+    "新來源連結與新實物數量分開，5234與40068可能重複。",
+    "內裙與外裙、女性護腿布及男性褲片不可混同。",
+    "保留館藏族群欄與描述衝突；限制圖片不再利用。"
+  ],
+  "open_questions": [
+    "全歷史JSON內容去重尚未完成。",
+    "5234/40068與40112館藏編號映射待館方核定。",
+    "8485照片及個別授權待核。",
+    "四語別真人發音、正式正字及影音API授權待核。",
+    "2026年各部落年祭實際行程尚未取得第一手公告。"
+  ],
+  "search_checkpoint": {
+    "queries": [
+      "卑南族 知本 刺繡 服飾 護腿布",
+      "卑南語 知本 tatavu 護腳布",
+      "卑南族 傳統織布 YouTube",
+      "卑南族 2026年12月年祭"
+    ],
+    "existing_video_ids": [
+      "LhDBdx76SV0",
+      "kEYCIZqPke0"
+    ],
+    "new_video_count": 0,
+    "metadata_verified_count": 1
+  }
+}
