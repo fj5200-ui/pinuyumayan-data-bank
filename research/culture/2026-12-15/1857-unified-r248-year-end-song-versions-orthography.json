@@ -100,7 +100,15 @@
       "allowed_use": "最小公開索引、正常連結候選；不核准重製、改作、再發布或AI訓練",
       "checked_at": "2026-12-15T18:56:42+08:00",
       "evidence_status": "direct_public_metadata_and_search_index",
-      "notes": "Z1既有metadata工具HTTP 200；未讀取串流、未核驗播放或個別授權。指定Video ID GitHub搜尋無命中，未全歷史逐檔查重。"
+      "notes": "Z1既有metadata工具HTTP 200；未讀取串流、未核驗播放或個別授權。指定Video ID GitHub搜尋無命中，未全歷史逐檔查重。",
+      "rights_evidence": {
+        "source_url": "https://www.youtube.com/watch?v=n0cd8uehhvI",
+        "checked_at": "2026-12-15T18:56:42+08:00",
+        "method": "public search index and Z1 metadata, no YouTube Data API status",
+        "finding": "no verified individual license or embeddable status"
+      },
+      "context": "當代具名歌曲展演",
+      "period": "2020-11-08"
     },
     {
       "source_checked_on": "2026-12-15",
@@ -117,7 +125,7 @@
       "video_id": "oLhpGgwc8f0",
       "canonical_url": "https://www.youtube.com/watch?v=oLhpGgwc8f0",
       "source_url": "https://www.youtube.com/watch?v=oLhpGgwc8f0",
-      "title": "2024/07/20 懷念年祭 臺東聲音藝術節 紀曉君演唱",
+      "title": "2024/07/20 21:38:23 懷念年祭 臺東聲音藝術節 多物種的糾纏 紀曉君演唱 最後一首安可曲",
       "institution": "JYLIN2012（上傳者）",
       "channel_id": null,
       "channel_name": "JYLIN2012",
@@ -153,7 +161,15 @@
       "allowed_use": "最小公開索引、正常連結候選；不核准重製、改作、再發布或AI訓練",
       "checked_at": "2026-12-15T18:56:59+08:00",
       "evidence_status": "direct_public_metadata_and_search_index",
-      "notes": "Z1既有metadata工具HTTP 200；未讀取串流、未核驗播放或個別授權。指定Video ID GitHub搜尋無命中，未全歷史逐檔查重。"
+      "notes": "Z1既有metadata工具HTTP 200；未讀取串流、未核驗播放或個別授權。指定Video ID GitHub搜尋無命中，未全歷史逐檔查重。",
+      "rights_evidence": {
+        "source_url": "https://www.youtube.com/watch?v=oLhpGgwc8f0",
+        "checked_at": "2026-12-15T18:56:59+08:00",
+        "method": "public search index and Z1 metadata, no YouTube Data API status",
+        "finding": "no verified individual license or embeddable status"
+      },
+      "context": "當代具名歌曲展演",
+      "period": "2024-07-20"
     }
   ],
   "supplements": [
