@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/PVC/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R243",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": "CC BY-NC（版本未明）",
+      "id": "PVC-NMP-20040100100",
+      "category": "crafts",
+      "title": "背袋",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwNDAxMDAxMDA%3D&SYSUID=16",
+      "source_identifier": "20040100100",
+      "record_type": "catalog_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2004入藏",
+      "context": "日常攜物",
+      "summary": "棉纖維背袋，兩條背帶；館方判斷本件為一般攜物而非法器，並以後敞褲腰帶織紋比較其製作技術。",
+      "evidence_status": "catalog_and_openmuseum_text_read_images_unavailable",
+      "additional_source": "https://plaza.openmuseum.tw/muse/digi_object/3f97c6dd433bc1657f8cb47995814ba8",
+      "rights_evidence": {
+        "individual_images": [
+          {
+            "filename": "20040100100_0001.JPG",
+            "original_mark": "CC BY-NC",
+            "version": null
+          },
+          {
+            "filename": "20040100100_0002.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          },
+          {
+            "filename": "20040100100_0003.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          }
+        ],
+        "license_uri": null,
+        "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+        "location": "文化部典藏網圖像列表",
+        "third_party_and_cultural_rights": "待核"
+      },
+      "notes": "開放博物館作者欄與原館對製作者的推測並存，製作者未核定；地方男性常用與一般男女可用描述分開。指定ID、關聯ID及根索引無命中，未完成全歷史逐檔去重。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": "CC BY-NC（版本未明，搜尋索引標示）",
+      "id": "PVC-NMP-20040100099",
+      "category": "crafts",
+      "title": "背袋",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwNDAxMDAwOTk%3D&SYSUID=16",
+      "source_identifier": "20040100099",
+      "record_type": "catalog_candidate",
+      "tribes": [],
+      "period": null,
+      "context": "日常攜物",
+      "summary": "館藏搜尋索引描述麻布袋、雙背帶及曲折形織紋；並區分大型背袋與小型束口背袋。",
+      "evidence_status": "indexed_catalog_text_direct_page_unavailable",
+      "rights_evidence": {
+        "individual_images": [
+          {
+            "filename": "20040100099_0001.JPG",
+            "original_mark": "CC BY-NC",
+            "version": null
+          },
+          {
+            "filename": "20040100099_0002.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          },
+          {
+            "filename": "20040100099_0003.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          }
+        ],
+        "license_uri": null,
+        "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+        "location": "原館藏公開搜尋索引",
+        "third_party_and_cultural_rights": "待核"
+      },
+      "notes": "直接頁失敗；史前館雲端連結轉址首頁。材質欄棉纖維與描述麻布有歧異，不定稿材質。指定ID及根索引無命中，未完成全庫逐檔去重。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-wOQSdqNkeUo",
+      "category": "crafts",
+      "title": "卑南編織工藝家 繩結作品展花原民文化館 2017-09-01 Paiwan TITV 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=wOQSdqNkeUo",
+      "source_identifier": "wOQSdqNkeUo",
+      "record_type": "youtube_candidate",
+      "tribes": [],
+      "period": "2017-09-01",
+      "context": "當代工藝展覽",
+      "summary": "公開發布說明介紹卑南族工藝家結合生活經驗與繩結創作的展覽。",
+      "evidence_status": "public_search_and_metadata_verified",
+      "video_id": "wOQSdqNkeUo",
+      "canonical_url": "https://www.youtube.com/watch?v=wOQSdqNkeUo",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_date": "2017-09-01",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "藤編",
+        "編織",
+        "工藝"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability_status": null,
+      "embeddable": null,
+      "timecodes": [],
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "原住民族文化事業基金會（發布者）",
+      "rights_evidence": {
+        "location": "公開影片搜尋索引；中繼資料未顯示授權",
+        "checked_at": "2026-12-15T14:04:03+08:00",
+        "third_party_music": "unknown",
+        "third_party_visuals": "unknown",
+        "portrait_rights": "unknown",
+        "traditional_knowledge": "unknown",
+        "community_restrictions": "unknown"
+      },
+      "allowed_use_scope": "研究索引及原始頁連結；其他用途未核准",
+      "notes": "片名標Paiwan，報導主題為卑南族不等同卑南語錄音；未聽辨。指定ID與根索引無命中，非全庫去重。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "南王",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R243-RUTU-SIKAW",
+      "category": "language",
+      "title": "南王背袋詞形與館藏用途",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=40",
+      "source_identifier": "2026:南王:18-26",
+      "record_type": "lexical_supplement",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2026",
+      "summary": "詞表第40頁序號560列rutu（背袋），備註sikaw（小背袋）；與史前館館載用途及構造相互補證。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "不視為新詞；rutu在R220/R237已有命中。詞表文字權利、發音及其他語別待核。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "C-R243-KASAVAKAN-FAN",
+      "category": "crafts",
+      "title": "建和傳統扇與當代藤編教學差異",
+      "institution": "原住民族電視台",
+      "source_url": "https://news.ipcf.org.tw/173558",
+      "source_identifier": "173558",
+      "record_type": "existing_supplement",
+      "tribes": [
+        "建和"
+      ],
+      "period": "2025-07-15",
+      "summary": "工藝師於學校課程說明傳統扇用檳榔葉鞘，課程另以藤編製扇；材料差異需保留。",
+      "evidence_status": "institution_article_read",
+      "notes": "R179既有紀錄；不重複入庫。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R243-UWAY",
+      "category": "language",
+      "title": "黃藤詞形補證線索",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9675&race=19&search=&writer=",
+      "source_identifier": "9675",
+      "record_type": "source_index_candidate",
+      "tribes": [],
+      "period": null,
+      "summary": "公開索引列卑南語uway為黃藤；材料可用於家屋綁紮及編具。",
+      "evidence_status": "public_search_index_only",
+      "notes": "直接頁失敗；四語別及全庫去重待核。"
+    }
+  ],
+  "corrections": [
+    "背袋的一般用途與特定館藏、地方性別習慣分開；製作者欄與推測並存。",
+    "麻布描述與棉纖維欄位衝突未解。",
+    "當代藤扇教學不等於歷史檳榔葉鞘扇；新聞主題族群不等於報導語言。",
+    "縣府跨族工藝影音8eeQMILoRcM介紹排灣及阿美技藝，不納為卑南族實物定稿證據。"
+  ],
+  "open_questions": [
+    "兩件背袋原始照片及個別授權版本",
+    "真人音文對照、其他語別及文化權利",
+    "各部落2026年年祭逐日公告",
+    "影音實際播放、嵌入、授權與全歷史去重"
+  ],
+  "checkpoint": {
+    "date": "2026-12-15",
+    "queries": [
+      "卑南族 月桃 編織",
+      "卑南族 藤編 背袋",
+      "卑南族 年祭 2026 12月"
+    ],
+    "video_ids_checked": [
+      "wOQSdqNkeUo"
+    ],
+    "excluded_video_ids": [
+      "8eeQMILoRcM"
+    ],
+    "dedup_scope": "指定來源ID及根索引；非完整全歷史掃描"
+  }
+}
