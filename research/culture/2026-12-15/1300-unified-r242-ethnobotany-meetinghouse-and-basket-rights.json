@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-15",
+  "batch_id": "R242",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-INDIGENAPEDIA-9863-IRIYAPUY",
+      "category": "language",
+      "title": "月桃地方詞形及材料用途",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=37&id=9863&race=0&search=&writer=",
+      "source_identifier": "9863",
+      "record_type": "lexical_candidate",
+      "tribes": [
+        "知本",
+        "下賓朗",
+        "利嘉",
+        "南王"
+      ],
+      "period": null,
+      "context": "民族植物",
+      "summary": "事典列知本地方詞形 Iriyapuy；下賓朗、利嘉、普悠瑪列 rengas，頁首另標南王語。葉與葉鞘在食物包覆及纖維編器有不同功能。",
+      "evidence_status": "direct_encyclopedia_text_read",
+      "attribution": "林志忠、編輯部",
+      "notes": "指定Iriyapuy與id=9863搜尋及根索引無命中，未完成全庫逐檔去重。保留原大小寫，不把部落等同語別；建和與其他地方待查。無真人音訊辨讀。個別權利待查。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-R242-MEETINGHOUSE-721",
+      "category": "language",
+      "title": "少年會所四語別拼寫與教育制度差異",
+      "institution": "原住民族文獻第58期",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/721",
+      "source_identifier": "721:notes3-4",
+      "record_type": "existing_lexical_supplement",
+      "tribes": [
+        "南王",
+        "知本"
+      ],
+      "period": "2024-04",
+      "summary": "林頌恩文獻附註3將 trakuban、trakuvan、cakuvan 分別標為南王、知本及西群、建和；並區別南王與知本當時進入成年會所的學齡及季節。附註4區別 misaur 與 misa’ur。",
+      "evidence_status": "article_html_and_ebook_page61_read",
+      "attribution": "林頌恩",
+      "additional_source": "https://alilin.cip.gov.tw/ebook/43897266489de217eebf/files/basic-html/page61.html",
+      "notes": "既有R03、R44、R61、R228等；非新增詞彙。文獻描述不代表2026正式行程，不代替核定正字或真人發音。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": "OGDL 1.0",
+      "media_license": "CC BY-NC 3.0 TW +（記憶庫數位物件）",
+      "id": "K-TCMB-121000000993-R242",
+      "category": "crafts",
+      "title": "藤竹背簍個別權利複驗",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000993&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "121000000993",
+      "original_accession": "1990.090403.003",
+      "original_source_url": "https://collections.culture.tw/Object?RNO=MTk5MC4wOTA0MDMuMDAz&SYSUID=121",
+      "record_type": "existing_catalog_crosscheck",
+      "tribes": [],
+      "period": null,
+      "summary": "方形簍身，底與側面採不同透孔編法；底座另加支撐，提耳延伸至底部。",
+      "size_cm": [
+        44.5,
+        33,
+        48
+      ],
+      "evidence_status": "original_catalog_and_image_license_labels_read_pixels_unavailable",
+      "rights_evidence": {
+        "licensor": "文化部典藏網",
+        "text_license_uri": "https://data.gov.tw/license",
+        "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+        "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+        "location": "記憶庫引用資訊及原典藏頁",
+        "individual_images": [
+          {
+            "filename": "1990090403003_P001.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          },
+          {
+            "filename": "1990090403003_P002.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          },
+          {
+            "filename": "1990090403003_P003.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          },
+          {
+            "filename": "1990090403003_P004.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          }
+        ],
+        "third_party_and_cultural_rights": "待核"
+      },
+      "notes": "R72/R113等已有索引；不重複入庫。照片讀取失敗；原館單圖未列精確版本。非商業條件與文化審核另核。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": "OGDL 1.0",
+      "media_license": "CC BY-NC 3.0 TW +（記憶庫數位物件）",
+      "id": "K-TCMB-121000000992-R242",
+      "category": "crafts",
+      "title": "藤竹背簍個別權利複驗",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=121000000992&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "121000000992",
+      "original_accession": "1990.090403.002",
+      "original_source_url": "https://collections.culture.tw/Object?RNO=MTk5MC4wOTA0MDMuMDAy&SYSUID=121",
+      "record_type": "existing_catalog_crosscheck",
+      "tribes": [],
+      "period": null,
+      "summary": "窄底寬口，六角疏編，外框縱向構件兼具提把與支腳功能。",
+      "size_cm": [
+        33,
+        67,
+        54
+      ],
+      "evidence_status": "original_catalog_and_image_license_labels_read_pixels_unavailable",
+      "rights_evidence": {
+        "licensor": "文化部典藏網",
+        "text_license_uri": "https://data.gov.tw/license",
+        "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+        "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+        "location": "記憶庫引用資訊及原典藏頁",
+        "individual_images": [
+          {
+            "filename": "1990090403002_P001.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          },
+          {
+            "filename": "1990090403002_P002.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          },
+          {
+            "filename": "1990090403002_P003.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          },
+          {
+            "filename": "1990090403002_P004.jpg",
+            "original_mark": "CC BY-NC",
+            "version": null
+          }
+        ],
+        "third_party_and_cultural_rights": "待核"
+      },
+      "notes": "R72/R113等已有索引；不重複入庫。照片讀取失敗；原館單圖未列精確版本。非商業條件與文化審核另核。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "R-R242-115-HOLIDAY-P5",
+      "category": "rituals",
+      "title": "115年度年祭行政日期圖版複驗",
+      "institution": "池上鄉公所公告附件（公務人員保障暨培訓委員會網站提供）",
+      "source_url": "https://www.cs.gov.tw/home/index.php?id=11506&option=com_attachments&task=download#page=5",
+      "source_identifier": "11506:p5",
+      "record_type": "official_document_page_supplement",
+      "tribes": [],
+      "period": "2026-12-15/2027-01-05",
+      "summary": "附件第5頁圖版實見卑南族年祭日期區間為12月15日至116年1月5日；不是個別部落逐日行程。",
+      "evidence_status": "pdf_page5_visually_verified",
+      "notes": "本輪取得新的行政文件圖版佐證，不重計祭儀。個別PDF使用權未核。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-LhDBdx76SV0-R242",
+      "category": "history",
+      "title": "臺東縣文化資產─卑南族傳統織布技藝(tenun)",
+      "institution": "東縣文化處文資科",
+      "source_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "source_identifier": "LhDBdx76SV0",
+      "record_type": "existing_youtube_index_check",
+      "video_id": "LhDBdx76SV0",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "channel_name": "東縣文化處文資科",
+      "channel_id": null,
+      "channel_url": null,
+      "published_date": "2025-12-17",
+      "duration_seconds": null,
+      "tribes": [
+        "下賓朗"
+      ],
+      "discovery_keywords": [
+        "卑南族",
+        "編織",
+        "傳統織布"
+      ],
+      "playlist_url": null,
+      "institution_source_url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/",
+      "summary": "發布說明涉及下賓朗保存者之織機改良及傳習。",
+      "metadata_access": false,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "發布者東縣文化處文資科；影片說明列影像製作李科模、尤毓翔",
+      "rights_evidence": "搜尋索引未見明確個別授權；直接頁讀取失敗，未完成新的API或oEmbed核驗。",
+      "third_party_rights": "待核",
+      "allowed_use": "公開最小研究索引與正常連結候選，其他用途待核",
+      "evidence_status": "search_index_only",
+      "notes": "R229等已收錄；本輪不新增同一ID。"
+    },
+    {
+      "source_checked_on": "2026-12-15",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-kEYCIZqPke0-R242",
+      "category": "history",
+      "title": "原視《Mahalinga好好講》孫菊花精華短影音",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "source_identifier": "kEYCIZqPke0",
+      "video_id": "kEYCIZqPke0",
+      "canonical_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_id": null,
+      "channel_url": null,
+      "published_date": "2026-01-08",
+      "duration_seconds": null,
+      "tribes": [
+        "下賓朗"
+      ],
+      "record_type": "existing_youtube_index_check",
+      "discovery_keywords": [
+        "卑南族",
+        "織布",
+        "孫菊花"
+      ],
+      "playlist_url": null,
+      "institution_source_url": null,
+      "summary": "訪談精華的公開索引，與完整節目關聯待核，非獨立工藝實物。",
+      "metadata_access": false,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "license_status": "pending",
+      "original_license_mark": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "發布者原住民族文化事業基金會",
+      "rights_evidence": "搜尋索引說明未提供明確個別授權。",
+      "third_party_rights": "待核",
+      "allowed_use": "公開最小研究索引及正常連結候選",
+      "evidence_status": "search_index_only",
+      "notes": "R60、R226等已有紀錄。說明所稱10月認定與R229已區分的9月登錄、10月授證日期不得混同。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "月桃蓆跨族群辨識",
+      "finding": "臺博館AT002166明列布農族，不能充作卑南族實物；該圖僅限公開瀏覽。臺史博2002.005.0387未明列卑南族，亦排除為定稿證據。",
+      "sources": [
+        "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MNM2MAMKM2",
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2002.005.0387"
+      ]
+    },
+    {
+      "topic": "部落與語別分離",
+      "finding": "同一地方詞形的分布不直接決定正式語別；會所譯名與地方教育制度也需分開。"
+    }
+  ],
+  "checkpoint": {
+    "keywords": [
+      "卑南族 月桃 藤編",
+      "卑南族 少年會所 四語別",
+      "卑南族 傳統織布",
+      "115年 年祭"
+    ],
+    "new_video_ids": [],
+    "existing_video_ids": [
+      "LhDBdx76SV0",
+      "kEYCIZqPke0"
+    ],
+    "dedup_scope": "根索引及指定GitHub搜尋，非全歷史逐檔",
+    "root_sync": "未寫入；新增族語候選不符合四分類根schema"
+  },
+  "open_questions": [
+    "知本月桃詞形正字與真人發音",
+    "卑南族月桃蓆具明確部落及權利的原始實物",
+    "8張背簍個別圖像實際目視及版本",
+    "兩部影音平台授權與可嵌入性",
+    "各部落2026年正式逐日祭儀行程"
+  ]
+}
