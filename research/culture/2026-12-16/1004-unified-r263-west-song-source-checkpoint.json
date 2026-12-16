@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-16",
+  "batch_id": "R263",
+  "base_commit": "f2f3cbab65c5b6513087c10c88c2e2b458734307",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-KLOKAH-4675",
+      "category": "language",
+      "title": "歌謠篇 西群卑南語 03pakelrazam 介紹名字《傳唱篇》",
+      "institution": "原住民族語言研究發展基金會／族語E樂園",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4675",
+      "source_identifier": "KLOKAH:video:4675",
+      "record_type": "song_language_reference_candidate",
+      "tribes": [],
+      "dialect": null,
+      "declared_dialect": "西群卑南語",
+      "period": null,
+      "context": "歌謠教材題名及語別比較",
+      "summary": "原始教材頁標示西群語別及介紹名字的傳唱版本；題名詞形與知本教材4600不同。保留教材原題，尚未證明其構詞、格位、發音或曲調對應。",
+      "evidence_status": "institution_page_and_http_verified",
+      "text_license": null,
+      "media_license": null,
+      "video_id": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "notes": "固定快照386份研究JSON及根索引無4675字串命中；機構頁HTTP 200，但未找到明確YouTube ID，不列為新YouTube影片。影音中心排除網站一般CC授權。",
+      "related_sources": [
+        "https://web.klokah.tw/video/watch.php?vid=4600",
+        "https://web.klokah.tw/creativeCommons/"
+      ]
+    }
+  ],
+  "language_supplements": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_urls": [
+        "https://web.klokah.tw/video/watch.php?vid=4675",
+        "https://web.klokah.tw/video/watch.php?vid=4600"
+      ],
+      "forms": [
+        {
+          "declared_dialect": "西群",
+          "form": "pakelrazam",
+          "gloss": "介紹名字（教材題名）"
+        },
+        {
+          "declared_dialect": "知本",
+          "form": "pakazalram",
+          "gloss": "介紹名字（教材題名）"
+        }
+      ],
+      "analysis": "相同中文題名不等同完全等義詞或可直接替換之構詞；不得從字面推定語音。知本項依R262原始頁及中繼資料的歷史查證。"
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "KLOKAH:video:1171",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=1171",
+      "evidence": "Z1公開頁HTTP 200，題名西群02alamu來吧-童謠；未取得YouTube ID。全庫字串命中2份，暫不新增。",
+      "declared_dialect": "西群"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "KLOKAH:video:4712",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4712",
+      "evidence": "公開頁與Z1 HTTP 200，題名西群02alamu來吧童謠伴唱篇；未取得YouTube ID。全庫字串命中2份，暫不新增。",
+      "declared_dialect": "西群"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "KLOKAH:video:4674",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4674",
+      "evidence": "原頁核對傳唱篇；R182已有獨立來源紀錄，與2021年當代錄音是否同一曲調版本仍未聽辨。"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_scope": "4675影音教材",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4675",
+      "original_license": null,
+      "license_status": "excluded_from_general_site_cc_individual_permission_required",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_evidence_location": "https://web.klokah.tw/creativeCommons/ 第九條第二款",
+      "rights_holder": null
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_scope": "561702描述文字",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=561702&indexCode=Culture_Media",
+      "original_license": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "source_label_confirmed_cultural_review_pending",
+      "rights_evidence_location": "內容描述引用資訊",
+      "attribution": "國立臺東生活美學館",
+      "notes": "R185已有；本輪原頁回讀確認未見標示變更。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "asset_scope": "561702錄音",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=561702&indexCode=Culture_Media",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "source_label_confirmed_cultural_review_pending",
+      "rights_evidence_location": "數位物件引用資訊",
+      "attribution": "林志興錄製、孫大山聲音；國立臺東大學計畫；國立臺東生活美學館建檔",
+      "notes": "R185已有；未取得或分析原始音訊。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "F6_PCjzptEQ",
+      "canonical_url": "https://www.youtube.com/watch?v=F6_PCjzptEQ",
+      "channel_name": "無虞音樂工作室Happiness Music",
+      "channel_url": "https://www.youtube.com/@HappinessStudio",
+      "published_at": "2021-06-26",
+      "checked_at": "2026-12-16T10:04:31.944067+08:00",
+      "prior_file_hits": 3,
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "individual_youtube_license_unknown",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "6iQiKtBKx9g",
+      "canonical_url": "https://www.youtube.com/watch?v=6iQiKtBKx9g",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2026-02-16",
+      "checked_at": "2026-12-16T10:04:32.245761+08:00",
+      "prior_file_hits": 14,
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "individual_youtube_license_unknown",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "Bf_-bLmaQU4",
+      "canonical_url": "https://www.youtube.com/watch?v=Bf_-bLmaQU4",
+      "channel_name": "國科會人文沙龍計畫",
+      "channel_url": "https://www.youtube.com/@nstcsalon",
+      "published_at": "2025-12-04",
+      "checked_at": "2026-12-16T10:04:32.492910+08:00",
+      "prior_file_hits": 8,
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "individual_youtube_license_unknown",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null
+    }
+  ],
+  "corrections": [
+    {
+      "description": "區分機構教材頁識別碼與YouTube ID；只取得頁面題名不能計為新YouTube影片。"
+    }
+  ],
+  "open_questions": [
+    "西群2026版詞表的單語檔案尚未取得",
+    "4675、4712、1171對應YouTube ID未確認",
+    "個別YouTube授權與嵌入狀態未確認",
+    "歌謠版本及四語別真人語音尚未辨讀"
+  ],
+  "snapshot_audit": {
+    "json_files": 386,
+    "record_count": 1645,
+    "unique_record_ids": 1600,
+    "root_count": 278,
+    "sources_count": 8,
+    "new_research_records": 1,
+    "new_youtube_ids": 0
+  },
+  "search_checkpoint": {
+    "keywords": [
+      "西群卑南語 alamu",
+      "西群卑南語 pakelrazam",
+      "卑南族歌謠",
+      "2026西群卑南語學習詞表"
+    ],
+    "institution_page_ids": [
+      4675,
+      4712,
+      1171,
+      4674
+    ],
+    "youtube_rechecks": 3
+  }
+}
