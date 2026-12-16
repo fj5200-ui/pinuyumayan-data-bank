@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2026-12-16",
+  "batch_id": "R264",
+  "base_commit": "df729b193e755bab4c1f77b22d7f509cd3c62ca2",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-KLOKAH-4173",
+      "category": "language",
+      "title": "南王卑南語 puwangalad 介紹名字（傳唱篇）",
+      "institution": "原住民族語言研究發展基金會／族語E樂園",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4173",
+      "source_identifier": "KLOKAH:video:4173",
+      "record_type": "song_language_reference_candidate",
+      "tribes": [],
+      "dialect": null,
+      "declared_dialect": "南王卑南語",
+      "period": null,
+      "context": "同一中文教材題名的四語別比較",
+      "summary": "原始教材頁確認題名、語別及傳唱版本；僅為語言教材來源索引，不據此推定詞根、完整語義、實際語音或曲調同一。",
+      "evidence_status": "institution_page_verified",
+      "text_license": null,
+      "media_license": null,
+      "video_id": null,
+      "metadata_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "notes": "固定387份研究JSON及根索引，精確 vid= 識別碼未命中。公開HTML未抽得明確YouTube ID，不新增YouTube紀錄；影音中心排除網站一般CC授權。",
+      "related_sources": [
+        "https://web.klokah.tw/video/list.php?lid=357",
+        "https://web.klokah.tw/creativeCommons/"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "id": "PYL-KLOKAH-4752",
+      "category": "language",
+      "title": "建和卑南語 pungadan 介紹名字（傳唱篇）",
+      "institution": "原住民族語言研究發展基金會／族語E樂園",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4752",
+      "source_identifier": "KLOKAH:video:4752",
+      "record_type": "song_language_reference_candidate",
+      "tribes": [],
+      "dialect": null,
+      "declared_dialect": "建和卑南語",
+      "period": null,
+      "context": "同一中文教材題名的四語別比較",
+      "summary": "原始教材頁確認題名、語別及傳唱版本；僅為語言教材來源索引，不據此推定詞根、完整語義、實際語音或曲調同一。",
+      "evidence_status": "institution_page_verified",
+      "text_license": null,
+      "media_license": null,
+      "video_id": null,
+      "metadata_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "notes": "固定387份研究JSON及根索引，精確 vid= 識別碼未命中。公開HTML未抽得明確YouTube ID，不新增YouTube紀錄；影音中心排除網站一般CC授權。",
+      "related_sources": [
+        "https://web.klokah.tw/video/list.php?lid=360",
+        "https://web.klokah.tw/creativeCommons/"
+      ]
+    }
+  ],
+  "language_supplements": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "forms": [
+        {
+          "declared_dialect": "南王",
+          "form": "puwangalad",
+          "gloss": "介紹名字（教材題名）",
+          "source_url": "https://web.klokah.tw/video/watch.php?vid=4173"
+        },
+        {
+          "declared_dialect": "知本",
+          "form": "pakazalram",
+          "gloss": "介紹名字（教材題名）",
+          "source_url": "https://web.klokah.tw/video/watch.php?vid=4600"
+        },
+        {
+          "declared_dialect": "西群",
+          "form": "pakelrazam",
+          "gloss": "介紹名字（教材題名）",
+          "source_url": "https://web.klokah.tw/video/watch.php?vid=4675"
+        },
+        {
+          "declared_dialect": "建和",
+          "form": "pungadan",
+          "gloss": "介紹名字（教材題名）",
+          "source_url": "https://web.klokah.tw/video/watch.php?vid=4752"
+        }
+      ],
+      "analysis": "四語別均直接核讀機構頁；同中文題名僅支持教材對照，不支持同義詞或音韻對應的推定；知本4600及西群4675已收錄。"
+    }
+  ],
+  "playlist_checkpoint": {
+    "source_checked_on": "2026-12-16",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "source_url": "https://web.klokah.tw/video/channel.php?user=pqwasanQwas",
+    "playlists": [
+      {
+        "declared_dialect": "南王",
+        "original_list_label": "南王卑南語",
+        "source_url": "https://web.klokah.tw/video/list.php?lid=357",
+        "displayed_count": 30,
+        "first_page_reviewed": true
+      },
+      {
+        "declared_dialect": "知本",
+        "original_list_label": "知本卑南語",
+        "source_url": "https://web.klokah.tw/video/list.php?lid=358",
+        "displayed_count": 30,
+        "first_page_reviewed": true
+      },
+      {
+        "declared_dialect": "西群",
+        "original_list_label": "初鹿卑南語",
+        "source_url": "https://web.klokah.tw/video/list.php?lid=359",
+        "displayed_count": 32,
+        "first_page_reviewed": true
+      },
+      {
+        "declared_dialect": "建和",
+        "original_list_label": "建和卑南語",
+        "source_url": "https://web.klokah.tw/video/list.php?lid=360",
+        "displayed_count": 30,
+        "first_page_reviewed": true
+      }
+    ],
+    "displayed_total": 122,
+    "notes": "來源所列影片數，非獨立Video ID、獨立歌謠數或授權通過數；尚未完成所有分頁的逐筆核驗。"
+  },
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4173",
+      "asset_scope": "教材4173",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "excluded_from_general_site_cc_individual_permission_required",
+      "rights_evidence_location": "https://web.klokah.tw/creativeCommons/ 第九條第二款"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4752",
+      "asset_scope": "教材4752",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "excluded_from_general_site_cc_individual_permission_required",
+      "rights_evidence_location": "https://web.klokah.tw/creativeCommons/ 第九條第二款"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2259772&indexCode=Culture_Media",
+      "asset_scope": "描述文字",
+      "original_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "source_label_confirmed_cultural_review_pending",
+      "rights_evidence_location": "內容描述引用資訊",
+      "attribution": "創作者不可考；原住民村落文化發展計畫建檔",
+      "notes": "既有館藏，非新增作品；2025計畫所呈現的歷史歌謠版本，不推定影音為日治時期原始錄音。未下載或聽辨。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2259772&indexCode=Culture_Media",
+      "asset_scope": "數位物件",
+      "original_license": "CC BY-NC 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "source_label_confirmed_cultural_review_pending",
+      "rights_evidence_location": "數位物件引用資訊",
+      "attribution": "創作者不可考；原住民村落文化發展計畫建檔",
+      "notes": "既有館藏，非新增作品；2025計畫所呈現的歷史歌謠版本，不推定影音為日治時期原始錄音。未下載或聽辨。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "j4buKzbK2E0",
+      "canonical_url": "https://www.youtube.com/watch?v=j4buKzbK2E0",
+      "title": "110原村-歌謠採集：【Kasavakan 建和】卑南族古調-聚會歌",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_at": null,
+      "duration": null,
+      "declared_tribe": "建和",
+      "dialect": null,
+      "checked_at": "2026-12-16T10:57:17.226370+08:00",
+      "prior_file_hits": 4,
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "individual_youtube_license_unknown",
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null
+    }
+  ],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2259772&indexCode=Culture_Media",
+      "source_identifier": "2259772",
+      "summary": "下賓朗小米除草歌日語版本，來源並記有卑南語版本。2025年計畫收錄及後製與歷史曲目年代應分欄；館藏創作者不可考。既有7份文件命中，僅補證。"
+    }
+  ],
+  "open_questions": [
+    "四語別題名的實際構詞與語音",
+    "4173、4752及4675的YouTube ID仍未取得",
+    "四個歌謠列表尚未逐頁去重",
+    "影音個別授權、文化限制及實際播放待核",
+    "西群2026詞表個別檔尚未取得"
+  ],
+  "snapshot_audit": {
+    "research_json": 387,
+    "records": 1646,
+    "unique_ids": 1601,
+    "root_records": 278,
+    "exact_source_url_hits": {
+      "4173": 0,
+      "4752": 0
+    },
+    "new_institution_records": 2,
+    "new_youtube_records": 0
+  }
+}
