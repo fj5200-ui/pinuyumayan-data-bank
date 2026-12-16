@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-16",
+  "batch_id": "R274",
+  "base_commit": "5f8f316cdc127e3c0173f9a4ab632ad8ed7d8eb2",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "supplements": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "category": "clothing",
+      "institution": "順益台灣原住民博物館",
+      "indigenous_term": "singesingan",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "reuse_rights_unconfirmed",
+      "visual_observed": true,
+      "image_saved": false,
+      "evidence_status": "institution_description_and_public_object_image_observed",
+      "source_identifier": "M103800",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=887&lang=en-US",
+      "image_url": "https://www.museum.org.tw/uploads/collections_files/202209201029477360.jpg",
+      "creator": "王初妹",
+      "period": "1990製作；1995收藏",
+      "collection_locality": "臺東縣卑南鄉賓朗村",
+      "dimensions_cm": [
+        77,
+        10.5
+      ],
+      "known_root_id": "C-SY-M103800",
+      "summary": "照片見中央橫長布片、七個懸垂金屬鈴、兩條長繫帶、兩側紅綠黃布及白色毛狀裝飾；館方記載後腰配戴、腹前繫結，並稱可手持使用。未見實穿及未聽聲。"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "category": "clothing",
+      "institution": "順益台灣原住民博物館",
+      "indigenous_term": "singesingan",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "reuse_rights_unconfirmed",
+      "visual_observed": true,
+      "image_saved": false,
+      "evidence_status": "institution_description_and_public_object_image_observed",
+      "source_identifier": "M016800",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=215",
+      "image_url": "https://museum.org.tw/uploads/collections_files/202208101112094524.jpg",
+      "collection_locality": null,
+      "dimensions_cm": [
+        62,
+        16
+      ],
+      "summary": "照片見黑底橫布、多色橫條、七個金屬鈴、兩側色布及淺色長繫帶。館方描述鈴為虎面紋；照片可見鈴面浮紋但不獨立核定字樣。採集地不明，不歸入特定部落。",
+      "root_exact_identifier_hit": false,
+      "history_dedup": "not_completed"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "19930200116",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAxMTY&SYSUID=16",
+      "rights_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000001935&indexCode=MOCCOLLECTIONS",
+      "institution": "國立臺灣史前文化博物館",
+      "summary": "館方描述十二顆銅鈴與白底布，並討論阿美族與卑南族相似形制及不同佩戴資格。僅跨族比較，不列為已確認卑南族實物。",
+      "tribes": [],
+      "dialect": null,
+      "text_license": "CC BY 3.0 TW + (國家文化記憶庫描述)",
+      "media_license": "CC BY-NC 3.0 TW + (國家文化記憶庫數位物件)",
+      "license_uri_text": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "license_uri_media": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "文化部典藏網（轉載頁授權人）",
+      "visual_observed": false
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "TITV:151868",
+      "source_url": "https://news.ipcf.org.tw/151868",
+      "institution": "原視新聞網",
+      "period": "2024-12-31至2025-01-01活動；2025-01-01新聞發布",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "summary": "原視報導初鹿年末歌舞與族人團聚，並記錄部落婦女會長對新年用語的解釋。屬歷史個案，非2026行程。",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "unknown",
+      "video_id": "phcuI7VKh3E",
+      "canonical_url": "https://www.youtube.com/watch?v=phcuI7VKh3E",
+      "title": "初鹿部落palraus歌舞不間斷 迎接2025新年到來｜每日熱點新聞｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": null,
+      "published_at": "2024-12-31（YouTube搜尋顯示日期，時區未核）",
+      "duration_seconds": null,
+      "metadata_access": true,
+      "metadata_evidence": "公開YouTube搜尋資料；觀看頁僅讀得通用頁尾",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": null,
+      "culture_permission": "not_cleared",
+      "allowed_use_scope": "公開來源最小索引；其他用途待核",
+      "history_dedup": "全庫未重算；已存在公開平台索引，僅補證"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "TITV:173109/184259",
+      "source_urls": [
+        "https://news.ipcf.org.tw/173109",
+        "https://news.ipcf.org.tw/184259"
+      ],
+      "institution": "原視新聞網",
+      "period": "2025-07-10與2025-10-14報導",
+      "tribes": [
+        "南王",
+        "利嘉",
+        "建和",
+        "知本",
+        "下賓朗"
+      ],
+      "dialect": null,
+      "summary": "兩篇報導記載臺灣音樂館以早期館藏錄音推動五部落傳習，館藏330首為報導所述候選來源量，不代表已取得或已授權330份錄音。",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "unknown",
+      "history_dedup": "not_completed"
+    }
+  ],
+  "language_supplements": [
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "declared_dialect": null,
+      "tribes": [],
+      "term": "singesingan",
+      "meaning": "臀鈴／腰飾",
+      "source_identifiers": [
+        "M103800",
+        "M016800"
+      ],
+      "evidence": "兩館藏原頁詞形一致，語別與當代資格未核"
+    },
+    {
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "source_url": "https://news.ipcf.org.tw/151868",
+      "terms": [
+        {
+          "term": "vekalan",
+          "meaning": "新年"
+        },
+        {
+          "term": "meredek",
+          "meaning": "來到"
+        }
+      ],
+      "evidence": "原視引述部落婦女會長說明；未直接聽辨，未核構詞及語別"
+    }
+  ],
+  "youtube_checkpoint": {
+    "playlist": "https://web.klokah.tw/video/list.php?lid=359",
+    "declared_dialect": "西群",
+    "course_number": 4,
+    "normalized_title": "ngulringulr na ’aputr 花香",
+    "source_identifiers": [
+      4714,
+      4676,
+      1173
+    ],
+    "video_ids": [
+      null,
+      null,
+      null
+    ],
+    "evidence": "清單原頁核讀及R265固定清冊回讀；兩個個別頁讀取失敗，1173未個別核驗。",
+    "new_video_count": 0,
+    "coverage_changed": false,
+    "individual_license_status": "unknown; general CC exclusion",
+    "rights_source_url": "https://web.klokah.tw/creativeCommons/"
+  },
+  "corrections": [
+    {
+      "summary": "臀鈴的鈴列位於後腰並向臀部下垂，不應置於前腹。兩件七鈴的館藏不代表所有部落或所有階級固定鈴數；手持使用亦需情境證據。"
+    },
+    {
+      "summary": "西群語別不等於初鹿部落，來源播放清單歷史名稱與現行分類分開。"
+    }
+  ],
+  "open_questions": [
+    "個別影音授權、嵌入、時長及四語別實際發音",
+    "臀鈴實穿正背側、地方與階級資格",
+    "完成全庫去重後再決定是否新增館藏及影音記錄",
+    "查核2026各部落年祭原始公告"
+  ]
+}
