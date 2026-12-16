@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/PYL/CULTURE-YT",
+  "research_date": "2026-12-16",
+  "batch_id": "R261-20261216-0806",
+  "base_commit": "26e8dadecb09a6dad95b69f8d188be8d87db4a48",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "id": "C-COMP-NMP-19920500236",
+      "category": "clothing",
+      "title": "臀鈴（跨族比較，非卑南族定稿）",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjA1MDAyMzY%3D&SYSUID=16",
+      "source_identifier": "19920500236",
+      "record_type": "comparative_catalog_record",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "服飾構造與跨族誤分類排除",
+      "summary": "格紋腰帶承載十三枚銅鈴，館方描述將這類實物置於阿美族使用脈絡，並比較卑南族配飾；不能據此認定本件為卑南族實物。",
+      "evidence_status": "catalog_text_read_comparative_only",
+      "text_license": null,
+      "media_license": "CC BY-NC（原頁標示，精確版本未確認）",
+      "source_checked_on": "2026-12-16",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "本件在固定快照384份研究JSON及根索引的指定館藏編號全文搜尋無命中；未目視圖片。",
+      "related_source_urls": [
+        "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=19920500236&p=1932"
+      ],
+      "ethnic_attribution_status": "not_confirmed_puyuma",
+      "asset_usage": "comparison_only"
+    }
+  ],
+  "supplements": [
+    {
+      "source_identifier": "19920300078",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwNzg&SYSUID=16",
+      "summary": "館方明確描述為卑南族當代臀飾，四鈴、彩色布飾與腰帶構成；鈴數不得普遍化。",
+      "visual_observed": false
+    },
+    {
+      "source_identifier": "M016800",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=215",
+      "summary": "館方列卑南族、七枚鈴及 singesingan 詞形，採集地未登錄；不推定語別。",
+      "evidence_status": "public_search_index",
+      "visual_observed": false
+    },
+    {
+      "source_identifier": "88-00192",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTI%3D&SYSUID=14",
+      "summary": "1950–1960年代男子腰帶，191×10公分，兩端流蘇；與附鈴臀飾分開分類。",
+      "visual_observed": false
+    },
+    {
+      "source_identifier": "M0904302",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/2ce293d98809946a230d8091e2822c05",
+      "summary": "南王休閒歌謠館藏，演唱者與錄音者有記錄；演唱者巫師身分不等於歌謠為祭儀用途。",
+      "audio_observed": false,
+      "media_license": null
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "video_id": "kQJSnGwTCpc",
+      "canonical_url": "https://www.youtube.com/watch?v=kQJSnGwTCpc",
+      "title": "歌謠篇 知本卑南語 10patunun 送別歌",
+      "channel_name": "族語數位中心",
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "channel_id": null,
+      "published_at": "2014-04-17",
+      "duration_seconds": null,
+      "declared_dialect": "知本",
+      "dialect": null,
+      "tribes": [],
+      "discovery_keywords": [
+        "知本卑南語",
+        "patunun",
+        "送別歌"
+      ],
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-16T08:05:21.742052+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "license_status": "individual_youtube_license_unknown",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "historical_research_file_hits": 11
+    }
+  ],
+  "corrections": [
+    {
+      "target_batch": "R260-20261216-0659",
+      "video_id": "ViP22zZTRyo",
+      "variant": "傳唱篇",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4888",
+      "institution_page_verified": true,
+      "http_status": 200,
+      "expected_video_id_present": true,
+      "checked_at": "2026-12-16T08:06:44+08:00",
+      "declared_dialect_on_institution_page": "西群",
+      "summary": "原始教材頁標題與預期Video ID已核對，取代前輪候選關聯狀態；不代表影片可播放、授權或語別經聽辨。",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "individual_youtube_license_unknown",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "target_batch": "R260-20261216-0659",
+      "video_id": "ZVepfhCMKho",
+      "variant": "原教材",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=1178",
+      "institution_page_verified": true,
+      "http_status": 200,
+      "expected_video_id_present": true,
+      "checked_at": "2026-12-16T08:06:44+08:00",
+      "declared_dialect_on_institution_page": "西群",
+      "summary": "原始教材頁標題與預期Video ID已核對，取代前輪候選關聯狀態；不代表影片可播放、授權或語別經聽辨。",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "individual_youtube_license_unknown",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "target_batch": "R260-20261216-0659",
+      "video_id": "sIhCkgO2Q9Q",
+      "variant": "伴唱篇",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4885",
+      "institution_page_verified": true,
+      "http_status": 200,
+      "expected_video_id_present": true,
+      "checked_at": "2026-12-16T08:06:44+08:00",
+      "declared_dialect_on_institution_page": "西群",
+      "summary": "原始教材頁標題與預期Video ID已核對，取代前輪候選關聯狀態；不代表影片可播放、授權或語別經聽辨。",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "individual_youtube_license_unknown",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "rights_audit": [
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjA1MDAyMzY%3D&SYSUID=16",
+      "asset_identifier": "19920500236_0001.JPG",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "個別圖片標示",
+      "source_checked_on": "2026-12-16",
+      "license_status": "label_verified_version_unknown",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjA1MDAyMzY%3D&SYSUID=16",
+      "asset_identifier": "19920500236_0002.jpg",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "個別圖片標示",
+      "source_checked_on": "2026-12-16",
+      "license_status": "label_verified_version_unknown",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwNzg&SYSUID=16",
+      "asset_identifier": "19920300078_0001.JPG",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "個別圖片標示",
+      "source_checked_on": "2026-12-16",
+      "license_status": "label_verified_version_unknown",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwNzg&SYSUID=16",
+      "asset_identifier": "19920300078_0002.jpg",
+      "original_license": "CC BY-NC",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "個別圖片標示",
+      "source_checked_on": "2026-12-16",
+      "license_status": "label_verified_version_unknown",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTI%3D&SYSUID=14",
+      "asset_identifier": "te88-00192na0001s.jpg",
+      "original_license": "CC BY",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "個別圖片標示",
+      "source_checked_on": "2026-12-16",
+      "license_status": "label_verified_version_unknown",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_url": "https://web.klokah.tw/creativeCommons/",
+      "asset_scope": "影音中心",
+      "summary": "機構一般CC BY-NC-SA授權排除影音中心；不套用到個別YouTube影片。",
+      "source_checked_on": "2026-12-16",
+      "license_status": "individual_rights_unknown"
+    }
+  ],
+  "language_supplements": [
+    {
+      "source_url": "https://museum.org.tw/collection_detail.php?id=215",
+      "term": "singesingan",
+      "meaning": "臀鈴",
+      "dialect": null,
+      "source_checked_on": "2026-12-16",
+      "evidence_status": "public_catalog_index",
+      "audio_observed": false,
+      "notes": "未登錄採集地，保留館方原拼寫，不自行標準化。"
+    },
+    {
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "summary": "2026年42語學習詞表下載入口已查得；西群個別檔案未取得，不能核定新版詞形。"
+    }
+  ],
+  "open_questions": [
+    "19920500236 實際族群與採集地需核對館方資料",
+    "個別圖片CC精確版本、作者及文化權利待查",
+    "R260三部影片個別授權及嵌入狀態未核定",
+    "西群2026詞表單獨檔案待取得",
+    "真人音訊及影音實際辨讀尚未完成"
+  ],
+  "snapshot_audit": {
+    "research_json_files": 384,
+    "records": 1642,
+    "unique_ids": 1597,
+    "root_records": 278,
+    "json_parse_errors": 0,
+    "scope": "固定提交之研究JSON及根索引；不加總重疊資料"
+  },
+  "search_checkpoint": {
+    "checked_on": "2026-12-16",
+    "keywords": [
+      "知本卑南語 patunun",
+      "西群卑南語 再相聚",
+      "卑南族 臀鈴 館藏",
+      "卑南族 年祭 2026"
+    ],
+    "new_video_ids": [],
+    "existing_video_ids": [
+      "kQJSnGwTCpc",
+      "6iQiKtBKx9g",
+      "j4buKzbK2E0",
+      "4D5xKLloVjc",
+      "YVtvs1bvup8"
+    ],
+    "new_institution_links_confirmed": 3
+  }
+}
