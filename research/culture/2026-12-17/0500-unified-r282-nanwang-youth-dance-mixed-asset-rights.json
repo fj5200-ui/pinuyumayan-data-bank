@@ -1,0 +1,358 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-17",
+  "batch_id": "R282",
+  "base_commit": "04f48295ae0551b5f87ecc579b27e76b5a110e82",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "id": "YT-WGj8dFBnrJA",
+      "category": "songs",
+      "title": "歌謠篇   南王卑南語 07uwarakan dra trakubakuban 青少年組舞曲 童謠《伴唱篇》",
+      "institution": "族語數位中心",
+      "source_url": "https://www.youtube.com/watch?v=WGj8dFBnrJA",
+      "canonical_url": "https://www.youtube.com/watch?v=WGj8dFBnrJA",
+      "source_identifier": "WGj8dFBnrJA",
+      "video_id": "WGj8dFBnrJA",
+      "record_type": "youtube_video_index",
+      "channel_id": null,
+      "channel_name": "族語數位中心",
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王卑南語",
+        "uwarakan dra trakubakuban",
+        "青少年組舞曲"
+      ],
+      "playlist_url": "https://web.klokah.tw/video/list.php?lid=357&p=2",
+      "institution_source_identifier": "KLOKAH:video:4188",
+      "institution_source_url": "https://web.klokah.tw/video/watch.php?vid=4188",
+      "tribes": [],
+      "declared_dialect": "南王",
+      "dialect": null,
+      "period": null,
+      "context": "第07課教材；文化用途及舞蹈內容未直接辨讀。",
+      "version": "伴唱篇",
+      "summary": "機構原頁題名、og:image影片識別碼及YouTube oEmbed題名與發布者一致。",
+      "evidence_status": "institution_og_image_and_oembed_verified",
+      "source_checked_on": "2026-12-17",
+      "metadata_access": true,
+      "metadata_evidence": "機構og:image與oEmbed核對成功",
+      "video_available": null,
+      "embeddable": null,
+      "browser_access": false,
+      "playback_verified": false,
+      "timestamp_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "media_saved": false,
+      "timestamps": [],
+      "playback_evidence": null,
+      "text_license": null,
+      "media_license": null,
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution_candidate": "族語數位中心（發布者，非已核定權利人）",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "public_source_index_only",
+      "rights_source_url": "https://web.klokah.tw/creativeCommons/",
+      "rights_evidence": "第九條第二款排除自編教材及影音中心，個別影片授權未確認。",
+      "dedup_status": "fixed_snapshot_no_prior_video_id_match",
+      "notes": "固定R281快照405份JSON及根索引核對；1156已於R281作候選，另兩個ID未命中。"
+    },
+    {
+      "id": "YT-z1mJLoIL2N0",
+      "category": "songs",
+      "title": "歌謠篇   南王卑南語 07uwarakan dra trakubakuban 青少年組舞曲 童謠《傳唱篇》",
+      "institution": "族語數位中心",
+      "source_url": "https://www.youtube.com/watch?v=z1mJLoIL2N0",
+      "canonical_url": "https://www.youtube.com/watch?v=z1mJLoIL2N0",
+      "source_identifier": "z1mJLoIL2N0",
+      "video_id": "z1mJLoIL2N0",
+      "record_type": "youtube_video_index",
+      "channel_id": null,
+      "channel_name": "族語數位中心",
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王卑南語",
+        "uwarakan dra trakubakuban",
+        "青少年組舞曲"
+      ],
+      "playlist_url": "https://web.klokah.tw/video/list.php?lid=357&p=2",
+      "institution_source_identifier": "KLOKAH:video:4178",
+      "institution_source_url": "https://web.klokah.tw/video/watch.php?vid=4178",
+      "tribes": [],
+      "declared_dialect": "南王",
+      "dialect": null,
+      "period": null,
+      "context": "第07課教材；文化用途及舞蹈內容未直接辨讀。",
+      "version": "傳唱篇",
+      "summary": "機構原頁題名、og:image影片識別碼及YouTube oEmbed題名與發布者一致。播放器兩次時間及影格計數增加，未直接辨讀聲畫。",
+      "evidence_status": "institution_metadata_and_playback_verified",
+      "source_checked_on": "2026-12-17",
+      "metadata_access": true,
+      "metadata_evidence": "機構og:image與oEmbed核對成功",
+      "video_available": true,
+      "embeddable": null,
+      "browser_access": true,
+      "playback_verified": true,
+      "timestamp_verified": true,
+      "visual_observed": false,
+      "audio_observed": false,
+      "media_saved": false,
+      "timestamps": [
+        14.442683,
+        18.385381
+      ],
+      "playback_evidence": {
+        "checked_at": "2026-12-17T04:59:29.348298+08:00",
+        "requested_timestamp_s": 10,
+        "samples": [
+          {
+            "time_s": 14.442683,
+            "decoded_frames": 277
+          },
+          {
+            "time_s": 18.385381,
+            "decoded_frames": 395
+          }
+        ],
+        "resolution": "640x360",
+        "ad_showing": false,
+        "player_error": null
+      },
+      "text_license": null,
+      "media_license": null,
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution_candidate": "族語數位中心（發布者，非已核定權利人）",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "public_source_index_only",
+      "rights_source_url": "https://web.klokah.tw/creativeCommons/",
+      "rights_evidence": "第九條第二款排除自編教材及影音中心，個別影片授權未確認。",
+      "dedup_status": "fixed_snapshot_no_prior_video_id_match",
+      "notes": "固定R281快照405份JSON及根索引核對；1156已於R281作候選，另兩個ID未命中。"
+    },
+    {
+      "id": "YT-2MGX6z4l9pc",
+      "category": "songs",
+      "title": "歌謠篇 南王卑南語 07uwarakan dra trakubakuban 青少年組舞曲-童謠",
+      "institution": "族語數位中心",
+      "source_url": "https://www.youtube.com/watch?v=2MGX6z4l9pc",
+      "canonical_url": "https://www.youtube.com/watch?v=2MGX6z4l9pc",
+      "source_identifier": "2MGX6z4l9pc",
+      "video_id": "2MGX6z4l9pc",
+      "record_type": "youtube_video_index",
+      "channel_id": null,
+      "channel_name": "族語數位中心",
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "published_at": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "南王卑南語",
+        "uwarakan dra trakubakuban",
+        "青少年組舞曲"
+      ],
+      "playlist_url": "https://web.klokah.tw/video/list.php?lid=357&p=3",
+      "institution_source_identifier": "KLOKAH:video:1156",
+      "institution_source_url": "https://web.klokah.tw/video/watch.php?vid=1156",
+      "tribes": [],
+      "declared_dialect": "南王",
+      "dialect": null,
+      "period": null,
+      "context": "第07課教材；文化用途及舞蹈內容未直接辨讀。",
+      "version": "原教材",
+      "summary": "機構原頁題名、og:image影片識別碼及YouTube oEmbed題名與發布者一致。",
+      "evidence_status": "institution_og_image_and_oembed_verified",
+      "source_checked_on": "2026-12-17",
+      "metadata_access": true,
+      "metadata_evidence": "機構og:image與oEmbed核對成功",
+      "video_available": null,
+      "embeddable": null,
+      "browser_access": false,
+      "playback_verified": false,
+      "timestamp_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "media_saved": false,
+      "timestamps": [],
+      "playback_evidence": null,
+      "text_license": null,
+      "media_license": null,
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution_candidate": "族語數位中心（發布者，非已核定權利人）",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "public_source_index_only",
+      "rights_source_url": "https://web.klokah.tw/creativeCommons/",
+      "rights_evidence": "第九條第二款排除自編教材及影音中心，個別影片授權未確認。",
+      "dedup_status": "prior_candidate_promoted_no_prior_formal_record",
+      "notes": "固定R281快照405份JSON及根索引核對；1156已於R281作候選，另兩個ID未命中。"
+    }
+  ],
+  "supplements": [
+    {
+      "type": "language_grammar",
+      "dialect": "南王",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=34",
+      "source_page": "第34頁，26-02，序號682",
+      "summary": "2022-04-01公告詞表列muarak為跳舞；不能據此直接拆解教材uwarakan的詞綴。",
+      "evidence_status": "parsed_text_read_screenshot_failed",
+      "text_license": null,
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "type": "language_grammar",
+      "dialect": "南王",
+      "source_url": "https://www.ilrdf.org.tw/ilrdc/ilrdc.tw/research/athousand/pdf/lan5_1.pdf#page=69",
+      "source_page": "第69頁，26肢體動作104",
+      "summary": "另一份詞表同列muarak與malikasaw，應保留詞表版本及用法差異，不推定可於所有場合互換。",
+      "evidence_status": "parsed_text_read_screenshot_failed",
+      "text_license": null,
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "type": "song_context",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/946f66a234b0fc2de778c1e8f779f5b7",
+      "source_identifier": "M0904315",
+      "summary": "館方年祭歌舞記錄題名與內文拼寫不同（Temilatiraw/Temiratiraw），演唱者為陸森寶、錄音者呂炳川。與教材舞曲不可逕行合併，保留祭儀情境及不同原始拼寫。",
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "type": "song_context",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9948&race=7&search=&writer=",
+      "summary": "賴靈恩詞條指出儀式歌舞的歌者及舞者角色有別、歌舞相依且參與資格隨儀式而異。不能把教材舞曲直接判定為特定祭儀曲目。",
+      "text_license": null,
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "type": "asset_level_rights",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MRMIMQME",
+      "source_identifier": "AT003245-028",
+      "summary": "臺博館南王少年會所歷史照片條目共有五個圖檔，第一、二圖標示CC BY-NC（版本未明），第三至五圖僅限公開瀏覽。館方描述為圓形高架建築，照片實際拍攝日期不明，未直接目視圖像。",
+      "asset_rights": [
+        {
+          "image_indices": [
+            1,
+            2
+          ],
+          "original_label": "CC BY-NC",
+          "license_version": null
+        },
+        {
+          "image_indices": [
+            3,
+            4,
+            5
+          ],
+          "original_label": "僅限公開瀏覽",
+          "license_version": null
+        }
+      ],
+      "text_license": null,
+      "visual_observed": false,
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "type": "asset_level_rights",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20090220000013&indexCode=BOCH_CountryCulture_51",
+      "source_identifier": "20090220000013",
+      "summary": "2009-02-20大獵祭民俗登錄之描述文字列OGDL 1.0，數位物件限平台公開瀏覽；登錄所列六個保存團體不能當作全部部落的現行祭儀行程。",
+      "text_license": "OGDL 1.0",
+      "text_license_uri": "https://data.gov.tw/license",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "licensor": "國家文化資產網",
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "type": "current_culture",
+      "source_url": "https://index.ipcf.org.tw/zh-TW/Radio/Radio_News_Page?newsId=26121118364600564",
+      "summary": "2026-12-12卡大地布文化傳習報導本輪可讀全文，補足前輪僅能讀索引的限制；記錄青年帶領孩子學習歌舞、族語、工藝及文化規範。未取得2026逐日正式祭儀表。",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "prior_batch": "R281",
+      "summary": "1156前輪排除於第08課、作第07課候選；本輪正式索引，不當作第08課重複入庫。"
+    }
+  ],
+  "open_questions": [
+    "uwarakan的構詞及格位功能待核",
+    "影音個別授權、嵌入欄位與文化限制待核",
+    "實際歌舞辨讀及部落資格待核",
+    "臺博館兩個CC圖檔版本及文化權利待核"
+  ],
+  "coverage_checkpoint": {
+    "source": "R265",
+    "previous_processed": 60,
+    "processed": 63,
+    "total": 122,
+    "remaining": 59,
+    "by_declared_dialect": {
+      "南王": {
+        "total": 30,
+        "processed": 19
+      },
+      "知本": {
+        "total": 30,
+        "processed": 12
+      },
+      "西群": {
+        "total": 32,
+        "processed": 18
+      },
+      "建和": {
+        "total": 30,
+        "processed": 14
+      }
+    },
+    "method": "前輪檢查點加本輪三個原先未核機構頁；非全庫授權完成率"
+  },
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
