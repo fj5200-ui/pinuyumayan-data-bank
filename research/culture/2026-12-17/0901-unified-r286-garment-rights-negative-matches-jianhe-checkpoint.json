@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-17",
+  "batch_id": "R286",
+  "base_commit": "f73147c00d6016952b0f091c9f41a0ef0142cfc9",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "supplements": [
+    {
+      "target_record_id": "C-NMP-19940200101",
+      "target_batch": "R209",
+      "title": "男子短褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "TCMB:16000002330",
+      "original_identifier": "19940200101",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002330&indexCode=MOCCOLLECTIONS",
+      "original_source_url": "https://collections.culture.tw/Object.aspx?RNO=MTk5NDAyMDAxMDE%3D&SYSUID=16",
+      "summary": "國家文化記憶庫的館藏轉載頁明列三張圖片及文字各自權利，可補強R209未定版本的授權證據。歷史短褲之腰部固定與背面繡飾須與外覆長褲片分列。",
+      "evidence_status": "catalog_text_and_license_read_original_link_identified_not_opened",
+      "media_count": 3,
+      "visual_observed": false,
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "rights_evidence_location": "頁面三個查看大圖旁的授權標示及引用資訊（文字、數位物件分列）",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "text_license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "media_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor_as_displayed": "文化部典藏網",
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "R209原館頁的三圖僅標CC BY-NC；此次明確版本屬記憶庫所列轉載數位物件，不推定原館各解析度檔案均同權利。尚未核定部落、文化、其他權利；不下載或重製。"
+    }
+  ],
+  "excluded_search_candidates": [
+    {
+      "title": "肩飾",
+      "source_identifier": "TCMB:16000001729",
+      "original_identifier": "19930100096",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000001729&indexCode=MOCCOLLECTIONS",
+      "original_source_url": "https://collections.culture.tw/Object.aspx?RNO=MTk5MzAxMDAwOTY%3D&SYSUID=16",
+      "reason": "館藏描述以排灣肩帶及人像紋為主，提及卑南族形制相近不等於本件屬卑南族。",
+      "classification": "exclude_from_puyuma_positive_examples_pending_original_catalog_confirmation",
+      "dedup_status": "root_and_index_search_no_identifier_hit_not_full_scan",
+      "visual_observed": false,
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "text_license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "media_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor_as_displayed": "文化部典藏網",
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "研究排除索引；不作卑南族文化素材"
+    },
+    {
+      "title": "肩飾",
+      "source_identifier": "TCMB:16000002754",
+      "original_identifier": "19940900059",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000002754&indexCode=MOCCOLLECTIONS",
+      "original_source_url": "https://collections.culture.tw/Object.aspx?RNO=MTk5NDA5MDAwNTk%3D&SYSUID=16",
+      "reason": "描述明列排灣族肩飾名稱baliavan並提及鄰近族群；不能因此認定為卑南族實物或rekerekepan。",
+      "classification": "exclude_from_puyuma_positive_examples_pending_original_catalog_confirmation",
+      "dedup_status": "root_and_index_search_no_identifier_hit_not_full_scan",
+      "visual_observed": false,
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "text_license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "media_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor_as_displayed": "文化部典藏網",
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "研究排除索引；不作卑南族文化素材"
+    }
+  ],
+  "playlist_checkpoint": [
+    {
+      "source_identifier": "KLOKAH:video:1189",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=1189",
+      "playlist_url": "https://web.klokah.tw/video/list.php?lid=360&p=3",
+      "declared_dialect": "建和",
+      "dialect": null,
+      "tribes": [],
+      "title": "歌謠篇 建和卑南語 10uwa lra 送別歌-兒歌",
+      "version": "原教材",
+      "video_id": null,
+      "canonical_url": null,
+      "channel_id": null,
+      "channel_name": null,
+      "channel_url": null,
+      "published_at": null,
+      "duration_seconds": null,
+      "metadata_access": false,
+      "institution_page_verified": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending_general_cc_excluded",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_evidence_url": "https://web.klokah.tw/creativeCommons/",
+      "rights_evidence": "第九條第二款",
+      "allowed_use": "public_source_index_only",
+      "prior_batch": "R265",
+      "summary": "R265清冊已有此機構識別碼；本輪讀到個別原頁並核對題名，未取得YouTube ID。來源覆蓋不增加。",
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "video_id": "MrHhHJluRRw",
+      "source_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "published_at": "2022-12-06",
+      "channel_name": "不賴唷族語",
+      "declared_dialect": "建和",
+      "prior_batch": "R57",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "Q25IR0hqjAY",
+      "source_url": "https://www.youtube.com/watch?v=Q25IR0hqjAY",
+      "published_at": "2026-04-20",
+      "channel_name": "國立清華大學原住民族科學發展中心",
+      "prior_record": "R-NTHU-Q25IR0hqjAY",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "language_supplements": [
+    {
+      "source_identifier": "M0907616",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e3537ca9698b5f10acf489d37e95215c",
+      "prior_record": "S-TMI-M0907616",
+      "forms": [
+        {
+          "form": "puvati",
+          "meaning_as_described": "填詞"
+        },
+        {
+          "form": "‘ecev",
+          "meaning_as_described": "對仗"
+        }
+      ],
+      "summary": "館藏說明將年祭背景與填詞歌謠的對句、押韻分列；採集地兩處，演出者為建和部落老人會。語別及演唱聲音未核。",
+      "dialect": null,
+      "tribes": [
+        "知本",
+        "建和"
+      ],
+      "source_checked_on": "2026-12-17",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    "不以關鍵詞命中卑南族或相似形制當作族群確認；排除候選與正向研究索引分列。",
+    "短褲館藏跨網站授權證據不得覆蓋原館未確認版本。"
+  ],
+  "open_questions": [
+    "建和1189的YouTube ID及個別授權；西群4680與建和4760原頁本輪無法開啟。",
+    "兩件肩飾原始館藏頁未取得，保留排除不作正式族群認定。",
+    "完整去重未完成；既有69/122來源覆蓋不增加。",
+    "2026年各部落正式逐日年祭行程仍待查。"
+  ]
+}
