@@ -117,7 +117,9 @@
       "license_status": "pending_general_cc_excluded",
       "license_uri": null,
       "badge_source_uri": null,
-      "notes": "一般網站CC BY-NC-SA 4.0不套用此影音；未轉錄或取得作者個別同意。"
+      "notes": "一般網站CC BY-NC-SA 4.0不套用此影音；未轉錄或取得作者個別同意。 此為舊站可讀索引；R101既有遷移公告指出2026-12-08新版上線。本輪嘗試新站 /video/watch/2137 未讀取成功，未確認新站對應網址或授權，不套用舊站條款至新站。",
+      "source_version": "legacy_web.klokah.tw",
+      "current_site_mapping_verified": false
     },
     {
       "source_checked_on": "2026-12-20",
@@ -181,7 +183,8 @@
     "影片授權、嵌入、播放、文化與肖像權待核",
     "建和教材作者個別同意及音文對照",
     "初鹿教案附件逐件授權",
-    "根索引暫不修改：獨立研究欄位及來源重複關聯待完整檢查"
+    "根索引暫不修改：獨立研究欄位及來源重複關聯待完整檢查",
+    "舊站2137至新版族語E樂園之穩定ID映射與新版授權"
   ],
   "source_policy": "Public minimal indexes and original short summaries only. No product work, no private audio or receipts."
 }
