@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-20",
+  "batch_id": "R300",
+  "base_commit": "bbac1ce377f8dfe6bf6f154343f67b2eac54f4d7",
+  "base_commit_scope": "本輪GitHub搜尋結果的固定檔案連結版本；非另行核實交付前HEAD",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": "南王",
+      "id": "PYL-BIB-TENG-2008-RELATIVE-5-6-2-4",
+      "category": "language",
+      "title": "A reference grammar of Puyuma, an Austronesian language of Taiwan",
+      "institution": "Australian National University / Pacific Linguistics",
+      "authors": [
+        "Stacy Fang-Ching Teng"
+      ],
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+      "source_identifier": "ISBN 9780858835870; ch.5 §§5.6.2–5.6.4 pp.104–106",
+      "record_type": "linguistic_book_section",
+      "period": "2008",
+      "context": "PYL05/06/07/09/20；關係子句與名物化",
+      "summary": "作者區分前置、後置及無外顯中心名詞的關係子句；限制性關係子句的施事與非施事位置分別採有限子句和名物化策略。非限制性關係子句跟隨中心成分並用 na 連接。限作者南王語別分析。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "evidence_location": "印刷頁104–106，例82–97；第1頁§1.1確認研究語別。",
+      "rights_notice": "2008版前言載版權歸Pacific Linguistics；未確認個別再利用授權。",
+      "notes": "ANU官方PDF文字實讀；頁面截圖兩次失敗，未目視圖版、未聽辨；原書書寫慣例不自動當作2024核定正字。與同作者語法章節及後續轉引同源。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "id": "H-CHEN-1999-IOE87-KINSHIP-221024",
+      "category": "history",
+      "title": "「親屬」到底是什麼？－－一個卑南族聚落的例子",
+      "institution": "中央研究院民族學研究所（出版）；月旦知識庫（書目）",
+      "authors": [
+        "陳文德"
+      ],
+      "source_url": "https://lawdata.com.tw/tw/detail.aspx?no=221024",
+      "source_identifier": "lawdata:221024; 民族學研究所集刊87",
+      "record_type": "bibliographic_candidate",
+      "period": "1999-12",
+      "context": "親屬理論與家戶研究",
+      "summary": "作者摘要指出母系、血親型及非單系等分類存在學術爭論，主張從家成員、家屋與作物種籽的關係重新理解親屬群體形成，而非僅依系譜分類。",
+      "evidence_status": "bibliographic_abstract_read",
+      "evidence_location": "期刊書目與中文摘要；未取得全文",
+      "notes": "單一作者個案觀點，尚未核實原刊頁碼與部落範圍；與 PYL-RUMA-CHEN-HOUSE、2020同作者論文合輯建立可能同源關聯，不算獨立田野互證。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "id": "H-TCI-SB00000008058-CHEN-2020-COMMUNITY",
+      "category": "history",
+      "title": "從社會到社群性的浮現：卑南族的家、部落、族群與地方社會",
+      "institution": "中央研究院民族學研究所（出版）；國家圖書館（書目）",
+      "authors": [
+        "陳文德"
+      ],
+      "source_url": "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22SB00000008058%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search",
+      "source_identifier": "ISBN 9789865432812; TCI SB00000008058",
+      "record_type": "bibliographic_candidate",
+      "period": "2020-12",
+      "context": "家、部落、族群與地方社會民族誌",
+      "summary": "書目及國圖出版訊息列出親屬與家、南王祭儀、卡大地布文化復振、族群認同與地方社會等章節；可作原始論文及版本關聯的追索入口。",
+      "evidence_status": "bibliographic_search_index_and_publication_notice",
+      "cross_references": [
+        {
+          "source_url": "https://ccsnews.ncl.edu.tw/FCNewsPeriod/Detail?qmaintype=04&qperiod=184",
+          "notes": "國圖2020年12月出版訊息及目次"
+        },
+        {
+          "source_url": "https://www.wunanbooks.com.tw/product.php?isbn=9789865432812",
+          "notes": "書介及目次補證"
+        }
+      ],
+      "notes": "TCI直接開啟失敗，搜尋索引可讀；未讀專書全文。不可將合輯與早期單篇論文計為獨立田野。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "id": "YT-UdZYYnMZBZs",
+      "category": "culture_youtube",
+      "title": "南王部落少年祭登場 除穢刺草猴揭大獵祭序｜【晚安報新聞LIVE】20261219｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=UdZYYnMZBZs",
+      "source_identifier": "youtube:UdZYYnMZBZs",
+      "record_type": "youtube_candidate_index",
+      "period": "2026-12-19",
+      "published_at": "2026-12-19",
+      "context": "同日新聞直播節目索引；非新祭儀事件",
+      "summary": "節目公開提要包括南王少年祭報導及其他族群新聞；與已收錄單則報導為同事件候選關聯，未核實影音內容是否完全相同。",
+      "evidence_status": "direct_metadata_oembed_only",
+      "video_id": "UdZYYnMZBZs",
+      "canonical_url": "https://www.youtube.com/watch?v=UdZYYnMZBZs",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "南王",
+        "少年祭",
+        "2026-12"
+      ],
+      "playlist_id": null,
+      "source_institution_page": "https://news.ipcf.org.tw/218076",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-20T19:59:17.321093+08:00",
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "video_availability": "metadata_only",
+      "embeddable": null,
+      "timestamps": [],
+      "original_license_mark": null,
+      "license_version": null,
+      "rights_holder": null,
+      "third_party_rights": "節目、各新聞影像、音樂與肖像權待查",
+      "cultural_restrictions": null,
+      "related_video_candidates": [
+        {
+          "video_id": "nikYWi_uJeo",
+          "relation": "同事件、疑似節目與單則報導關聯，未核內容同一性"
+        }
+      ],
+      "notes": "語別未核；部落僅對應新聞主題，非全節目歸屬。未取得API status.license/embeddable；不得直接視為標準授權或可嵌入。"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    {
+      "question_id": "R300-Q01",
+      "related_record_ids": [
+        "PYL-BIB-TENG-2008-RELATIVE-5-6-2-4"
+      ],
+      "required_verification": "依南王原始語料及其他三語別合法獨立文獻比較施事與非施事關係子句、名物化及na連接功能；原書正字與2024核定版分欄，語音停頓待合法真人錄音核實。",
+      "review_status": "unresolved"
+    },
+    {
+      "question_id": "R300-Q02",
+      "related_record_ids": [
+        "H-CHEN-1999-IOE87-KINSHIP-221024",
+        "H-TCI-SB00000008058-CHEN-2020-COMMUNITY",
+        "PYL-RUMA-CHEN-HOUSE"
+      ],
+      "required_verification": "追溯1999原刊及2020合輯收錄版本、頁碼與調查範圍，區分同作者的資料鏈與不同民族誌；母系等理論分類不替代實際家產或婚姻制度資料。",
+      "review_status": "unresolved"
+    }
+  ],
+  "deduplication": {
+    "method": "根索引與GitHub精確ISBN、TCI ID、來源ID、題名、章節及video_id搜尋；未全樹掃描",
+    "existing_video_ids": [
+      "nikYWi_uJeo",
+      "VL36pnk6oA4",
+      "LhDBdx76SV0",
+      "kEYCIZqPke0"
+    ],
+    "candidate_related_video_ids": [
+      "UdZYYnMZBZs"
+    ],
+    "known_same_book_sections": true,
+    "root_write": false
+  },
+  "research_scope": "新候選索引，不是文化定稿；S3鎖持有未抽音，Z1僅oEmbed。無產品寫入、無訓練授權。"
+}
