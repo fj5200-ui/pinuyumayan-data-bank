@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-20",
+  "batch_id": "R298",
+  "base_commit": "0c4167e54855a062d3fd1673eb0b28d5e58719e2",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "id": "PYL-ZEITOUN-LIM-WCTS5-KINSHIP-2025-P47-48",
+      "category": "language",
+      "title": "Unraveling kinship terms in Formosan languages: Typological patterns and historical reconstruction",
+      "institution": "中央研究院",
+      "authors": [
+        "Elizabeth Zeitoun",
+        "Hong-sui Lim"
+      ],
+      "source_identifier": "WCTS-5:2025:p47-48:Zeitoun-Lim",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/ckfinder/files/WCTS-5_Booklet_of_abstracts_with_program.pdf#page=47",
+      "record_type": "conference_abstract",
+      "tribes": [],
+      "period": "2025-05-22",
+      "context": "PYL07/13/20；親屬詞類型與歷史比較",
+      "summary": "研究提出親屬稱謂的性別、世代、指稱、名詞類別及相互關係等比較維度；表1引用既有原始南島語重構，卑南語為部分同源詞證據來源之一。重構形式不是現行四語別詞形。",
+      "evidence_status": "pdf_abstract_text_read_page47_image_observed",
+      "evidence_location": "印刷頁47–48；頁47目視成功，頁48文字讀取、截圖失敗",
+      "notes": "單一會議摘要；未核原始語料、未聽辨，不據跨語言例證推定卑南語個別語別或制度；權利待查。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "id": "H-FCU-46-75-CHOU-2023-KATRATRIPULR",
+      "category": "history",
+      "title": "環保植存：卡大地布祖靈文化之傳承",
+      "institution": "逢甲人文社會學報／慈濟大學（作者所屬）",
+      "authors": [
+        "周柔含"
+      ],
+      "source_identifier": "逢甲人文社會學報46:75-116:2023",
+      "source_url": "https://s3.ap-southeast-1.amazonaws.com/web-content.fcu.edu.tw/wp-content/uploads/sites/43/2023/08/30165548/03-%E5%91%A8%E6%9F%94%E5%90%AB.pdf#page=1",
+      "record_type": "journal_article_index",
+      "tribes": [
+        "卡大地布"
+      ],
+      "period": "2023-06",
+      "context": "親屬、祖先記憶、當代文化變遷",
+      "summary": "以卡大地布部落當代殯葬文化變遷為個案，採訪談法分析傳統文化與現代制度的關係。提供具體地方、年代與研究方法的民族誌補證方向。",
+      "evidence_status": "pdf_abstract_and_selected_text_read_image_not_observed",
+      "evidence_location": "印刷頁75–77、81文字；頁面截圖失敗",
+      "notes": "僅保存書目和原創短摘要，不保存個人訪談、祭儀細節或敏感位置；作者觀點不等於部落核定；慈濟學研人才庫同篇書目非獨立研究；個別重用權待查。"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    {
+      "question_id": "R298-Q01",
+      "related_record_ids": [
+        "PYL-ZEITOUN-LIM-WCTS5-KINSHIP-2025-P47-48"
+      ],
+      "required_verification": "依作者所引原始文獻回查卑南語親屬詞同源證據，區分重構與現行語別、呼語與指稱，避免跨語別移植。",
+      "review_status": "unresolved"
+    },
+    {
+      "question_id": "R298-Q02",
+      "related_record_ids": [
+        "H-FCU-46-75-CHOU-2023-KATRATRIPULR"
+      ],
+      "required_verification": "對照同作者2023其他論文與陳文德/喬健原始研究，分清直接訪談、轉引和研究者詮釋；文化權利與全文權利另查。",
+      "review_status": "unresolved"
+    }
+  ],
+  "deduplication": {
+    "method": "根索引與GitHub題名、識別碼搜尋；非全庫掃描",
+    "existing_video_ids": [
+      "VL36pnk6oA4",
+      "Bf_-bLmaQU4",
+      "N5XayQyJeA4",
+      "aQivU4vKNkE"
+    ],
+    "new_video_ids": [],
+    "existing_linguistic_sources": [
+      "G021071975140",
+      "520145026719813"
+    ],
+    "metadata_recheck": {
+      "video_id": "aQivU4vKNkE",
+      "checked_at": "2026-12-20T18:02:28+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "embeddable": null
+    }
+  },
+  "research_scope": "僅公開書目、原創短摘要及研究缺口；不發布文化定稿、不訓練、不修改產品或正式庫。"
+}
