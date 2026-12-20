@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R306",
+  "base_commit": "096cc907de82ea41595bc9559bc5d26d9ca06e59",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "indigenous_term": null,
+      "id": "PYL-BIB-SUN-2023-MULIVELIVEK-SERIAL-VERBS",
+      "category": "language",
+      "title": "初鹿卑南語連謂結構之研究Serial Verb Construction in Mulivelivek Pinuyumayan",
+      "institution": "臺東縣卑南族研究發展學會（原出版）；原住民族委員會《原住民族文獻》第59期（書目引述）",
+      "authors": [
+        "孫秀玉"
+      ],
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "source_identifier": "9786269777914:335-410; ihc:733",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": "Mulivelivek（原題地方變體；不等同西群全部）",
+      "period": "2023",
+      "context": "PYL06、09、20；初鹿連謂結構",
+      "summary": "傅鳳琴2024年研究回顧的參考文獻列初鹿連謂結構章節335–410頁；2023年《卑南學資料彙編》第五輯出版目錄第12章亦列同題及孫秀玉。原章未取得，不能判定實際構式或使用頻率。",
+      "evidence_urls": [
+        "https://alilin.cip.gov.tw/ebook/43897266489de217eebf/files/basic-html/page146.html",
+        "https://www.kingstone.com.tw/basic/2025360114905/"
+      ],
+      "evidence_status": "official_secondary_bibliography_and_book_contents_read_original_not_obtained",
+      "notes": "期刊網頁及電子書HTML參考文獻均列孫秀玉；書店目錄同樣列孫秀玉。另PDF搜尋索引第33頁正文顯示鄭秀玉，PDF直開失敗、未目視，保留異寫待原書確認。非三套獨立田野。書籍預覽PDF未取得，未購書、未取得語料、未聽辨。",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同章書目）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "indigenous_term": null,
+      "id": "PYL-BIB-CHEN-2021-CHULU-CONSONANTS",
+      "category": "language",
+      "title": "消失的卑南語輔音：以初鹿社為例",
+      "institution": "《卑南學資料彙編》第四輯；原住民族委員會《原住民族文獻》第59期（書目引述）",
+      "authors": [
+        "陳登財"
+      ],
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "source_identifier": "ihc:733:Chen2021:15-48",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": "初鹿（文獻題名；地方變體）",
+      "period": "2021",
+      "context": "PYL02、03、20；地方音韻歷時研究",
+      "summary": "傅鳳琴2024年回顧正文與參考文獻列陳登財2021年專章，收於王勁之編《卑南學資料彙編》第四輯15–48頁。可作初鹿地方音韻研究追索線索，尚未取得原章，不推定哪些輔音已消失。",
+      "evidence_status": "official_secondary_bibliography_read_original_not_obtained",
+      "notes": "與既有陳登財教學影音及年祭講座非同一文獻。不能據標題推定音變、年代或全西群現況；原刊及音訊個別權利待查。",
+      "evidence_dimensions": {
+        "structure": "單筆",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "indigenous_term": null,
+      "id": "H-NSYSU-IPS-3955-CHANG-2004-LIKAVUNG-COMMUNITY",
+      "category": "history",
+      "title": "原住民族社區權力結構變遷之探討：以卑南族利嘉社區,魯凱族東興社區為例",
+      "institution": "國立中山大學政治學研究所",
+      "authors": [
+        "張家瑋"
+      ],
+      "source_url": "https://ips.nsysu.edu.tw/research/thesis/3955",
+      "source_identifier": "nsysu:ips:3955",
+      "record_type": "thesis_abstract_index",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "period": "2004-07-22",
+      "context": "跨族比較研究；僅索引卑南族利嘉個案，不把魯凱族東興歸為卑南族",
+      "summary": "校方論文摘要搜尋結果列研究日期、作者及兩社區比較。作者討論傳統權力組織、行政體系與民選組織的互動；摘要為兩案例綜合發現，尚未核讀各社區章節，不能將結論逐項歸於利嘉。",
+      "evidence_status": "official_university_abstract_search_index_read_direct_open_failed",
+      "notes": "官方頁直接開啟未成功，原始全文未取得；不保存個人訪談或私有資料。非當代治理現況證明，個別再利用權待查。",
+      "evidence_dimensions": {
+        "structure": "單筆",
+        "acquisition": "目錄後設（校方摘要索引）",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    }
+  ],
+  "corrections": [
+    {
+      "record_id": "YT-MdqsyVkCjt0-URBAN-PUYUMA",
+      "type": "metadata_recheck",
+      "source_checked_on": "2026-12-21",
+      "video_id": "MdqsyVkCjt0",
+      "canonical_url": "https://www.youtube.com/watch?v=MdqsyVkCjt0",
+      "channel_name": "佛光山人間衛視",
+      "channel_url": "https://www.youtube.com/@FGSBLTV",
+      "channel_id": null,
+      "checked_at": "2026-12-21T01:59:30.697867+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "duration": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "summary": "Z1既有工具成功取得標題及頻道網址，補R305搜尋索引；無實播及個別授權證據，不算新增影片。"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "R306-Q1",
+      "question": "合法取得初鹿2023連謂結構及2021輔音研究原章，核原作者、頁碼、樣本及地方語別，逐項記錄而非套用南王或全西群；釐清2024回顧的姓名異寫。"
+    },
+    {
+      "id": "R306-Q2",
+      "question": "合法取得張家瑋2004全文，分離利嘉與東興各案例的治理證據、年代及作者推論，另尋利嘉部落自述互證。"
+    }
+  ],
+  "dedup": {
+    "scope": "根索引及GitHub關鍵詞/精確ID搜尋；非全庫逐檔掃描",
+    "new_bibliographic_candidates": 3,
+    "existing_video_ids": [
+      "jmBj-rXWS5Y",
+      "ZXQVNzHrb74",
+      "MdqsyVkCjt0",
+      "nikYWi_uJeo",
+      "UdZYYnMZBZs"
+    ],
+    "existing_clothing_ids": [
+      "M104100",
+      "M103400",
+      "AT3996"
+    ],
+    "existing_language_source_ids": [
+      "G021110445070",
+      "520145026719813"
+    ],
+    "existing_review_source": "ihc:733（根索引已存在；本輪拆為兩個待核原章書目，非新增獨立田野）"
+  },
+  "research_scope": "僅公開最小索引與原創摘要；不變更正式研究庫、不發布、不訓練、不重製原始媒體。"
+}
