@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "task": "culture_language_research",
+  "research_date": "2026-12-20",
+  "batch_id": "R302",
+  "base_commit": "276996c6998580dd48ef0b3e5c6bfec54d70c600",
+  "base_commit_scope": "本輪GitHub搜尋回傳固定版本；非整庫快照驗證",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "id": "H-NDLTD-089NTHU0010001-CHEN-2001-KATIPOL",
+      "category": "history",
+      "title": "先天的資格與個人的選擇─知本卑南人的階序與群體界線",
+      "institution": "國立清華大學人類學研究所；國家圖書館博碩士論文知識加值系統",
+      "authors": [
+        "陳玉苹"
+      ],
+      "source_url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22089NTHU0010001%22.&searchmode=basic",
+      "source_identifier": "089NTHU0010001",
+      "record_type": "thesis_abstract_index_candidate",
+      "period": "2001",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "context": "知本個案之群體歸屬、婚入與參與；不擴張為全族制度",
+      "summary": "論文摘要以知本為田野個案，探討祖源及個人參與如何構成群體關係。目次顯示第二章涉及親屬及祖家制度，第四、五章涉及非血緣親屬及婚入者參與；僅作後續研究追索，不據摘要建立具體繼承規則。",
+      "evidence_status": "indexed_abstract_and_toc_read_direct_page_captcha",
+      "evidence_location": "搜尋索引呈現作者摘要及目次：第2章第4節28頁、第4章第1–2節75–77頁、第5章第2節95頁；直接開啟國圖頁出現驗證碼",
+      "evidence_urls": [
+        "https://www.etsa-ac.org.tw/?p=2277"
+      ],
+      "notes": "基金會書介與論文為同源，搜尋可見書介但直接開啟失敗。未取得全文、未核田野原始材料、未保存家系譜或個人資料。作者另撰既有事典H-ALCD-11731，是否共享田野待查。",
+      "evidence_dimensions": {
+        "structure": "單筆",
+        "acquisition": "目錄後設（摘要及目次搜尋索引）",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "id": "PYL-LIT-TENG-2011-COORD",
+      "category": "language",
+      "title": "2011三地方變體名詞組連接研究：相互構式與語料分母補證",
+      "institution": "中央研究院語言學研究所；作者公開研究頁",
+      "source_url": "https://www.researchgate.net/publication/290761522_Noun_Phrase_Conjunction_in_Three_Puyuma_Dialects",
+      "source_identifier": "Language and Linguistics 12(1):171–204; article_id=355; Tables 3,9,10,11",
+      "record_type": "existing_source_reverification",
+      "tribes": [],
+      "dialect": [
+        "南王（Nanwang）",
+        "知本（Katripul）",
+        "Tamalakaw（原文地方變體，不概括西群）"
+      ],
+      "period": "2011",
+      "summary": "作者表10比較相互構式：南王兩策略可用，知本與Tamalakaw的zi策略受限；表11另比較單一並列成分主題化。表3、9顯示作者採集文本與教材中連詞作名詞組並列的分布不同。這是原作者既有單一研究的增量文字補證，並非新增獨立語料。",
+      "evidence_status": "author_fulltext_html_section_read_pdf_unavailable",
+      "evidence_location": "表3、9、10、11及§5.2；作者頁全文文字可讀，期刊官方下載兩次失敗",
+      "evidence_urls": [
+        "https://www.ling.sinica.edu.tw/item/en?act=journal&code=directory&period=1&volume=12",
+        "https://lawdata.com.tw/tw/detail.aspx?no=294631"
+      ],
+      "notes": "既有R16已補知本表4、6，本輪不重計。分母須區別所有連詞出現與名詞組並列機會；南王作者8篇文本aw用於名詞組並列1/10機會、教材10/16機會；Tamalakaw作者2篇文本zi 0/2、教材18/21，樣本有限、不可推論現行口語頻率。作者書目171–203與期刊171–204差異保留。作者公開頁提示版權，OA不等於清權。無PDF頁目視、無音訊。",
+      "independent_source_count_added": 0,
+      "evidence_dimensions": {
+        "structure": "單筆",
+        "acquisition": "原文實讀（作者公開頁文字）",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    {
+      "question_id": "R302-Q01",
+      "related_record_ids": [
+        "H-NDLTD-089NTHU0010001-CHEN-2001-KATIPOL",
+        "H-ALCD-11731"
+      ],
+      "required_verification": "合法取得2001論文相關章節，核對婚入、非血緣親屬及家戶歸屬的田野證據；分開陳玉苹事典與論文來源鏈，不擷取家系譜或敏感資訊。",
+      "review_status": "unresolved"
+    },
+    {
+      "question_id": "R302-Q02",
+      "related_record_ids": [
+        "PYL-LIT-TENG-2011-COORD"
+      ],
+      "required_verification": "分別檢查南王、知本與Tamalakaw相互構式與名詞組並列，確認語料分母、口語與書面類型；建和及西群其他地方變體須尋獨立實證。",
+      "review_status": "unresolved"
+    }
+  ],
+  "youtube_rechecks": {
+    "checked_ids": [
+      "LR3NJspHqaI",
+      "VL36pnk6oA4",
+      "kEYCIZqPke0",
+      "LhDBdx76SV0",
+      "qtvyMIyQdPA",
+      "gYmtHiOGWCw"
+    ],
+    "existing_ids": 6,
+    "new_ids": 0,
+    "metadata_verified": 1,
+    "metadata_sample": {
+      "video_id": "LR3NJspHqaI",
+      "checked_at": "2026-12-20T22:06:55.466018+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "title": "【族語新聞－卑南族語】20261220｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "duration": null,
+      "dialect": null,
+      "tribes": [],
+      "license_status": "pending",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    "notes": "僅已收錄ID去重與一筆中繼資料；無新授權或嵌入驗證。"
+  },
+  "deduplication": {
+    "method": "根索引、精確題名及來源ID搜尋、既有研究檔回讀",
+    "limitation": "非全庫逐檔掃描；新論文候選尚待中央庫去重"
+  },
+  "research_scope": "只保存公開可追溯索引及原創短摘要；無全文、原音、私有家系譜或敏感地點；不修改正式研究庫。"
+}
