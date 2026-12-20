@@ -1,0 +1,66 @@
+PASS #01 A baseline fingerprint core_full matches E01
+PASS #02 A baseline fingerprint core_content matches E01
+PASS #03 A baseline fingerprint core_rights matches E01
+PASS #04 A upgrade: license_changed == 0
+PASS #05 A upgrade: training_changed == 0
+PASS #06 A upgrade: blocked set == expected 12
+PASS #07 A upgrade: staging_fed_records == 260
+PASS #08 A upgrade: v3_versions verified-missing disclosed (compat mode)
+PASS #09 A upgrade: releases_respected empty on first run
+PASS #10 A fingerprints unchanged after upgrade
+PASS #11 A governance-first: 12 blocked events live-logged (not backfilled)
+PASS #12 A governance-first: zero backfill events
+PASS #13 A every block has a blocked event (verdict item 4 assertion)
+PASS #14 A unit regressions (v3.1 merge layer) 45/45
+PASS #15 A P0-1 unit contrast (old silent vs new abort) 7/7
+PASS #16 B missing v3_versions table: compat run succeeds, blocked == 12
+PASS #17 B existing-but-broken v3_versions: upgrader aborts nonzero
+PASS #18 B abort reason names the table (no silent skip)
+PASS #19 B abort is zero-write (v3_runs unchanged)
+PASS #20 B abort is zero-write (blocks unchanged)
+PASS #21 B abort is zero-write (core fingerprints unchanged)
+PASS #22 C-orig old upgrader baseline: blocked == 12
+PASS #23 C-orig v33 DEFECT: reviewer direct UPDATE with full fake fields succeeds
+PASS #24 C-orig v33 DEFECT: forged released_by persisted
+PASS #25 C-orig v33 DEFECT: forged name written into event log actor
+PASS #26 C-orig v34: same direct UPDATE now permission denied (grant revoked)
+PASS #27 C-orig v34 backfill: 12 pre-governance blocks got labeled backfill events
+PASS #28 C synth visible before block
+PASS #29 C synth hidden after block
+PASS #30 C P0-2 reviewer direct UPDATE (full fake fields) permission denied
+PASS #31 C P0-3 reviewer inactive INSERT permission denied
+PASS #32 C P0-3 importer inactive INSERT rejected by guard
+PASS #33 C P0-3 importer active INSERT with preset released_by rejected
+PASS #34 C P0-3 identity move by importer denied (record_id not in column grant)
+PASS #35 C P0-3 identity move by full-UPDATE role rejected by guard trigger
+PASS #36 C P0-2 release-direction UPDATE by full-UPDATE role rejected by guard
+PASS #37 C API readonly role cannot call release_block
+PASS #38 C API readonly role cannot read blocks table directly
+PASS #39 C reviewer releases via release_block() (session identity)
+PASS #40 C released_by = session_user identity, released_at = server time
+PASS #41 C released event actor = real reviewer identity (unforgeable)
+PASS #42 C synth visible again after release
+PASS #43 C released-history tamper by importer rejected by guard
+PASS #44 C forged event INSERT by importer permission denied
+PASS #45 C events UPDATE rejected (append-only) even for superuser session
+PASS #46 C events DELETE rejected (append-only) even for superuser session
+PASS #47 C events TRUNCATE rejected by statement trigger (superuser session)
+PASS #48 C blocks TRUNCATE by importer permission denied
+PASS #49 C events TRUNCATE by importer permission denied
+PASS #50 C block DELETE by full-UPDATE role rejected by guard (no deletes)
+PASS #51 C importer re-block upsert succeeds
+PASS #52 C re-block clears released_* four fields
+PASS #53 C reblocked event logged
+PASS #54 C synth hidden again after re-block
+PASS #55 C T8a source re-marked cleared does NOT release an active block
+PASS #56 C setup: TCMB-716068 legally released for rerun test
+PASS #57 C rerun with unchanged evidence respects the legal release
+PASS #58 C rerun: TCMB-716068 still released (not silently re-blocked)
+PASS #59 C rerun: no reblocked event fabricated
+PASS #60 C rerun: no real-record license changes
+PASS #61 C genuinely new revocation evidence re-blocks despite prior release
+PASS #62 C new-revocation re-block active with released_* cleared
+PASS #63 C new-revocation reblocked event logged
+PASS #64 D formal DB fingerprints unchanged (all three scopes)
+
+==== E04 DB regressions: 64 checks, 0 failures ====
