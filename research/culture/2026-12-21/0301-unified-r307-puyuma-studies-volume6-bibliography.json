@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R307",
+  "base_commit": "4e00be33efa3952df6a029014ffb6a8d76ac39d0",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2026-01（國圖出版年月）；2023-09（研討會）",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "evidence_status": "national_library_and_distributor_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書出版目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "chapter_pages": null,
+      "dialect": null,
+      "indigenous_term": null,
+      "notes": "原章未取得，未核頁碼、研究方法或結論；不推定個別語別、原始素材授權或文化同意。",
+      "id": "S-BIB-ISBN9786269777921-CH04",
+      "category": "songs",
+      "title": "南王部落林清美 mumu 的歌詞創作：台東市南王花環實驗國小語言巢的音樂",
+      "authors": [
+        "吳曉瑩",
+        "Akawyan Pakawyan 林清美"
+      ],
+      "tribes": [
+        "南王"
+      ],
+      "context": "歌謠與語言教育；PYL18、21",
+      "summary": "目次列南王語言巢的音樂與歌詞創作研究；後續分清作者創作、教學改編及既有傳統曲目，未取得歌詞或音訊。",
+      "source_identifier": "ISBN 9786269777921:chapter 4"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2026-01（國圖出版年月）；2023-09（研討會）",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "evidence_status": "national_library_and_distributor_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書出版目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "chapter_pages": null,
+      "dialect": null,
+      "indigenous_term": null,
+      "notes": "原章未取得，未核頁碼、研究方法或結論；不推定個別語別、原始素材授權或文化同意。",
+      "id": "PYL-BIB-ISBN9786269777921-CH05",
+      "category": "language",
+      "title": "部落歌謠MV、族語圖冊、族語微影片-關於族語學習的新思路",
+      "authors": [
+        "陸浩銘",
+        "黃薇蓁"
+      ],
+      "tribes": [],
+      "context": "族語教學與媒體；PYL21、22、25",
+      "summary": "目次列以歌謠影音與圖文媒體為主題的族語學習研究；待核實教材分級、語別、研究方法、成效及各資產的獨立授權。",
+      "source_identifier": "ISBN 9786269777921:chapter 5"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2026-01（國圖出版年月）；2023-09（研討會）",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "evidence_status": "national_library_and_distributor_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書出版目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "chapter_pages": null,
+      "dialect": null,
+      "indigenous_term": null,
+      "notes": "原章未取得，未核頁碼、研究方法或結論；不推定個別語別、原始素材授權或文化同意。",
+      "id": "H-BIB-ISBN9786269777921-CH09",
+      "category": "history",
+      "title": "你是誰？離散後的復返：Kasavakan 部落父女家庭共同記憶",
+      "authors": [
+        "古金全",
+        "古昀澤",
+        "古珮琪"
+      ],
+      "tribes": [
+        "建和"
+      ],
+      "context": "家庭記憶與文化傳承",
+      "summary": "目次指向建和家庭共同記憶的研究，待原章釐清敘事範圍、年代及個案限制；不保存私人家族細節。",
+      "source_identifier": "ISBN 9786269777921:chapter 9"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2026-01（國圖出版年月）；2023-09（研討會）",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "evidence_status": "national_library_and_distributor_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書出版目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "chapter_pages": null,
+      "dialect": null,
+      "indigenous_term": null,
+      "notes": "原章未取得，未核頁碼、研究方法或結論；不推定個別語別、原始素材授權或文化同意。",
+      "id": "H-BIB-ISBN9786269777921-CH14",
+      "category": "history",
+      "title": "青年musaura ta：普悠瑪部落青年組織變動中的存有",
+      "authors": [
+        "Lamulu Pakawyan 然木柔巴高揚"
+      ],
+      "tribes": [
+        "南王"
+      ],
+      "context": "青年組織及當代變遷",
+      "summary": "目次確認普悠瑪青年組織變遷的研究主題，待核組織歷程、年代與研究者觀察，不外推其他部落。",
+      "source_identifier": "ISBN 9786269777921:chapter 14"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2026-01（國圖出版年月）；2023-09（研討會）",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "evidence_status": "national_library_and_distributor_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書出版目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "chapter_pages": null,
+      "dialect": null,
+      "indigenous_term": null,
+      "notes": "原章未取得，未核頁碼、研究方法或結論；不推定個別語別、原始素材授權或文化同意。",
+      "id": "H-BIB-ISBN9786269777921-CH17",
+      "category": "history",
+      "title": "做就對了：Kasavakan（建和）部落鞦韆搭建工藝的身體實踐",
+      "authors": [
+        "古金木",
+        "黃建忠",
+        "林宜伶"
+      ],
+      "tribes": [
+        "建和"
+      ],
+      "context": "傳統工藝與文化傳承",
+      "summary": "目次確認建和鞦韆工藝研究；尚未取得實物圖、材料、結構或搭建過程，未建立跨部落通則或操作規格。",
+      "source_identifier": "ISBN 9786269777921:chapter 17"
+    }
+  ],
+  "source_context": {
+    "isbn": "9786269777921",
+    "ncl_record": "1141020*0271",
+    "publisher": "臺東縣卑南族研究發展學會",
+    "distributor": "白象文化",
+    "editors": [
+      "陳美齡",
+      "巴代"
+    ],
+    "pages": 456,
+    "publication_month": "2026-01",
+    "meeting_date": "2023-09",
+    "alternate_publication_catalogue_date": "2025-12（華通書坊）",
+    "deposit_status": "已送存（國圖）",
+    "toc_count": 17,
+    "editorial_report": {
+      "presented_articles": 102,
+      "ethnographic_films": 2,
+      "published_articles": 95,
+      "scope": "截至第六屆；編輯語自述，不是本庫數量"
+    },
+    "review_2024": {
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "published_articles": 78,
+      "scope": "當時已出版第一至第五輯；不能直接以102篇發表數和78篇出版數比較"
+    },
+    "checked_chapters": [
+      4,
+      5,
+      9,
+      14,
+      15,
+      17
+    ],
+    "existing_chapter_15": "R-LIKAVUNG-ISBN9786269777921-CH15",
+    "not_processed_chapters": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      16
+    ],
+    "preview_access": "failed via web; no chapter text or images obtained",
+    "rights": "目次公開可讀不等於原章、影像、歌謠及教材已獲再利用授權"
+  },
+  "corrections": [
+    {
+      "type": "metadata_recheck",
+      "record_id": "YT-MrHhHJluRRw",
+      "video_id": "MrHhHJluRRw",
+      "canonical_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "title": "卑南族語(建和)發音示範 ft.臺北原教中心",
+      "channel_name": "不賴唷族語",
+      "channel_url": "https://www.youtube.com/@bulayu",
+      "channel_id": null,
+      "published_date": "2022-12-06",
+      "duration": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "建和 卑南語 發音",
+        "卑南族 鞦韆 工藝 族語"
+      ],
+      "tribes": [],
+      "dialect": null,
+      "claimed_dialect": "建和（題名，實際音訊未核）",
+      "culture_category": "language_education",
+      "checked_at": "2026-12-21T03:01:00.296361+08:00",
+      "source_checked_on": "2026-12-21",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": null,
+      "embeddable": null,
+      "license_original": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "public_source_index_only",
+      "summary": "既有影片中繼資料複驗；未確認發音、實際語別、教材及影音授權。"
+    }
+  ],
+  "dedup": {
+    "scope": "根索引、ISBN、章題關鍵詞及精確Video ID GitHub搜尋，非全庫逐檔",
+    "new_chapter_candidates": 5,
+    "existing_chapter_ids": [
+      "R-LIKAVUNG-ISBN9786269777921-CH15"
+    ],
+    "existing_video_ids": [
+      "1zzErxgP2Uk",
+      "PzahKO8hfGE",
+      "MrHhHJluRRw",
+      "XajqPXdNIuA"
+    ],
+    "excluded_video_ids": [
+      {
+        "video_id": "hX3BwKRaiyk",
+        "reason": "題名為噶瑪蘭語配音之卑南文化動畫，非卑南語真人發音證據；本輪不收錄"
+      }
+    ],
+    "existing_source_ids": [
+      "272365",
+      "520145026719813"
+    ],
+    "rights_recheck": {
+      "source_identifier": "272365",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272365&indexCode=Culture_Object",
+      "text_license": "CC0",
+      "digital_object_license": "CC BY-NC 3.0 TW +",
+      "notes": "既有R218/R150已載權利分層；本輪未改值，+條件及文化權利不推定。"
+    }
+  },
+  "open_questions": [
+    {
+      "id": "R307-Q1",
+      "question": "合法取得第六輯4/5章與原教材權利，分辨地方語別、教學研究、原創/改編歌謠與成效證據；保留原版頁碼及資產別授權。"
+    },
+    {
+      "id": "R307-Q2",
+      "question": "合法取得第9/14/17章，按建和及南王分別提取個案範圍與方法、頁碼和族人自述，不保存私密家族或受限文化資訊；核實第六輯日期差異並與既有第15章連結。"
+    }
+  ],
+  "research_scope": "公開最小書目索引及原創摘要；不動正式研究庫、不發布、不訓練、不下載原始影音、不重製TTS。"
+}
