@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R311",
+  "base_commit": "9e9aa40108c0e806366d07a0582797b59e0a6f3f",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "id": "H-BIB-ISBN9786269777914-CH03",
+      "category": "history",
+      "title": "卑南族史中古時期事件研究",
+      "authors": [
+        "林二郎"
+      ],
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_identifier": "ISBN 9786269777914:chapter 3",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2023",
+      "context": "bibliography",
+      "chapter_pages": "59–84",
+      "summary": "歷史事件的研究與詮釋，待原章及史料核對。",
+      "evidence_status": "bibliographic_reference_only",
+      "evidence_dimensions": {
+        "structure": "同書目次及引用",
+        "acquisition": "公開網頁目次及學術回顧",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原始專章未取得；頁碼為2024研究回顧引用，不當作已讀原頁。"
+    },
+    {
+      "id": "H-BIB-ISBN9786269777914-CH07",
+      "category": "history",
+      "title": "卡大地布主權事件研究",
+      "authors": [
+        "陳政宗"
+      ],
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_identifier": "ISBN 9786269777914:chapter 7",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "2023",
+      "context": "bibliography",
+      "chapter_pages": "191–224",
+      "summary": "書目指向部落自主及政策關係；不預判原章結論。",
+      "evidence_status": "bibliographic_reference_only",
+      "evidence_dimensions": {
+        "structure": "同書目次及引用",
+        "acquisition": "公開網頁目次及學術回顧",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原始專章未取得；頁碼為2024研究回顧引用，不當作已讀原頁。"
+    },
+    {
+      "id": "H-BIB-ISBN9786269777914-CH08",
+      "category": "history",
+      "title": "卡大地布遷葬與文化園區研究",
+      "authors": [
+        "林頌恩"
+      ],
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_identifier": "ISBN 9786269777914:chapter 8",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "2023",
+      "context": "bibliography",
+      "chapter_pages": "225–258",
+      "summary": "研究部落抗爭與土地權益的歷史，事件資料與作者分析分列。",
+      "evidence_status": "bibliographic_reference_only",
+      "evidence_dimensions": {
+        "structure": "同書目次及引用",
+        "acquisition": "公開網頁目次及學術回顧",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原始專章未取得；頁碼為2024研究回顧引用，不當作已讀原頁。"
+    },
+    {
+      "id": "H-BIB-ISBN9786269777914-CH09",
+      "category": "history",
+      "title": "卑南族與釋字第803號研究",
+      "authors": [
+        "賴俊兆"
+      ],
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_identifier": "ISBN 9786269777914:chapter 9",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://cons.judicial.gov.tw/docdata.aspx?fid=5301&id=168312"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2023",
+      "context": "bibliography",
+      "chapter_pages": "259–284",
+      "summary": "學術評論與2021-05-07司法解釋分列；非當前法規適用建議。",
+      "evidence_status": "bibliographic_reference_only",
+      "evidence_dimensions": {
+        "structure": "同書目次及引用",
+        "acquisition": "公開網頁目次及學術回顧",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原始專章未取得；頁碼為2024研究回顧引用，不當作已讀原頁。"
+    },
+    {
+      "id": "B-BIB-ISBN9786269777914-CH13",
+      "category": "comparative_bibliography",
+      "title": "太麻里大王村祭儀與身分認同研究",
+      "authors": [
+        "林和君"
+      ],
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_identifier": "ISBN 9786269777914:chapter 13",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2023",
+      "context": "comparative_only",
+      "chapter_pages": "385–410",
+      "summary": "僅作同書比較研究的書目索引，不歸入卑南族部落祭儀，不推定族別或語別；與第12章引用頁碼衝突未解。",
+      "evidence_status": "bibliographic_reference_only",
+      "evidence_dimensions": {
+        "structure": "同書目次及引用",
+        "acquisition": "公開網頁目次及學術回顧",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原始專章未取得；頁碼為2024研究回顧引用，不當作已讀原頁。"
+    },
+    {
+      "id": "R-BIB-ISBN9786269777914-CH14",
+      "category": "rituals",
+      "title": "大獵祭狩獵文化意義研究",
+      "authors": [
+        "張詩怡"
+      ],
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_identifier": "ISBN 9786269777914:chapter 14",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2023",
+      "context": "bibliography",
+      "chapter_pages": "411–442",
+      "summary": "僅書目及研究回顧；部落適用性待原章確認。",
+      "evidence_status": "bibliographic_reference_only",
+      "evidence_dimensions": {
+        "structure": "同書目次及引用",
+        "acquisition": "公開網頁目次及學術回顧",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原始專章未取得；頁碼為2024研究回顧引用，不當作已讀原頁。"
+    },
+    {
+      "id": "R-BIB-ISBN9786269777914-CH15",
+      "category": "rituals",
+      "title": "普悠瑪部落巫師祖研究",
+      "authors": [
+        "陳美齡"
+      ],
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_identifier": "ISBN 9786269777914:chapter 15",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2023",
+      "context": "bibliography",
+      "chapter_pages": "443–463",
+      "summary": "最小書目；不存祭文、儀式細節或私人資料。",
+      "evidence_status": "bibliographic_reference_only",
+      "evidence_dimensions": {
+        "structure": "同書目次及引用",
+        "acquisition": "公開網頁目次及學術回顧",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原始專章未取得；頁碼為2024研究回顧引用，不當作已讀原頁。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "地方詞形與語義不可合併",
+      "sources": [
+        "https://alilin.cip.gov.tw/ebook/43897266489de217eebf/files/basic-html/page61.html",
+        "https://tcmb.culture.tw/zh-tw/detail?id=568162&indexCode=Culture_Invisible"
+      ],
+      "finding": "官方電子書第61頁（印刷51頁）註4分別記載南王 misaur 與知本 misa’ur 的拼寫；建和國家文化記憶庫568162將 misa’ur 明標建和，釋為除草完工祭。字形相同不代表語別或語義完全相同；不能獨立證明R310 miyasaur 的 ya 時貌分析。",
+      "evidence_status": "source_html_read_not_audio",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "rights_rechecks": [
+    {
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568162&indexCode=Culture_Invisible",
+      "source_identifier": "568162",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "license_status": "additional_terms_pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "既有紀錄，保留額外條件；非新增資產。"
+    }
+  ],
+  "open_questions": [
+    "第12/13章頁碼重疊與第11章末頁仍須核原書，不自行修正；第五輯15篇目次覆蓋不等於全文研究。",
+    "南王、知本、建和除草相關詞形及語義分離，以合法自然語境及真人音文核對；初鹿新詞彙手冊官方書目未核。"
+  ],
+  "youtube_rechecks": [
+    {
+      "video_id": "uImc-u_8MYs",
+      "canonical_url": "https://www.youtube.com/watch?v=uImc-u_8MYs",
+      "title": "【聽見1967音樂會】初鹿部落(開場影片)",
+      "published_at": "2024-08-06",
+      "channel_name": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "channel_id": null,
+      "channel_url": null,
+      "duration": null,
+      "discovery_keywords": [
+        "初鹿",
+        "歌謠",
+        "聽見1967"
+      ],
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "metadata_access": "search_index_only",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "已收錄，直接開啟失敗；未執行VPS影音工具，不新增紀錄。"
+    }
+  ],
+  "dedup": "根索引、7章精確ID及題名搜尋無命中；非全庫逐檔。既有第12章及R310七章合計8，新增7章後書目15/15，其中第13章只作比較書目。",
+  "migration_status": "NO-GO"
+}
