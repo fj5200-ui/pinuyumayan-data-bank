@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-20",
+  "batch_id": "R303",
+  "base_commit": "94882c8da78dd8c1138de020352675584b9a9ba6",
+  "base_commit_scope": "已回讀R302固定研究基準，非宣稱當前main tip",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "id": "H-IOE-PUB-1319-WEI-MATRILINEAL-1962",
+      "category": "history",
+      "title": "卑南族的母系氏族與世系制度",
+      "institution": "中央研究院民族學研究所；國立臺灣大學考古人類學刊",
+      "authors": [
+        "衛惠林"
+      ],
+      "source_url": "https://digiarch.sinica.edu.tw/content/repository/resource_content.jsp?oid=1775422",
+      "source_identifier": "ioe:pub:1319; oid=1775422",
+      "record_type": "bibliographic_author_abstract",
+      "period": "1953、1956田野；館錄著作時間1961；出版引用1962",
+      "tribes": [
+        "南王",
+        "知本"
+      ],
+      "dialect": null,
+      "context": "歷史民族誌與親屬制度理論；僅保留作者比較，非現代全族規則",
+      "summary": "作者摘要據1950年代卑南社及知本社田野，提出兩地母系群體組織、祭祀單位及地域組織之配置有別。可與後續非單系、家戶與祖家制度研究對讀，但不足以由摘要核定現行親屬、繼承制度。",
+      "evidence_status": "institutional_author_abstract_read_fulltext_not_obtained",
+      "evidence_location": "中研院典藏資源網資料識別、作者摘要、著作時間及權利欄；國圖引文索引另載1962年考古人類學刊19/20期65–82頁",
+      "evidence_urls": [
+        "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22SA10000051532%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search"
+      ],
+      "notes": "中研院著作時間1961與書目出版年1962分開；原始資料連結無法開啟。摘要歷史分類不作當代部落、語別或族群身分之裁定。後設CC欄未見精確條款，不據此推定全文授權；不保存家系、祭祀細節及位置。",
+      "evidence_dimensions": {
+        "structure": "單筆",
+        "acquisition": "目錄後設（作者摘要實讀，全文未取得）",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "id": "H-NTU-ANTHRO-LIN-1996-URBAN-PUYUMA-101",
+      "category": "history",
+      "title": "花環（inupiDan）的重現：高雄地區卑南族非親屬性組織之研究",
+      "institution": "國立臺灣大學人類學系",
+      "authors": [
+        "林志興"
+      ],
+      "source_url": "https://homepage.ntu.edu.tw/~anthro/master_section/thesis.html",
+      "source_identifier": "NTU anthropology historical thesis list no.101 (1996)",
+      "record_type": "thesis_bibliographic_candidate",
+      "period": "1996",
+      "tribes": [],
+      "dialect": null,
+      "context": "都市社群與非親屬組織；不等同原鄉家族組織",
+      "summary": "台大歷年論文第101號及李重志2016年都市原住民研究回顧可追索林志興的高雄卑南族社團研究。後者指出研究涉及團體形成與組織資源，宜作第三批研究之都市社群補位，不以綜述代替原始田野。",
+      "evidence_status": "institutional_bibliography_and_secondary_review_read_fulltext_not_obtained",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/343"
+      ],
+      "notes": "台大目錄原字作花澴，2016回顧作花環（inupiDan）；保留原題差異，未取得論文原封面與全文。不以高雄居住地推定原鄉部落或語別。全文與個別權利待查。",
+      "evidence_dimensions": {
+        "structure": "多筆同源",
+        "acquisition": "混合（官方書目＋二手綜述）",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "id": "PYL-DATA-WATTY-KASAVAKAN-NPMS-2025-INDEX",
+      "category": "language",
+      "title": "Dataset for Kasavakan Puyuma Noun Phrase Markers",
+      "institution": "Watty等研究之公開GitHub資料庫",
+      "authors": [
+        "Deborah Watty",
+        "Yung-Jui Yao",
+        "Jens N. Watty"
+      ],
+      "source_url": "https://github.com/deborahwatty/kasavakan_npms",
+      "source_identifier": "deborahwatty/kasavakan_npms; README blob 3b6d8963f667ebc39572e1d47442ae1a2aaacbae",
+      "record_type": "research_dataset_metadata_index",
+      "period": "2024田野；2025論文",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "Kasavakan",
+      "context": "格位、主題化、語態、歧義及句子接受度標註；不當作自然語料普查",
+      "summary": "論文§3連結作者公開標註資料庫；README列377筆句子、5位說話者，接受度分引導產出、接受、拒絕三類，另有語態、歧義、語序、語義角色及格位欄。原始TSV未下載或重製，不把377列視為全部正確句、音檔或新增獨立田野來源。",
+      "evidence_status": "source_read_readme_and_paper_dataset_pointer_no_tsv_acquired",
+      "evidence_urls": [
+        "https://aclanthology.org/2025.tlt-1.8.pdf#page=3",
+        "https://aclanthology.org/faq/copyright/"
+      ],
+      "notes": "README全文搜尋license/copyright/Creative Commons/permission無命中，LICENSE、LICENSE.md、COPYING均404；不證明無其他授權。ACL論文CC BY 4.0政策不自動延伸至外部TSV、錄音或第三方內容。須另核原始資料權利及族人同意；不使用為訓練或評測集。與既有PYL-BIB-WATTY-YAO-WATTY-2025-KASAVAKAN-CASE同研究鏈，不重計獨立田野。",
+      "evidence_dimensions": {
+        "structure": "單筆",
+        "acquisition": "原文實讀（README；未取得原始語料）",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    }
+  ],
+  "rechecks": [
+    {
+      "record_id": "PYL-BIB-WATTY-YAO-WATTY-2025-KASAVAKAN-CASE",
+      "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf",
+      "evidence_location": "§3 pp.66–67及§4.2 p.71圖8；p.67及p.71頁圖已核對",
+      "summary": "377句為選定資料集，含接受與拒絕判斷；圖8的引導產出非施事語態93句，歧義組40/62主題化、非歧義組12/31主題化（分母依圖百分比及正文計數推算）；主題化句中施事主題化分別36/40、10/12。作者Fisher檢驗OR2.88、p=0.026，限定樣本與統計條件，不推廣至其他語別。",
+      "text_license": "ACL 2016年後本會出版物 CC BY 4.0，既有紀錄已載明，今日複核，不重計新增授權資產",
+      "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_holder_label": "Association for Computational Linguistics",
+      "license_evidence": "https://aclanthology.org/faq/copyright/",
+      "notes": "既有記錄已載同一論文格位與主題化研究；本次補明分母與資料集權利分立。未重製圖表、原句、音檔或下載TSV；未改本地權利狀態。"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    {
+      "id": "R303-Q1",
+      "question": "衛惠林1962、喬健1972、石磊1972、陳文德1999及知本個案的親屬制度定義是否使用相同分析單位？取得合法原文後按田野時期、部落、繼嗣、居處、家產及祭祀組織分欄；不重開既封存R002。"
+    },
+    {
+      "id": "R303-Q2",
+      "question": "建和377句標註集是否具有可回查的個別資料授權、受訪者同意與允許研究/評測範圍？先核資料集權利與接受度標籤，未清權不下載、不匯入、不訓練或當作標準答案。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "video_id": "Q25IR0hqjAY",
+      "source_url": "https://www.youtube.com/watch?v=Q25IR0hqjAY",
+      "published_at": "2026-04-20",
+      "channel_name": "國立清華大學原住民族科學發展中心",
+      "channel_id": null,
+      "duration": null,
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "checked_at": "2026-12-20T23:01:52.932808+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "既有R-NTHU-Q25IR0hqjAY；講座索引與2026年度實際祭期分立。"
+    }
+  ],
+  "deduplication": {
+    "method": "根索引回讀、精確來源識別碼及題名GitHub搜尋，非全庫逐檔掃描",
+    "new_candidates": [
+      "ioe:pub:1319; oid=1775422",
+      "NTU anthropology historical thesis list no.101 (1996)",
+      "deborahwatty/kasavakan_npms; README blob 3b6d8963f667ebc39572e1d47442ae1a2aaacbae"
+    ],
+    "existing_video_ids": [
+      "Q25IR0hqjAY",
+      "gaHbHezZTyc",
+      "LR3NJspHqaI"
+    ],
+    "existing_catalog_ids": [
+      "19930200058",
+      "20043000054",
+      "19930600004",
+      "2003.012.0079",
+      "107000024835",
+      "M0904304",
+      "M0000474"
+    ],
+    "existing_language_ids": [
+      "G021071975140",
+      "2025.tlt-1.8",
+      "520145026719813"
+    ]
+  },
+  "research_scope": "僅公開索引、短摘要、待審研究問題。未改正式研究庫、產品、原始媒體、TTS或授權狀態。"
+}
