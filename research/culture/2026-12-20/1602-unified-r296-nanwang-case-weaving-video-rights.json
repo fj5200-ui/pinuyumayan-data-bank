@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-20",
+  "batch_id": "R296",
+  "base_commit": "3bc5117661be236340afbdbf17da745c799424f2",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": "Nanwang",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "id": "L-ZEITOUN-HUANG-NP-CASE-CH15",
+      "category": "language",
+      "title": "Nouns and Noun Phrase Structures of Formosan Languages",
+      "institution": "中央研究院語言學研究所（研究者公開文獻）",
+      "authors": [
+        "Elizabeth Zeitoun",
+        "Lillian M. Huang"
+      ],
+      "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/2a5f67cfa6f2620fde556a1d3d829c4b.pdf#page=20",
+      "source_identifier": "Zeitoun-Huang:chapter15:489-491",
+      "record_type": "linguistic_chapter_reference",
+      "context": "PYL05 格位／PYL06 動詞語態，限文獻所引南王例",
+      "summary": "章節15.4比較格標記。南王例顯示非主語施事與領屬者的名詞標記形式合流；名詞定指性亦影響主語選擇。頁489與491引自Teng較早研究，不能當成兩套獨立田野語料。",
+      "evidence_status": "pdf_text_read_screenshot_unavailable",
+      "evidence_location": "印刷頁489、491；§15.4.1.2、§15.4.2，例38、43",
+      "related_sources": [
+        "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/8f0028d17a40351a993e2b814c4eb13c.pdf#page=17"
+      ],
+      "notes": "同章不同排版版本不另計。未取得可核對的圖版截圖或文獻再利用授權；不保存原例句、不推及其他三語別、不作新語料。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "id": "YT-pqtdYvaMPMM",
+      "category": "crafts",
+      "title": "【Mahalinga好好講】完整節目 第88集｜保存傳承卑南織布技藝 孫菊花人間國寶｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=pqtdYvaMPMM",
+      "canonical_url": "https://www.youtube.com/watch?v=pqtdYvaMPMM",
+      "source_identifier": "youtube:pqtdYvaMPMM",
+      "record_type": "youtube_reference",
+      "video_id": "pqtdYvaMPMM",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2026-01-06",
+      "published_at_evidence": "YouTube公開搜尋索引；機構節目彙整頁另列該集，節目日期未核",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "Puyuma",
+        "Pinuyumayan",
+        "weaving",
+        "tenun"
+      ],
+      "playlist_url": null,
+      "institution_page": "https://news.ipcf.org.tw/program/page/117",
+      "institution_page_evidence": "機構搜尋索引見同集；直接頁讀取失敗",
+      "context": "下賓朗傳統織布技藝保存議題（影片描述），實際受訪者部落與語別待核",
+      "summary": "節目介紹傳統織布保存與技藝傳承，發布者描述以孫菊花及傳承工作為主題。未觀看節目，不把描述當作實際訪談或圖紋證據。",
+      "evidence_status": "original_oembed_metadata_verified_institution_index_media_not_observed",
+      "metadata_access": true,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "license_raw": null,
+      "license_version": null,
+      "licensor": null,
+      "attribution": "原視新聞網 TITV News（發布者，非清權證明）",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=pqtdYvaMPMM",
+      "rights_evidence": "未取得status.license及status.embeddable；公開索引不代表再利用授權。",
+      "third_party_rights": "節目音樂、影像、肖像、傳統圖紋與文化權利待查",
+      "cultural_restrictions": "不擅自發布原媒體、改作或訓練",
+      "notes": "2026-12-20 16:02:00+08:00 中繼資料HTTP 200，未播放。英文描述的部落拼寫不作歸屬認定。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_record_ids": [
+        "C-NMH-88-00191"
+      ],
+      "type": "asset_rights_supplement",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=14000060840&indexCode=MOCCOLLECTIONS",
+      "related_sources": [
+        "https://collections.culture.tw/Object?RNO=ODgtMDAxOTE%3D&SYSUID=14"
+      ],
+      "previous_evidence": "R49:文字null、原典藏圖CC BY版本未標",
+      "new_evidence": "國家文化記憶庫引用資訊將數位物件及內容描述均標 CC BY 3.0 TW +，授權人文化部典藏網。",
+      "text_license": "CC BY 3.0 TW +（文化記憶庫引用標示）",
+      "media_license": "CC BY 3.0 TW +（文化記憶庫數位物件標示）",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原典藏頁圖檔仍只標CC BY；不擅自將跨頁標示延伸至不同檔案。保留棉／麻材料衝突；未取原圖位元組，部落及階級待核。"
+    }
+  ],
+  "open_questions": [
+    {
+      "question_id": "R296-Q01",
+      "related_record_ids": [
+        "L-ZEITOUN-HUANG-NP-CASE-CH15"
+      ],
+      "required_verification": "核對圖版、原始Teng引文及章節權利；不推定其他語別",
+      "review_status": "unresolved"
+    },
+    {
+      "question_id": "R296-Q02",
+      "related_record_ids": [
+        "YT-pqtdYvaMPMM"
+      ],
+      "required_verification": "用合法公開介面查片長、頻道ID、發布日、授權、嵌入及實際播放，文化限制另核",
+      "review_status": "unresolved"
+    },
+    {
+      "question_id": "R296-Q03",
+      "related_record_ids": [
+        "C-NMH-88-00191"
+      ],
+      "required_verification": "館方確認材質矛盾及兩來源所指影像版本是否同一資產",
+      "review_status": "unresolved"
+    }
+  ],
+  "deduplication": {
+    "method": "根索引＋GitHub精確識別碼、章名搜尋；非全庫檔案樹掃描",
+    "duplicate_video_ids": [
+      "nikYWi_uJeo",
+      "sHmKVkdxDeo",
+      "EXpbdzG3xnM",
+      "Q25IR0hqjAY"
+    ],
+    "new_video_ids": [
+      "pqtdYvaMPMM"
+    ],
+    "root_count": 278
+  },
+  "research_scope": "public source index only; no product integration"
+}
