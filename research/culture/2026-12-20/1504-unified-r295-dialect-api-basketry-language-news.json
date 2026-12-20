@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-20",
+  "batch_id": "R295",
+  "base_commit": "9392dc3731cb6d49d2e014beae2c0a214f3130b8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "dialect": null,
+      "tribes": [],
+      "id": "L-KLOKAH-DIGITAL-API-DIALECT-MAP",
+      "category": "language",
+      "title": "族語數位API：卑南語四語別與教材分類",
+      "institution": "族語E樂園／原住民族語言研究發展基金會",
+      "source_url": "https://web.klokah.tw/api/",
+      "source_identifier": "KLOKAH:api:multiSearchResult",
+      "record_type": "official_reference_documentation",
+      "summary": "官方文件將南王、知本、西群、建和分別編為38、39、40、41；可區別句型、會話、歌謠、故事等查詢類型。此為來源索引及語別映射證據，不是新語料。",
+      "dialect_codes": {
+        "nanwang": 38,
+        "zhiben": 39,
+        "western": 40,
+        "jianhe": 41
+      },
+      "evidence_status": "official_documentation_read_endpoint_not_called",
+      "rights_evidence_url": "https://web.klokah.tw/creativeCommons/",
+      "notes": "一般網站標示CC BY-NC-SA 4.0，但第九條排除多類教材；不推定API回傳資料具統一授權。未呼叫端點、未取得詞表、未接線。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "dialect": null,
+      "tribes": [
+        "南王"
+      ],
+      "id": "K-MIOE-2816",
+      "category": "crafts",
+      "title": "竹編飯盤",
+      "institution": "中央研究院民族學研究所博物館",
+      "source_url": "https://mioe.openmuseum.tw/muse/digi_object/91686d1c3369e1fa730bd6a2b012d349",
+      "source_identifier": "2816",
+      "record_type": "artifact_catalog_reference",
+      "period": "1957-03（蒐藏及入藏）",
+      "summary": "機構索引記錄南王採集的盤形編器，直徑33.9公分、高8.1公分、底徑19公分；原題稱竹編而描述稱藤製，材料尚待館方核定。",
+      "evidence_status": "institution_search_excerpt_read_direct_page_unavailable",
+      "notes": "只保存來源索引；未見原圖，未核實個別授權，不依題名改寫材質。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "dialect": null,
+      "tribes": [],
+      "id": "YT-WbYj_rXJLJo",
+      "category": "language",
+      "title": "【看見族語－卑南族語】20260329｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=WbYj_rXJLJo",
+      "canonical_url": "https://www.youtube.com/watch?v=WbYj_rXJLJo",
+      "source_identifier": "youtube:WbYj_rXJLJo",
+      "record_type": "youtube_reference",
+      "video_id": "WbYj_rXJLJo",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2026-03-29",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "看見族語",
+        "卑南族語"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/program-category/ethnic-language-news?_lang=pinuyumayan",
+      "institution_source_match": "series_only_not_episode",
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-20T15:04:31.275657+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "embeddable": null,
+      "video_license": null,
+      "license_version": null,
+      "availability": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News（發布者，非權利歸屬證明）",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=WbYj_rXJLJo",
+      "third_party_rights": "音樂、影像、肖像及文化權利待核",
+      "summary": "公開族語新聞單集索引；未聽辨，不推定四語別或單集內容。",
+      "evidence_status": "public_metadata_http_200_no_playback",
+      "notes": "未取得Data API status欄位；不下載、不轉錄、不推定授權。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "K-NMP-19940200178",
+      "finding": "本輪再核對館方3張圖片均標CC BY-NC、描述標CC BY，頁面未確認精確版本。既有R23收錄，非新增。",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MAMSMCMD"
+    }
+  ],
+  "open_questions": [
+    "確認中研院2816材質、館頁與授權。",
+    "取得原視該單集機構頁與個別授權。",
+    "Z1瀏覽器映像缺失、S3負載保護及工作鎖尚未解除。"
+  ],
+  "checkpoint": {
+    "searches": [
+      "知本卑南語教材",
+      "卑南族竹藤編工藝",
+      "2026卑南族歲時祭儀",
+      "看見族語卑南族語"
+    ],
+    "duplicate_video_ids": [
+      "GHPoJmOG8qY",
+      "Dbx-_QP6swQ",
+      "nikYWi_uJeo",
+      "eJTqBatgkuo"
+    ],
+    "dedup_scope": "根索引及GitHub精確識別碼/題名搜尋，非全庫檔案樹",
+    "metadata_rechecks": [
+      {
+        "video_id": "GHPoJmOG8qY",
+        "http_status": 200,
+        "checked_at": "2026-12-20T15:03:51.424421+08:00"
+      },
+      {
+        "video_id": "Dbx-_QP6swQ",
+        "http_status": 200,
+        "checked_at": "2026-12-20T15:03:51.625315+08:00"
+      }
+    ],
+    "pending_video_ids": [
+      "nTz5gm1Dplk",
+      "Lr5bEsNC5lU"
+    ],
+    "playback_count": 0
+  }
+}
