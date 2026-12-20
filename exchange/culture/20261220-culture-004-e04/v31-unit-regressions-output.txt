@@ -1,0 +1,47 @@
+PASS #01 DEF-02 revocation: license_status becomes revoked
+PASS #02 DEF-02 revocation: ai_training forced not_cleared
+PASS #03 DEF-02 revocation: needs_rereview flagged
+PASS #04 DEF-02 revocation: provenance restriction_priority
+PASS #05 DEF-02 revocation: publication stays review_required
+PASS #06 DEF-02 publish: source approved NOT granted locally
+PASS #07 DEF-02 publish: source claim recorded
+PASS #08 DEF-02 publish: withdrawn triggers rereview
+PASS #09 DEF-02 training: ai_training forced not_cleared
+PASS #10 DEF-02 training: license also restricted by same hit
+PASS #11 DEF-02 training: needs_rereview flagged
+PASS #12 DEF-01: verified value wins over earlier unverified
+PASS #13 DEF-01: provenance verified
+PASS #14 DEF-01 reverse: earlier verified kept
+PASS #15 DEF-01 fallback: value still used
+PASS #16 DEF-01 fallback: provenance marked unverified_fallback
+PASS #17 DEF-03: int year normalized to '1985'
+PASS #18 DEF-03: int period normalized to '1950'
+PASS #19 DEF-03: no anomaly for int year
+PASS #20 DEF-03: bad type year becomes None
+PASS #21 DEF-03: anomaly recorded (not silent)
+PASS #22 DEF-04: commit read from .git refs
+PASS #23 DEF-04: method is git_ref_file
+PASS #24 DEF-04: unreadable repo marked unverified
+PASS #25 V3-01: source license cleared NOT written locally (pending)
+PASS #26 V3-01: license claim recorded as source claim
+PASS #27 V3-01: provenance source_claim_not_granted
+PASS #28 V3-01: no rereview flag for pure claim
+PASS #29 V3-02: source ai_training cleared NOT written locally
+PASS #30 V3-02: ai_training claim recorded as source claim
+PASS #31 V3-03: restriction inside list detected
+PASS #32 V3-03: license restricted by list hit
+PASS #33 V3-03: restriction inside nested dict detected
+PASS #34 V3-04: publish-only withdrawn restricts license
+PASS #35 V3-04: publish-only withdrawn forces training not_cleared
+PASS #36 V3-04: restriction_hit flagged for block table
+PASS #37 V3-05: same value kept
+PASS #38 V3-05: provenance upgraded to verified
+PASS #39 V3-05: source upgraded to verifying batch
+PASS #40 V3-06: 'not_source_verified' judged unverified
+PASS #41 V3-06: '尚未核實 …' judged unverified
+PASS #42 V3-06: 'not_page_verified' judged unverified
+PASS #43 V3-06: positive control still verified
+PASS #44 V3-07 unit: revocation sets restriction_hit (block hook)
+PASS #45 V3-07 unit: restriction_hits carry evidence
+TOTAL: 45 checks
+RESULT: ALL PASS
