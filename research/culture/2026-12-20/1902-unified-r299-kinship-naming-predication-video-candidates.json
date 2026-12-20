@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-20",
+  "batch_id": "R299",
+  "base_commit": "d9feed093cddc37c3eed664fe72818d5a5df3a88",
+  "base_commit_scope": "前輪R298已保存版本，非本輪整庫HEAD宣稱",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "id": "H-SHI-1972-IOE34-23-KINSHIP-XINSHE",
+      "category": "history",
+      "title": "新社卑南族的親屬制度",
+      "institution": "中央研究院民族學研究所（出版）；月旦知識庫書目索引",
+      "authors": [
+        "石磊"
+      ],
+      "source_url": "https://lawdata.com.tw/tw/detail.aspx?no=220708",
+      "source_identifier": "lawdata:220708; 民族學研究所集刊34:23–84",
+      "record_type": "bibliographic_candidate",
+      "tribes": [],
+      "period": "1972-09",
+      "context": "親屬組織與家戶制度；原題新社，尚未核對現代部落對應",
+      "summary": "書目摘要指出研究使用戶籍與入戶核對、田野觀察及訪問分析家庭制度及親屬社會活動；是補足教材之外制度實證的候選文獻。尚未取得研究結果原文。",
+      "evidence_status": "search_index_abstract_read_direct_page_unavailable",
+      "evidence_location": "月旦書目摘要；國圖引文索引 A76001983、SA10000043864 引用書目；均載34期23–84頁。另一篇論文參考書目作23–83，待原刊核頁。",
+      "notes": "直接開啟月旦頁失敗，未繞限制；引文互證僅書目，不是獨立田野。全文及權利待查。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "id": "H-TCI-SA10000043864-CHEN-NAMING",
+      "category": "history",
+      "title": "名制與社會生活--卑南人的例子",
+      "institution": "國家圖書館臺灣人文及社會科學引文索引資料庫",
+      "authors": [
+        "陳文德"
+      ],
+      "source_url": "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22SA10000043864%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search",
+      "source_identifier": "TCI:SA10000043864",
+      "record_type": "bibliographic_candidate",
+      "tribes": [],
+      "period": "2016（國圖再版書目）",
+      "context": "名制、生命歷程、親屬與聚落；非全族通則",
+      "summary": "國圖列陳文德專書篇章27–62頁。公開書介描述命名與生命階段、家及聚落關係的研究；供第三批尋原文。2014初版引用與2016再版需分別核對。",
+      "evidence_status": "bibliographic_search_index_read",
+      "notes": "僅書目與公開書介；未取得正式出版全文，網路轉載不作授權或全文驗證依據，不錄私人姓名或規範細節。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "id": "YT-OhKV-wHZX8s",
+      "category": "culture_youtube",
+      "title": "建和卑南語閱讀文本：楊喚夏夜（328集，AI-15-1青年版）",
+      "original_title": "328集(AI-15-1青年版)建和卑南語\"閱讀文本-楊喚夏夜\"(中集-1 睡了都睡了)。原住民族語言研究發展基金會族語E樂園，https://web.klokah.tw/nine/learn.php",
+      "institution": "族語教材語法自學分享（上傳頻道，非已確認官方）",
+      "source_identifier": "youtube:OhKV-wHZX8s",
+      "source_url": "https://www.youtube.com/watch?v=OhKV-wHZX8s",
+      "video_id": "OhKV-wHZX8s",
+      "canonical_url": "https://www.youtube.com/watch?v=OhKV-wHZX8s",
+      "record_type": "youtube_candidate_index",
+      "tribes": [],
+      "period": "2026-07-02",
+      "published_at": "2026-07-02",
+      "context": "PYL06/21；第三方教材解說候選",
+      "summary": "第三方頻道自稱解說建和族語閱讀教材，片名含AI標記。未核教材原文、例句分析、音訊來源或製作方式；不得作真人錄音、語法定論或官方教材授權證據。",
+      "evidence_status": "direct_metadata_oembed_only",
+      "channel_id": null,
+      "channel_name": "族語教材語法自學分享",
+      "channel_url": "https://www.youtube.com/@%E6%97%8F%E8%AA%9E7-9%E9%9A%8E%E6%95%99%E6%9D%90%E8%87%AA%E5%AD%B8%E5%88%86%E4%BA%AB",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南語",
+        "建和",
+        "2026",
+        "教學"
+      ],
+      "playlist_id": null,
+      "source_institution_page": null,
+      "claimed_teaching_resource": "https://web.klokah.tw/nine/learn.php",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-20T19:01:31.315341+08:00",
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "video_availability": "metadata_only",
+      "embeddable": null,
+      "original_license_mark": null,
+      "license_version": null,
+      "rights_holder": null,
+      "timestamps": [],
+      "third_party_rights": "教材、詩文、聲音與解說分別待查",
+      "cultural_restrictions": null,
+      "notes": "語別僅為上傳者宣稱，核定dialect仍null；未確認AI產製與否、未聽辨；不下載、不發布、不訓練。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_record_ids": [
+        "PYL-ZEITOUN-NONVERBAL-PREDICATION-21-22-24",
+        "PYL-ZEITOUN-NONVERBAL-PREDICATION-52-57"
+      ],
+      "type": "bibliographic_and_evidence_supplement",
+      "source_url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112209677-030/html",
+      "supporting_urls": [
+        "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/c63c38402100e679f04eecefaeaf7ea8.pdf#page=24",
+        "https://www.ling.sinica.edu.tw/main/en?act=researcher_manager&code=show_member&memberID=9"
+      ],
+      "summary": "出版社正式引文：2026，章29，1067–1102；作者中研院書目同年但頁碼1059–1094，保留差異。PDF印刷1090頁（PDF索引23）圖像成功核讀，例52區分南王類屬名詞述語否定的附著詞位置與同一性述語替換繫詞之結構。原例出自Teng 2008，不算獨立語料。另PDF印刷1072頁文字見詞類彈性討論，影像未成功；不轉錄完整例句。",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence_structure": "同一章與轉引；非獨立田野",
+      "evidence_status": "publisher_citation_and_pdf_page23_visual_verified"
+    }
+  ],
+  "open_questions": [
+    {
+      "question_id": "R299-Q01",
+      "related_record_ids": [
+        "H-SHI-1972-IOE34-23-KINSHIP-XINSHE",
+        "H-TCI-SA10000043864-CHEN-NAMING"
+      ],
+      "required_verification": "合法取得原刊與正式書章，核新社原稱與時期、戶籍田野分析及名制適用部落；版本頁碼與文化權利分開，勿公開敏感田野資料。",
+      "review_status": "unresolved"
+    },
+    {
+      "question_id": "R299-Q02",
+      "related_record_ids": [
+        "YT-OhKV-wHZX8s"
+      ],
+      "required_verification": "先回原語會官方教材確認版本與來源；不得採第三方AI標記或描述作真人/語法證據。個別授權、嵌入狀態、實際語別及音訊待核。",
+      "review_status": "unresolved"
+    }
+  ],
+  "deduplication": {
+    "scope": "根索引與GitHub精確ID/題名搜尋，非全庫逐檔",
+    "video_candidates_checked": [
+      "VL36pnk6oA4",
+      "eJTqBatgkuo",
+      "CuJbS92psQc",
+      "ZXQVNzHrb74",
+      "6iQiKtBKx9g",
+      "VfQAMtkWtho",
+      "OhKV-wHZX8s"
+    ],
+    "existing_video_ids": [
+      "VL36pnk6oA4",
+      "eJTqBatgkuo",
+      "CuJbS92psQc",
+      "ZXQVNzHrb74",
+      "6iQiKtBKx9g",
+      "VfQAMtkWtho"
+    ],
+    "new_video_candidate_ids": [
+      "OhKV-wHZX8s"
+    ],
+    "existing_language_sources": [
+      "G021110445070",
+      "G021071975140",
+      "10.1515/9783112209677-030"
+    ],
+    "new_bibliographic_candidates": [
+      "220708",
+      "SA10000043864"
+    ]
+  },
+  "research_scope": "僅研究索引、補證、候選；根索引未修改；待族人審核。"
+}
