@@ -1,0 +1,397 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R310",
+  "base_commit": "cac79ee6555eeb9128c846fcf94d672e3a1c5e02",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "period": "2023",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "record_type": "chapter_bibliographic_candidate",
+      "id": "H-BIB-ISBN9786269777914-CH01",
+      "category": "history",
+      "title": "利嘉部落文史編纂",
+      "authors": [
+        "林幸福"
+      ],
+      "tribes": [
+        "利嘉"
+      ],
+      "source_identifier": "ISBN 9786269777914:chapter 1",
+      "source_url": "https://www.pressstore.com.tw/freereading/9786269777914.pdf#page=3",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "chapter_pages": "7–28",
+      "evidence_status": "publisher_preview_index_abstract_text_read_not_full_chapter",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書及引用）",
+        "acquisition": "出版社試閱索引摘要文字",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "summary": "作者摘要重視地方口述史、田野紀錄和族人自我書寫；不公開私人訪談。",
+      "notes": "原始專章全文及個別權利待查；試閱PDF直接開啟及截圖未成功。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "period": "2023",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "record_type": "chapter_bibliographic_candidate",
+      "id": "H-BIB-ISBN9786269777914-CH02",
+      "category": "history",
+      "title": "建和祭屋與親族關係",
+      "authors": [
+        "Umasan 洪嘉謙"
+      ],
+      "tribes": [
+        "建和"
+      ],
+      "source_identifier": "ISBN 9786269777914:chapter 2",
+      "source_url": "https://www.pressstore.com.tw/freereading/9786269777914.pdf#page=3",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "chapter_pages": "29–58",
+      "evidence_status": "publisher_preview_index_abstract_text_read_not_full_chapter",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書及引用）",
+        "acquisition": "出版社試閱索引摘要文字",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "summary": "摘要將祭屋、親族及集體責任連結，研究源自地方青年調查；不能證成全族繼嗣或財產規則。僅最小書目，不存家系或祭儀細節。",
+      "notes": "原始專章全文及個別權利待查；試閱PDF直接開啟及截圖未成功。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "period": "2023",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "record_type": "chapter_bibliographic_candidate",
+      "id": "H-BIB-ISBN9786269777914-CH04",
+      "category": "history",
+      "title": "青年會所建築比較",
+      "authors": [
+        "鄭丞志",
+        "陸俊元"
+      ],
+      "tribes": [],
+      "source_identifier": "ISBN 9786269777914:chapter 4",
+      "source_url": "https://www.pressstore.com.tw/freereading/9786269777914.pdf#page=3",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.ith.sinica.edu.tw/publish-data_classification_look.php?ckAD=2&ckY=1&fC=158&fS=675&fY=59&id=25546&l=c&page=3&ps=20&sn=45"
+      ],
+      "chapter_pages": "85–132",
+      "evidence_status": "publisher_preview_index_abstract_text_read_not_full_chapter",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書及引用）",
+        "acquisition": "出版社試閱索引摘要文字",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "summary": "摘要列田野測繪、訪談與比較方法；個別部落配置與圖版未取得，不製作復原圖。",
+      "notes": "原始專章全文及個別權利待查；試閱PDF直接開啟及截圖未成功。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "period": "2023",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "record_type": "chapter_bibliographic_candidate",
+      "id": "H-BIB-ISBN9786269777914-CH05",
+      "category": "history",
+      "title": "南王成員身分與生命歷程",
+      "authors": [
+        "陸浩宇"
+      ],
+      "tribes": [
+        "南王"
+      ],
+      "source_identifier": "ISBN 9786269777914:chapter 5",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "chapter_pages": "133–164",
+      "evidence_status": "bibliographic_reference_only",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書及引用）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "summary": "個案研究題名涉及當代成員身分；不推定研究結果或概括晉級制度。",
+      "notes": "原始專章全文及個別權利待查；試閱PDF直接開啟及截圖未成功。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "period": "2023",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "record_type": "chapter_bibliographic_candidate",
+      "id": "H-BIB-ISBN9786269777914-CH06",
+      "category": "history",
+      "title": "南王婦女換工團當代記述",
+      "authors": [
+        "然木柔巴高揚"
+      ],
+      "tribes": [
+        "南王"
+      ],
+      "source_identifier": "ISBN 9786269777914:chapter 6",
+      "source_url": "https://www.pressstore.com.tw/freereading/9786269777914.pdf#page=3",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "chapter_pages": "165–190",
+      "evidence_status": "publisher_preview_index_abstract_text_read_not_full_chapter",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書及引用）",
+        "acquisition": "出版社試閱索引摘要文字",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "summary": "摘要關注女性集體勞動與土地知識的傳承，頁165註1另記構詞翻譯勘誤。",
+      "notes": "原始專章全文及個別權利待查；試閱PDF直接開啟及截圖未成功。",
+      "language_note": "miyasaur 的 ya 在該作者註釋中訂正為進行式而非原譯意願；未獨立核定構詞或一般化至其他語別。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "period": "2023",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "record_type": "chapter_bibliographic_candidate",
+      "id": "H-BIB-ISBN9786269777914-CH10",
+      "category": "history",
+      "title": "卑南族圖畫書研究",
+      "authors": [
+        "賴沛緹"
+      ],
+      "tribes": [],
+      "source_identifier": "ISBN 9786269777914:chapter 10",
+      "source_url": "https://www.pressstore.com.tw/freereading/9786269777914.pdf#page=3",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "chapter_pages": "285–316",
+      "evidence_status": "publisher_preview_index_abstract_text_read_not_full_chapter",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書及引用）",
+        "acquisition": "出版社試閱索引摘要文字",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "summary": "研究範圍從戰後至2021年，關注出版歷史及圖文表現；繪本改編不作原始口傳或服飾實證。",
+      "notes": "原始專章全文及個別權利待查；試閱PDF直接開啟及截圖未成功。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "period": "2023",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "record_type": "chapter_bibliographic_candidate",
+      "id": "S-BIB-ISBN9786269777914-CH11",
+      "category": "songs",
+      "title": "經典部落歌謠採集及活化",
+      "authors": [
+        "陸浩銘",
+        "黃薇蓁"
+      ],
+      "tribes": [],
+      "source_identifier": "ISBN 9786269777914:chapter 11",
+      "source_url": "https://www.pressstore.com.tw/freereading/9786269777914.pdf#page=3",
+      "evidence_urls": [
+        "https://www.kingstone.com.tw/basic/2025360114905/",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "chapter_pages": null,
+      "evidence_status": "publisher_preview_index_abstract_text_read_not_full_chapter",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書及引用）",
+        "acquisition": "出版社試閱索引摘要文字",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "summary": "摘要以歌謠採集、重編及影音傳播連結文化記憶。起始頁317；末頁未證。不同創作與採錄版本分開；不保存歌詞或樂譜。",
+      "notes": "原始專章全文及個別權利待查；試閱PDF直接開啟及截圖未成功。",
+      "chapter_start_page": 317
+    },
+    {
+      "institution": "香遠（第三方書目所載）",
+      "period": "2026-02-01（第三方索引）",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "record_type": "bibliographic_candidate",
+      "id": "PYL-BIB-ISBN9786269295920-CHULU-VOCABULARY",
+      "category": "language",
+      "title": "卑南語初鹿方言分類詞彙手冊",
+      "authors": [
+        "鄭仲樺",
+        "孫秀玉",
+        "陳登財"
+      ],
+      "source_identifier": "ISBN 9786269295920",
+      "source_url": "https://isbn.tw/9786269295920",
+      "tribes": [
+        "初鹿"
+      ],
+      "local_variety": "Mulivelivek",
+      "evidence_status": "third_party_search_index_only_direct_open_failed",
+      "evidence_dimensions": {
+        "structure": "單筆",
+        "acquisition": "搜尋索引",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "summary": "第三方書目稱約1500多詞及IPA記音；原書、國圖正式書目與授權未確認。未取得詞條，不計入語料數。",
+      "notes": "辭典紅線：只留最小書目；不匯入、不轉載、不訓練。"
+    }
+  ],
+  "corrections": [
+    {
+      "record_id": "PYL-BIB-SUN-2023-MULIVELIVEK-SERIAL-VERBS",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "issue": "R306引用第12章335–410；同篇研究回顧將第13章列為385–410，範圍重疊。原刊未核，不能自行改成335–384。兩章引用原值保留，頁尾待核。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "原書查證第12/13章頁尾與作者姓名；頁碼衝突不能自行更正。",
+    "南王miyasaur作者註1的時貌分析需以獨立語法與合法真人音文複核；新初鹿手冊需核正式書目及獨立授權。"
+  ],
+  "youtube_rechecks": [
+    {
+      "video_id": "ZXQVNzHrb74",
+      "canonical_url": "https://www.youtube.com/watch?v=ZXQVNzHrb74",
+      "title": "107原村-歌謠採集：【Likavung利嘉部落】歡樂年祭",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_at": "2019-03-24",
+      "duration": null,
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "checked_at": "2026-12-21T06:04:21+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "既有Video ID，僅中繼資料複查；公開描述有作詞作曲及校對署名，未取得個別授權。"
+    }
+  ],
+  "dedup": {
+    "scope": "根索引、ISBN、章名與作者關鍵詞檢索，非全庫逐檔；第五輯第12章已見R306",
+    "existing_video_ids": [
+      "ZXQVNzHrb74",
+      "jmBj-rXWS5Y",
+      "XajqPXdNIuA"
+    ],
+    "new_video_ids": [],
+    "new_index_count": 8
+  },
+  "rights_recheck": {
+    "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=288657&indexCode=Culture_Object",
+    "source_identifier": "288657",
+    "text_license": "OGDL 1.0",
+    "media_license": "CC BY-NC 3.0 TW +",
+    "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+    "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+    "notes": "既有館錄；+條件及文化權未清，不新增可發布資產。"
+  },
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
