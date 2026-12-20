@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-20",
+  "batch_id": "R297",
+  "base_commit": "3b5412d1b0f444b8b41d876820eebc3b56e2a3e4",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "id": "PYL-YEH-WCTS5-Z-2025-P46",
+      "category": "language",
+      "title": "A preliminary phonetic study of ‘z’ in Puyuma",
+      "institution": "國立清華大學（作者）；中央研究院語言學研究所公開會議摘要冊",
+      "authors": [
+        "Fang-chi Yeh"
+      ],
+      "source_identifier": "WCTS-5:2025:p46:Yeh",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/ckfinder/files/WCTS-5_Booklet_of_abstracts_with_program.pdf#page=46",
+      "record_type": "conference_abstract",
+      "period": "2025-05-22",
+      "context": "PYL02/03/20；Pinaski、Likavung、Tamalakaw 地方變體",
+      "summary": "作者報告一位 Pinaski 發音人的 z 與 Likavung、Tamalakaw 比較呈現較少摩擦及非捲舌等差異，詞末有清化；可能原因仍待研究，不能當成全西群通則。",
+      "evidence_status": "pdf_abstract_text_and_page_image_read",
+      "evidence_location": "印刷及PDF第46頁；議程2025-05-22",
+      "notes": "僅初步會議摘要、非完整聲學論文；引述作者2024論文與Ting 1978，不當新獨立證據；未取得原音、未聽辨；個別再利用權未確認。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "id": "PYL-LI-ZEITOUN-2024-CLASSIFICATION-P94",
+      "category": "language",
+      "title": "Classification of Formosan Languages",
+      "institution": "Brill；中央研究院語言學研究所公開文獻",
+      "authors": [
+        "Paul Jen-kuei Li",
+        "Elizabeth Zeitoun"
+      ],
+      "source_identifier": "doi:10.1163/2772_5766_COM-103010:30.5.5",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/d3e10bbe67d60f72a5f45c2537e433af.pdf#page=32",
+      "record_type": "linguistic_review_chapter_reference",
+      "period": "2024",
+      "context": "PYL20：學術分群與現行四語別分開",
+      "summary": "第30.5.5節整理Ting的音韻二分與Teng基於形態句法的至少三群分類；二者採不同語言特徵，不是現行教學四語別的替代分類，也不決定部落身分。",
+      "evidence_status": "pdf_text_and_page_image_read",
+      "evidence_location": "印刷頁94，PDF第32頁；頁65版權標示2024 Brill",
+      "rights_evidence": "出版者版權標示；未確認本章再利用授權",
+      "notes": "綜述引Ting 1978與Teng 2009/2011/2015；不當獨立田野語料、不保存全文。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "tribes": [
+        "呂家社（歷史研究地名）"
+      ],
+      "dialect": null,
+      "id": "H-IOE-1700-CHIAO-ANCESTRAL-HOUSE",
+      "category": "history",
+      "title": "卑南族呂家社祖家制度的研究",
+      "institution": "中央研究院民族學研究所",
+      "authors": [
+        "喬健"
+      ],
+      "source_identifier": "ioe:pub:1700",
+      "source_url": "https://digiarch.sinica.edu.tw/digiarch3/content/repository/resource_content.jsp?oid=1779915",
+      "record_type": "bibliographic_abstract_reference",
+      "period": "1972；田野1960、1970–1971",
+      "summary": "書目摘要說明祖家制度的組織、選擇及宗教變遷，並提出個人與祖家關係的解釋假設；田野跨兩個時段，可補親屬制度運作的歷時研究缺口。",
+      "evidence_status": "original_catalog_abstract_read_fulltext_not_read",
+      "related_sources": [
+        "https://lawdata.com.tw/tw/detail.aspx?no=220707"
+      ],
+      "rights_evidence": "典藏頁後設CC欄未顯示精確版本；未確認論文及原件權利",
+      "notes": "同篇論文另一索引詞形 Karumafian 與中研院 Karumahan 不同，可能轉寫差異，待原印本核對。兩索引非獨立互證；不把呂家社歷史案例推及全族或現行語別。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_record_ids": [
+        "H-ALCD-10062"
+      ],
+      "type": "scope_and_source_content_supplement",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=30&id=10062&race=0&search=&writer=",
+      "summary": "原事典許勝發條目概述另提家名及長女通常繼承家屋；根索引摘要僅保全復建建築內容。此為二手概述、非家產運作的直接田野紀錄，不推及各部落。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "open_questions": [
+    {
+      "question_id": "R297-Q01",
+      "related_record_ids": [
+        "PYL-YEH-WCTS5-Z-2025-P46",
+        "PYL-LI-ZEITOUN-2024-CLASSIFICATION-P94"
+      ],
+      "required_verification": "分清研究者分類與行政語別；補各地方變體的合法真人語料、說話者數及跨個體驗證，不以單一發音人概括",
+      "review_status": "unresolved"
+    },
+    {
+      "question_id": "R297-Q02",
+      "related_record_ids": [
+        "H-IOE-1700-CHIAO-ANCESTRAL-HOUSE",
+        "H-ALCD-10062"
+      ],
+      "required_verification": "依法取得原文，核對祖家詞形及繼承、婚居、家產運作的直接證據；保留不同時期與研究地",
+      "review_status": "unresolved"
+    }
+  ],
+  "deduplication": {
+    "method": "根索引與GitHub精確識別碼、題名、作者搜尋；非完整樹掃描",
+    "duplicate_video_ids": [
+      "7yP-6xVOB04",
+      "nikYWi_uJeo",
+      "VL36pnk6oA4",
+      "sVXmUNpfyg8",
+      "eJTqBatgkuo",
+      "MjIEibsJguw",
+      "cMjOiatblpw",
+      "TWx2Z5NMrKs",
+      "TqVo0EAfE1I"
+    ],
+    "new_video_ids": [],
+    "notes": "YouTube公開索引重查，未取得個別授權或嵌入狀態、未播放；不重複入庫。"
+  },
+  "research_scope": "public source index only; no product integration"
+}
