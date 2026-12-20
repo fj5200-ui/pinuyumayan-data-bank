@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-20",
+  "batch_id": "R288",
+  "base_commit": "72b36d8323572252fad0fe9f79ed7d86d13094c1",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": "All Rights Reserved (site footer)",
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "id": "H-TITV-217563",
+      "category": "history",
+      "title": "大巴六九主辦卑南族年聚 首度發表「盾牌頌」",
+      "institution": "原視新聞網",
+      "source_identifier": "TITV:217563",
+      "source_url": "https://news.ipcf.org.tw/217563",
+      "record_type": "news_reference",
+      "tribes": [
+        "大巴六九"
+      ],
+      "dialect": null,
+      "period": "2026-12-17（報導）；2027-02-09（預定年聚）",
+      "context": "跨部落聯合年聚籌備、迎旗及當代族語歌謠",
+      "summary": "原視報導大巴六九主辦翌年聯合年聚，十部落代表參與迎旗，並介紹新創作主題曲《盾牌頌》及其團結、和平的文化意涵。",
+      "evidence_status": "institution_article_read",
+      "rights_evidence_location": "原文第53–75行；頁尾168–170行",
+      "attribution": "陸浩銘（報導署名）",
+      "related_sources": [
+        "https://news.ipcf.org.tw/213280"
+      ],
+      "song_reference": {
+        "title": "盾牌頌",
+        "classification": "當代創作主題曲",
+        "creators_as_reported": [
+          "張阿信",
+          "鄭曉玉"
+        ],
+        "dialect": null,
+        "lyrics": null,
+        "recording_rights": null,
+        "composition_rights": null
+      },
+      "notes": "10月17日同機構報導已載日期、主辦部落；12月17日報導新增主題曲及迎旗資訊。活動尚未發生，日期待主辦公告複驗。歌謠不是傳統古調，不推定語別、詞曲個別權利或首唱確切日期。只存來源索引與原創摘要。",
+      "license_status": "restricted_site_text_media_pending"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "id": "YT-sVXmUNpfyg8",
+      "category": "history",
+      "title": "大巴六九主辦卑南族年聚 首度發表「盾牌頌」｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網",
+      "source_identifier": "youtube:sVXmUNpfyg8",
+      "source_url": "https://www.youtube.com/watch?v=sVXmUNpfyg8",
+      "video_id": "sVXmUNpfyg8",
+      "canonical_url": "https://www.youtube.com/watch?v=sVXmUNpfyg8",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2026-12-16",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "大巴六九",
+        "年聚",
+        "盾牌頌",
+        "2026"
+      ],
+      "playlist_url": null,
+      "institution_page": "https://news.ipcf.org.tw/217563",
+      "record_type": "youtube_reference",
+      "tribes": [
+        "大巴六九"
+      ],
+      "dialect": null,
+      "period": "2026-12；2027-02-09預定活動",
+      "context": "聯合年聚及新創作歌謠報導",
+      "summary": "原視新聞影音索引，與同機構新聞文章相關，並非主題曲獨立錄音。",
+      "evidence_status": "search_metadata_and_oembed_metadata_verified_institution_page_read",
+      "metadata_access": true,
+      "browser_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "license_raw": null,
+      "license_version": null,
+      "licensor": null,
+      "attribution": "原視新聞網 TITV News（發布者，非權利清除）",
+      "rights_evidence_url": "https://news.ipcf.org.tw/217563",
+      "rights_evidence": "原視網站頁尾保留所有權利；不推定YouTube個別授權。",
+      "license_status": "pending",
+      "third_party_rights": "曲詞、錄音、表演、影像及肖像權未核",
+      "cultural_restrictions": "部落文化及傳統智慧創作權利待核",
+      "allowed_use": "public_source_index_only",
+      "related_record": "H-TITV-217563",
+      "notes": "搜尋索引顯示影片12月16日上傳，機構文章12月17日發布，分開保存；Z1公開中繼資料HTTP 200，但瀏覽播放驗證未通過；未取得API status.license/status.embeddable，未下載、未辨讀。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "id": "L-MOE-TSMhiResource-002673",
+      "category": "language",
+      "title": "族語親子電子書：卑南族語",
+      "institution": "臺北市原住民族教育資源中心／教育部教育雲",
+      "source_identifier": "TSMhiResource-002673",
+      "source_url": "https://mhi.moe.edu.tw/eduCloud/learning-resource/TSMhiResource-002673/",
+      "original_url": "https://digimagic2022.url.tw/16t_ebook/v05.html",
+      "record_type": "curriculum_reference",
+      "tribes": [],
+      "dialect": null,
+      "period": "2024-06-07（教育雲發布）",
+      "context": "第三學習階段、親子共學、生活情境句型",
+      "summary": "教材目錄包含生活情境閱讀、對譯、語詞練習及簡單句學習。教育雲有原始電子書連結，原頁為圖像式頁面，尚未核讀內頁。",
+      "evidence_status": "institution_page_read_original_landing_page_read_content_not_read",
+      "rights_evidence_location": "教育雲第15–34行；電子書頁無可讀逐件授權",
+      "license_status": "pending",
+      "notes": "尚未確認確切語別、編者、圖像與音檔個別授權、正字版本。第一個圖檔連結讀取失敗，不當作已完成詞句或語法驗證；不重製。"
+    }
+  ],
+  "deduplication": {
+    "method": "root exact matching plus indexed repository search, not exhaustive tree scan",
+    "root_count": 278,
+    "root_categories": {
+      "history": 82,
+      "rituals": 42,
+      "clothing": 100,
+      "songs": 54
+    },
+    "search_no_hits": [
+      "217563",
+      "盾牌頌",
+      "sVXmUNpfyg8",
+      "TSMhiResource-002673",
+      "族語親子電子書",
+      "digimagic2022.url.tw/16t_ebook/v05.html"
+    ],
+    "existing_video_ids": [
+      "sHmKVkdxDeo",
+      "MrHhHJluRRw",
+      "CuJbS92psQc",
+      "N5XayQyJeA4",
+      "VfQAMtkWtho",
+      "Q25IR0hqjAY"
+    ],
+    "existing_other_ids": [
+      "2260673",
+      "2259771",
+      "19920300078",
+      "TSMhiResource-004997",
+      "TSMhiResource-000069",
+      "26121118364600564",
+      "213280"
+    ]
+  },
+  "corrections": [
+    {
+      "topic": "曲目與活動",
+      "summary": "《盾牌頌》為當代新創作，不與版圖歌或傳統古調合併；聯合年聚與各部落年祭分開。"
+    }
+  ],
+  "open_questions": [
+    "部落原始公告與主題曲完整版本、詞曲、演出及錄音權利",
+    "YouTube實際播放、授權版本、嵌入與文化權利",
+    "電子書四語別歸屬、個別授權及現行正字核對"
+  ],
+  "source_policy": "Public minimal indexes and original short summaries only; no product work or private audio."
+}
