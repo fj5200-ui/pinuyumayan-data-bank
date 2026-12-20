@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R309",
+  "base_commit": "8757c4a3ed0d579e02c568ff3835fd77c9555e29",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.huatung.net/books/1106813/show",
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "dialect": null,
+      "period": "2026-01 國圖出版；2023-09 研討會",
+      "chapter_pages": null,
+      "evidence_status": "catalog_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原章未取得；不保存受限內容或推定研究結論。",
+      "id": "H-BIB-ISBN9786269777921-CH01",
+      "category": "history",
+      "title": "南王年輕女性性別認同研究",
+      "authors": [
+        "陳玟宇"
+      ],
+      "source_identifier": "ISBN 9786269777921:chapter 1",
+      "title_kind": "original_short_topic_label_not_verbatim_title",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "生命經驗與文化認同；個案範圍待核。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.huatung.net/books/1106813/show",
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "dialect": null,
+      "period": "2026-01 國圖出版；2023-09 研討會",
+      "chapter_pages": null,
+      "evidence_status": "catalog_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原章未取得；不保存受限內容或推定研究結論。",
+      "id": "H-BIB-ISBN9786269777921-CH02",
+      "category": "history",
+      "title": "初鹿成年禮與生命歷程自我敘說",
+      "authors": [
+        "張加良"
+      ],
+      "source_identifier": "ISBN 9786269777921:chapter 2",
+      "title_kind": "original_short_topic_label_not_verbatim_title",
+      "tribes": [
+        "初鹿"
+      ],
+      "summary": "自我敘說不能直接當成全部族人制度。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.huatung.net/books/1106813/show",
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "dialect": null,
+      "period": "2026-01 國圖出版；2023-09 研討會",
+      "chapter_pages": null,
+      "evidence_status": "catalog_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原章未取得；不保存受限內容或推定研究結論。",
+      "id": "H-BIB-ISBN9786269777921-CH03",
+      "category": "history",
+      "title": "初鹿服從教育復振研究",
+      "authors": [
+        "許佑信"
+      ],
+      "source_identifier": "ISBN 9786269777921:chapter 3",
+      "title_kind": "original_short_topic_label_not_verbatim_title",
+      "tribes": [
+        "初鹿"
+      ],
+      "summary": "僅教育主題索引；不記受限儀式程序或具體操作。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.huatung.net/books/1106813/show",
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "dialect": null,
+      "period": "2026-01 國圖出版；2023-09 研討會",
+      "chapter_pages": null,
+      "evidence_status": "catalog_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原章未取得；不保存受限內容或推定研究結論。",
+      "id": "PYL-BIB-ISBN9786269777921-CH07",
+      "category": "language",
+      "title": "涉水需知與謹慎事宜",
+      "authors": [
+        "Sungedru Katadrepan 陳昱君"
+      ],
+      "source_identifier": "ISBN 9786269777921:chapter 7",
+      "title_kind": "original_short_topic_label_not_verbatim_title",
+      "tribes": [],
+      "summary": "族語題名與中文題意可見，原章語別與內容不明；目次標點疑未閉合。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.huatung.net/books/1106813/show",
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "dialect": null,
+      "period": "2026-01 國圖出版；2023-09 研討會",
+      "chapter_pages": null,
+      "evidence_status": "catalog_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原章未取得；不保存受限內容或推定研究結論。",
+      "id": "H-BIB-ISBN9786269777921-CH11",
+      "category": "history",
+      "title": "過度旅遊與部落永續發展",
+      "authors": [
+        "江坤勱"
+      ],
+      "source_identifier": "ISBN 9786269777921:chapter 11",
+      "title_kind": "original_short_topic_label_not_verbatim_title",
+      "tribes": [],
+      "summary": "題名涉及可能影響，未核實實際影響與個案。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.huatung.net/books/1106813/show",
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "dialect": null,
+      "period": "2026-01 國圖出版；2023-09 研討會",
+      "chapter_pages": null,
+      "evidence_status": "catalog_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原章未取得；不保存受限內容或推定研究結論。",
+      "id": "H-BIB-ISBN9786269777921-CH12",
+      "category": "history",
+      "title": "卡大地布光電案與國際人權法",
+      "authors": [
+        "賴俊兆"
+      ],
+      "source_identifier": "ISBN 9786269777921:chapter 12",
+      "title_kind": "original_short_topic_label_not_verbatim_title",
+      "tribes": [
+        "知本"
+      ],
+      "summary": "學術評析索引；不當作法院原判決或最新法律狀態。"
+    },
+    {
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.huatung.net/books/1106813/show",
+        "https://www.elephantwhite.com.tw/product-detail/1601/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "dialect": null,
+      "period": "2026-01 國圖出版；2023-09 研討會",
+      "chapter_pages": null,
+      "evidence_status": "catalog_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "原章未取得；不保存受限內容或推定研究結論。",
+      "id": "H-BIB-ISBN9786269777921-CH13",
+      "category": "history",
+      "title": "卑南社地景變遷研究",
+      "authors": [
+        "蔡念儒",
+        "洪崇維"
+      ],
+      "source_identifier": "ISBN 9786269777921:chapter 13",
+      "title_kind": "original_short_topic_label_not_verbatim_title",
+      "tribes": [],
+      "summary": "歷史地景研究，未核部落歸屬與年代；不保存敏感位置。"
+    },
+    {
+      "id": "R-ERA-2561350-NANWANG-20261220",
+      "category": "rituals",
+      "title": "南王少年祭新聞補充來源",
+      "institution": "年代新聞",
+      "source_url": "https://www.eracom.com.tw/EraNews/Home/Life/m/2026-12-20/2561350.html",
+      "source_identifier": "2561350",
+      "record_type": "news_index_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "報導2026-12-20；事件2026-12-18至19",
+      "summary": "搜尋索引記載南王少年祭，與原視218076同事件且內容相近；來源獨立性未證，不新增事件。",
+      "evidence_status": "search_index_only_direct_open_failed",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-21",
+      "related_source": "https://news.ipcf.org.tw/218076"
+    },
+    {
+      "id": "YT-lJ2S9bFUJ1A-NANWANG-NEWS-RELATED",
+      "category": "culture_yt",
+      "title": "原視午安報新聞 20261220",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=lJ2S9bFUJ1A",
+      "source_identifier": "lJ2S9bFUJ1A",
+      "record_type": "video_index_candidate",
+      "video_id": "lJ2S9bFUJ1A",
+      "canonical_url": "https://www.youtube.com/watch?v=lJ2S9bFUJ1A",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2026-12-20",
+      "published_at_source": "https://youtube.observe.tw/videos/lJ2S9bFUJ1A",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "南王少年祭"
+      ],
+      "playlist": null,
+      "related_institution_page": "https://news.ipcf.org.tw/218076",
+      "tribes": [],
+      "topic_tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "多則新聞節目，第三方索引描述含南王少年祭；同事件候選關聯，未核節目內時間碼及實際語別。",
+      "source_checked_on": "2026-12-21",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-21T04:59:08+08:00",
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": null,
+      "embeddable": null,
+      "availability": null,
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "待查",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "allowed_use": "source_index_only"
+    }
+  ],
+  "corrections": [
+    {
+      "record_id": "PYL-SOURCE-NTTU-JIANHE-GREETING-128302",
+      "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128302.php",
+      "finding": "第5、12項用相同警慎/保重形式，第25項另有相似表面形式，需獨立音文及形態分析；第16項明標南王，不計建和。第六輯第7章題名形式與第5項表面相近，但原章語別與詞素分界未確認，不推定同詞或語法規則。",
+      "evidence_status": "official_html_read",
+      "audio_observed": false,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "dedup": {
+    "scope": "根索引、R308原檔及7章題名、ISBN、新聞ID與video ID精確搜尋；非全庫掃描",
+    "prior_chapters": [
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      14,
+      15,
+      16,
+      17
+    ],
+    "new_chapters": [
+      1,
+      2,
+      3,
+      7,
+      11,
+      12,
+      13
+    ],
+    "existing_video_ids": [
+      "jvxS-t394BU",
+      "Q25IR0hqjAY",
+      "LR3NJspHqaI"
+    ],
+    "new_video_ids": [
+      "lJ2S9bFUJ1A"
+    ],
+    "new_event_count": 0
+  },
+  "open_questions": [
+    {
+      "id": "R309-Q1",
+      "question": "第7章與建和教材相似形式是否同源、語別、詞根及構詞界線？須原章合法取得與真人音文證據。"
+    },
+    {
+      "id": "R309-Q2",
+      "question": "第1–3章個案、11–13章歷史及權利議題之原始證據、時期、適用範圍及文化限制，分章核讀；不記受限程序與地點。"
+    }
+  ],
+  "research_scope": "只保存公開最小索引和原創短摘要，不改正式研究庫、不發布、不訓練。"
+}
