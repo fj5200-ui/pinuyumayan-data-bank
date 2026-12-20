@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "task": "unified_culture_research",
+  "research_date": "2026-12-20",
+  "batch_id": "R301",
+  "base_commit": "ba90e53b5454029576342a50a58c5954493e9d89",
+  "base_commit_scope": "本輪開始查得最近研究提交，非中央庫現行版本",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "id": "PYL-BIB-ALDRIDGE-2023-NUSA74-NOMINALIZATION",
+      "category": "language",
+      "title": "Diachronic development of the Nuclear Austronesian locative and patient applicatives",
+      "institution": "NUSA / Tokyo University of Foreign Studies; Academia Sinica (author PDF)",
+      "authors": [
+        "Edith Aldridge"
+      ],
+      "source_url": "https://doi.org/10.15026/0002000017",
+      "source_identifier": "10.15026/0002000017; NUSA 74:5–39",
+      "record_type": "linguistic_article_section",
+      "period": "2023",
+      "tribes": [],
+      "dialect": "南王與知本（原文 Nanwang / Katripul 分列）",
+      "context": "PYL05/06/07/09/20；名物化及關係子句，歷史重構與共時描述分離",
+      "summary": "作者比較南王受事關係子句的名物化與知本未來指向事件的重疊及 -en 形式、已完成事件的 in 中綴；並提出歷史語法重構。南王例句引 Teng 2008，知本例60引 Blust & Chen 2017，例61引 Teng 2018及其個人通訊，均不當作新獨立田野錄音。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "evidence_location": "中研院作者PDF印刷頁13例19–20、頁28例60–61；兩次截圖失敗",
+      "evidence_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/caf077a264511d12374e0093cddf3fbe.pdf",
+      "rights_notice": "NUSA英語官網稱全刊CC BY-NC-ND 3.0；日語官網文字稱2.1日本、連結卻指3.0。未核實本篇權利頁與第三方例句權利，暫不指定精確版本或使用標章。",
+      "rights_sources": [
+        "https://www.aa.tufs.ac.jp/en/publications/periodicals/nusa/",
+        "https://www.aa.tufs.ac.jp/publications/periodicals/nusa/"
+      ],
+      "notes": "DOI與機構典藏入口本輪開啟失敗；以作者機構PDF文字核對，不目視、不聽辨。學術重構屬作者分析，不等於現行四語別規範。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "id": "H-IHC-720-LU-2024-PUYUMA-LAND-HOUSE",
+      "category": "history",
+      "title": "當代部落的「空間重置」意義：對於「卑南社」遷社歷史的再思考",
+      "institution": "原住民族委員會／原住民族文獻",
+      "authors": [
+        "陸浩宇"
+      ],
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/720",
+      "source_identifier": "ihc:720; 第58期",
+      "record_type": "historical_research_article",
+      "period": "2024-04",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "context": "家戶土地、遷社歷史及日治時期土地制度變遷",
+      "summary": "作者從土地整理、部落領導家系、女性家戶土地管理及合作組織等面向重新解釋普悠瑪遷社，並指出組織運作與經濟成效仍需史料補證。另述既有研究對遷移次數有不同判讀。",
+      "evidence_status": "source_text_read_selected_sections",
+      "evidence_location": "原始期刊網頁前言、第二節開頭及第五節結論；未逐一核對引述原始檔案",
+      "notes": "保留作者分析與原始史料的區別，不推廣全族，不保存敏感地景與家戶個資，不據文獻直接劃定傳統領域。文章個別授權未確認。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "id": "H-NMP-ISBN9789860200041-HOUSE-PLANTS",
+      "category": "history",
+      "title": "卑南族的家與植物(人文篇/植物篇)",
+      "institution": "國立臺灣史前文化博物館（出版）；國家網路書店（書目）",
+      "authors": [
+        "李麗雲",
+        "林佳靜",
+        "陳文德",
+        "鄭漢文"
+      ],
+      "source_url": "https://www.govbooks.com.tw/books/75212",
+      "source_identifier": "ISBN 9789860200041; GPN 1009802294",
+      "record_type": "bibliographic_candidate",
+      "period": "2009-11",
+      "tribes": [],
+      "dialect": null,
+      "context": "家屋、親屬及民族植物；R241原始書目追索",
+      "summary": "館方出版書目含家之社會關係、傳統家屋建造及民族植物等主題，提供既有陳文德家屋研究的原出版物追索線索。",
+      "evidence_status": "bibliographic_description_read",
+      "evidence_location": "官方出版通路書目、出版年月、ISBN、GPN及簡介，未取得書籍全文",
+      "notes": "既有R241提出追索需求；PYL-RUMA-CHEN-HOUSE可能為同一收錄章節，須核對版本及頁碼，不計為獨立田野。個別權利未確認。"
+    },
+    {
+      "source_checked_on": "2026-12-20",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "id": "YT-LR3NJspHqaI",
+      "category": "culture_youtube",
+      "title": "【族語新聞－卑南族語】20261220｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=LR3NJspHqaI",
+      "source_identifier": "LR3NJspHqaI",
+      "record_type": "video_index",
+      "period": "2026-12-20",
+      "tribes": [],
+      "dialect": null,
+      "context": "族語新聞；節目索引",
+      "summary": "原視發布的2026年12月20日卑南族語新聞節目，公開索引及Z1 oEmbed中繼資料相符；本輪未辨讀內容，不據標題判定具體語別、部落或祭儀事件。",
+      "video_id": "LR3NJspHqaI",
+      "canonical_url": "https://www.youtube.com/watch?v=LR3NJspHqaI",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_date": "2026-12-20",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族語新聞",
+        "2026-12-20"
+      ],
+      "playlist_id": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "evidence_status": "direct_metadata_oembed",
+      "evidence_location": "公開搜尋與Z1 2026-12-20 21:01:10 +08:00中繼資料",
+      "notes": "未取得YouTube Data API個別授權與嵌入值，未確認音訊來源及第三方權利。僅存來源索引，未下載串流。"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    {
+      "question_id": "R301-Q01",
+      "related_record_ids": [
+        "PYL-BIB-ALDRIDGE-2023-NUSA74-NOMINALIZATION",
+        "PYL-BIB-TENG-2008-RELATIVE-5-6-2-4"
+      ],
+      "required_verification": "追溯知本例60–61的原始文獻與版本，分清共時名物化及歷史重構；再尋建和、西群獨立材料；NUSA各語言版權說明不一致，核實單篇精確授權及引用例句權利。",
+      "review_status": "unresolved"
+    },
+    {
+      "question_id": "R301-Q02",
+      "related_record_ids": [
+        "H-IHC-720-LU-2024-PUYUMA-LAND-HOUSE",
+        "H-NMP-ISBN9789860200041-HOUSE-PLANTS",
+        "PYL-RUMA-CHEN-HOUSE"
+      ],
+      "required_verification": "合法追索原始出版物、史料及同源版本，區分家戶土地管理、繼承及行政制度變遷，限制於有明確部落時期證據，不由土地管理推論母系制度或精確傳統領域。",
+      "review_status": "unresolved"
+    }
+  ],
+  "deduplication": {
+    "method": "根索引回讀及精確識別碼、題名、DOI、ISBN、Video ID GitHub搜尋；非全庫逐檔掃描",
+    "existing_sources": [
+      "G021071975140",
+      "dacm201401_sr08",
+      "VL36pnk6oA4",
+      "news.ipcf.org.tw/218076"
+    ],
+    "root_update": false,
+    "book_relationship": "2009書名已在R241待查提及，新增的是正式ISBN/GPN書目候選，非新獨立文化主張"
+  },
+  "research_scope": "僅研究索引；四維證據原則，全部待族人與權利審核。無原文、媒體、敏感位置、個資；不改正式庫、不部署。"
+}
