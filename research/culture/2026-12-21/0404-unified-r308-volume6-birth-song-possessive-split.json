@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R308",
+  "base_commit": "1d0a386209ae122c8273e4d53985b2a7a167f83c",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "id": "H-BIB-ISBN9786269777921-CH06",
+      "category": "history",
+      "title": "桌遊如何融入Pinuyumayan 文化教育的觀察分析：以知本國中行動研習為案例",
+      "authors": [
+        "丁鈺",
+        "林和君"
+      ],
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.elephantwhite.com.tw/product-detail/1601/",
+        "https://www.kingstone.com.tw/basic/2025360122108/"
+      ],
+      "source_identifier": "ISBN 9786269777921:chapter 6",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026-01 國圖出版年月；2023-09 研討會",
+      "context": "文化教育；研究場域知本國中，不等於部落或語別",
+      "summary": "研究題名確認以學校行動研習為個案；待核桌遊內容、研究方法、成效及素材權利。",
+      "chapter_pages": null,
+      "evidence_status": "national_library_and_distributor_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "無原章頁碼、原始音文或個別授權，不外推研究結論。"
+    },
+    {
+      "id": "S-BIB-ISBN9786269777921-CH08",
+      "category": "songs",
+      "title": "marsaur dra puwanan 嬰兒出生慶賀古謠詩詞分析",
+      "authors": [
+        "陳美齡",
+        "鄭玉嬌"
+      ],
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.elephantwhite.com.tw/product-detail/1601/",
+        "https://www.kingstone.com.tw/basic/2025360122108/"
+      ],
+      "source_identifier": "ISBN 9786269777921:chapter 8",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026-01 國圖出版年月；2023-09 研討會",
+      "context": "出生祝賀歌謠；部落、語別及歌謠版本待核",
+      "summary": "目次載出生祝賀古謠分析。與南王M0000398僅建立主題關聯，未證實同曲、同語別或同錄音。",
+      "chapter_pages": null,
+      "evidence_status": "national_library_and_distributor_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "無原章頁碼、原始音文或個別授權，不外推研究結論。"
+    },
+    {
+      "id": "H-BIB-ISBN9786269777921-CH10",
+      "category": "history",
+      "title": "卑南女王與她的夫婿：清末臺東平原周邊的政治影響",
+      "authors": [
+        "傅鳳琴"
+      ],
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.elephantwhite.com.tw/product-detail/1601/",
+        "https://www.kingstone.com.tw/basic/2025360122108/"
+      ],
+      "source_identifier": "ISBN 9786269777921:chapter 10",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026-01 國圖出版年月；2023-09 研討會",
+      "context": "清末歷史與地方政治",
+      "summary": "目次列清末地方政治研究，原章及所據歷史檔案尚未取得，不將題名當作已證立的制度事實。",
+      "chapter_pages": null,
+      "evidence_status": "national_library_and_distributor_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "無原章頁碼、原始音文或個別授權，不外推研究結論。"
+    },
+    {
+      "id": "R-BIB-ISBN9786269777921-CH16",
+      "category": "rituals",
+      "title": "巴布麓大獵祭事件的回顧與展望",
+      "authors": [
+        "王勁之",
+        "賴俊兆",
+        "潘調志"
+      ],
+      "institution": "臺東縣卑南族研究發展學會",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1141020%2A0271&TB_iframe=true&height=480&width=780",
+      "evidence_urls": [
+        "https://www.elephantwhite.com.tw/product-detail/1601/",
+        "https://www.kingstone.com.tw/basic/2025360122108/"
+      ],
+      "source_identifier": "ISBN 9786269777921:chapter 16",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "巴布麓"
+      ],
+      "dialect": null,
+      "period": "2026-01 國圖出版年月；2023-09 研討會",
+      "context": "祭儀歷史與當代變遷",
+      "summary": "目次確認巴布麓大獵祭研究；待原章釐清事件、時期及文化限制，不作2026年度活動公告。",
+      "chapter_pages": null,
+      "evidence_status": "national_library_and_distributor_contents_read_chapter_not_obtained",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同書目次）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "無原章頁碼、原始音文或個別授權，不外推研究結論。"
+    }
+  ],
+  "corrections": [
+    {
+      "record_id": "L-JIANG-2023-PERSON-MARKERS",
+      "related_record_ids": [
+        "PYL-JIANG-2023-P23"
+      ],
+      "source_identifier": "520145026719813",
+      "source_url": "https://ccj.pku.edu.cn/Article/DownLoad?id=520145026719813&type=ArticleFile",
+      "pages": "印刷頁35–36，§3.3、例38–42；頁37–38 §3.4 歷史推論",
+      "dialect": null,
+      "local_variety": "利嘉",
+      "tribes": [
+        "利嘉"
+      ],
+      "evidence_status": "original_pdf_text_read_screenshots_failed",
+      "finding": "作者在利嘉樣本中區分只接受前置領屬、只接受後置領屬、兩者可見三類名詞；例38–40 分別含一般名詞、部分年長血親詞與部分姻親/同儕/較年幼親屬詞。例41展示雙層領屬的四種前後置組合。歷史演變順序為作者推論，非直接歷史實證。保留文獻轉寫及說話者接受度，不當作全西群規則或現行正字。",
+      "evidence_dimensions": {
+        "structure": "單筆來源",
+        "acquisition": "PDF指定內文，未目視圖版",
+        "claim": "研究記載；歷時分析另標推論",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "audio_observed": false,
+      "notes": "不保存完整例句或田野原文；既有R11、R28、R149、R150同源，不增計獨立來源。"
+    }
+  ],
+  "related_sources": [
+    {
+      "id": "S-TMI-M0000398",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/9e8e2c117c4b30905adc190b9abe3e43",
+      "finding": "館錄南王採集、1994出版、生活歌謠分類；僅與第8章題名主題相近，未核同曲或同版本。",
+      "media_license": null
+    },
+    {
+      "id": "R-BOCH-20121226000005",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20121226000005&indexCode=BOCH_CountryCulture_51",
+      "text_license": "OGDL 1.0",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "finding": "原頁引用資訊分列文字與數位物件；僅權利複核，非新增資產。"
+    }
+  ],
+  "dedup": {
+    "scope": "根索引、ISBN命中檔案及四章精確題名GitHub搜尋；非全庫逐檔掃描",
+    "prior_chapters": [
+      4,
+      5,
+      9,
+      14,
+      15,
+      17
+    ],
+    "new_chapters": [
+      6,
+      8,
+      10,
+      16
+    ],
+    "remaining_chapters": [
+      1,
+      2,
+      3,
+      7,
+      11,
+      12,
+      13
+    ],
+    "existing_video_ids": [
+      "UZj4KpNYT04",
+      "Dbx-_QP6swQ"
+    ],
+    "video_recheck": {
+      "source": "YouTube公開搜尋索引",
+      "metadata_access": "search_index_only",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "embeddable": null,
+      "new_ids": []
+    },
+    "source_context": "兩份目次為同一本書，非獨立田野證據。"
+  },
+  "open_questions": [
+    {
+      "id": "R308-Q1",
+      "question": "取得利嘉§3.3之合法音文或獨立研究，逐詞檢驗領屬形式與親屬名詞類別、雙層領屬及拒絕例；比較泰安與其他地方變體，不自動延伸全西群。"
+    },
+    {
+      "id": "R308-Q2",
+      "question": "合法取得第8章原文，確認歌謠部落、語別、採錄/演唱者、年代、與M0000398是否同曲以及個別文字/錄音權利；第16章查事件年份及公開界線，不將歷史紀錄作2026公告。"
+    }
+  ],
+  "research_scope": "僅公開最小書目索引與原創短摘要；不動正式研究庫、不發布、不訓練、不下載串流、不重製TTS。"
+}
