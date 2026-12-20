@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R305",
+  "base_commit": "3385e96043758063ec4364645e86d9ab06f27e8c",
+  "base_commit_scope": "本輪提交前實查最新commit",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "indigenous_term": null,
+      "id": "PYL-BIB-TSUCHIDA-1980-TAMALAKAW-ACD",
+      "category": "language",
+      "title": "Puyuma (Tamalakaw dialect) vocabulary",
+      "institution": "Austronesian Comparative Dictionary Online（書目索引）；原出版者 Kadokawa",
+      "authors": [
+        "Shigeru Tsuchida（土田滋）"
+      ],
+      "source_url": "https://acd.clld.org/sources/tsuchida1980",
+      "source_identifier": "tsuchida1980; language 18964",
+      "record_type": "historical_bibliographic_index",
+      "tribes": [],
+      "dialect": "Tamalakaw（文獻地方變體標籤）",
+      "period": "1980",
+      "context": "地方語言研究史；不代表整個西群",
+      "summary": "ACD 原始書目頁及地方變體索引互相連結，列土田滋1980詞彙研究，收於黑潮相關合輯183–307頁。地方變體索引的詞表未在本次文字取得結果中呈現，不計取得詞數。",
+      "evidence_urls": [
+        "https://acd.clld.org/languages/18964"
+      ],
+      "evidence_status": "bibliographic_catalog_pages_read_original_not_obtained",
+      "notes": "兩頁同屬ACD且引用同一1980原文，不能計作獨立田野。ACD頁尾明示資料庫CC BY 4.0；原書、個別第三方材料及文化權利未清，未下載詞表或原音，未將地方變體座標保存。",
+      "source_index_license": {
+        "scope": "ACD網站資料庫明示標章，不外推原出版物",
+        "license": "CC BY 4.0",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+        "attribution": "Blust, Robert & Trussel, Stephen & Smith, Alexander D. & Forkel, Robert (eds.)"
+      },
+      "evidence_dimensions": {
+        "structure": "多筆同源",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "indigenous_term": null,
+      "id": "H-NDLTD-089NTNU0205002-CHANG-2001-URBAN-EDUCATION",
+      "category": "history",
+      "title": "都市原住民文化傳承的教育人類學探討--看一位卑南族婦女的生命經驗",
+      "institution": "國立臺灣師範大學社會教育研究所；國家圖書館",
+      "authors": [
+        "張雯"
+      ],
+      "source_url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22089NTNU0205002%22.&searchmode=basic",
+      "source_identifier": "089NTNU0205002",
+      "record_type": "thesis_abstract",
+      "tribes": [],
+      "dialect": null,
+      "period": "2001（國圖出版年；學年度89）",
+      "context": "都市家庭教育與文化傳承個案",
+      "summary": "國圖作者摘要記載以一位移居都市的卑南族婦女生命經驗為核心，運用深入訪談與參與觀察研究家庭教養、文化認同和返鄉參與。與都市社團研究的分析單位不同，不能推定所有都市家戶。",
+      "evidence_status": "author_abstract_and_bibliographic_page_read_fulltext_not_obtained",
+      "notes": "140頁為書目所載，未取得全文。未保留受訪者姓名、家戶資料或個人田野內容；摘要的母系分類是作者背景說法，不成全族制度證據。個別著作權及研究同意範圍待查。",
+      "evidence_dimensions": {
+        "structure": "單筆",
+        "acquisition": "原文實讀（僅作者摘要）",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "indigenous_term": null,
+      "id": "H-NTU-NTUEJ00008196-CHEN-2003-ETHNIC-HISTORY",
+      "category": "history",
+      "title": "民族誌與歷史研究的對話：以「卑南族」形成與發展的探討為例",
+      "institution": "臺大文史哲學報",
+      "authors": [
+        "陳文德"
+      ],
+      "source_url": "https://ejournal.press.ntu.edu.tw/index.php?act=Article%2Fview%2F8196",
+      "source_identifier": "NTUEJ00008196; A03042193",
+      "record_type": "journal_abstract_index",
+      "tribes": [
+        "知本",
+        "南王",
+        "初鹿"
+      ],
+      "dialect": null,
+      "period": "2003-11",
+      "context": "歷史人類學及三聚落比較",
+      "summary": "官方期刊搜尋索引作者摘要以知本、南王、初鹿三聚落為研究範圍，結合民族誌與歷史資料，重視聚落自身差異與外部歷史力量的互動。是研究者的分析，不等同當代部落共同核定。",
+      "evidence_urls": [
+        "https://ejournal.press.ntu.edu.tw/index.php?act=Browse%2Fissue%2FJ17_0_59"
+      ],
+      "evidence_status": "official_abstract_search_index_read_direct_open_failed",
+      "notes": "第59期143–175頁；來源索引標全文公開，直接開啟失敗，未取得全文及個別再利用權。與陳文德2020研究合輯存在同作者研究鏈，是否重收此文待目次核對，不重複計獨立田野。",
+      "evidence_dimensions": {
+        "structure": "單筆",
+        "acquisition": "目錄後設（官方摘要索引）",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "indigenous_term": null,
+      "id": "YT-MdqsyVkCjt0-URBAN-PUYUMA",
+      "category": "culture_youtube",
+      "title": "20250923卑南原青文化傳承新模式 豐潮系列活動鳳山登場",
+      "institution": "佛光山人間衛視",
+      "source_url": "https://www.youtube.com/watch?v=MdqsyVkCjt0",
+      "source_identifier": "MdqsyVkCjt0",
+      "record_type": "youtube_search_metadata_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2025-09-22（搜尋索引上傳日期）",
+      "context": "都市文化傳承活動；與R304高雄豐潮活動同系列候選，具體事件關係待核",
+      "summary": "公開搜尋索引的題名及頻道描述提及高雄卑南族跨世代文化活動。題名日期2025-09-23與索引發布日2025-09-22不同，均保留，不推定活動日或內容已驗證。",
+      "video_id": "MdqsyVkCjt0",
+      "canonical_url": "https://www.youtube.com/watch?v=MdqsyVkCjt0",
+      "channel_name": "佛光山人間衛視",
+      "channel_id": null,
+      "channel_url": null,
+      "published_at": "2025-09-22",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "都市",
+        "文化傳承",
+        "同鄉會",
+        "高雄"
+      ],
+      "playlist": null,
+      "related_source_url": "https://news.ipcf.org.tw/182230",
+      "metadata_access": true,
+      "metadata_source": "web_search_index_only",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamp": null,
+      "evidence_status": "search_metadata_candidate_direct_open_failed",
+      "notes": "YouTube直接開啟失敗；Z1 I/O PSI some/full avg10=33.76/32.22%，本輪不啟動中繼資料或播放工具。API授權、頻道識別碼、時長、嵌入及個別權利未核，非獨立文化事件證據。",
+      "evidence_dimensions": {
+        "structure": "單筆",
+        "acquisition": "目錄後設（搜尋索引）",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    }
+  ],
+  "rechecks": [
+    {
+      "source_url": "https://tw-labook.pages.dev/ntu/p/%E5%AE%8B%E9%BA%97%E6%A2%85/",
+      "summary": "以兩件2026建和論文中文、英文精確題名與NTU網域搜尋，仍只有第三方原候選，未取得原始書目；不重複建檔。"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "R305-Q1",
+      "question": "合法取得土田滋1980原刊，核地方變體及實際詞彙、語法與原音，區分ACD後設資料授權與原出版物權利；不套用全西群。"
+    },
+    {
+      "id": "R305-Q2",
+      "question": "比較1996都市社團、2001家庭教育個案與2025公開文化活動三種研究單位；陳文德2003三聚落研究與2020合輯先辨同作者重收，再評估原鄉和都市的歷史差異，不能以個案推全族或推定歷史連續性。"
+    }
+  ],
+  "corrections": [],
+  "deduplication": {
+    "method": "根索引278筆＋GitHub精確ID/題名/作者/來源搜尋；非全庫逐檔",
+    "no_matches": [
+      "tsuchida1980",
+      "Tsuchida 1980",
+      "土田滋",
+      "18964",
+      "089NTNU0205002",
+      "張雯",
+      "NTUEJ00008196",
+      "A03042193",
+      "民族誌與歷史研究的對話",
+      "MdqsyVkCjt0"
+    ],
+    "existing": [
+      "YT-UdZYYnMZBZs",
+      "YT-nikYWi_uJeo",
+      "YT-9cv2nuj5mKU-URBAN-PUYUMA",
+      "PYL-MOE-TSMhiResource-002630",
+      "L-KLOKAH-2137",
+      "PYL-SOURCE-NTTU-JIANHE-GREETING-128302"
+    ]
+  },
+  "research_scope": "公開最小索引及原創摘要；無原始媒體、原文、敏感資料或正式庫/產品寫入。",
+  "limitations": [
+    "兩主機I/O壓力過高，S3媒體鎖持有；僅做狀態/檔案可讀核對，未讀音訊本體、未重掃或重跑ASR",
+    "影音搜尋索引非YouTube API或實播驗證",
+    "新祭期搜尋未見足夠新增證據；既有南王報導不重複入庫",
+    "E05尚未見新送審Issue或留言；維持NO-GO"
+  ]
+}
