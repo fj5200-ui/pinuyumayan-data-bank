@@ -1,0 +1,9 @@
+PASS #01 OLD v31: permission error silently skipped (defect reproduced)
+PASS #02 NEW v32: existing-table read failure aborts
+PASS #03 NEW v32: both tables verified-missing -> empty + disclosed
+PASS #04 NEW v32: v3 missing only -> v2 data loaded
+PASS #05 NEW v32: empty existing table is not an error
+PASS #06 NEW v32: existence probe failure aborts
+PASS #07 NEW v32: both tables merged
+
+==== E04 staging-read unit contrast: 7 checks, 0 failures ====
