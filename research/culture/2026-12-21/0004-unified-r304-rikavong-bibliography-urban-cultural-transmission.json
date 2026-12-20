@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R304",
+  "base_commit": "66c8e9e259edab7eaf5f2ef04f78fd383b91d093",
+  "base_commit_scope": "R303固定研究基準，非宣稱main tip",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "id": "PYL-BIB-SUENARI-1969-RIKAVONG-27",
+      "category": "language",
+      "title": "A Preliminary Report on Puyuma Language (Rikavong Dialect)",
+      "institution": "中央研究院民族學研究所集刊",
+      "authors": [
+        "Michio Suenari（末成道男）"
+      ],
+      "source_url": "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22SA10000044932%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search",
+      "source_identifier": "Bulletin of Institute of Ethnology 27 (1969): 141–164",
+      "record_type": "historical_bibliographic_candidate",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": "Rikavong（原文地方變體標籤）",
+      "period": "1969",
+      "context": "地方音韻及詞彙研究史；不代表全西群",
+      "summary": "國圖引文索引及李台元2013論文印刷頁52引述此利嘉語言調查。李文稱採集約2000詞，鄧芳青2008語法書文獻回顧則記該文提供500基本詞項；採集數與刊載數可能不同，不視為已解決差異。丁邦新1978另引頁141–163，與141–164書目有出入，需原刊核對。",
+      "evidence_status": "bibliographic_and_secondary_text_read_original_not_obtained",
+      "evidence_urls": [
+        "https://www.ntl.edu.tw/public/ntl/4216/%E6%9D%8E%E5%8F%B0%E5%85%83%E5%85%A8%E6%96%87.pdf#page=70",
+        "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=26",
+        "https://www11.ihp.sinica.edu.tw/storage/w2_file/3696sYgwXXB.pdf#page=4"
+      ],
+      "notes": "二手文獻文字可讀，李文截圖及ANU直接開啟失敗；未取得1969原刊、原音或逐詞清冊。不得將2000或500計為本庫已取得詞數。",
+      "evidence_dimensions": {
+        "structure": "多筆同源（均指同一1969原始研究）",
+        "acquisition": "混合（書目及二手文字）",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": "All Rights Reserved（原視網站頁尾；個別權利待查）",
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "id": "H-TITV-182230-URBAN-PUYUMA-2025",
+      "category": "history",
+      "title": "高雄TAKAO豐潮活動 卑南原青重現經典展演",
+      "institution": "原住民族電視台",
+      "source_url": "https://news.ipcf.org.tw/182230",
+      "source_identifier": "TITV:182230",
+      "record_type": "public_news_text",
+      "tribes": [],
+      "dialect": null,
+      "period": "2025-09-29（報導日期）",
+      "context": "都市非親屬性社群及世代傳承",
+      "summary": "原視報導高雄卑南文化節青年重新呈現前輩展演內容，並利用同鄉會歷史回憶與文化體驗傳遞移居經驗；市府2025-09-22公告索引另記普優瑪同鄉會1990年成立。活動史、團體成立史與原鄉祭儀分開。",
+      "evidence_status": "source_text_read_with_secondary_government_index",
+      "evidence_urls": [
+        "https://coia.kcg.gov.tw/web_tw/news_detail.php?appId=Other&id=7137&n=news"
+      ],
+      "notes": "原視正文及All Rights Reserved頁尾已讀，text_license僅記原網站權利標示，個別再利用待查。市府搜尋索引可讀但直接開啟失敗，1990年是公告所述，未核社團登記原件；不推定族人原鄉部落或語別。與R303林志興1996研究是不同時期材料，不能證成35年間連續組織運作。",
+      "evidence_dimensions": {
+        "structure": "多筆同源（同一2025活動報導群）",
+        "acquisition": "混合（原視正文＋市府搜尋索引）",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "cultural_review_status": "待族人審核",
+      "id": "YT-9cv2nuj5mKU-URBAN-PUYUMA",
+      "category": "culture_youtube",
+      "title": "高雄TAKAO豐潮活動 卑南原青重現經典展演｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=9cv2nuj5mKU",
+      "source_identifier": "9cv2nuj5mKU",
+      "record_type": "youtube_metadata_index",
+      "tribes": [],
+      "dialect": null,
+      "period": "2025-09-28（搜尋索引發布日期）",
+      "context": "與原視182230同事件候選；非獨立田野",
+      "summary": "新聞影片公開索引描述高雄卑南族青年文化展演。Z1中繼資料驗證HTTP 200，題名與頻道一致；未播放或聽辨。",
+      "evidence_status": "metadata_oembed_verified_no_playback",
+      "video_id": "9cv2nuj5mKU",
+      "canonical_url": "https://www.youtube.com/watch?v=9cv2nuj5mKU",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_at": "2025-09-28",
+      "duration": null,
+      "discovery_keywords": [
+        "高雄",
+        "卑南族",
+        "文化節",
+        "TAKAO"
+      ],
+      "playlist": null,
+      "related_source_url": "https://news.ipcf.org.tw/182230",
+      "checked_at": "2026-12-21T00:02:30.138766+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamp": null,
+      "notes": "未取得YouTube Data API status.license/status.embeddable及個別媒體授權；原視文字報導2025-09-29與影片發布日期不同，非不同事件證明。不推定演唱語別、部落或文化許可。",
+      "evidence_dimensions": {
+        "structure": "單筆（與原視文字同事件候選）",
+        "acquisition": "目錄後設",
+        "claim": "記載",
+        "review": "待族人審核"
+      }
+    }
+  ],
+  "rechecks": [
+    {
+      "record_id": "S-NCL-104NTNU5248010",
+      "source_url": "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22104NTNU5248010%22.&searchmode=basic",
+      "summary": "根索引已收錄2016下賓朗博士論文；原摘要及目次再次可讀。既有聖詠與俗唱分類及異寫問題未升級，未取全文或錄音。"
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "R304-Q1",
+      "question": "核1969 Suenari原刊末頁、實際刊載詞項數與採集母體；分離500基本詞與2000採集詞的二手說法，不補造詞表。另有兩件2026建和研究題名（指示詞、參考焦點論元結構）僅見第三方目錄，待NTU/NCL原始書目證實後才建檔。",
+      "candidate_url": "https://tw-labook.pages.dev/ntu/p/%E5%AE%8B%E9%BA%97%E6%A2%85/"
+    },
+    {
+      "id": "R304-Q2",
+      "question": "1996都市社團研究與2025公開活動之間的組織變遷、世代參與、家族與非親屬互助如何比較？須取得合法原始文獻與公開組織史，不以現代活動逆推歷史連續性。"
+    }
+  ],
+  "corrections": [],
+  "deduplication": {
+    "method": "根索引278筆、GitHub精確ID、題名及關鍵詞搜尋，非全庫逐檔掃描",
+    "no_matches": [
+      "182230",
+      "9cv2nuj5mKU",
+      "Suenari",
+      "Rikavong",
+      "TAKAO豐潮",
+      "普優瑪同鄉會"
+    ],
+    "existing": [
+      "S-NCL-104NTNU5248010",
+      "PYL-MOE-TSMhiResource-002630"
+    ],
+    "video_existing": [
+      "nikYWi_uJeo",
+      "Bf_-bLmaQU4"
+    ]
+  },
+  "research_scope": "公開索引與短摘要；無原始媒體、原文或正式庫/產品寫入。"
+}
