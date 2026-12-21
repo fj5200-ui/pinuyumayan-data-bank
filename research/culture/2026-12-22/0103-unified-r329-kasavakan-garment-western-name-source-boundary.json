@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R329",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "id": "C-NMP-19920500123",
+      "category": "clothing",
+      "title": "男裙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjA1MDAxMjM&SYSUID=16",
+      "source_identifier": "19920500123",
+      "record_type": "museum_object",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "館方標示建和地區，穿戴資格及場合待查",
+      "summary": "館方描述紅白五片相接、下緣緞帶和多色流蘇、上端左右繫帶，棉與羊毛。為不同於南王成年男子雙片後敞褲的館藏構造證據；尚未目視實物或實穿，不推定年齡階級及穿法。",
+      "evidence_status": "catalog_text_read_image_links_failed",
+      "text_license": null,
+      "media_license": "CC BY-NC（兩張館藏圖各有標示，版本未確認）",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "館號和編碼、男裙關鍵詞及根索引去重未見精確匹配，仍待全庫核查。圖片原頁列兩張；兩個圖像連結存取失敗，僅核對標章圖，未下載原始物件圖。不得用此件變更南王苦行青年服飾規則。"
+    }
+  ],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "record_id": "language-ilrdf-2021-orthography-consensus-p41",
+      "source_url": "https://www.ilrdf.org.tw/basic/?code=node142&func=node&join=142&mode=download&path=MTA55bm05bqm56K66KqN5peP6Kqe5pu45a%282Br57O757Wx5L%282Bu6KiC5YWx6K2Y6KiI55Wr5oiQ5p6c5aCx5ZGK5pu4XzIyMDQxODA0NTU1Mw%283D%283D.pdf#page=17",
+      "source_identifier": "109年度原住民族語言書寫系統修訂共識成果報告書，印刷頁17、70、73",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "primary_report_text_read_screenshots_failed",
+      "summary": "原語會109年度報告第70頁直接記載初鹿語別更名西群，第73頁列南王lr改ll、其他三語別lr改lh為當時建議。R132所述110年後續共識與2024核定版不可被此歷史提案覆蓋。",
+      "notes": "頁17及70截圖失敗；只核讀文字層，未驗原頁。不自動正字轉換、不推定初鹿部落改名。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "record_id": "R-BEINAN-20261221-YEAREND-NOTICE-INDEX",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=32&id=11731&race=0&search=&writer=",
+      "source_identifier": "事典11731；R328公所公告六列",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "secondary_community_list_crosscheck",
+      "summary": "事典列阿里擺、龍過脈、大巴六九、利嘉、下賓朗、初鹿皆為八社十部落之一，與R328公告六個名稱吻合，屬部落名單關聯證據，不是個別參與者族籍或實際演唱語別證據。其餘四部落為臺東市南王、巴布麓、知本卡大地布、建和，不由卑南鄉公告推定日程。",
+      "notes": "本輪公所搜尋仍可查，原頁直接讀取失敗；未重取附表，沿用R328歷史目視收據，不宣稱當輪附表無變。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "record_id": "H-TCMB-272056",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272363&indexCode=Culture_Object",
+      "source_identifier": "272363（與272056同名不同數位物件）",
+      "dialect": null,
+      "tribes": [
+        "阿里擺"
+      ],
+      "text_license": "CC0（272363描述）",
+      "media_license": "CC BY-NC 3.0 TW +（272363數位物件）",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "text_license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "描述劉莒安；數位物件吳光婷、陳羿如；國立臺東生活美學館",
+      "evidence_status": "original_citation_fields_read",
+      "summary": "直接核對272363兩個引用欄，描述文字為CC0，數位物件為CC BY-NC 3.0 TW及其後版本；不可繼承272056的媒體CC0。R159既知關聯，本輪為權利補證而非新增物件。",
+      "notes": "不覆寫272056原值，兩館藏同作者描述不計為獨立互證；不保存原圖。"
+    }
+  ],
+  "media_checks": [
+    {
+      "video_id": "OIaj13H4pLk",
+      "canonical_url": "https://www.youtube.com/watch?v=OIaj13H4pLk",
+      "existing_record_id": "R-TITV-OIaj13H4pLk",
+      "channel_name": "原住民族文化事業基金會",
+      "published_at": "2017-12-25",
+      "title_date": "2017-12-26",
+      "source_checked_on": "2026-12-22",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "metadata_access": false,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "Z1重新檢查 I/O PSI 2.14%，守衛阻止工具啟動。搜尋索引僅作歷史報導；標題日期和索引發布日期分開，非今年祭儀日程。"
+    },
+    {
+      "video_id": "pHCOXm70fCw",
+      "canonical_url": "https://www.youtube.com/watch?v=pHCOXm70fCw",
+      "existing_record_id": "S-CNA-320593-KEMAY-MV",
+      "published_at": "2021-09-26",
+      "source_checked_on": "2026-12-22",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "metadata_access": false,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "發布說明的原曲授權僅限該製作案，不等於研究方再利用授權。既有紀錄，不重複入庫。"
+    }
+  ],
+  "dedup": {
+    "method": "根索引278筆及館號、編碼、題名、Video ID精確搜尋；回讀R328/R44/R132/R159/R57及既有歌謠研究，非全庫逐檔掃描",
+    "new_record_count": 1,
+    "correction_count": 3,
+    "existing_video_count": 2
+  },
+  "open_questions": [
+    "建和男裙實物正背面及實穿、穿著資格、圖像授權精確版本。",
+    "109年原報告原頁及110至2024規範關係。",
+    "臺東市四部落新年度確切公告與文化限制。",
+    "S3工作鎖持有中，真人音文未執行。"
+  ],
+  "scope": "僅公開來源最小索引及原創摘要，未寫正式庫、未修改根索引、未發布、未授予訓練權。"
+}
