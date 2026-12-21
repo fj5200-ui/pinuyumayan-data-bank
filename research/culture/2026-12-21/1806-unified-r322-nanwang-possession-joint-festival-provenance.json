@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R322",
+  "base_commit": "5bd04271bdd2c6b043db03a487b75be165852472",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-X5CROKgjFbM",
+      "category": "history",
+      "title": "回顧31年 ~ musaura ta 卑南族聯合年聚 2020-11-01 Pinuyumayan IPCF-TITV 原文會 原視族語新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=X5CROKgjFbM",
+      "source_identifier": "X5CROKgjFbM",
+      "record_type": "youtube_video_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2020-11-01發布；2020-01-28活動（發布描述）",
+      "context": "跨部落聯合年聚歷史回顧；主辦部落非全部參與者歸屬",
+      "summary": "發布描述引述文化工作者，區分1982年聯歡前身、1984年非全族活動及1989年首屆正式聯合年祭。歷史口述與原始會議紀錄分開；不直接裁定兩年制始年。",
+      "evidence_status": "public_description_and_direct_metadata_not_played",
+      "video_id": "X5CROKgjFbM",
+      "canonical_url": "https://www.youtube.com/watch?v=X5CROKgjFbM",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2020-11-01",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "聯合年祭",
+        "聯合年聚",
+        "1982",
+        "1989"
+      ],
+      "playlist_id": null,
+      "original_institution_page": null,
+      "checked_at": "2026-12-21T18:05:50.415939+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "原住民族文化事業基金會（發布者）",
+      "third_party_rights": "pending",
+      "community_permission": "pending",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "notes": "公開影片描述非實際聽辨；未取得個別影片授權或API status。1984事件屬受訪者回憶，尚待原始史料。"
+    }
+  ],
+  "corrections": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "record_id": "PYL-TENG2008-P62-63-POSSESSOR-FUNCTIONS",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+      "source_identifier": "ISBN 9780858835870; pp.95–97 §5.3.1–5.3.2; Table 5.1",
+      "dialect": "南王",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "南王材料中一般領屬若由名詞片語表達，通常有前置人稱標記及後置旁格領有者；雙方均不定指時可僅用後者。特殊不可分領屬形式僅見部分較長一輩親屬詞，無第一人稱複數專用形式。作者另轉引Tsuchida 1995的Tamalakaw材料；不可外推南王或西群。",
+      "evidence_status": "original_pdf_text_read_screenshot_failed",
+      "notes": "已讀印刷頁95–97文字；未目視表格、未聽辨；不保存原例句或完整代詞表。2008版版權頁標Pacific Linguistics，未獲再利用授權。與R29同一本書，計補證不計獨立文獻。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "record_id": "H-2014-0406-joint-festival-source-comparison",
+      "source_url": "https://www.youtube.com/watch?v=X5CROKgjFbM",
+      "related_sources": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/619",
+        "https://www.cip.gov.tw/zh-tw/tribe/grid-list/913F9B9D35D49AC3D0636733C6861689/info.html?cumid=8F19BF08AE220D65"
+      ],
+      "summary": "R178已區分1982前身、1989首屆、1998或2000兩年制起點及2016名稱變更。本次新增原視2020公開訪談描述作時間線來源，1984有限參與的活動為口述候選。各來源依賴關係待核，不增計獨立田野。",
+      "evidence_status": "public_description_read_and_institutional_text_crosscheck"
+    }
+  ],
+  "rights_recheck": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "record_id": "YT-ZXQVNzHrb74",
+      "source_url": "https://www.tbc.cip.gov.tw/master/News/Page/2083?url=taichung",
+      "related_source": "https://www.youtube.com/watch?v=ZXQVNzHrb74",
+      "summary": "R67既有利嘉創作歌謠；部落大學原頁與發布描述詞曲署名一致，無個別再利用授權證據；不新增歌曲或授權數。",
+      "license_status": "pending"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "record_id": "PYL-TENG2008-P62-63-POSSESSOR-FUNCTIONS",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+      "summary": "2008版版權頁明列Pacific Linguistics，公開閱讀不構成重製、再發布或訓練許可。",
+      "license_status": "copyright_notice_read_reuse_pending"
+    }
+  ],
+  "youtube_recheck": {
+    "candidates": 3,
+    "new_ids": [
+      "X5CROKgjFbM"
+    ],
+    "existing_ids": [
+      "Ewz0n2UUdbE",
+      "ZXQVNzHrb74"
+    ],
+    "metadata_direct": 1,
+    "playback": 0,
+    "audio": 0,
+    "visual": 0,
+    "license_verified": 0
+  },
+  "dedup": {
+    "method": "精確Video ID搜尋、ISBN與段落關鍵詞、R29/R67/R178/R321原檔回讀；非全庫逐檔",
+    "root_write": false
+  },
+  "open_questions": [
+    "1984活動與1998/2000兩年制起點須原始紀錄核對。",
+    "南王領屬特殊形式及Tamalakaw原始文獻獨立複驗；利嘉與知本不可直接套用。",
+    "影音個別授權與嵌入許可待查。"
+  ],
+  "research_scope": "僅公開最小索引及原創研究摘要；不動正式研究庫、不發布、不訓練、不下載串流。"
+}
