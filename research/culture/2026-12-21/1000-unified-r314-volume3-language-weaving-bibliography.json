@@ -1,0 +1,364 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R314",
+  "base_commit": "4dc513ee0dcf85dfed5c2618f72ab69fa6dcacdd",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "id": "PYL-BIB-ISBN9789869409742-TOC01",
+      "category": "language",
+      "title": "二十三年了",
+      "authors": [
+        "鄭玉妹"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869409742:目次項次 1",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "context": "最小書目候選；目次項次非正式章號",
+      "chapter_pages": "3–18",
+      "indigenous_term": "Makabetraan misama dra tuluwa ami lra!",
+      "summary": "原民會回顧記述為婦女除草完工祭的族語書寫，非已取得原文。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一作品書目互核；不是獨立田野",
+        "acquisition": "原民會研究回顧HTML及通路索引；原章未讀",
+        "claim": "書目記載及二手回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "PYL-BIB-ISBN9789869409742-TOC02",
+      "category": "language",
+      "title": "我們的鞦韆",
+      "authors": [
+        "洪渟嵐"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869409742:目次項次 2",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "context": "最小書目候選；目次項次非正式章號",
+      "chapter_pages": "19–38",
+      "indigenous_term": "Nanta tikelruwan",
+      "summary": "原民會回顧記述為建和鞦韆文化由來的族語書寫；不推定全族做法。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一作品書目互核；不是獨立田野",
+        "acquisition": "原民會研究回顧HTML及通路索引；原章未讀",
+        "claim": "書目記載及二手回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "PYL-BIB-ISBN9789869409742-TOC03",
+      "category": "language",
+      "title": "漁人的話",
+      "authors": [
+        "汪憲宗"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869409742:目次項次 3",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2018",
+      "context": "最小書目候選；目次項次非正式章號",
+      "chapter_pages": "39–48",
+      "indigenous_term": "Tu ngai za kiyavulraw na trau",
+      "summary": "原民會回顧記述童年漁事回憶；作者背景不直接判定文本語別及地點。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一作品書目互核；不是獨立田野",
+        "acquisition": "原民會研究回顧HTML及通路索引；原章未讀",
+        "claim": "書目記載及二手回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "R-BIB-ISBN9789869409742-TOC06",
+      "category": "rituals",
+      "title": "文化復振與創造：以Likavung部落成年禮為例",
+      "authors": [
+        "江郁喬"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869409742:目次項次 6",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "context": "最小書目候選；目次項次非正式章號",
+      "chapter_pages": "113–134",
+      "indigenous_term": null,
+      "summary": "成年禮文化復振書目入口，原章未讀；不記敏感程序。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一作品書目互核；不是獨立田野",
+        "acquisition": "原民會研究回顧HTML及通路索引；原章未讀",
+        "claim": "書目記載及二手回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "C-BIB-ISBN9789869409742-TOC08",
+      "category": "clothing",
+      "title": "記卑南族 Pinaski（下賓朗）部落的一位織女",
+      "authors": [
+        "余明旂"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869409742:目次項次 8",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261",
+        "https://www.ith.sinica.edu.tw/publish-data_classification_list2.php?ckAD=2&ckY=1&fC=122&fS=511&fY=46&l=c&page=4&ps=20"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "context": "最小書目候選；目次項次非正式章號",
+      "chapter_pages": "163–194（原民會）；163–193（臺史所）",
+      "indigenous_term": null,
+      "summary": "織布技藝傳承與生命史研究；兩書目末頁相差1頁，原書待核；不含私人田野。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一作品書目互核；不是獨立田野",
+        "acquisition": "原民會研究回顧HTML及通路索引；原章未讀",
+        "claim": "書目記載及二手回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "PYL-BIB-ISBN9789869409742-TOC09",
+      "category": "language",
+      "title": "Kasavakan部落族語教學方案之行動研究",
+      "authors": [
+        "謝雯穎"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869409742:目次項次 9",
+      "source_url": "https://www.eslite.com/product/1001114432725261",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432725261",
+        "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=180&nid=666"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "context": "最小書目候選；目次項次非正式章號",
+      "chapter_pages": null,
+      "indigenous_term": null,
+      "summary": "書目及2017研討會報導線索；課程方法、成效、語別及原文授權未核。",
+      "evidence_status": "publisher_search_index_and_conference_search_index",
+      "evidence_dimensions": {
+        "structure": "同一作品書目互核；不是獨立田野",
+        "acquisition": "通路搜尋索引及史前館電子報搜尋索引；原頁轉址",
+        "claim": "書目記載及二手回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "C-BIB-ISBN9789869409742-TOC11",
+      "category": "clothing",
+      "title": "卑南族的身體裝飾─手紋和「黑齒」",
+      "authors": [
+        "山本芳美"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869409742:目次項次 11",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2018",
+      "context": "最小書目候選；目次項次非正式章號",
+      "chapter_pages": "249–304",
+      "indigenous_term": null,
+      "summary": "歷史身體裝飾研究書目；部落、年代、身分及原圖未核，不作當代復原素材。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一作品書目互核；不是獨立田野",
+        "acquisition": "原民會研究回顧HTML及通路索引；原章未讀",
+        "claim": "書目記載及二手回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    }
+  ],
+  "corrections": [
+    {
+      "type": "bibliographic_conflict",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "related_batch": "R312/R313",
+      "summary": "原民會回顧第三輯陳韋協49–58與陳叔倬47–76重疊10頁；第三輯通路15項目次未列陳韋協，第四輯通路列同名。另林和君第三輯大巴六九研究77–112與第四輯建和研究引用頁段相同，不能自行挪用頁碼。余明旂2018末頁193/194差異保留。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "type": "rights_evidence_supplement",
+      "related_record_ids": [
+        "C-NMH-88-00191"
+      ],
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=14000060840&indexCode=MOCCOLLECTIONS",
+      "summary": "原頁數位物件及內容描述引用資訊均明示CC BY 3.0 TW及其後版本。R296已有標示，僅補明＋語義；不跨頁擴權，不解決原典藏圖檔版本、材料衝突或文化權利。",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "type": "existing_video_metadata_reverification",
+      "related_record_ids": [
+        "YT-xA6RnsI2yzE"
+      ],
+      "video_id": "xA6RnsI2yzE",
+      "source_url": "https://www.youtube.com/watch?v=xA6RnsI2yzE",
+      "checked_at": "2026-12-21T09:58:18+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "publication_date": "2025-09-01（公開索引）",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "embeddable": null,
+      "summary": "既有下賓朗插秧歌，描述有日語歌詞與西群校對協力資訊；不能據校對署名歸為西群真人語料，不重複入庫。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    {
+      "question_id": "R314-Q01",
+      "required_verification": "第三、四輯原書版權頁及完整目次、陳韋協/陳叔倬頁碼、林和君跨輯頁碼及余明旂末頁；核原書前保留原值。",
+      "review_status": "unresolved"
+    },
+    {
+      "question_id": "R314-Q02",
+      "required_verification": "三篇族語書寫及建和教學研究合法全文、語別/語域、真人音文對照；不推定授權。",
+      "review_status": "unresolved"
+    }
+  ],
+  "checkpoint": {
+    "dedup_method": "根索引278筆及GitHub ISBN、作者、題名、館藏號、Video ID搜尋；非全庫逐檔掃描",
+    "existing_video_ids": [
+      "xA6RnsI2yzE",
+      "pHCOXm70fCw",
+      "UdZYYnMZBZs"
+    ],
+    "new_video_count": 0,
+    "metadata_tool_verified_count": 1,
+    "known_existing_rights": "R296 C-NMH-88-00191",
+    "volume3_toc_observed": 15,
+    "volume3_indexed_this_batch": 7,
+    "volume3_denominator_uncertain": true,
+    "library_evidence": "https://ttierc.boe.ttct.edu.tw/popular-services/cultural-book/",
+    "p0_issue": 11,
+    "p0_comments": 0,
+    "production_writes": 0,
+    "root_write": false
+  }
+}
