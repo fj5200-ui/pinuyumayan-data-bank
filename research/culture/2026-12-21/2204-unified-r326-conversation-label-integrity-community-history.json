@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R326",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-MOE-TSMHI-000425",
+      "category": "language",
+      "title": "臺東本土語言教材網：建和卑南語生活會話",
+      "institution": "教育部本土語言資源網",
+      "source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-000425/?lang=/010/04/",
+      "source_identifier": "TSMhiResource-000425",
+      "record_type": "education_resource_index",
+      "tribes": [],
+      "dialect": null,
+      "declared_dialect": "建和",
+      "period": "2019-10-18",
+      "context": "初級會話教材來源索引",
+      "summary": "原頁題名和分類為建和，但介紹提及南王且與南王資源頁介紹相近。實際教材語別未核實，不得依標籤自動匯入建和語料。",
+      "evidence_status": "source_page_read_dialect_description_conflict",
+      "notes": "原教材連結 https://temakesi.pqwasan.org.tw/book2.php?d=4&l=4&n=1&p=10 無法開啟。原頁版權所有，個別教材與錄音授權未知；未取得或聽辨音訊。"
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-MOE-TSMHI-000423",
+      "category": "language",
+      "title": "臺東本土語言教材網：南王卑南語生活會話",
+      "institution": "教育部本土語言資源網",
+      "source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-000423/",
+      "source_identifier": "TSMhiResource-000423",
+      "record_type": "education_resource_index",
+      "tribes": [],
+      "dialect": null,
+      "declared_dialect": "南王",
+      "period": "2019-10-18",
+      "context": "初級會話教材來源索引、建和資源介紹比對",
+      "summary": "原頁標題為南王；介紹與建和資源的課文主題及多處文字相近。僅核對來源頁，不確認兩套教材或錄音同一性。",
+      "evidence_status": "source_page_read_metadata_only",
+      "notes": "原頁版權所有，個別教材與錄音授權未知。未取得原始音訊。"
+    }
+  ],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "record_id": "H-TCMB-630080",
+      "source_url": "https://www.cna.com.tw/news/acul/202008220178.aspx",
+      "source_identifier": "CNA 202008220178",
+      "tribes": [
+        "大巴六九"
+      ],
+      "dialect": null,
+      "evidence_status": "independent_contemporaneous_news_date_corrob",
+      "summary": "中央社2020-08-22當日報導確認大巴六九部落文化廣場於該日啟用，補足R14所列日期的外部佐證。不能據此確認1967年教堂落成日、原建築與新建設範圍完全相同，或今日開放情況。",
+      "notes": "中央社明示非經授權不得轉載；僅保存來源及原創摘要。國家文化記憶庫630080權利欄複核為描述CC BY 3.0 TW +，數位物件CC BY-NC 3.0 TW +；撰寫者盧詩雨、建檔國立東華大學人文社會科學院大眾史學研究中心。兩來源的權利互不傳遞。",
+      "reference_urls": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=630080&indexCode=Culture_Place"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "record_id": "YT-OhKV-wHZX8s",
+      "source_url": "https://www.youtube.com/watch?v=OhKV-wHZX8s",
+      "source_identifier": "youtube:OhKV-wHZX8s",
+      "video_id": "OhKV-wHZX8s",
+      "channel_name": "族語教材語法自學分享",
+      "published_date": "2026-07-02",
+      "dialect": null,
+      "tribes": [],
+      "evidence_status": "z1_metadata_http200",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "embeddable": null,
+      "summary": "既有R299影音候選已取得公開中繼資料；民間頻道題名自述建和教材，不代表官方原始教材或標準發音。",
+      "notes": "2026-12-21 22:03:25 Asia/Taipei實測，HTTP 200。未確認CC、標準授權、嵌入狀態或實際語別；不重複新增。"
+    }
+  ],
+  "open_questions": [
+    "核對000425原教材及真人錄音，區分索引介紹疑似沿用與實際語別錯置；不可自動使用任何教材原文或錄音。",
+    "洪艷玉2024比較句研究既有R01，清大系所表載2024-02畢業（洪艶玉異寫）；原論文直接入口驗證碼限制，尚未取得全文。",
+    "卑南鄉2026-12-21歲末祭儀表搜索仍可見，但直接分類頁舊快照，原件及附表未取得。",
+    "1967年教堂落成與2020年廣場工程分開補原始史料；不保存敏感位置。"
+  ],
+  "dedup": {
+    "queries": [
+      "TSMhiResource-000425",
+      "TSMhiResource-000423",
+      "建和卑南語-生活會話",
+      "南王卑南語-生活會話",
+      "630080",
+      "202008220178",
+      "G021071975140",
+      "OhKV-wHZX8s",
+      "MrHhHJluRRw"
+    ],
+    "method": "根索引與GitHub限定檢索；實讀R01、R14、R325；非全庫逐檔掃描",
+    "new_video_ids": [],
+    "existing_video_ids": [
+      "OhKV-wHZX8s",
+      "MrHhHJluRRw"
+    ]
+  },
+  "scope": "僅研究索引和原創短摘要；未修改正式庫、根索引或產品；不發布、不訓練。"
+}
