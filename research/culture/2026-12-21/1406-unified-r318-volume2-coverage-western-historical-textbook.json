@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R318",
+  "base_commit": "8462a473fea419e6c71e6b7beb9774e3f9231207",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC03",
+      "category": "rituals",
+      "title": "疾病行為的文化詮釋：兩個卑南族詢巫過程之田野資料分析",
+      "authors": [
+        "陳美齡"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490",
+        "https://findbook.com.tw/9789578323988"
+      ],
+      "source_identifier": "ISBN 9789578323988；目次03；55–72",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "55–72",
+      "summary": "文化健康觀及信仰的研究線索；不視為醫療療效，不收錄受限祭儀或個案內容。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "通路目次由搜尋索引取得，直接頁讀取失敗；原民會HTML研究回顧已讀，原章未取得。頁碼為引用值，非原書目視。"
+    },
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC07",
+      "category": "history",
+      "title": "從 Papulu 事件解構媒體報導狩獵新聞的媒體反思",
+      "authors": [
+        "章俊博"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490",
+        "https://findbook.com.tw/9789578323988"
+      ],
+      "source_identifier": "ISBN 9789578323988；目次07；181–220",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "181–220",
+      "summary": "研究媒體如何呈現狩獵文化；不以媒體論述替代裁判、法規或部落觀點。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "通路目次由搜尋索引取得，直接頁讀取失敗；原民會HTML研究回顧已讀，原章未取得。頁碼為引用值，非原書目視。"
+    },
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC12",
+      "category": "history",
+      "title": "我族與他族，故鄉與異鄉：試論林志興《族韻鄉情：檳榔詩稿》",
+      "authors": [
+        "馬翊航"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490",
+        "https://findbook.com.tw/9789578323988"
+      ],
+      "source_identifier": "ISBN 9789578323988；目次12；345–374",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "345–374",
+      "summary": "文學研究與文化記憶的書目線索，非直接民族誌證據。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "通路目次由搜尋索引取得，直接頁讀取失敗；原民會HTML研究回顧已讀，原章未取得。頁碼為引用值，非原書目視。"
+    },
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC13",
+      "category": "history",
+      "title": "《檳榔詩稿》以外詩作的自我解析",
+      "authors": [
+        "林志興"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://megbook.com.tw/mall/detail.jsp?proID=2925490",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490",
+        "https://findbook.com.tw/9789578323988"
+      ],
+      "source_identifier": "ISBN 9789578323988；目次13",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": null,
+      "summary": "作者自我詮釋的文學書目；原章與頁碼待核。",
+      "evidence_status": "bibliographic_search_index_only",
+      "notes": "通路目次由搜尋索引取得，直接頁讀取失敗；原民會HTML研究回顧已讀，原章未取得。頁碼為引用值，非原書目視。"
+    },
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC14",
+      "category": "history",
+      "title": "卑南族女性形象的建構：以長篇小說《白鹿之愛》為例",
+      "authors": [
+        "利格拉樂．阿烏"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490",
+        "https://findbook.com.tw/9789578323988"
+      ],
+      "source_identifier": "ISBN 9789578323988；目次14；415–434",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "415–434",
+      "summary": "小說角色與性別研究線索；不以虛構角色推定歷史女性或親屬制度。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "通路目次由搜尋索引取得，直接頁讀取失敗；原民會HTML研究回顧已讀，原章未取得。頁碼為引用值，非原書目視。"
+    },
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC15",
+      "category": "history",
+      "title": "從傳說和日本公文書資料中所看到的「陳達達和張義春」",
+      "authors": [
+        "山本芳美"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490",
+        "https://findbook.com.tw/9789578323988"
+      ],
+      "source_identifier": "ISBN 9789578323988；目次15；435–472",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "435–472",
+      "summary": "文學與歷史檔案比較研究線索；原公文書與小說分立，未取得原章或歷史公文。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "通路目次由搜尋索引取得，直接頁讀取失敗；原民會HTML研究回顧已讀，原章未取得。頁碼為引用值，非原書目視。"
+    },
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "PYL-NCL-003138647-2006",
+      "category": "language",
+      "title": "初鹿卑南語學習手冊 v.1",
+      "institution": "國家圖書館／教育部及行政院原住民族委員會",
+      "source_url": "https://taiwanebook.ncl.edu.tw/zh-tw%3B/book/NCL-9910002032",
+      "evidence_urls": [
+        "https://taiwanebook.ncl.edu.tw/zh-tw/category/education/maintitle/desc/table?page=76"
+      ],
+      "source_identifier": "NCL-9910002032；003138647；ISBN 9789860060942",
+      "record_type": "historical_teaching_bibliographic_candidate",
+      "period": "2006",
+      "summary": "58頁歷史教材書目；保留原初鹿名稱，不自動等同所有西群地方變體。原書、教材語音、逐項權利未取得。",
+      "evidence_status": "institutional_search_index_only",
+      "notes": "編者為政治大學原住民族語言教育文化研究中心；個別館藏頁及正常化網址均讀取失敗；國圖分類搜尋索引亦列相同書名，非獨立來源。"
+    },
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "PYL-TRADIO-20260318-WESTERN-NAME",
+      "category": "language",
+      "title": "原力放送站 2026/03/18：西群卑南語名稱歷史",
+      "institution": "臺北廣播電臺／聽臺北",
+      "source_url": "https://tradio.gov.taipei/channel/MjE3MA/MjQ2MjQy?page=11",
+      "evidence_urls": [
+        "https://www.youtube.com/watch?v=5bdBMMocf_o"
+      ],
+      "source_identifier": "2026-03-18 節目索引",
+      "record_type": "public_radio_metadata_candidate",
+      "period": "2026",
+      "summary": "公開節目索引回顧2020年原初鹿方言群更名西群；不能用群名取代地方語言差異或音韻學分群。",
+      "evidence_status": "institutional_search_index_only",
+      "notes": "原節目頁直接讀取失敗，未聽音訊；與2020原視報導同一決議脈絡，不計新獨立田野證據。兩者部落列舉有異，保留來源原值待會議紀錄。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "H-BIB-ISBN9789578323988-TOC05 / H-BIB-ISBN9789578323988-TOC06",
+      "finding": "R317既存ID尾碼05為古珮琪、06為董恕明，但兩處通路目次列董在05、古在06；原民會引頁亦董101–126、古127–180。原書未取得，保留ID不改名、不合併，另記目次候選順序。",
+      "source_url": "https://megbook.com.tw/mall/detail.jsp?proID=2925490",
+      "secondary_source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+    },
+    {
+      "related_id": "R-CHULU-LIN-20160229",
+      "finding": "第二輯目次第10項，R316已補證，不新增為第二套研究。六筆新增與既有九項合計15個通路章節索引，不含導論；非原書或全文驗收。",
+      "source_url": "https://megbook.com.tw/mall/detail.jsp?proID=2925490"
+    },
+    {
+      "related_id": "5bdBMMocf_o",
+      "finding": "既有影片2026-12-21 14:05:57+08 Z1 metadata HTTP 200，發布者原住民族文化事業基金會。公開描述載2020-03-05決議，發布2020-03-06；未播放/聽辨/目視，授權及嵌入待查。節目索引另列2026-03-18，不能推定為2026年新更名。",
+      "source_url": "https://www.youtube.com/watch?v=5bdBMMocf_o",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending"
+    },
+    {
+      "related_id": "19930600004",
+      "finding": "既有史前館1993年南王畫作《卑南族少女》館藏文字及一張圖片標示CC BY-NC（版本未見）實讀；館方明述胸兜內外穿法具有地方及年代差異。畫作不是實穿照片，未目視圖像，不更動現行核定穿法。",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzA2MDAwMDQ&SYSUID=16",
+      "media_license": "CC BY-NC（版本待查）",
+      "text_license": null
+    }
+  ],
+  "open_questions": [
+    "第二輯原書需核定目次05/06、作者姓名與頁碼；林志興第13項頁碼未知。",
+    "2006歷史教材及2020更名會議原始紀錄；核對節目與原視列舉的部落異名，不把西群內地方發音合併。",
+    "原始文獻及文化權利未確認，所有研究維持待族人審核。"
+  ],
+  "dedup": {
+    "method": "GitHub精確ISBN、題名、ID、館藏號、影片ID搜尋；讀取R316/R317與R291，非全庫逐檔掃描。",
+    "youtube_candidates": 3,
+    "youtube_existing": 3,
+    "youtube_new": 0,
+    "metadata_rechecked": 1
+  },
+  "media": {
+    "S3_audio_samples": 0,
+    "Z1_metadata_rechecks": 1,
+    "production_writes": 0
+  },
+  "exchange": {
+    "issue": 11,
+    "status": "no new submission as checked at start; migration NO-GO",
+    "research_issue": 5
+  }
+}
