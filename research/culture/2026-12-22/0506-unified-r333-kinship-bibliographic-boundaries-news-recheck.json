@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R333",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "related_id": "H-IOE-1700-CHIAO-ANCESTRAL-HOUSE",
+      "category": "history",
+      "title": "喬健1972祖家研究頁碼與原件取得範圍",
+      "institution": "中央研究院民族學研究所；國圖TCI；法源學術索引",
+      "source_url": "https://lawdata.com.tw/tw/detail.aspx?no=220707",
+      "source_identifier": "ioe:pub:1700; 集刊34",
+      "tribes": [
+        "呂家社（歷史地名）"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "catalogue_abstract_and_secondary_bibliography_read_original_unavailable",
+      "summary": "期刊索引及國圖TCI引文列1–22頁，但其他學位論文書目列1–21頁，保留異文待原印本末頁核對。1960田野與1970–1971重訪須分開；書目摘要非全文，原始連結未能開啟，祖家詞形及制度不能據此核定。",
+      "related_sources": [
+        "https://digiarch.sinica.edu.tw/digiarch3/content/repository/resource_content.jsp?oid=1779915",
+        "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22SA10000003498%22.&searchmode=basic",
+        "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22089NTHU0010001%22.&searchmode=basic"
+      ],
+      "notes": "同篇引文非獨立田野證據。只保存公開書目及原創摘要。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "related_id": "H-FCU-46-75-CHOU-2023-KATRATRIPULR",
+      "category": "history",
+      "title": "卡大地布2023訪談研究樣本與歷史時間界線",
+      "institution": "逢甲人文社會學報",
+      "source_url": "https://s3.ap-southeast-1.amazonaws.com/web-content.fcu.edu.tw/wp-content/uploads/sites/43/2023/08/30165548/03-%E5%91%A8%E6%9F%94%E5%90%AB.pdf",
+      "source_identifier": "第46期75–116頁；印刷頁77",
+      "tribes": [
+        "卡大地布"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "publisher_pdf_text_read_screenshots_failed",
+      "summary": "作者採推薦式取樣及半結構訪談，共26人，其中24位部落族人、2位殯葬人員，不能稱26位族人或代表所有部落。正文區分2015年和解與2018年後續文化實踐，不能把摘要所述歷程結束年份當成訴訟和解日期。作者對祖家制度的轉引須回查原研究，不算獨立歷史田野資料。",
+      "notes": "僅研究方法、出版資訊及年份；不保存個人訪談、敏感文化細節及位置。原始圖版截圖失敗，個別授權待核。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "related_id": "PYL-SINICA-1652-LOCATIVE-R170",
+      "source_url": "https://newsletter.sinica.edu.tw/reviews/file/file/144/14445.pdf",
+      "evidence_status": "pdf_pages_2_3_visually_rechecked",
+      "summary": "原圖第2、3頁再次確認領屬形式依地方、親屬輩分、人稱數與句法情境而異；未新增規則，與R03/R170一致。原例拼寫非2024規範驗收。",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "related_id": "PVC-R188-NMTH-2003-012-0048-MIRROR-RIGHTS",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=11000010882&indexCode=MOCCOLLECTIONS",
+      "evidence_status": "mirror_catalogue_rights_read",
+      "text_license": "CC BY 3.0 TW +（組件描述）",
+      "media_license": "CC BY 3.0 TW +（組件數位物件）",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "summary": "組件級授權複核；不覆蓋C005原館個別圖片PDM。未目視實物或逐張驗權。"
+    }
+  ],
+  "media_rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "video_id": "LR3NJspHqaI",
+      "canonical_url": "https://www.youtube.com/watch?v=LR3NJspHqaI",
+      "title": "【族語新聞－卑南族語】20261220｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_date": "2026-12-20",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族語新聞"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://news.ipcf.org.tw/program-category/ethnic-language-news",
+      "tribes": [],
+      "dialect": null,
+      "category": "culture_youtube",
+      "summary": "既有R301索引；原視最新搜尋索引列12月20日20時，Z1中繼資料成功，原視直接開啟頁面則為較舊快照。",
+      "checked_at": "2026-12-22T05:06:40.490569+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News（發布者）",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "license_status": "pending",
+      "allowed_use": "public source reference only",
+      "media_saved": false
+    }
+  ],
+  "open_questions": [
+    "喬健1972原印本頁碼、詞形與制度證據",
+    "南王2008原著p199仍不可讀；不外推頻率",
+    "四語別真人音文驗證與個別權利"
+  ],
+  "deduplication": {
+    "method": "根索引、GitHub精確識別碼及既有R297/R298/R03/R170/R188/R301回讀，非全庫掃描",
+    "duplicate_video_ids": [
+      "LR3NJspHqaI",
+      "VL36pnk6oA4"
+    ],
+    "new_video_ids": []
+  }
+}
