@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R335",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "id": "H-ETSCAF-2009-CUSTOMARY-LAW",
+      "category": "history",
+      "title": "原住民族傳統習慣之調查、整理及評估納入現行法制研究—卑南族、賽夏族（第6期）",
+      "institution": "東台灣研究會文化藝術基金會／行政院原住民族委員會委託研究",
+      "source_url": "https://www.etsa-ac.org.tw/?page_id=228",
+      "source_identifier": "ETSCAF-phase6-customary-law-Puyuma-Saisiyat",
+      "record_type": "commissioned_research_bibliographic_index",
+      "tribes": [],
+      "dialect": null,
+      "period": "2009-06-25（後續論文註引日期，原結案報告未取得）",
+      "context": "親屬、家族、財產歷史研究來源追索；只研究卑南族部分，不混入賽夏族內容",
+      "summary": "執行機構官方專案清單確認第6期委託研究。林三元研討會論文印刷209頁註25、26將親屬與財產討論指向2009年報告55–59、59–63頁；2017彙編印刷128頁另引61頁。文獻共源，不能算獨立田野互證。原報告及個別制度內文仍待取得。",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "evidence_status": "performing_institution_project_list_read_and_secondary_citation_verified",
+      "related_sources": [
+        "https://alilin.cip.gov.tw/ebook/59805117113ce27c5633/files/basic-html/page215.html",
+        "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22A12027491%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search"
+      ],
+      "notes": "國圖2012期刊書目為另一出版形態，不視作原2009報告。不得以二手論述推定當代私產、繼承或現行法。"
+    }
+  ],
+  "corrections": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "related_id": "H-CIP-CUSTOMARY-CIVIL-LAW-1508460644850",
+      "source_url": "https://www.cip.gov.tw/data/news/document/201710/1508460644850-1.pdf?c=5A1F29554C8EDA2366BC1A65707E60D5&fn=A040E0874D83D972D4013F628B47B68E611ED01007C65904F85ECC48BB29D1F3CFC2EC0ED902693DA852238F00A7C162&s=98263AC6E2E260FE",
+      "summary": "目次重核婚姻168、繼承256、財產324；本輪4頁截圖均失敗，Z1既有pdftotext及Python PDF套件不可用，未安裝工具。原頁內文仍未核驗。",
+      "evidence_status": "toc_read_target_page_screens_unavailable",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_identifier": "G021110445070",
+      "source_url": "https://etd.lib.nycu.edu.tw/cgi-bin/gs32/hugsweb.cgi?o=dnthucdr&s=id%3D%22G021110445070%22.&searchmode=basic",
+      "related_source": "https://sites.google.com/faculty.hss.nthu.edu.tw/dr-hsiu-chuan-liao/thesisdissertation-supervising",
+      "category": "language",
+      "tribes": [],
+      "dialect": null,
+      "summary": "葉芳綺2024論文官方書目與摘要核實：五地方音韻比較，但構音實驗僅南王、泰安、建和；611個詞彙條目為歷史重建材料，非611個真人音訊或四語別標準詞。指導教授公開學術頁確認2024-06-28口試。作者重建及分群不替換官方四語別；全文、樣本及授權尚未核實。",
+      "evidence_status": "institutional_abstract_and_supervisor_bibliography_read",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "related_id": "C-SHUNYE-M103300",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001140&indexCode=MOCCOLLECTIONS",
+      "text_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "license_status": "restricted",
+      "summary": "R99兩項限制重新核對一致；不將行政地名當部落認定，不保存圖片。",
+      "evidence_status": "both_original_citation_rights_fields_read"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20250912000001&indexCode=BOCH_CountryCulture_42",
+      "related_source": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "summary": "原視2026-01-08影片描述將保存者獲認定敘為2025年10月；R331官方雙語公告與文化記憶庫公告欄為2025-09-11。媒體描述不覆蓋行政公告；10月所指事件尚未核實。",
+      "text_license": "OGDL 1.0（文化記憶庫描述）",
+      "media_license": "文化記憶庫僅限原平台有限度公開瀏覽；影片個別授權未知",
+      "evidence_status": "source_description_date_discrepancy"
+    }
+  ],
+  "media_rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "video_id": "kEYCIZqPke0",
+      "canonical_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "title": "最後一位保存卑南族織布工藝！致力文化傳承的人間國寶－孫菊花｜原視《Mahalinga好好講》精華版短影音",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_date": "2026-01-08",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "下賓朗",
+        "織布"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "category": "culture_youtube",
+      "summary": "既有織布傳承訪談索引；本輪只核中繼資料和發布者文字，不辨讀影音。",
+      "checked_at": "2026-12-22T07:06:19.228846+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原住民族文化事業基金會（發布者）",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "license_status": "pending",
+      "media_saved": false
+    }
+  ],
+  "deduplication": {
+    "method": "根索引、GitHub題名/識別碼/來源網址搜尋與既有R99等回讀；非全庫掃描",
+    "new_source_candidate_count": 1,
+    "new_video_ids": [],
+    "duplicate_video_ids": [
+      "kEYCIZqPke0",
+      "LhDBdx76SV0"
+    ]
+  },
+  "open_questions": [
+    "2009結案報告合法全文、55–63頁與實際地方田野範圍",
+    "2017彙編168、256–257、324原頁",
+    "葉芳綺2024全文及2025報告是否同一受試資料",
+    "2025年10月媒體描述所指行政或活動事件",
+    "E05送審與S3工作鎖；臺東市其餘部落祭期"
+  ],
+  "research_scope": "不動正式研究庫、不發布、不訓練、不重製TTS、不下載串流。"
+}
