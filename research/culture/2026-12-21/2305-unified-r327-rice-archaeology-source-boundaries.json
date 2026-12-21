@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R327",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "id": "H-ARCH-KANG-2021-JAA94-47-88",
+      "category": "history",
+      "title": "從植物扇形矽酸體分析談卑南遺址植物利用與稻作",
+      "institution": "國立臺灣大學考古人類學刊／國立臺灣史前文化博物館研究者",
+      "source_url": "https://homepage.ntu.edu.tw/~anthro/download/journal/94-2.pdf",
+      "source_identifier": "DOI:10.6152/jaa.202106_(94).0002; TCI:A2021058021",
+      "record_type": "archaeological_research",
+      "period": "2021-06",
+      "context": "史前卑南文化；不等同現代卑南族或特定部落",
+      "summary": "作者康芸甯以植物矽酸體分析支持史前稻作存在，形態判別指向秈稻；原文不證明當代南王族人的農業傳承連續性或陸稻早於小米。",
+      "evidence_status": "primary_pdf_selected_sections_read_first_page_visual_verified",
+      "notes": "臺大原始PDF及史前館副本均42頁；實讀印刷頁47–51、73–77之指定段落，頁47截圖確認作者及秈稻字形。第63、74、77頁截圖失敗，數據及結論以文字層為準。表4八組土樣判別均為秈稻；未自行重做考古分析。原文和圖表再利用權未確認。",
+      "reference_urls": [
+        "https://icloud.nmp.gov.tw/fapi/AttFile?id=445&type=LabAttFile",
+        "https://toaj.stpi.niar.org.tw/index/journal/volume/article/4b1141f98f77a004018f7f1f254d0161",
+        "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22A2021058021%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search"
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "record_id": "H-BIB-ISBN9789578323988-TOC01",
+      "source_url": "https://homepage.ntu.edu.tw/~anthro/download/journal/94-2.pdf",
+      "reference_urls": [
+        "https://www.cip.gov.tw/zh-tw/tribe/grid-list/913F9B9D35D49AC3D0636733C6861689/info.html?cumid=D0636733C6861689",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "evidence_status": "contextual_cross_reference_not_direct_corroboration",
+      "summary": "R317南王陸稻早於小米假說新增史前農業研究背景，但史前卑南文化和近代南王之間尚缺連續證據。原民會概述的小米優先與十八世紀水稻技術傳入說，也須區分旱稻、水田技術、地方及時代；不得據此裁定作物先後。"
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "tribes": [],
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "record_id": "K-TCMP-16000003679",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000003679&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "NMP:19970600008",
+      "reference_urls": [
+        "https://collections.culture.tw/Object?RNO=MTk5NzA2MDAwMDg%3D&SYSUID=16"
+      ],
+      "license_uri_text": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "license_uri_media": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "授權人文化部典藏網；典藏國立臺灣史前文化博物館",
+      "evidence_status": "existing_catalogue_crosslink_and_rights_rechecked",
+      "summary": "原館登錄號與記憶庫連結核對相符，兩者描述同源，非兩件器物或獨立互證。原館兩張影像標CC BY-NC未列版本，記憶庫標示3.0 TW及其後版本。館方以器形推測農用與技術交流，不據以確定南王稻作起源；未目視原圖。"
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "record_id": "PYL-MOE-TSMHI-000425",
+      "source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-000425/?lang=/010/04/",
+      "reference_urls": [
+        "https://isrc.nttu.edu.tw/p/404-1067-128302.php",
+        "https://mhi.moe.edu.tw/eduCloud/learning-resource/TSMhiResource-002630/?lang=/001/"
+      ],
+      "declared_dialect": "建和",
+      "evidence_status": "cross_resource_label_scope_recheck",
+      "summary": "R326的頁面介紹疑義，與R309已查證的臺東大學建和頁第16項明標南王，屬不同類型的標示風險。頁級標籤不可覆蓋列級來源明示；兩者非同一教材，均不能據此判定原始錄音錯置。2024-06-06建和第一階手冊索引明列建和，原電子書入口本輪不可讀。",
+      "notes": "R309與R195已有相關來源，不重複新增。無音訊取得、解碼或聽辨。"
+    }
+  ],
+  "open_questions": [
+    "取得南王2016陸稻假說原章，區分文化記憶、考古樣本、歷史農作技術；不推定族群連續性。",
+    "核對建和000425原教材及列級語別；000424兩種公開入口均未取得，不推測其題名。",
+    "2026-12-21卑南鄉歲末祭儀公告索引仍可見，分類頁為舊快照，未得原附表。"
+  ],
+  "dedup": {
+    "queries": [
+      "4b1141f98f77a004018f7f1f254d0161",
+      "康芸甯",
+      "A2021058021",
+      "16000003679",
+      "19970600008",
+      "TSMhiResource-002630",
+      "128302.php",
+      "LhDBdx76SV0",
+      "kEYCIZqPke0"
+    ],
+    "method": "根索引、GitHub精確搜尋及R317/R72/R309/R326回讀；非全庫逐檔掃描",
+    "new_video_ids": [],
+    "existing_video_ids": [
+      "LhDBdx76SV0",
+      "kEYCIZqPke0"
+    ],
+    "video_metadata_access": "public_search_description_only",
+    "playback_verified": false,
+    "visual_observed": false,
+    "audio_observed": false,
+    "license_status": "pending",
+    "embeddable": null
+  },
+  "scope": "僅公開研究書目及原創短摘要；不存原始全文、圖像、探坑座標或受限知識；不變更正式研究庫或產品、不發布、不訓練。"
+}
