@@ -1,0 +1,342 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R320",
+  "base_commit": "8c2783065c013ad4bbe2a6012bcbfface15bf227",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "R-BIB-ISBN9789578323995-TOC06",
+      "category": "rituals",
+      "title": "卑南族Puyuma（南王）部落喪葬文化的變遷與適應",
+      "authors": [
+        "陳美齡"
+      ],
+      "institution": "卑南學資料彙編第一輯",
+      "source_url": "https://www.eslite.com/product/1001114432551680",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432551680",
+        "https://findbook.com.tw/9789578323995",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://pinuyumayian2013.pixnet.net/blog/posts/9443802563",
+        "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22SA10000043876%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search",
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=11743&race=7"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次6",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [
+        "南王"
+      ],
+      "chapter_pages": "193–218",
+      "summary": "以歷史變遷與社會適應為研究主題；僅保存書目，文化細節另審。",
+      "evidence_status": "retailer_toc_and_bibliographic_candidate",
+      "notes": "原書未取得；引用頁碼非原頁目視。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323995-TOC08",
+      "category": "history",
+      "title": "普悠瑪少年會所制度的轉折與變化影響",
+      "authors": [
+        "鄭浩祥",
+        "林頌恩"
+      ],
+      "institution": "卑南學資料彙編第一輯",
+      "source_url": "https://www.eslite.com/product/1001114432551680",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432551680",
+        "https://findbook.com.tw/9789578323995",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次8",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [
+        "南王"
+      ],
+      "chapter_pages": "253–280（輯別待勘）",
+      "summary": "歷史制度研究；2014作品在通路第一輯，2024回顧誤置疑義保留，不與2016建築篇合併。",
+      "evidence_status": "retailer_toc_and_bibliographic_candidate",
+      "notes": "原書未取得；引用頁碼非原頁目視。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323995-TOC11",
+      "category": "history",
+      "title": "在濃與淡之間歷史一呼一吸：當代卑南族作家漢語書寫初探",
+      "authors": [
+        "董恕明"
+      ],
+      "institution": "卑南學資料彙編第一輯",
+      "source_url": "https://www.eslite.com/product/1001114432551680",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432551680",
+        "https://findbook.com.tw/9789578323995",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次11",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [],
+      "chapter_pages": "335–362",
+      "summary": "漢語文學研究，不作卑南語口語語料。",
+      "evidence_status": "retailer_toc_and_bibliographic_candidate",
+      "notes": "原書未取得；引用頁碼非原頁目視。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323995-TOC12",
+      "category": "history",
+      "title": "變與不變：試探卑南族二兄弟口傳故事之變遷研究",
+      "authors": [
+        "傅鳳琴"
+      ],
+      "institution": "卑南學資料彙編第一輯",
+      "source_url": "https://www.eslite.com/product/1001114432551680",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432551680",
+        "https://findbook.com.tw/9789578323995",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次12",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [],
+      "chapter_pages": "363–384",
+      "summary": "口傳版本變化研究，不把故事視為已定歷史或全族唯一版本。",
+      "evidence_status": "retailer_toc_and_bibliographic_candidate",
+      "notes": "原書未取得；引用頁碼非原頁目視。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323995-TOC13",
+      "category": "history",
+      "title": "戰爭、族群記憶與聲音：論《走過：一個台籍原住民老兵的故事》",
+      "authors": [
+        "馬翊航"
+      ],
+      "institution": "卑南學資料彙編第一輯",
+      "source_url": "https://www.eslite.com/product/1001114432551680",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432551680",
+        "https://findbook.com.tw/9789578323995",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次13",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [],
+      "chapter_pages": "385–412",
+      "summary": "文學與歷史記憶研究，原始史料及作者分析分開。",
+      "evidence_status": "retailer_toc_and_bibliographic_candidate",
+      "notes": "原書未取得；引用頁碼非原頁目視。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323995-TOC14",
+      "category": "history",
+      "title": "Tribal Tourism Study – Katipul Tribe Case",
+      "authors": [
+        "陳健立"
+      ],
+      "institution": "卑南學資料彙編第一輯",
+      "source_url": "https://www.eslite.com/product/1001114432551680",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432551680",
+        "https://findbook.com.tw/9789578323995"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次14",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [
+        "知本"
+      ],
+      "chapter_pages": null,
+      "summary": "地方旅遊研究書目候選；原題地名保留，不據題名推定現代活動或文化規範。",
+      "evidence_status": "retailer_toc_and_bibliographic_candidate",
+      "notes": "原書未取得；引用頁碼非原頁目視。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323995-TOC15",
+      "category": "history",
+      "title": "一個漢人歌迷的卑南族想像：以張惠妹為起點的認同實踐歷程",
+      "authors": [
+        "施宇凌"
+      ],
+      "institution": "卑南學資料彙編第一輯",
+      "source_url": "https://www.eslite.com/product/1001114432551680",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432551680",
+        "https://findbook.com.tw/9789578323995"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次15",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [],
+      "chapter_pages": null,
+      "summary": "當代音樂接受與認同研究，不據歌迷敘事推定傳統制度。",
+      "evidence_status": "retailer_toc_and_bibliographic_candidate",
+      "notes": "原書未取得；引用頁碼非原頁目視。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "S-YT-1PFwuTNH1RA",
+      "category": "songs",
+      "title": "南王系之歌（卑南族南王傳統歌謠）╴六龜高中合唱團",
+      "institution": "六龜高中合唱團",
+      "source_url": "https://www.youtube.com/watch?v=1PFwuTNH1RA",
+      "canonical_url": "https://www.youtube.com/watch?v=1PFwuTNH1RA",
+      "video_id": "1PFwuTNH1RA",
+      "source_identifier": "1PFwuTNH1RA",
+      "record_type": "youtube_performance_candidate",
+      "period": "2017",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "公開描述標示為南王傳統歌謠的合唱編曲版本；非原始部落祭歌錄音。不得推定演唱者語別或所有聲詞的語義。",
+      "evidence_status": "public_search_description_and_z1_metadata",
+      "channel_id": null,
+      "channel_name": "六龜高中合唱團",
+      "channel_url": "https://www.youtube.com/@%E5%85%AD%E9%BE%9C%E9%AB%98%E4%B8%AD%E5%90%88%E5%94%B1%E5%9C%98",
+      "published_at": "2017-07-27",
+      "performance_date": "2017-01-25",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "南王",
+        "傳統歌謠"
+      ],
+      "playlist": null,
+      "institution_page": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "http_status": 200,
+      "checked_at": "2026-12-21T15:58:16+08:00",
+      "embeddable": null,
+      "video_available": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "original_license_label": null,
+      "licensor": null,
+      "attribution": "發布者描述標示編曲羅湘凌，合唱團演出；權利人未核定。",
+      "third_party_rights": "編曲、演出、錄音錄影及傳統文化權利分別待查",
+      "timecodes": [],
+      "notes": "只准保存公開索引；未取得 API status，不主張可嵌入、下載、重製、訓練。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第一輯版本頁碼與輯別",
+      "summary": "陳美齡2014引用193–218，國圖2016再版亦193–218，原住民族事典另195–220；保留三者版本及原值，原書待核。鄭浩祥、林頌恩2014會所篇通路第一輯、2024回顧第二輯，頁253–280待核，與2016篇不混。"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "S001",
+      "source_url": "https://openmuseum.tw/muse/digi_object/9a2af782eaa2a62da8c64dbc05860ffa",
+      "summary": "館方說明農事題材與休息時演唱的場合有別；原始音訊未聽辨，單件權利未顯示。",
+      "evidence_status": "catalogue_page_read"
+    },
+    {
+      "id": "S005",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/6ddcd256e3532ff01c49abe25f2c11a4",
+      "summary": "館方記載知本卑南語改詞版本採阿美族創作曲調；曲調來源、歌詞語言及演出地方分開，不能作原生祭歌。",
+      "evidence_status": "catalogue_page_read"
+    },
+    {
+      "id": "S-NSTC-SALON097",
+      "source_url": "https://www.youtube.com/watch?v=3nDb0EbHVyA",
+      "evidence_urls": [
+        "https://www.nstc.gov.tw/folksonomy/detail/d6d0bea3-85b7-40a8-8f13-3008782030f9?l=ch",
+        "https://www.youtube.com/watch?v=Bf_-bLmaQU4"
+      ],
+      "summary": "公告首播2025-08-22與完整影片索引2025-08-21、短版2025-12-04分立。描述內對第三方片段的授權署名不等同本研究再利用許可；CC字幕並非CC授權。歌謠對句與實詞聲詞差別為作者研究觀點，不據此推定全族語法。",
+      "evidence_status": "official_notice_and_publisher_description",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "第一輯原書15項核頁及版本比較",
+    "合唱編曲及原曲文化權利，歌詞語別和聲詞需真人確認",
+    "個別館藏文字與音訊授權未核定"
+  ],
+  "dedup": {
+    "method": "根索引與七題名及三Video ID GitHub搜尋；非全庫掃描",
+    "new_candidates": 8,
+    "video_candidates": 3,
+    "video_existing": 2,
+    "video_new": 1
+  },
+  "rights_policy_url": "https://openmuseum.tw/howto"
+}
