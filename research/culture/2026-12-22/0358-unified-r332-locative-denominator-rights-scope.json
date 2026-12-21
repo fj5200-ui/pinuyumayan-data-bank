@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R332",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "related_id": "PYL-EP-CULTURE-NANWANG-GRANARY-20261205",
+      "category": "language",
+      "title": "南王存在與位置構式統計分母勘誤",
+      "institution": "Pacific Linguistics；中央研究院語言學研究所提供比較研究",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/64cf1087015635a472c1f7e130c414d9.pdf#page=8",
+      "source_identifier": "Zeitoun 2024 DOI 10.1163/2772_5766_COM-102160 pp.724–725；Teng 2008 §10.4.3 p.199",
+      "tribes": [],
+      "dialect": "南王",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "comparative_chapter_text_and_primary_book_third_party_transcription_read_screenshot_failed",
+      "summary": "2024比較章轉述將60個例項說為位置句，但2008正式出版版的第三方轉錄顯示，約60個分母是含 ulaya 或 unian 的全部例項，其中5個為位置構式。不得解讀為60個位置句中5個使用ulaya，也不可外推為當代使用頻率。兩來源均指出另一位置動詞較常被使用。保留原書版本與轉引差異，待原書影像複核。",
+      "related_sources": [
+        "https://www.scribd.com/document/1097359887/A-reference-grammar-of-Puyuma-pdf",
+        "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download",
+        "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/cac45c312af52d4680f30afe8d584f54.pdf"
+      ],
+      "notes": "2008原出版者PDF本輪開啟失敗；2024兩種排版文字可讀，截圖均失敗。同一田野資料轉引不算獨立抽樣。未重算語料、未聽辨。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "related_id": "RIGHTS-SHUNGYE-M104100-R123",
+      "category": "clothing",
+      "title": "R331胸兜權利欄範圍澄清",
+      "institution": "順益台灣原住民博物館／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001151&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "108000001151 / M104100",
+      "tribes": [],
+      "dialect": null,
+      "text_license": "受著作權法保護-僅限於本平台有限度公開瀏覽（文化記憶庫描述）",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽（文化記憶庫數位物件）",
+      "evidence_status": "original_rights_fields_read_existing_r123_confirmed",
+      "summary": "R331表列待查適用順益原館個別素材，非文化記憶庫同件資產；R123已確認後者文字及媒體各有限制，本輪回讀原頁與原館確認仍應分開，勿以未知覆蓋既有限制。館方文字非新增實穿證據，保持部落未知。",
+      "related_sources": [
+        "https://museum.org.tw/collection_detail.php?id=1618&lang=zh-tw"
+      ],
+      "notes": "未重新目視實物；原館個別檔權利待核，不另增館藏或CC數。"
+    }
+  ],
+  "media_rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "video_id": "CuJbS92psQc",
+      "canonical_url": "https://www.youtube.com/watch?v=CuJbS92psQc",
+      "title": "卑南族凱旋歌 (公播版) Pinuyumayan Song of Triumphant Return",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_date": "2025-09-28",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "凱旋歌",
+        "知本",
+        "歌謠"
+      ],
+      "playlist_url": null,
+      "original_institution_page": null,
+      "tribes": [],
+      "dialect": null,
+      "category": "songs",
+      "summary": "公開描述為跨部落當代製作，演出者、語言指導、曲調版本與實際演唱語別分開。公播版題名不等於第三方獲再利用授權。",
+      "checked_at": "2026-12-22T03:58:01.962541+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "詞曲、改編、錄音、演出及文化權利待核",
+      "license_status": "pending",
+      "allowed_use": "最小研究索引與正常連結；嵌入、重製、改作、發布、訓練未核准",
+      "notes": "既有R57、R132等，非新增。另查既有 -65BbCprQzQ 訪談，僅搜尋描述，不重複入庫。"
+    }
+  ],
+  "open_questions": [
+    "取得2008原書p199與2024比較章p724影像以獨立校對統計分母；不要以引述替代原始語料。",
+    "知本、建和、西群存在與位置構式之獨立來源。",
+    "M104100原館個別圖檔權利及實穿。",
+    "待各部落祭儀正式公告更新；本輪公所原頁未成功重開。"
+  ]
+}
