@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R316",
+  "base_commit": "4b069513843b2d110ce6abaf26d99d925019299b",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC02",
+      "category": "history",
+      "title": "流動的「界」：以當代卑南族傳統織布技藝傳承現象為例",
+      "authors": [
+        "余明旂",
+        "張至善"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490",
+        "https://hylib.lib.nttu.edu.tw/webpac/bookDetail.do?id=564835"
+      ],
+      "source_identifier": "ISBN 9789578323988；35–54",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "35–54",
+      "summary": "研究技藝學習、傳承與社群界線；與余明旂2018織女研究可能共享田野，不作獨立實證計數。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "臺東大學書目確認ISBN；通路目次為搜尋索引，原頁開啟失敗；原書章節未取得。非獨立田野互證。"
+    },
+    {
+      "dialect": null,
+      "tribes": [
+        "南王"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC09",
+      "category": "history",
+      "title": "Puyuma少年會所建築的教育理念與實踐體現",
+      "authors": [
+        "鄭浩祥",
+        "林頌恩"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490",
+        "https://hylib.lib.nttu.edu.tw/webpac/bookDetail.do?id=564835",
+        "https://pinuyumayian2013.pixnet.net/blog/posts/9444738665"
+      ],
+      "source_identifier": "ISBN 9789578323988；275–308",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "275–308",
+      "summary": "作者2016-02-29公開節錄說明2014年底少年共同參與建築學習與長者指導。建築、成員及教育脈絡的語詞分立。文末說明舊拼寫dd/D、ll/L、tt/T對應當時教材dr、lr、tr，不可跨語別或跨時期自動轉寫。",
+      "evidence_status": "author_public_excerpt_and_bibliography",
+      "notes": "作者署名公開節錄搜尋索引可讀；未讀出版全文或圖版。作者2016年所稱新式是當年制度，不等於2024核定系統。保留原字串；未輸出私人聯絡資訊、建築工序或受限細節。"
+    },
+    {
+      "dialect": null,
+      "tribes": [
+        "巴布麓"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC11",
+      "category": "history",
+      "title": "巴布麓部落薪傳少年營：文化復育計畫",
+      "authors": [
+        "林娜維"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490",
+        "https://hylib.lib.nttu.edu.tw/webpac/bookDetail.do?id=564835",
+        "https://alilin.cip.gov.tw/ebook/272383812106cdd30f20/files/basic-html/page54.html"
+      ],
+      "source_identifier": "ISBN 9789578323988；329–344／329–343",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "329–344／329–343",
+      "summary": "文化復育與地方青年教育。2024研究回顧引用329–344，另一原住民族文獻引用329–343，末頁待核，不以兩篇引用算兩項田野。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "臺東大學書目確認ISBN；通路目次為搜尋索引，原頁開啟失敗；原書章節未取得。非獨立田野互證。"
+    },
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "PYL-TTIER-1150216406-ALPHABET-MAT",
+      "category": "language",
+      "title": "臺東縣原住民族教育資源中心研發之原住民族字母墊板",
+      "institution": "臺東縣政府／原住民族教育資源中心",
+      "source_url": "https://tsjhs.tc.edu.tw/p/406-1151-638056%2Cr2426.php?Lang=zh-tw",
+      "evidence_urls": [
+        "https://www.ipb.ntpc.gov.tw/infor_detail.php?flag=menu&id=4244&p_id=177",
+        "https://www.yhes.tyc.edu.tw/modules/tadnews/index.php?nsn=11489",
+        "https://tclerw.boe.ttct.edu.tw/ebooks/"
+      ],
+      "source_identifier": "府教課字第1150216406號；2026-09-29",
+      "record_type": "teaching_resource_notice_candidate",
+      "period": "2026-09-29函；2026-10-06轉知",
+      "summary": "六族字母教材包含卑南族；公告採2024核定系統並提醒各地方教學調整。尚未取得卑南語教材原件或語別與音訊，公告推廣不等同CC授權。",
+      "evidence_status": "official_notice_search_index",
+      "notes": "多處轉知同一公函，非獨立教材研究；原始電子書下載入口開啟失敗。"
+    },
+    {
+      "dialect": null,
+      "tribes": [
+        "巴布麓"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "R-YT-iwA107Lbil0",
+      "category": "rituals",
+      "title": "巴布麓部落semimusimuk 少年訪家戶報訊｜每日熱點新聞｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=iwA107Lbil0",
+      "source_identifier": "iwA107Lbil0",
+      "record_type": "video_catalog_record",
+      "period": "2023-12-24",
+      "summary": "發布者說明少年營的地方年祭活動與歌聲報訊；不外推南王儀式、不認定演唱語別或曲目。",
+      "evidence_status": "source_verified_metadata_only",
+      "video_id": "iwA107Lbil0",
+      "canonical_url": "https://www.youtube.com/watch?v=iwA107Lbil0",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2023-12-24",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "巴布麓",
+        "少年營",
+        "歌謠"
+      ],
+      "playlist_id": null,
+      "institutional_source_url": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "metadata_checked_at": "2026-12-21T12:03:20+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "embeddable": null,
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "pending",
+      "notes": "Z1既有metadata工具實測；未播放、未下載；直接web影片頁失敗；影片可用狀態僅為中繼資料可取得。第三方及文化權利待核。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "PYL-CIP-11300502531-R22-P46-47",
+      "finding": "既有來源再核，非新增來源。實際目視2024-10-21核定附件46、47、77頁及2024-03-25草案表頁；3月草案部分註釋音標與表不一致，正式核定46、47、77一致：南王ll[l]、他三語別lr[ɮ]、四語別l[ɭ]。三年緩衝仍適用；歷史拼寫原樣保存。",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/964B9BFAAA44B32A/B2B42DBDE795CEE4F1902311059684DE-info.html",
+      "secondary_source_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030055/ch02/type3/gov13/num3/Eg.htm"
+    },
+    {
+      "related_id": "R-CHULU-LIN-20160229",
+      "finding": "既有初鹿成年教育研究原作者節錄與2016第二輯林頌恩309–328書目可能同一研究不同版本，未全文比對不新建獨立紀錄。",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+    },
+    {
+      "related_id": "20240229000001",
+      "finding": "既有地方織布文化資產權利原頁實讀：文字OGDL 1.0，數位物件限原平台有限度瀏覽；傳統文化權利另核。",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20240229000001&indexCode=BOCH_CountryCulture_42",
+      "text_license": "OGDL 1.0",
+      "media_license": "受著作權法保護，僅限本平台有限度公開瀏覽"
+    }
+  ],
+  "open_questions": [
+    "取得2016第二輯實體書以核對林娜維末頁及章節版本。",
+    "作者2016舊拼寫對照與2024規範各自版本化；先取得字母墊板原件並核對四語別及權利。"
+  ],
+  "dedup": {
+    "method": "根索引及GitHub精確ISBN、作者／題名、識別碼、原作者節錄ID及影片ID搜尋；非全庫逐檔掃描",
+    "existing": [
+      "R-CHULU-LIN-20160229",
+      "PYL-CIP-11300502531-R22-P46-47",
+      "F6_PCjzptEQ",
+      "20240229000001"
+    ],
+    "new_candidates": 5,
+    "video_candidates": 2,
+    "video_deduplicated": 1
+  },
+  "guardrails": {
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "formal_migration": "NO-GO",
+    "no_raw_media": true
+  }
+}
