@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R323",
+  "base_commit": "b371a6b4041a68cf57a6aeb2608e73437cb6ba5d",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-BIB-TSUCHIDA-1995-793-804",
+      "category": "language",
+      "title": "Alienable and Inalienable Distinction in Puyuma?",
+      "institution": "中央研究院歷史語言研究所（出版）；土田滋",
+      "source_url": "https://www.academia.edu/4381696/Alienable_and_inalienable_distinction_in_Puyuma",
+      "source_identifier": "Austronesian Studies Relating to Taiwan, 1995, 793–804; ISBN 9576713595",
+      "record_type": "bibliographic_record_with_transcribed_text",
+      "tribes": [
+        "泰安（Tamalakaw）"
+      ],
+      "dialect": null,
+      "period": "1995-08",
+      "context": "Tamalakaw地方語言；現代語別及正字需另核",
+      "summary": "作者在§3.6區分直接附於特定親屬稱謂或比喻性身體部位的領屬形式，以及一般形式；字面身體部位不套前者。語義與語法須共同驗證。接觸來源為作者假說，並未解決此分類起源。",
+      "evidence_status": "third_party_transcribed_article_read_not_page_image",
+      "notes": "實讀Academia頁面轉錄§3.6印刷頁797–798及結論；非出版者原始掃描，轉錄可能錯字，未取得合法全文再利用權。與R322南王比較不可外推全西群。未保存例句、完整代詞表或媒體。引用書目另見中研院語言所公開研究文獻及李壬癸紀念文獻索引；來源證據非獨立田野。",
+      "references": [
+        "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/b760ce3b4efa450d17d0b42cd6a412f1.pdf",
+        "https://formosa.aa-ken.jp/wp-content/uploads/2023/03/TsuMat.pdf"
+      ]
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-8WDRpLC5LUA",
+      "category": "songs",
+      "title": "原住民族歌舞培訓-2 卑南大獵祭吟唱+生命之歌",
+      "institution": "YouTube公開發布頻道",
+      "source_url": "https://www.youtube.com/watch?v=8WDRpLC5LUA",
+      "source_identifier": "8WDRpLC5LUA",
+      "record_type": "youtube_video_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2009-06-09（搜尋索引）",
+      "context": "歌舞培訓紀錄候選，描述提及卡地布；實際演出者與場合未核",
+      "summary": "公開影片索引題名及描述提示知本文化研究線索；未能開啟原始影片，不能認定曲目或實際文化內容。",
+      "evidence_status": "public_search_index_only_direct_access_failed",
+      "video_id": "8WDRpLC5LUA",
+      "canonical_url": "https://www.youtube.com/watch?v=8WDRpLC5LUA",
+      "channel_id": null,
+      "channel_name": "高金素梅 吉娃斯 阿麗（搜尋索引）",
+      "channel_url": null,
+      "published_at": "2009-06-09",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "大獵祭",
+        "歌謠"
+      ],
+      "playlist_id": null,
+      "original_institution_page": null,
+      "metadata_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution_candidate": "發布頻道（非權利人認定）",
+      "third_party_rights": "pending",
+      "community_permission": "pending",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "notes": "Z1負載保護觸發，未執行媒體命令；網頁直接讀取失敗。精確ID查詢未命中既有GitHub索引，不代表全庫無重複。"
+    }
+  ],
+  "corrections": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "record_id": "H-2014-0406-joint-festival-source-comparison",
+      "source_url": "https://www.cna.com.tw/news/aloc/202411160170.aspx",
+      "source_identifier": "2024-11-16縣府說明；2022-06原住民族文獻第50期附註1；2022-11-24縣府發布",
+      "summary": "R322兩年制1998／2000疑義：2024中央社引縣府、2022研究附註及2022縣府刊載籌備委員會說明均支持1998（或1998年後）轉為隔年制；證據權重提高但不等於1998首場或2000說法已證偽，待原始會議及逐屆資料。2022系列名與2023-01-25主場日期應分列。",
+      "evidence_status": "public_source_pages_read_multiple_provenance_possible_shared",
+      "references": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/619",
+        "https://tour.taitung.gov.tw/zh-tw/news/details/5229"
+      ],
+      "notes": "政府頁面與中央社可能同源，不能算完全獨立；史前館2016年搜尋索引亦支持1998年後，但原連結轉址，未列直接實讀。"
+    }
+  ],
+  "rights_review": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "text_license": null,
+      "media_license": null,
+      "source_url": "https://tour.taitung.gov.tw/zh-tw/gwoia",
+      "source_identifier": "網站資料開放宣告與資訊安全政策",
+      "evidence_status": "both_public_policy_pages_read",
+      "summary": "開放宣告描述合理引用及須授權情境，資訊安全政策另提出引用或連結事前同意要求；兩者範圍需機關釐清。2022活動頁注明籌備委員會新聞來源，不推定網站自有全部文字、圖片權利或OGDL／CC；僅保留書目指向，未複製原素材。",
+      "references": [
+        "https://tour.taitung.gov.tw/zh-tw/security-policy"
+      ],
+      "license_status": "pending",
+      "allowed_use": "bibliographic_reference_only"
+    }
+  ],
+  "open_questions": [
+    "出版者版本原頁及精確轉錄、現行泰安地方語音與語別；未取得完整再利用權。",
+    "1998或2000原始決議與實際逐屆活動年份，查明來源依賴。",
+    "影片直接可用、個別授權、嵌入及實際內容，未解。",
+    "縣府兩項網站權利政策適用範圍及個別素材權利。"
+  ],
+  "verification": {
+    "root_write": false,
+    "source_dedup": "root and GitHub exact URL/id and topic search; not full-tree scan",
+    "youtube_candidates": 2,
+    "youtube_known_duplicate": 1,
+    "youtube_new_index_candidates": 1,
+    "youtube_direct_metadata_verified": 0,
+    "youtube_license_pending": 1,
+    "youtube_new_embed_confirmed": 0,
+    "s3_audio_samples": 0,
+    "z1_media_commands": 0,
+    "public_release": false,
+    "training_granted": false
+  }
+}
