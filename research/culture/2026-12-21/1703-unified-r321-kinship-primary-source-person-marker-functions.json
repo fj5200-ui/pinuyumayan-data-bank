@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R321",
+  "base_commit": "68b7d1219c914fbe11875cd8e18c312aefa2456a",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-TCI-SA10000001021-CHEN-2011",
+      "category": "history",
+      "title": "人群互動與族群的構成：卑南族karuma(H)an研究的意義",
+      "authors": [
+        "陳文德"
+      ],
+      "institution": "中央研究院臺灣史研究所",
+      "source_url": "https://www.ith.sinica.edu.tw/file/File/201106REGHTS/305352R.pdf",
+      "source_identifier": "TCI SA10000001021; ISBN 9789860272444; pp.305–352",
+      "record_type": "published_chapter_primary_source_index",
+      "period": "2011-06-01; 2009會議初稿",
+      "tribes": [
+        "南王",
+        "知本"
+      ],
+      "dialect": null,
+      "context": "親屬與社群構成；作者比較個案及歷史文獻",
+      "summary": "作者主張不能單以親屬分類解釋社群組織，須兼顧歷史與社會功能；研究主要比較南王及知本，並非各部落制度一致。作者註明沿用2005年前書寫慣例，引文保留原寫法。",
+      "evidence_status": "publisher_pdf_selected_text_read_screenshots_failed",
+      "evidence_location": "印刷頁305摘要及註、306目次、307註6、310–311研究範圍；非全文逐頁驗收",
+      "evidence_urls": [
+        "https://www.ith.sinica.edu.tw/publish_look.php?id=121&l=c&no=All&page=5&ps=20",
+        "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22SA10000001021%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "notes": "官方公開閱讀入口不等同再利用權；保留作者研究解釋，不公開祭儀細節、地點或原文。與1999及2020同作者研究鏈可能重疊，不增計獨立田野。"
+    }
+  ],
+  "corrections": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "record_id": "L-JIANG-2023-PERSON-MARKERS",
+      "related_record_ids": [
+        "PYL-JIANG-2023-P23"
+      ],
+      "source_identifier": "520145026719813",
+      "source_url": "https://hw.is-a.dev/pdf/Jiang2023_Person-systems-in-Puyuma.pdf",
+      "source_index": "https://hw.is-a.dev/publications/",
+      "pages": "印刷頁20–21、34，§3.2例36–37",
+      "local_variety": "利嘉",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "summary": "作者在利嘉材料中發現部分領屬人稱形式只能修飾名詞，另一些可獨立充當名詞短語；帶與不帶鼻音的兩組無定形式在利嘉有句法分工，不宜一律當自由變體。知本自由變體的說法是作者轉引Teng 2015，未直接複驗原研究。",
+      "evidence_status": "author_hosted_pdf_text_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "audio_observed": false,
+      "notes": "R308已研究§3.3，此輪補§3.2功能差異與作者公開全文入口，同源，不新增獨立文獻數；不保存原始例句或田野資料。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "record_id": "H-CHEN-1999-IOE87-KINSHIP-221024",
+      "source_url": "https://lawdata.com.tw/tw/detail.aspx?no=221024",
+      "pages": "87期1–39",
+      "summary": "直接回讀書目起訖頁，另有原民會2024參考文獻及臺大課程書單交叉確認。1999全文仍未取得，與2011文獻及2020合輯不能當獨立田野。",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/720",
+        "https://nol.ntu.edu.tw/nol/coursesearch/print_table.php?class=&course_id=105+42000&dpt_code=P180&lang=CH&semester=101-2&ser_no=12156"
+      ],
+      "evidence_status": "bibliographic_page_range_verified_fulltext_missing",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending"
+    }
+  ],
+  "rights_recheck": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "record_id": "S-TCMB-2260673",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=2260673&indexCode=Culture_Media",
+      "text_license": "CC BY-NC 3.0 TW +",
+      "media_license": "CC BY-NC-ND 3.0 TW +",
+      "text_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "media_license_uri": "https://creativecommons.org/licenses/by-nc-nd/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_location": "原頁描述文字及數位物件引用資訊",
+      "rights_holder": null,
+      "manager": "臺東縣卑南族民族自治事務促進發展協會",
+      "license_status": "source_marks_confirmed_cultural_and_third_party_pending",
+      "notes": "R54已收錄相同標示，僅複核；不可從文化記憶庫權利推定YouTube版本權利。ND禁止依此授權分享改作，文化審核仍未完成。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "record_id": "S-TMI-M0904307",
+      "source_url": "https://openmuseum.tw/muse/digi_object/5ed6409d05a5d0cad85f2d9c4c676c95",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "notes": "館錄南王採集、呂炳川錄音；獨立典藏版本，不假定與2025製作音訊相同。引用欄未取得明確個別授權。"
+    }
+  ],
+  "youtube_recheck": {
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "cultural_review_status": "待族人審核",
+    "source_checked_on": "2026-12-21",
+    "allowed_use": "public_source_index_only",
+    "candidates": 2,
+    "new_ids": [],
+    "existing_ids": [
+      "CuJbS92psQc",
+      "XajqPXdNIuA"
+    ],
+    "checks": [
+      {
+        "video_id": "CuJbS92psQc",
+        "canonical_url": "https://www.youtube.com/watch?v=CuJbS92psQc",
+        "channel_name": "美哉Pinuyumayan",
+        "channel_url": "https://www.youtube.com/@Pinuyumayan",
+        "channel_id": null,
+        "published_at": "2025-09-28",
+        "duration_seconds": null,
+        "playlist_id": null,
+        "metadata_checked_at": "2026-12-21T17:02:49.916630+08:00",
+        "metadata_access": true,
+        "http_status": 200,
+        "playback_verified": false,
+        "visual_observed": false,
+        "audio_observed": false,
+        "embeddable": null,
+        "original_license_mark": null,
+        "license_version": null,
+        "license_status": "pending",
+        "dialect": null,
+        "source_language_label": "文化記憶庫標南王卑南語，實際演唱未辨讀",
+        "related_source": "2260673 同製作候選，未核檔案同一性"
+      },
+      {
+        "video_id": "XajqPXdNIuA",
+        "canonical_url": "https://www.youtube.com/watch?v=XajqPXdNIuA",
+        "metadata_access": "public_search_index_only",
+        "playback_verified": false,
+        "visual_observed": false,
+        "audio_observed": false,
+        "embeddable": null,
+        "license_status": "pending"
+      }
+    ]
+  },
+  "dedup": {
+    "method": "根索引＋精確TCI ID、PDF檔名、題名及Video ID搜尋，回讀R300/R308/R28/R54；非全庫逐檔掃描",
+    "root_write": false
+  },
+  "open_questions": [
+    "1999原刊及2011/2020版本關聯仍需合法核對；不公開敏感知識。",
+    "利嘉領屬形式的句法對立須由獨立資料及合法真人音文驗證，不能外推西群。",
+    "2025影片及歷史錄音權利、曲調與實際演唱版本須分開核定。"
+  ],
+  "research_scope": "僅公開最小索引與研究摘要；不動正式研究庫、不發布、不訓練、不下載串流。"
+}
