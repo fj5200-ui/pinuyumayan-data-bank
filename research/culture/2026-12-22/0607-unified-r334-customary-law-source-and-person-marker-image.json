@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R334",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "id": "H-CIP-CUSTOMARY-CIVIL-LAW-1508460644850",
+      "category": "history",
+      "title": "臺灣原住民族民事傳統習慣調查彙編（試行本）",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.cip.gov.tw/data/news/document/201710/1508460644850-1.pdf?c=5A1F29554C8EDA2366BC1A65707E60D5&fn=A040E0874D83D972D4013F628B47B68E611ED01007C65904F85ECC48BB29D1F3CFC2EC0ED902693DA852238F00A7C162&s=98263AC6E2E260FE",
+      "source_identifier": "1508460644850-1.pdf",
+      "record_type": "government_research_compilation_index",
+      "tribes": [],
+      "dialect": null,
+      "period": "2017年4月序；2014–2015年調查與研討；引用2009年研究",
+      "context": "親屬、婚居、繼承、財產制度的歷時研究",
+      "summary": "印刷頁128原圖記載親屬形成與母方氏族範圍、婚居和土地登記變遷，註116引東台灣研究會文化藝術基金會2009頁61。前言說明整理既有14族報告並比較歷史文獻，不能視為各部落最新獨立田野或現行法律。目次指向卑南族婚姻168、繼承256、財產權324；該等內文未核驗。",
+      "evidence_status": "publisher_pdf_selected_text_and_print_page_128_visual_verified",
+      "evidence_dimensions": {
+        "structure": "單筆彙編，含既有研究轉引",
+        "acquisition": "指定原頁目視與前言目次文字",
+        "claim": "研究記載；非當代通則",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "notes": "印刷頁128為PDF零基155；256、257、168截圖未成功。未保存原文、個資或受限內容；公開政府PDF不等同全書再利用授權。"
+    }
+  ],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "related_id": "L-JIANG-2023-PERSON-MARKERS",
+      "category": "language",
+      "title": "利嘉人稱反向分析原頁與文字擷取差異",
+      "institution": "語言學論叢／江豪文",
+      "source_identifier": "520145026719813:p26",
+      "source_url": "https://ccj.pku.edu.cn/Article/DownLoad?id=520145026719813&type=ArticleFile",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "local_variety": "利嘉",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "publisher_pdf_print_page_26_visual_recheck",
+      "summary": "印刷頁26列四類施受事組合；網頁文字擷取將段末第二類誤為第三類，原圖顯示第二類與第四類為反向，第一類與第三類為正向。R11已核實反向分析，這是抽取層勘誤而非新增語法規則。不可將形式順序直接當作角色排序；不外推整個西群。",
+      "notes": "PDF零基6目視成功，零基1失敗。僅原創摘要、不保存原例句。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_url": "https://knowlegde.gov.taipei/News_Content.aspx?n=5C6D65F83BD80BCF&s=972C09538A8C0B52&sms=1D81A96ECBE66C8E",
+      "related_source": "https://www.cip.gov.tw/zh-tw/tribe/grid-list/913F9B9D35D49AC3D0636733C6861689/info.html?cumid=8F19BF08AE220D65",
+      "summary": "兩個官方社會制度頁的親屬及婚姻段落高度一致，應視為同源或共源的候選，不算兩份獨立田野證據；原始編寫關係未查明。",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "related_id": "H-TCMB-551472",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=551472&indexCode=Culture_Place",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "text_license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "media_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "summary": "既有R149文字與數位物件引用欄複驗，未新增資產或文化清權；不保存敏感位置、圖片。",
+      "evidence_status": "source_rights_fields_read"
+    }
+  ],
+  "media_rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "video_id": "nikYWi_uJeo",
+      "canonical_url": "https://www.youtube.com/watch?v=nikYWi_uJeo",
+      "title": "南王部落少年祭登場 除穢刺草猴揭大獵祭序｜每日熱點新聞｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_date": "2026-12-19",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "南王",
+        "少年祭"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://news.ipcf.org.tw/218076",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "category": "culture_youtube",
+      "summary": "既有R287紀錄；機構原頁記載12月18至19日事件。另有既有整場新聞節目UdZYYnMZBZs，僅同事件關聯，非相同媒體證明。",
+      "checked_at": "2026-12-22T06:07:06.041447+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News（發布者）",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "license_status": "pending",
+      "media_saved": false
+    }
+  ],
+  "deduplication": {
+    "method": "根索引、GitHub精確識別碼及題名搜尋、R11/R149/R308/R321回讀；非全庫掃描",
+    "duplicate_video_ids": [
+      "nikYWi_uJeo",
+      "UdZYYnMZBZs"
+    ],
+    "new_video_ids": [],
+    "new_source_candidate_count": 1
+  },
+  "open_questions": [
+    "取得彙編168、256–257、324頁及所引用2009原始調查；不能據目次確定繼承細節。",
+    "喬健1972原印本未取得；四語別真人音文及個別權利仍待。",
+    "臺東市四部落最新祭期；卑南鄉既有附表尚未重新目視。"
+  ],
+  "research_scope": "不動正式研究庫、不發布、不訓練、不重製TTS、不下載串流。"
+}
