@@ -1,0 +1,326 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R312",
+  "base_commit": "832ad9565e66d3c90a3b261c0ce7c358c4f5afcc",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "id": "PYL-BIB-ISBN9789869805070-TOC05",
+      "category": "language",
+      "title": "思念母親的話",
+      "authors": [
+        "鄭玉嬌"
+      ],
+      "institution": "耶魯國際文化（2024研究回顧所載出版者）",
+      "source_identifier": "ISBN 9789869805070:目次項次 5",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://hylib.lib.nttu.edu.tw/webpac/bookDetail.do?id=564835"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "書目索引；題名使用最小識別或簡稱",
+      "chapter_pages": "69–74",
+      "summary": "研究回顧將此列為族語書寫投稿；未取得正文、音訊或作者自述語別，不當成口語語料。",
+      "evidence_status": "bibliography_only",
+      "evidence_dimensions": {
+        "structure": "同一出版物之書目、編者導論及二手研究回顧",
+        "acquisition": "官方研究回顧原頁及通路搜尋索引；原章未取得",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "通路目次項次僅暫作識別，不聲稱為原書章號；未保存族語原文。"
+    },
+    {
+      "id": "PYL-BIB-ISBN9789869805070-TOC06",
+      "category": "language",
+      "title": "子女是父母的成績單",
+      "authors": [
+        "陳昱君"
+      ],
+      "institution": "耶魯國際文化（2024研究回顧所載出版者）",
+      "source_identifier": "ISBN 9789869805070:目次項次 6",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://hylib.lib.nttu.edu.tw/webpac/bookDetail.do?id=564835"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "書目索引；題名使用最小識別或簡稱",
+      "chapter_pages": "75–80（與第7項合列）",
+      "summary": "族語書寫與家庭教育主題；原章邊界未核，不能將作者或題名直接判為特定語別。",
+      "evidence_status": "bibliography_only",
+      "evidence_dimensions": {
+        "structure": "同一出版物之書目、編者導論及二手研究回顧",
+        "acquisition": "官方研究回顧原頁及通路搜尋索引；原章未取得",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "通路目次項次僅暫作識別，不聲稱為原書章號；未保存族語原文。"
+    },
+    {
+      "id": "PYL-BIB-ISBN9789869805070-TOC07",
+      "category": "language",
+      "title": "外婆的叮嚀",
+      "authors": [
+        "陳昱君"
+      ],
+      "institution": "耶魯國際文化（2024研究回顧所載出版者）",
+      "source_identifier": "ISBN 9789869805070:目次項次 7",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://hylib.lib.nttu.edu.tw/webpac/bookDetail.do?id=564835"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "書目索引；題名使用最小識別或簡稱",
+      "chapter_pages": "75–80（與第6項合列）",
+      "summary": "家庭世代傳承書寫候選；與第6項同作者但為不同目次題名，統計獨立來源時不得直接作兩套田野。",
+      "evidence_status": "bibliography_only",
+      "evidence_dimensions": {
+        "structure": "同一出版物之書目、編者導論及二手研究回顧",
+        "acquisition": "官方研究回顧原頁及通路搜尋索引；原章未取得",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "通路目次項次僅暫作識別，不聲稱為原書章號；未保存族語原文。"
+    },
+    {
+      "id": "H-BIB-ISBN9789869805070-TOC14",
+      "category": "history",
+      "title": "與Puyuma的「美」對話",
+      "authors": [
+        "陳冠年"
+      ],
+      "institution": "耶魯國際文化（2024研究回顧所載出版者）",
+      "source_identifier": "ISBN 9789869805070:目次項次 14",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://hylib.lib.nttu.edu.tw/webpac/bookDetail.do?id=564835"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "書目索引；題名使用最小識別或簡稱",
+      "chapter_pages": "199–224",
+      "summary": "傳統文化與當代藝術的研究入口；藝術作品不作服飾實穿或歷史實物證據。",
+      "evidence_status": "bibliography_only",
+      "evidence_dimensions": {
+        "structure": "同一出版物之書目、編者導論及二手研究回顧",
+        "acquisition": "官方研究回顧原頁及通路搜尋索引；原章未取得",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "通路目次項次僅暫作識別，不聲稱為原書章號；未保存族語原文。"
+    },
+    {
+      "id": "H-BIB-ISBN9789869805070-TOC17",
+      "category": "history",
+      "title": "第一線的L3：卑南族民族教育",
+      "authors": [
+        "然木柔 巴高揚"
+      ],
+      "institution": "耶魯國際文化（2024研究回顧所載出版者）",
+      "source_identifier": "ISBN 9789869805070:目次項次 17",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://hylib.lib.nttu.edu.tw/webpac/bookDetail.do?id=564835"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "書目索引；題名使用最小識別或簡稱",
+      "chapter_pages": "267–296",
+      "summary": "民族教育實踐研究入口；尚未核對教育模式、樣本及作者所指 L3 的具體定義。",
+      "evidence_status": "bibliography_only",
+      "evidence_dimensions": {
+        "structure": "同一出版物之書目、編者導論及二手研究回顧",
+        "acquisition": "官方研究回顧原頁及通路搜尋索引；原章未取得",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "通路目次項次僅暫作識別，不聲稱為原書章號；未保存族語原文。"
+    },
+    {
+      "id": "H-BIB-ISBN9789869805070-TOC18",
+      "category": "history",
+      "title": "去臺東田野工作：非體制內卑南族教育發展",
+      "authors": [
+        "黃雅鴻"
+      ],
+      "institution": "耶魯國際文化（2024研究回顧所載出版者）",
+      "source_identifier": "ISBN 9789869805070:目次項次 18",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://hylib.lib.nttu.edu.tw/webpac/bookDetail.do?id=564835"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "書目索引；題名使用最小識別或簡稱",
+      "chapter_pages": "297–314",
+      "summary": "族群主體性教育與田野研究入口，原章未讀，不預判成效。",
+      "evidence_status": "bibliography_only",
+      "evidence_dimensions": {
+        "structure": "同一出版物之書目、編者導論及二手研究回顧",
+        "acquisition": "官方研究回顧原頁及通路搜尋索引；原章未取得",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "source_checked_on": "2026-12-21",
+      "notes": "通路目次項次僅暫作識別，不聲稱為原書章號；未保存族語原文。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第四輯目次與篇數",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://hylib.lib.nttu.edu.tw/webpac/bookDetail.do?id=564835",
+        "https://ttierc.boe.ttct.edu.tw/popular-services/cultural-book/"
+      ],
+      "finding": "通路搜尋索引列18個目次項次，所載編者導論稱17篇；研究回顧將《消逝中的卑南語》列為第三輯2018年49–58頁，通路第四輯目次亦列同名文章。可能重收、版本差異或索引誤植；未取得原書，不選定解釋、不計第四輯完整覆蓋率。",
+      "status": "unresolved"
+    },
+    {
+      "topic": "陳昱君兩項書寫頁碼",
+      "finding": "研究回顧正文分列75–79及79–80，參考文獻合列75–80；保留合併頁段，不推定原章切頁。",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "status": "unresolved"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "PYL-BIB-CHEN-2021-CHULU-CONSONANTS",
+      "finding": "R306已有；第四輯通路目次項次2與研究回顧15–48相符，未重複建立。",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+    },
+    {
+      "id": "YT-nikYWi_uJeo",
+      "video_id": "nikYWi_uJeo",
+      "canonical_url": "https://www.youtube.com/watch?v=nikYWi_uJeo",
+      "institution_page": "https://news.ipcf.org.tw/218076",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2026-12-19",
+      "checked_at": "2026-12-21T08:03:57+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_raw": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "evidence_status": "Z1 public metadata directly checked; existing R287 record",
+      "notes": "未辨讀未成年影像或原音；未取串流；不以中繼資料當授權。"
+    }
+  ],
+  "rights_recheck": [
+    {
+      "source_identifier": "20010200014",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTQ%3D&SYSUID=16",
+      "asset_scope": "史前館南王2001年成年男子後敞褲；既有紀錄",
+      "media_license_raw": "CC BY-NC（四圖同標示）",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://collections.culture.tw/img/icon_CC%20BY-NC.png",
+      "text_license": null,
+      "notes": "原頁標章為圖片，未提供精確版本；文字權利分列，文化、改作及AI權利未清。只查讀館藏文字與標章，未實際看四張物件照片；館方文字證明兩片結構、後腰及小腿與踝部繫合，非新文化核定。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "第四輯17篇與18項目次如何對應；須查原書版權頁、目次及第三／四輯同題文是否重收。",
+    "三篇族語書寫須查合法全文與語別、記音版本及是否有合法真人對照，不以書面作品作真人發音證據。"
+  ],
+  "deduplication": {
+    "method": "根索引278列、GitHub ISBN／中文題名／部分作者及羅馬字查詢、R306及R287原檔；非全庫逐檔搜尋",
+    "new_bibliographic_candidates": 6,
+    "existing_video_ids": [
+      "nikYWi_uJeo"
+    ],
+    "existing_clothing_ids": [
+      "20010200014"
+    ],
+    "existing_language_ids": [
+      "PYL-BIB-CHEN-2021-CHULU-CONSONANTS"
+    ],
+    "root_updated": false
+  },
+  "exchange_status": "E05 #11未見新送件，既有遷移NO-GO；不重裁決、不新建重複Issue。"
+}
