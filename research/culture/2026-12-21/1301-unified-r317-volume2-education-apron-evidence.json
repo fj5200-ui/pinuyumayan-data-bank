@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R317",
+  "base_commit": "02a3b9a4354b2f67a78294179e328e9d81731322",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "dialect": null,
+      "tribes": [
+        "南王"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC01",
+      "category": "history",
+      "title": "Puyuma陸稻早於小米假說",
+      "authors": [
+        "鄭予文",
+        "鄭浩祥"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490"
+      ],
+      "source_identifier": "ISBN 9789578323988；15–34",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "15–34",
+      "summary": "作者以地方敘事與祭儀材料提出陸稻歷史優先的假說；未讀原章、無獨立考古年代證據，不能定為農作物傳入年代或全族通則。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "原民會HTML研究回顧實讀；通路目次僅搜尋索引，原書未讀；目次順序與引頁可能不一致。"
+    },
+    {
+      "dialect": null,
+      "tribes": [
+        "巴布麓"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC04",
+      "category": "history",
+      "title": "巴布麓卑南人的部落象徵與界限",
+      "authors": [
+        "王勁之"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490"
+      ],
+      "source_identifier": "ISBN 9789578323988；73–100",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "73–100",
+      "summary": "地方社群象徵及邊界研究線索；不可用於推定其他部落身分。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "原民會HTML研究回顧實讀；通路目次僅搜尋索引，原書未讀；目次順序與引頁可能不一致。"
+    },
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC05",
+      "category": "history",
+      "title": "民眾需求與官僚代表性：初探卑南族人對公務人員之特質期待",
+      "authors": [
+        "古珮琪"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490"
+      ],
+      "source_identifier": "ISBN 9789578323988；127–180",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "127–180",
+      "summary": "研究文化素養及公共服務期待；未取得調查設計或樣本，不外推。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "原民會HTML研究回顧實讀；通路目次僅搜尋索引，原書未讀；目次順序與引頁可能不一致。"
+    },
+    {
+      "dialect": null,
+      "tribes": [
+        "下賓朗"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC06",
+      "category": "history",
+      "title": "原住民觀光意象的型態與反思：以卑南族作家書寫及下賓朗部落族人為例",
+      "authors": [
+        "董恕明"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490"
+      ],
+      "source_identifier": "ISBN 9789578323988；101–126",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "101–126",
+      "summary": "文學書寫與地方觀光意象比較；不得推定全族態度。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "原民會HTML研究回顧實讀；通路目次僅搜尋索引，原書未讀；目次順序與引頁可能不一致。"
+    },
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323988-TOC08",
+      "category": "history",
+      "title": "「找回教育權」的行動實踐與法律分析：從卑南族花環部落學校談起",
+      "authors": [
+        "賴俊兆"
+      ],
+      "institution": "耶魯國際文化／卑南學資料彙編第二輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://megbook.com.tw/mall/detail.jsp?proID=2925490"
+      ],
+      "source_identifier": "ISBN 9789578323988；221–274",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2016",
+      "chapter_pages": "221–274",
+      "summary": "研究民族教育權與部落學校實踐；和2018同作者研究可能共享研究脈絡，不能當獨立田野；非現行法律裁決。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "原民會HTML研究回顧實讀；通路目次僅搜尋索引，原書未讀；目次順序與引頁可能不一致。"
+    },
+    {
+      "dialect": null,
+      "tribes": [
+        "南王"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-YT-ItRzU0U-DJw",
+      "category": "history",
+      "title": "【看見教育在進步】南王花環實驗小學",
+      "institution": "中華民國教育部",
+      "source_url": "https://www.youtube.com/watch?v=ItRzU0U-DJw",
+      "source_identifier": "ItRzU0U-DJw",
+      "record_type": "video_catalog_record",
+      "period": "2018-09-10",
+      "summary": "發布者說明文化課程；影片描述稱當年改名，但教育部2017公告明列2017-08-01，事件日期取公告、影片發布日分列。",
+      "evidence_status": "source_verified_metadata_only",
+      "video_id": "ItRzU0U-DJw",
+      "canonical_url": "https://www.youtube.com/watch?v=ItRzU0U-DJw",
+      "channel_id": null,
+      "channel_name": "中華民國教育部",
+      "channel_url": "https://www.youtube.com/@moe_tw",
+      "published_at": "2018-09-10",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "花環部落學校",
+        "南王花環實驗小學",
+        "族語教育"
+      ],
+      "playlist_id": null,
+      "institutional_source_url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=E7C18F0AB2819F2C&sms=169B8E91BB75571F",
+      "metadata_access": true,
+      "http_status": 200,
+      "metadata_checked_at": "2026-12-21T13:00:22+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "embeddable": null,
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "pending",
+      "notes": "Z1低負載metadata實測，未播放或聽辨；標準授權及嵌入未確認。"
+    },
+    {
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-YT-8MzQ7sygppU",
+      "category": "history",
+      "title": "台東卑南花環部落校 舉辦5天4夜尋根之旅 2017-08-17 TITV 原視新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=8MzQ7sygppU",
+      "source_identifier": "8MzQ7sygppU",
+      "record_type": "video_catalog_record",
+      "period": "2017-08-17",
+      "summary": "發布者描述親子文化營與族語學習；花環部落學校與南王花環實驗小學分立，不將計畫轉型當已實現。",
+      "evidence_status": "source_verified_metadata_only",
+      "video_id": "8MzQ7sygppU",
+      "canonical_url": "https://www.youtube.com/watch?v=8MzQ7sygppU",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2017-08-17",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "花環部落學校",
+        "南王花環實驗小學",
+        "族語教育"
+      ],
+      "playlist_id": null,
+      "institutional_source_url": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "metadata_checked_at": "2026-12-21T13:00:44+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "embeddable": null,
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "pending",
+      "notes": "Z1低負載metadata實測，未播放或聽辨；標準授權及嵌入未確認。"
+    }
+  ],
+  "corrections": [
+    {
+      "related_id": "H-BIB-ISBN9789578323988-TOC09",
+      "finding": "R316第二輯會所書目補列引用矛盾：原民會2024 HTML引用書目第414行將2016研究275–308列第三輯；通路第二輯目次含相應作品。另第413行將2014制度研究253–280列第二輯，與221–274及275–308頁段重疊。保留原值，原書核對前不得確定出版輯別或頁碼。",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "secondary_source_url": "https://megbook.com.tw/mall/detail.jsp?proID=2925490"
+    },
+    {
+      "related_id": "H-YT-ItRzU0U-DJw",
+      "finding": "教育部兩則官方公告同載2017-08-01更名，2017-08-26揭牌；2018-09-10影片描述的相對年份不採為更名日期。二公告同機關，不計兩套獨立證據。",
+      "source_url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=E7C18F0AB2819F2C&sms=169B8E91BB75571F",
+      "secondary_source_url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=ACDEDD9163148F81&sms=169B8E91BB75571F"
+    },
+    {
+      "related_id": "TCMB:16000006629",
+      "finding": "原頁與史前館20043000054描述相同，視同物件/同源候選，不計獨立互證；館方文字描述歷史穿戴綁繩與使用者現行核定規則有差異，保留分時期與地方的未決研究問題，不覆蓋規則。未目視圖片。",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000006629&indexCode=MOCCOLLECTIONS",
+      "secondary_source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMZMHMA",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "license_note": "引用資訊明列3.0台灣及其後版本；文化權利另核。"
+    },
+    {
+      "related_id": "C-NMTH-2003.012.0079",
+      "finding": "搜尋索引仍標圖像CC0，直接原頁開啟失敗。歷史館方描述與使用者核定穿戴規則差異保留；不是新清權或新增服飾驗收。",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0079",
+      "media_license": "CC0（搜尋索引）",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "related_id": "PVC-NMP-19930200058-R122",
+      "finding": "原館直接實讀：採集地未知，兩圖CC BY-NC、描述CC BY，精確版本未見，不能套用南王現行穿法。",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M6MGMKM2"
+    }
+  ],
+  "open_questions": [
+    "陸稻早於小米假說需合法取得原章、地方歷史與獨立作物年代證據；不把祭儀敘事當作定年。",
+    "兩校各自沿革與族語課程、影片權利及會所書目輯別/頁碼原書核對；胸兜實穿年代及綁繩結構需族人複核。"
+  ],
+  "dedup": {
+    "method": "根索引及GitHub關鍵題名、作者、ISBN章ID、精確影片ID及館藏號搜尋；非全庫逐檔掃描",
+    "new_candidates": 7,
+    "video_candidates": 2,
+    "video_deduplicated": 0,
+    "existing_catalog_ids": [
+      "2003.012.0079",
+      "16000006629",
+      "19930200058"
+    ]
+  },
+  "guardrails": {
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "formal_migration": "NO-GO",
+    "no_raw_media": true
+  }
+}
