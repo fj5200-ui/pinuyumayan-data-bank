@@ -1,0 +1,526 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R313",
+  "base_commit": "ecba7954df80c5a74f9ff7b1846e3079c357ae67",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "id": "H-BIB-ISBN9789869805070-TOC01",
+      "category": "history",
+      "title": "仿學焦慮？認識原住民新興的學術活動",
+      "authors": [
+        "林志興"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869805070:目次項次 1",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://www.kingstone.com.tw/basic/2025360105910/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "最小書目索引，目次項次非正式章號",
+      "chapter_pages": "9–14",
+      "summary": "族群自主研究與知識建構之書目入口；原章未讀。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一出版物的目次及引用；非獨立田野",
+        "acquisition": "原民會研究回顧HTML與通路搜尋索引",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "PYL-BIB-ISBN9789869805070-TOC04",
+      "category": "language",
+      "title": "Arekamelri族語奇幻旅程",
+      "authors": [
+        "陳貴蘭",
+        "陳政瑋"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869805070:目次項次 4",
+      "source_url": "https://www.eslite.com/product/1001114432682090148008",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://www.kingstone.com.tw/basic/2025360105910/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "最小書目索引，目次項次非正式章號",
+      "chapter_pages": null,
+      "summary": "族語教育相關題名候選；語別、教材方法及詞形未核，不作翻譯或語料。",
+      "evidence_status": "publisher_description_search_index_only",
+      "evidence_dimensions": {
+        "structure": "同一出版物的目次及引用；非獨立田野",
+        "acquisition": "兩通路搜尋索引；直接開啟失敗",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "H-BIB-ISBN9789869805070-TOC08",
+      "category": "history",
+      "title": "變與不變：Kasavakan小米田的文化實踐",
+      "authors": [
+        "卓幸君"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869805070:目次項次 8",
+      "source_url": "https://www.eslite.com/product/1001114432682090148008",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://www.kingstone.com.tw/basic/2025360105910/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2021",
+      "context": "最小書目索引，目次項次非正式章號",
+      "chapter_pages": null,
+      "summary": "地方農作文化實踐研究入口，未取得原章，不推定實際程序。",
+      "evidence_status": "publisher_description_search_index_only",
+      "evidence_dimensions": {
+        "structure": "同一出版物的目次及引用；非獨立田野",
+        "acquisition": "兩通路搜尋索引；直接開啟失敗",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "R-BIB-ISBN9789869805070-TOC09",
+      "category": "rituals",
+      "title": "重返祖先發祥地",
+      "authors": [
+        "賴秀珍（Senayan）"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869805070:目次項次 9",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://www.kingstone.com.tw/basic/2025360105910/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "最小書目索引，目次項次非正式章號",
+      "chapter_pages": "111–128",
+      "summary": "研究回顧所載文化復振文獻；僅最小索引，不含敏感位置。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一出版物的目次及引用；非獨立田野",
+        "acquisition": "原民會研究回顧HTML與通路搜尋索引",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "R-BIB-ISBN9789869805070-TOC10",
+      "category": "rituals",
+      "title": "卑南族生命禮俗除喪祭與喪葬習俗之探究（利嘉）",
+      "authors": [
+        "林幸福"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869805070:目次項次 10",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://www.kingstone.com.tw/basic/2025360105910/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "period": "2021",
+      "context": "最小書目索引，目次項次非正式章號",
+      "chapter_pages": "129–142",
+      "summary": "利嘉生命禮俗研究入口，未讀原章，不跨部落概括。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一出版物的目次及引用；非獨立田野",
+        "acquisition": "原民會研究回顧HTML與通路搜尋索引",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "H-BIB-ISBN9789869805070-TOC11",
+      "category": "history",
+      "title": "bini：一個宇宙觀的建立過程",
+      "authors": [
+        "陳美齡"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869805070:目次項次 11",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://www.kingstone.com.tw/basic/2025360105910/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "最小書目索引，目次項次非正式章號",
+      "chapter_pages": "143–162",
+      "summary": "文化觀念及當代實踐研究，原章及語別未核。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一出版物的目次及引用；非獨立田野",
+        "acquisition": "原民會研究回顧HTML與通路搜尋索引",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "H-BIB-ISBN9789869805070-TOC12",
+      "category": "history",
+      "title": "卑南族儀式執行者使用的植物",
+      "authors": [
+        "張至善"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869805070:目次項次 12",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://www.kingstone.com.tw/basic/2025360105910/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "最小書目索引，目次項次非正式章號",
+      "chapter_pages": "163–176",
+      "summary": "民族植物研究入口；未取得原章，不保存限制性知識或植物用途。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一出版物的目次及引用；非獨立田野",
+        "acquisition": "原民會研究回顧HTML與通路搜尋索引",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "R-BIB-ISBN9789869805070-TOC13",
+      "category": "rituals",
+      "title": "卑南族巫師的當代跨族群經驗（建和）",
+      "authors": [
+        "林和君"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869805070:目次項次 13",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://www.kingstone.com.tw/basic/2025360105910/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2021",
+      "context": "最小書目索引，目次項次非正式章號",
+      "chapter_pages": "77–112（研究回顧引用，與第9項111–128重疊，待核）",
+      "summary": "跨族群研究入口；不移植他族儀式，不保存限制性內容。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一出版物的目次及引用；非獨立田野",
+        "acquisition": "原民會研究回顧HTML與通路搜尋索引",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "H-BIB-ISBN9789869805070-TOC15",
+      "category": "history",
+      "title": "從紀錄者到檔案人：卡大地布部落影像行動",
+      "authors": [
+        "潘昱帆（Uki Bauki）"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869805070:目次項次 15",
+      "source_url": "https://www.eslite.com/product/1001114432682090148008",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://www.kingstone.com.tw/basic/2025360105910/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "2021",
+      "context": "最小書目索引，目次項次非正式章號",
+      "chapter_pages": null,
+      "summary": "部落主體性的影像紀錄研究入口；不推定任何影像授權。",
+      "evidence_status": "publisher_description_search_index_only",
+      "evidence_dimensions": {
+        "structure": "同一出版物的目次及引用；非獨立田野",
+        "acquisition": "兩通路搜尋索引；直接開啟失敗",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "S-BIB-ISBN9789869805070-TOC16",
+      "category": "songs",
+      "title": "2018卑南族部落歌謠田野採集：版圖歌",
+      "authors": [
+        "陸浩銘",
+        "黃薇蓁"
+      ],
+      "institution": "耶魯國際文化（書目所載）",
+      "source_identifier": "ISBN 9789869805070:目次項次 16",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432682090148008",
+        "https://www.kingstone.com.tw/basic/2025360105910/"
+      ],
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "最小書目索引，目次項次非正式章號",
+      "chapter_pages": "257–266",
+      "summary": "歌謠採集及研究書目，與既有版圖歌索引建立主題關聯，不計作新增獨立歌曲或音檔。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同一出版物的目次及引用；非獨立田野",
+        "acquisition": "原民會研究回顧HTML與通路搜尋索引",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "YT-xbb36AlkRZI",
+      "category": "clothing",
+      "title": "20170905 白色花語現\"吉祥\" 卑南族花環有故事",
+      "institution": "佛光山人間衛視",
+      "source_identifier": "YouTube:xbb36AlkRZI",
+      "source_url": "https://www.youtube.com/watch?v=xbb36AlkRZI",
+      "record_type": "public_video_index_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2017",
+      "context": "花環與服飾公開新聞題名及描述；不採顏色象徵為全族規則",
+      "summary": "公開新聞影音索引；僅取得中繼資料，未播放、未聽辨，未確認語別、部落或具體穿戴。",
+      "video_id": "xbb36AlkRZI",
+      "canonical_url": "https://www.youtube.com/watch?v=xbb36AlkRZI",
+      "channel_id": null,
+      "channel_name": "佛光山人間衛視",
+      "channel_url": "https://www.youtube.com/@FGSBLTV",
+      "published_at": "2017-09-04",
+      "published_at_evidence": "公開搜尋索引；題名日期2017-09-05另列，發布日未由API核實",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "花環",
+        "服飾"
+      ],
+      "playlist": null,
+      "institution_page": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "checked_at": "2026-12-21T08:58:10.010007+08:00",
+      "http_status": 200,
+      "video_available": null,
+      "embeddable": null,
+      "timecodes": [],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "attribution": "頻道署名已確認，非權利授予",
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "evidence_status": "Z1 metadata actual HTTP 200; web search metadata",
+      "evidence_dimensions": {
+        "structure": "同一影片的公開中繼資料",
+        "acquisition": "Z1 metadata及公開搜尋",
+        "claim": "中繼資料",
+        "review": "待族人審核"
+      },
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "第四輯頁碼及篇數",
+      "finding": "第13項林和君引用77–112與第9項111–128重疊2頁，且與第6/7項合列75–80重疊4頁；保留原值，不推定修正。目次項次3的第三輯同名文仍未解；17篇與18項不一致，不報全輯完成。",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "status": "unresolved"
+    },
+    {
+      "topic": "CC標示＋的精確含義",
+      "finding": "16000004148原始引用資訊明示3.0台灣及其後版本；此記錄的＋指版本範圍，不應一律當成不明額外限制。不能推及其他館藏或免除文化及第三方權利審核。",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS",
+      "status": "source_verified_scope_only"
+    }
+  ],
+  "rights_recheck": [
+    {
+      "source_identifier": "16000004148",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS",
+      "asset_scope": "既有知本花環目錄；文字、數位物件分開",
+      "text_license_raw": "CC BY 3.0 TW +（3.0 台灣及其後版本）",
+      "media_license_raw": "CC BY-NC 3.0 TW +（3.0 台灣及其後版本）",
+      "text_license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "media_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "licensor": "文化部典藏網（頁面引用資訊所載）",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "原頁引用資訊實讀；既有，不重複計數；未核個別文化限制、其他權利或圖片內容。"
+    },
+    {
+      "source_identifier": "19930200029",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAwMjk&SYSUID=16",
+      "asset_scope": "既有臀飾；兩圖CC BY-NC，版本未見；館方說明形式亦見他族，不作卑南族通用臀鈴依據",
+      "media_license_raw": "CC BY-NC",
+      "license_version": null,
+      "text_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "notes": "僅讀館藏文字與兩圖標示，未觀察原圖。"
+    }
+  ],
+  "open_questions": [
+    "第四輯第3項是否重收及第13項實際頁碼；須查原書目次及正文。",
+    "族語奇幻旅程的實際語別、教學材料及使用權；未取得正文。"
+  ],
+  "deduplication": {
+    "method": "根索引278列、10個題名及TOC識別碼關鍵詞搜尋均無匹配；已知R312六項與R306第2項不再入庫；非全庫逐檔掃描。",
+    "new_bibliographic_candidates": 10,
+    "new_video_candidates": 1,
+    "existing_video_ids": [
+      "jmBj-rXWS5Y",
+      "MeAj1Sg7lnY"
+    ],
+    "existing_clothing_ids": [
+      "19930200029",
+      "19930200116",
+      "19920500236",
+      "M103601",
+      "16000004148"
+    ],
+    "root_updated": false
+  },
+  "exchange_status": "讀取E03/E04、R002 E01/E02既有裁決及留言；#11留言0，交換文化目錄無E05新送件。不重裁決；正式遷移NO-GO。",
+  "resource_status": {
+    "s3": "08:57:24 +08:00 I/O some/full avg10=0.00/0.00; 4索引可讀；worker FLOCK WRITE持有；不抽樣",
+    "z1": "08:57:25 +08:00 I/O some/full avg10=0.00/0.00；08:58:08執行前0.00；metadata一次，無串流下載"
+  },
+  "source_limits": "無原書全文或PDF分析；影片未播放，無人工聽辨；S3/Z1未改服務；無產品施工。"
+}
