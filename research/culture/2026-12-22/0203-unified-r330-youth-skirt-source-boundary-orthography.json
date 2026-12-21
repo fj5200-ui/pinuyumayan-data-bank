@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R330",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "id": "C-NMP-19920300080",
+      "category": "clothing",
+      "title": "男子短裙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwODA%3D&SYSUID=16",
+      "source_identifier": "19920300080",
+      "record_type": "museum_object",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "館載近代男子裙裝；具體部落、實際穿者及年代未定。館方引李莎莉1998年著作說明同型服飾與少年階段的關聯，並非本件實穿紀錄。",
+      "summary": "黑棉布裙片接白布腰緣，局部多色十字繡，背有白棉布襯。館方提及手繡與機縫並用。與建和紅白拼片男裙及南王素藍服役期圍布不同；不以相近館名直接推定部落、資格或穿法。",
+      "evidence_status": "original_public_catalog_http_200_text_read_images_not_observed",
+      "text_license": null,
+      "media_license": "CC BY-NC（四張圖片於館藏公開索引逐張標示；版本未核）",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "assets": [
+        {
+          "asset_id": "19920300080_0001",
+          "asset_type": "image",
+          "original_label": "CC BY-NC",
+          "license_version": null,
+          "visual_observed": false,
+          "publication_status": "review_required",
+          "ai_training_status": "not_cleared"
+        },
+        {
+          "asset_id": "19920300080_0002",
+          "asset_type": "image",
+          "original_label": "CC BY-NC",
+          "license_version": null,
+          "visual_observed": false,
+          "publication_status": "review_required",
+          "ai_training_status": "not_cleared"
+        },
+        {
+          "asset_id": "19920300080_0003",
+          "asset_type": "image",
+          "original_label": "CC BY-NC",
+          "license_version": null,
+          "visual_observed": false,
+          "publication_status": "review_required",
+          "ai_training_status": "not_cleared"
+        },
+        {
+          "asset_id": "19920300080_0004",
+          "asset_type": "image",
+          "original_label": "CC BY-NC",
+          "license_version": null,
+          "visual_observed": false,
+          "publication_status": "review_required",
+          "ai_training_status": "not_cleared"
+        }
+      ],
+      "notes": "原館正常公開網頁直接回應HTTP 200，館號與描述核對成功；媒體標章原頁及索引有CC BY-NC，未取得精確版本，不保存原圖。原作者文獻尚未取得，不能將其引述套用使用者核定的南王少年階級。"
+    }
+  ],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "related_id": "C-NMP-19920500123",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjA1MDAxMjM&SYSUID=16",
+      "source_identifier": "19920500123；比較19920300080與20010200031",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": "CC BY-NC（原館兩圖標示，版本待查）",
+      "evidence_status": "catalog_text_read_image_links_failed",
+      "summary": "建和紅白拼片男裙、部落未定的黑棉刺繡短裙、南王／寶桑服役期素藍圍布分立管理。三館藏同機構，不是三份獨立田野互證。新黑棉物件之館方階段說明源自1998年著作，待原文及實穿，不修改既有服飾核定。",
+      "related_sources": [
+        "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwODA%3D&SYSUID=16",
+        "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MEMIMLMW"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "related_id": "PYL-CIP-11300502531-R22-P46-47",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/964B9BFAAA44B32A/B2B42DBDE795CEE4F1902311059684DE-info.html",
+      "source_identifier": "原民教字第11300502531號；核定附件印刷頁11、46、47及公告第1頁",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "official_pdf_four_pages_visually_rechecked",
+      "summary": "R22/R132/R316已有同源核定證據；本輪重新目視公告及三頁附件，確認南王ll對應[l]、知本西群建和lr對應[ɮ]、四語別l對應[ɭ]，建和tr保留，借詞例外及南王喉塞符號不能機械正規化。2024-10-21生效且三年緩衝，歷史拼寫保留。屬既有規則重核而非新規範。"
+    }
+  ],
+  "media_checks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "existing_record_id": "YT-eYUkLy09hyo",
+      "video_id": "eYUkLy09hyo",
+      "canonical_url": "https://www.youtube.com/watch?v=eYUkLy09hyo",
+      "title": "卡大地布 大獵祭",
+      "channel_name": "臺東縣政府原住民族行政處",
+      "channel_url": "https://www.youtube.com/@%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%94%BF%E5%BA%9C%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E8%A1%8C",
+      "channel_id": null,
+      "published_on": "2023-10-19",
+      "duration_seconds": null,
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "metadata_checked_at": "2026-12-22T02:03:17+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "license_status": "pending_individual_license",
+      "rights_evidence_location": "https://www.youtube.com/watch?v=eYUkLy09hyo",
+      "rights_evidence": "發布說明列製作方卡大地布文健站；未取得個別再利用許可；政府發布不等於OGDL或CC。",
+      "allowed_uses": {
+        "research_public_index": true,
+        "embed": null,
+        "reproduce": false,
+        "adapt": false,
+        "publish": false,
+        "ai_training": false
+      },
+      "notes": "R71既有紀錄，僅重核中繼資料，不推定今年祭期。"
+    }
+  ],
+  "dedup": {
+    "method": "根索引278筆及館號19920300080、編碼MTk5MjAzMDAwODA、Malanakan搜尋未見匹配；回讀R329、R71及R316，非全庫逐檔掃描。",
+    "new_record_count": 1,
+    "existing_correction_count": 2,
+    "existing_video_count": 1
+  },
+  "open_questions": [
+    "黑棉裙裝的部落、館藏採集／製作年代、原作者1998年著作頁碼、實物圖、實穿及階級；不可代替現行部落核定。",
+    "個別媒體CC BY-NC精確版本及文化權利。",
+    "臺東市四部落完整年度末公告仍待證據；卑南鄉公告原頁本輪網頁工具未取得，不宣稱附件未改。"
+  ],
+  "scope": "只提交公開來源最小索引和原創短摘要；未寫正式庫、未修改根索引、未發布文化內容、未授予訓練權。"
+}
