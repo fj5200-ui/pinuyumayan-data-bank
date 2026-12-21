@@ -1,0 +1,461 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R315",
+  "base_commit": "5a3ec21ebea766e07ca0d8193ce59beb6f4280a2",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "id": "H-BIB-ISBN9789869409742-TOC04",
+      "category": "history",
+      "title": "生物人類學揭示的卑南族系統所屬與人群互動",
+      "authors": [
+        "陳叔倬"
+      ],
+      "institution": "耶魯國際文化（第三輯通路書目）",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "source_identifier": "ISBN 9789869409742:目次項次 4",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2018",
+      "chapter_pages": "47–76",
+      "summary": "生物人類學書目候選；不將生物親緣直接等同文化或部落身分；與另一作品引頁重疊，保留待核。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "書目互核，非獨立田野",
+        "acquisition": "公開目次搜尋索引及原民會HTML回顧；原章未讀",
+        "claim": "書目記載／研究回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "H-BIB-ISBN9789869409742-TOC05",
+      "category": "history",
+      "title": "卑南族民間精怪傳說與魔神仔比較研究：以大巴六九部落為中心",
+      "authors": [
+        "林和君"
+      ],
+      "institution": "耶魯國際文化（第三輯通路書目）",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "source_identifier": "ISBN 9789869409742:目次項次 5",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "大巴六九"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "chapter_pages": "77–112",
+      "summary": "地方口述與跨文化比較書目；不公開受限敘事，不將他族概念視為本地同義。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "書目互核，非獨立田野",
+        "acquisition": "公開目次搜尋索引及原民會HTML回顧；原章未讀",
+        "claim": "書目記載／研究回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "S-BIB-ISBN9789869409742-TOC07",
+      "category": "songs",
+      "title": "內外交演，唱我部落：巴布麓薪傳少年營唱出的文化意義",
+      "authors": [
+        "陳俊斌"
+      ],
+      "institution": "耶魯國際文化（第三輯通路書目）",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://www.eslite.com/product/1001114432725261",
+        "https://archive.ncafroc.org.tw/result?id=5678d0366a9c4e9a9ef76655b8ed7da3"
+      ],
+      "source_identifier": "ISBN 9789869409742:目次項次 7",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "巴布麓"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "chapter_pages": null,
+      "summary": "少年營音樂實踐研究，另見國藝會作者作品紀錄；尚未取得曲目或原文。",
+      "evidence_status": "bibliography_and_author_work_listing",
+      "evidence_dimensions": {
+        "structure": "通路目次及作者作品索引，同一作品",
+        "acquisition": "公開搜尋索引；原章未讀",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "H-BIB-ISBN9789869409742-TOC10",
+      "category": "history",
+      "title": "微觀原住民的書寫世界：南王部落pakawyan家族的現象與討論",
+      "authors": [
+        "林志興"
+      ],
+      "institution": "耶魯國際文化（第三輯通路書目）",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "source_identifier": "ISBN 9789869409742:目次項次 10",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "chapter_pages": "221–248",
+      "summary": "家族書寫與文化記憶研究線索；不保存私人家系，不外推繼嗣制度。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "書目互核，非獨立田野",
+        "acquisition": "公開目次搜尋索引及原民會HTML回顧；原章未讀",
+        "claim": "書目記載／研究回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "H-BIB-ISBN9789869409742-TOC12",
+      "category": "history",
+      "title": "卑南族自辦民族學校芻議",
+      "authors": [
+        "賴俊兆"
+      ],
+      "institution": "耶魯國際文化（第三輯通路書目）",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "source_identifier": "ISBN 9789869409742:目次項次 12",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2018",
+      "chapter_pages": "305–334",
+      "summary": "民族教育政策與自主辦學研究線索；原文未取得，不代替現行法令。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "書目互核，非獨立田野",
+        "acquisition": "公開目次搜尋索引及原民會HTML回顧；原章未讀",
+        "claim": "書目記載／研究回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "H-BIB-ISBN9789869409742-TOC13",
+      "category": "history",
+      "title": "天主教在卡大地布部落的本地化",
+      "authors": [
+        "陳映君"
+      ],
+      "institution": "耶魯國際文化（第三輯通路書目）",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "source_identifier": "ISBN 9789869409742:目次項次 13",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "chapter_pages": "335–364",
+      "summary": "地方宗教與文化教育研究；不將地方經驗外推全族。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "書目互核，非獨立田野",
+        "acquisition": "公開目次搜尋索引及原民會HTML回顧；原章未讀",
+        "claim": "書目記載／研究回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "H-BIB-ISBN9789869409742-TOC14",
+      "category": "history",
+      "title": "當代原住民運動與自然保育的相遇：以卡大地布「守護知本濕地」為例",
+      "authors": [
+        "張至善",
+        "蔡念儒"
+      ],
+      "institution": "耶魯國際文化（第三輯通路書目）",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "source_identifier": "ISBN 9789869409742:目次項次 14",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "chapter_pages": "365–390",
+      "summary": "文化權與保育研究書目，不等同法定傳統領域認定，無敏感座標。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "書目互核，非獨立田野",
+        "acquisition": "公開目次搜尋索引及原民會HTML回顧；原章未讀",
+        "claim": "書目記載／研究回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "H-BIB-ISBN9789869409742-TOC15",
+      "category": "history",
+      "title": "從去殖民角度看博物館與原住民社群合作知識生產之道：以卑南族Ktratripulr卡大地布部落文史書製作為例",
+      "authors": [
+        "林頌恩"
+      ],
+      "institution": "耶魯國際文化（第三輯通路書目）",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://www.eslite.com/product/1001114432725261"
+      ],
+      "source_identifier": "ISBN 9789869409742:目次項次 15",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": "2018",
+      "chapter_pages": "391–430",
+      "summary": "社群參與文史知識生產之研究，原始章節及社群權利待核。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "書目互核，非獨立田野",
+        "acquisition": "公開目次搜尋索引及原民會HTML回顧；原章未讀",
+        "claim": "書目記載／研究回顧",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "PYL-BIB-HUANG-2014-PUYUMA-LITERACY",
+      "category": "language",
+      "title": "卑南語文字化的執筆者",
+      "authors": [
+        "黃季平"
+      ],
+      "institution": "山海文化雜誌（2014引文）",
+      "source_url": "https://ethnos.nccu.edu.tw/PageStaffing/Detail?fid=9737&id=2984",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://ethnos.nccu.edu.tw/PageStaffing/Detail?fid=9737&id=2984",
+        "https://pinuyumayian2013.pixnet.net/blog/posts/9091897201"
+      ],
+      "source_identifier": "第一輯：2014:281–298；2013研討會同名稿",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2013研討會／2014出版引用",
+      "chapter_pages": "281–298",
+      "summary": "作者校方履歷確認2013年11月研討會同名稿；2014出版頁段見原民會回顧。會議稿與出版章節未比對，不計兩套獨立研究。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "evidence_dimensions": {
+        "structure": "同名會議及出版書目，版本關係待核",
+        "acquisition": "校方著作索引及研究回顧",
+        "claim": "書目記載",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "id": "PYL-BIB-LI-2014-PUYUMA-LITERACY-VITALITY",
+      "category": "language",
+      "title": "卑南族的族語書寫和族語活力",
+      "authors": [
+        "李台元"
+      ],
+      "institution": "山海文化雜誌（2014引文）",
+      "source_url": "https://pinuyumayian2013.pixnet.net/blog/posts/9443812055",
+      "evidence_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://pinuyumayian2013.pixnet.net/blog/posts/9443812055",
+        "https://www.eslite.com/product/1001114432551680"
+      ],
+      "source_identifier": "第一輯：2014:299–334",
+      "record_type": "chapter_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2014出版引用；2016摘要網頁",
+      "chapter_pages": "299–334",
+      "summary": "公開署名摘要提出四個歷史書寫階段：1970年前假名、1970–1991教會羅馬字、1992–2000並行、2001–2005標準化。這是作者歷史分期，非2024核定書寫規則；未取得完整章節或真人音文。",
+      "evidence_status": "public_attributed_abstract_and_bibliography",
+      "evidence_dimensions": {
+        "structure": "同一作品摘要與書目",
+        "acquisition": "公開署名摘要搜尋索引與研究回顧；非全文",
+        "claim": "作者分期，待原文與官方版本核對",
+        "review": "待族人審核"
+      },
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only"
+    }
+  ],
+  "corrections": [
+    {
+      "subject": "第三輯/第四輯《消逝中的卑南語》編目",
+      "prior": "R314記原民會HTML為陳韋協，2018:49–58，與第三輯陳叔倬47–76重疊",
+      "new_evidence": "同一期PDF可搜尋文字層顯示陳章協；HTML正文及參考文獻顯示陳韋協。PDF原頁截圖失敗；無法判斷辨識錯誤或印本差異。原值保留，不新增作者實體或改頁碼。",
+      "sources": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+        "https://ihc.cip.gov.tw/ihcfile/EJournals/59/Vol059.pdf#page=43"
+      ]
+    }
+  ],
+  "supplements": [
+    {
+      "subject": "既有 C-SY-M104700",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=889",
+      "summary": "館方文字再次確認1980製作、1995收藏、120×28cm未完成織片；採集行政地名不等同語別。temenun為館方南王詞形標示，非物件製作者實際語別；無袖長衣是館方推測，不當實穿證據。未見照片、授權待查。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "subject": "既有 C-SHUNYE-M103300",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001140&indexCode=MOCCOLLECTIONS",
+      "summary": "原頁文字及數位物件均明示受著作權保護、限原平台有限公開瀏覽；根索引標示一致，無新增授權。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "video_recheck": {
+    "video_id": "kEYCIZqPke0",
+    "canonical_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+    "title": "原視 Mahalinga 好好講：孫菊花傳統織布精華",
+    "channel_name": "原住民族文化事業基金會",
+    "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+    "channel_id": null,
+    "public_date": "2026-01-08（公開索引）",
+    "duration": null,
+    "discovery_keywords": [
+      "卑南族 織布 下賓朗"
+    ],
+    "tribes": [
+      "下賓朗"
+    ],
+    "dialect": null,
+    "source_checked_on": "2026-12-21",
+    "checked_at": "2026-12-21T11:03:53+08:00",
+    "metadata_access": true,
+    "http_status": 200,
+    "playback_verified": false,
+    "visual_observed": false,
+    "audio_observed": false,
+    "timestamp": null,
+    "embeddable": null,
+    "license_status": "pending",
+    "license_uri": null,
+    "badge_source_uri": null,
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "allowed_use": "public_source_index_only",
+    "notes": "既有精確ID有多筆研究檔；另DszrVL30BaY已見R294。原視標題宣稱最後一位，國家文化資產登錄20250912000001說仍有幾位熟悉技藝；不等同唯一熟悉者或僅一名可教學者。未實聽。",
+    "institution_url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/"
+  },
+  "open_questions": [
+    "以2013會議稿、2014出版章與2024核定書寫系統逐層比對，保留歷史拼寫與現行教學拼寫；原文及音檔另核授權。",
+    "第三輯15個通路目次項次已分兩輪建立候選；《消逝中的卑南語》未列及頁碼矛盾仍待原書，不能推定正式篇數。"
+  ],
+  "dedup": {
+    "root_checked": true,
+    "previous_batch": "R314",
+    "method": "精確ID、題名、作者/題名及根索引；非全庫逐檔掃描",
+    "new_bibliographic_candidates": 10,
+    "existing_video_ids": 2,
+    "new_video_records": 0
+  },
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared",
+  "cultural_review_status": "待族人審核"
+}
