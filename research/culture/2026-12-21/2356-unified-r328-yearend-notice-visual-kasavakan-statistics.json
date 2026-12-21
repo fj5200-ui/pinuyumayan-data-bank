@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R328",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "record_id": "R-BEINAN-20261221-YEAREND-NOTICE-INDEX",
+      "source_url": "https://www.beinan.gov.tw/%E8%87%BA%E6%9D%B1%E7%B8%A3%E5%8D%91%E5%8D%97%E9%84%89%E3%80%8C115%E5%B9%B4%E5%BA%A6%E6%9C%AB%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E9%83%A8%E8%90%BD%E6%AD%B2%E6%99%82%E7%A5%AD%E5%84%80%E3%80%8D/",
+      "source_identifier": "卑南鄉公所2026-12-21原民課公告及其單張日期表",
+      "evidence_status": "official_page_http200_and_poster_visually_read",
+      "summary": "前輪僅目錄候選，本輪由正常公開連線取得公所原頁及JPEG附表，實際目視六列。公所明列迎賓日、迎賓時間及祭儀期間；不等同全程開放或拍攝許可，也非所有卑南族部落清單。",
+      "evidence": {
+        "http_status_page": 200,
+        "http_status_poster": 200,
+        "poster_bytes": 544541,
+        "poster_visual_observed": true,
+        "source_publication_date": "2026-12-21",
+        "poster_url": "https://www.beinan.gov.tw/wp-content/uploads/2026/12/messageImage_1797585586522-1030x684.jpg",
+        "poster_retained": false
+      },
+      "public_calendar_rows": [
+        {
+          "community_label": "阿里擺",
+          "ritual_start": "2026-12-19",
+          "ritual_end": "2026-12-31",
+          "guest_date": "2026-12-31",
+          "guest_time": "18:00",
+          "event_label": "年祭",
+          "ethnicity": null,
+          "dialect": null,
+          "publication_status": "review_required",
+          "ai_training_status": "not_cleared"
+        },
+        {
+          "community_label": "龍過脈",
+          "ritual_start": "2026-12-18",
+          "ritual_end": "2027-01-01",
+          "guest_date": "2026-12-31",
+          "guest_time": "20:30",
+          "event_label": "年祭",
+          "ethnicity": null,
+          "dialect": null,
+          "publication_status": "review_required",
+          "ai_training_status": "not_cleared"
+        },
+        {
+          "community_label": "大巴六九",
+          "ritual_start": "2026-12-24",
+          "ritual_end": "2027-01-02",
+          "guest_date": "2027-01-01",
+          "guest_time": "09:40",
+          "event_label": "年祭",
+          "ethnicity": null,
+          "dialect": null,
+          "publication_status": "review_required",
+          "ai_training_status": "not_cleared"
+        },
+        {
+          "community_label": "利嘉",
+          "ritual_start": "2026-12-18",
+          "ritual_end": "2027-01-02",
+          "guest_date": "2027-01-01",
+          "guest_time": "12:00",
+          "event_label": "年祭",
+          "ethnicity": null,
+          "dialect": null,
+          "publication_status": "review_required",
+          "ai_training_status": "not_cleared"
+        },
+        {
+          "community_label": "下賓朗",
+          "ritual_start": "2026-12-27",
+          "ritual_end": "2027-01-03",
+          "guest_date": "2027-01-01",
+          "guest_time": "12:00",
+          "event_label": "年祭",
+          "ethnicity": null,
+          "dialect": null,
+          "publication_status": "review_required",
+          "ai_training_status": "not_cleared"
+        },
+        {
+          "community_label": "初鹿",
+          "ritual_start": "2026-12-19",
+          "ritual_end": "2027-01-01",
+          "guest_date": "2027-01-01",
+          "guest_time": "14:00",
+          "event_label": "年祭",
+          "ethnicity": null,
+          "dialect": null,
+          "publication_status": "review_required",
+          "ai_training_status": "not_cleared"
+        }
+      ],
+      "notes": "僅保存公告之日期和迎賓時間事實；排除地點、地址、座標及原始圖。部落名稱照公告，不推定族群或語別；現場規範另核。非官方日程重新發布，仍待審。"
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": "建和",
+      "tribes": [
+        "建和"
+      ],
+      "text_license": "CC BY 4.0 (ACL 2025 conference publication, subject to third-party exclusions)",
+      "media_license": null,
+      "record_id": "PYL-BIB-WATTY-YAO-WATTY-2025-KASAVAKAN-CASE",
+      "source_url": "https://aclanthology.org/2025.tlt-1.8/",
+      "reference_urls": [
+        "https://aclanthology.org/2025.tlt-1.8.pdf",
+        "https://aclanthology.org/faq/copyright/",
+        "https://github.com/deborahwatty/kasavakan_npms"
+      ],
+      "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "attribution": "Deborah Watty, Yung-Jui Yao, Jens N. Watty (2025), Case Syncretism in Kasavakan Puyuma: A Field Data Analysis of Noun Phrase Markers, ACL, pp. 64–73",
+      "evidence_status": "primary_pdf_text_and_printed_pages70_71_visual_verified",
+      "summary": "補證§3、§4.1.3、§4.2.1與§5.1：377句取自5位受訪者，包含引導產出、接受及拒絕；研究排除多數代詞。定指普通名詞領有者只計引導產出時N=12、p=.006，若合併接受判斷N=21、p=.189；非主語施事引導產出N=17、p=.013。歧義句較常主題化（作者報告OR=2.88,p=.026,N=93圖8）；非主題化語序比較僅4與6例，不作通用規則。",
+      "notes": "為原作者統計的文字及圖頁複核，未自行下載資料重算。外部TSV授權仍待查（R303），不下載、不用於評測/訓練。名詞組格標記不等同完整人稱代詞系統。與R002同一文獻鏈，不重計研究或明確CC資產。"
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "tribes": [
+        "南王"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "record_id": "yt-IXjIuitDVGQ",
+      "source_url": "https://www.youtube.com/watch?v=IXjIuitDVGQ",
+      "video_id": "IXjIuitDVGQ",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_at": "2016-06-10",
+      "checked_at": "2026-12-21T23:58:14.562105+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "evidence_status": "existing_public_video_metadata_rechecked",
+      "summary": "R118已有HTTP200，本輪重新查證中繼資料仍可取，2016年農耕傳承報導不作2026年現況；未聽辨或核實影片個別授權。"
+    },
+    {
+      "source_checked_on": "2026-12-21",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "tribes": [
+        "南王"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "record_id": "H-BIB-ISBN9789578323988-TOC01",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "reference_urls": [
+        "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=272&nid=1022",
+        "https://alilin.cip.gov.tw/ebook/43897266489de217eebf/files/basic-html/page134.html"
+      ],
+      "evidence_status": "bibliographic_author_name_secondary_index_crosscheck",
+      "summary": "史前館舊電子報搜尋索引列兩位作者鄭浩祥、鄭予文，與原民會HTML及既有R317書目姓名吻合；電子報原頁轉址，未取得原書。保留原作者姓名不改，仍不可裁定作物先後。"
+    }
+  ],
+  "open_questions": [
+    "公告是否有修訂及現場觀禮、拍攝限制，逐部落另核。",
+    "建和研究樣本語法與更多合法自然語料比較，尤其人稱代詞。",
+    "外部標註TSV授權、族人同意及研究/評測/訓練用途分立。",
+    "取得南王陸稻假說原章；勿以二手來源推定歷史年代。"
+  ],
+  "dedup": {
+    "method": "根索引與GitHub精確ID搜尋，回讀R325/R317/R118/R303及2026-12-02建和研究原始批次；非全庫掃描",
+    "existing_video_ids": [
+      "LO6t5d4afk0",
+      "IXjIuitDVGQ"
+    ],
+    "new_video_ids": [],
+    "new_record_count": 0,
+    "correction_count": 4
+  },
+  "scope": "僅研究證據補證，未上傳圖片/全文/語料/個人或位置資訊；不變更正式研究庫、產品、發布或訓練權。"
+}
