@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R331",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "id": "C-BIB-LI-1998-SA10000010978",
+      "category": "clothing",
+      "title": "臺灣原住民衣飾文化：傳統・意義・圖說",
+      "institution": "南天書局；書目由國家圖書館提供",
+      "source_url": "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22SA10000010978%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search",
+      "source_identifier": "SA10000010978; ISBN 9576384877",
+      "record_type": "bibliography",
+      "tribes": [],
+      "dialect": null,
+      "period": "1998",
+      "context": "卑南族服飾研究引用來源；非館藏實物",
+      "summary": "國圖書目核實李莎莉1998年專書。臺史博2003.012.0048.0001索引指向卑南族相關頁285–308，但尚未取得書本該章及19920300080引用的精確頁碼。不得將館方轉述當成已讀原著。",
+      "evidence_status": "bibliography_read_secondary_page_range_search_index",
+      "text_license": null,
+      "media_license": null,
+      "notes": "ISBN13 9789576384875由書商索引補證；原書權利待查。臺史博直接開啟失敗，引用頁碼僅搜尋索引。精確ISBN、TCI識別碼與題名搜尋未見既有專書索引；非全庫掃描。",
+      "related_sources": [
+        "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0048.0001",
+        "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwODA%3D&SYSUID=16"
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "related_id": "H-BOCH-20250912000001",
+      "source_url": "https://data.boch.gov.tw/upload/documents/2025-09-12/f35b08fd-d5bf-411b-924a-3e2e3fb420a6/%E7%99%BB%E9%8C%84%E9%87%8D%E8%A6%81%E5%82%B3%E7%B5%B1%E5%B7%A5%E8%97%9D%E3%80%8Ctenun%20kana%20Pinuyumayan%E5%8D%91%E5%8D%97%E6%97%8F%E5%82%B3%E7%B5%B1%E7%B9%94%E5%B8%83%E3%80%8D%E6%9A%A8%E8%AA%8D%E5%AE%9A%E3%80%8CSunay%20Paelabang%E5%AD%AB%E8%8F%8A%E8%8A%B1%E3%80%8D%E7%82%BA%E4%BF%9D%E5%AD%98%E8%80%85%E5%85%AC%E5%91%8A%E8%A1%A8.pdf",
+      "source_identifier": "文授資局傳字第11430093342號；PDF第4頁",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "official_bilingual_annex_text_and_page4_visually_verified",
+      "summary": "原始雙語公告表末頁目視確認公告日2025-09-11。國家文化資產網搜尋索引為9/10，檔案URL含9/12，保留兩個來源日期欄，不當作同日或三個事件。公報直接讀取失敗，生效日不另推定。附件有中卑對照，但語別與逐句審核未定，僅保留索引，不轉存全文。",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=20250912000001&indexCode=BOCH_CountryCulture_42",
+        "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "related_id": "H-BOCH-20250912000001",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20250912000001&indexCode=BOCH_CountryCulture_42",
+      "source_identifier": "20250912000001；引用資訊",
+      "tribes": [],
+      "dialect": null,
+      "text_license": "OGDL 1.0（僅內容描述）",
+      "media_license": "受著作權法保護，僅限原平台有限度公開瀏覽",
+      "license_uri": "https://data.gov.tw/license",
+      "evidence_status": "original_catalog_rights_fields_read",
+      "summary": "中央2025登錄的描述與媒體權利分開；根索引仍為null，本次只增量補證，不認定公告PDF、原始技法或第三方媒體取得同一授權。地方2024登錄亦同樣分項標示。",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=20240229000001&indexCode=BOCH_CountryCulture_42"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "related_id": "C-SHUNGYE-M104100",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1618&lang=zh-tw",
+      "source_identifier": "M104100",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "catalog_text_read_no_new_visual_observation",
+      "summary": "館載1990年賓朗村製作；館方繫法描述與使用者核定南王規則不宜混用，既有R07已指出同源描述及實穿待證。行政村、實際部落及穿法需分立，不更改既有核定。"
+    }
+  ],
+  "media_rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "video_id": "OIaj13H4pLk",
+      "canonical_url": "https://www.youtube.com/watch?v=OIaj13H4pLk",
+      "title": "卑南族傳統年祭 建和部落大獵祭展開 2017-12-26 TITV 原視新聞",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "channel_id": null,
+      "published_date": "2017-12-25",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "建和",
+        "大獵祭",
+        "服飾"
+      ],
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "http_status": 200,
+      "checked_at": "2026-12-22T03:01:11+08:00",
+      "license_status": "pending",
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "embeddable": null,
+      "notes": "既有R01/R329等紀錄，未新增影片；Z1中繼資料讀取成功，不代表播放或權利確認。"
+    }
+  ],
+  "open_questions": [
+    "李莎莉1998原章及男子短裙引述精確頁碼。",
+    "核對公告公報原件與9/10資料欄的差異；雙語文件語別、翻譯者及個別授權。",
+    "臺東市四部落歲末祭儀原始公告；本輪未找到新增確切祭期。",
+    "S3工作鎖仍持有，未聽辨或ASR。"
+  ],
+  "checkpoint": {
+    "dedup": "根索引及GitHub精確識別碼搜尋；R330、R07、R17、R02、R256回讀；未全庫掃描",
+    "root_write": false,
+    "production_write": false
+  }
+}
