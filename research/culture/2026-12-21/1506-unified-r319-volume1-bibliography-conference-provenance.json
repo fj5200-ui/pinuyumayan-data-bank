@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-21",
+  "batch_id": "R319",
+  "base_commit": "45e03201e3ffe1fabbd07d83d13a75e03885a5cc",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323995-TOC02",
+      "category": "history",
+      "title": "重探「卑南王」在花東歷史中的角色：從乾隆皇帝與「卑南王」的邂逅談起",
+      "authors": [
+        "林志興"
+      ],
+      "institution": "山海文化雜誌／卑南學資料彙編第一輯",
+      "source_url": "https://pinuyumayian2013.pixnet.net/blog/posts/9443801810",
+      "evidence_urls": [
+        "https://findbook.com.tw/9789578323995",
+        "https://www.eslite.com/product/1001114432551680",
+        "https://pinuyumayian2013.pixnet.net/blog/posts/9443801810",
+        "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22108NDHU5045011%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次02（不含序與導論）；引用頁碼63–76",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [],
+      "chapter_pages": "63–76",
+      "summary": "作者將歷史稱號與地方領導制度分開討論；不能據稱號推定全族存在統一君主制。",
+      "evidence_status": "author_abstract_search_index_and_bibliography",
+      "notes": "作者署名公開摘要2016-02-04；2014章節頁碼由國圖所收論文引用核對。原始史料及全文未取得。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323995-TOC03",
+      "category": "history",
+      "title": "誰是「卑南族」？：試論 Pinuyumayan 的身分認定",
+      "authors": [
+        "王勁之"
+      ],
+      "institution": "山海文化雜誌／卑南學資料彙編第一輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://findbook.com.tw/9789578323995",
+        "https://www.eslite.com/product/1001114432551680",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次03（不含序與導論）；引用頁碼77–104",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [
+        "巴布麓"
+      ],
+      "chapter_pages": "77–104",
+      "summary": "研究地方社會認同與法定身分的差異；與2016年部落象徵研究相關，但不能合併成同一文獻或全族通則。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "未取得原書全文；頁碼為引用值；不保存原文或受限文化資訊。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "R-BIB-ISBN9789578323995-TOC04",
+      "category": "rituals",
+      "title": "卑南族普悠瑪部落新巫元年的一份田野調查資料",
+      "authors": [
+        "林娜鈴"
+      ],
+      "institution": "山海文化雜誌／卑南學資料彙編第一輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://findbook.com.tw/9789578323995",
+        "https://www.eslite.com/product/1001114432551680",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次04（不含序與導論）；引用頁碼109–148",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [
+        "南王"
+      ],
+      "chapter_pages": "109–148",
+      "summary": "只建立可公開書目識別，具體知識、儀式內容及使用資格需文化權利另審。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "未取得原書全文；頁碼為引用值；不保存原文或受限文化資訊。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "H-BIB-ISBN9789578323995-TOC05",
+      "category": "history",
+      "title": "卑南族 Likavung（利嘉）部落的小米種作",
+      "authors": [
+        "賴秀珍"
+      ],
+      "institution": "山海文化雜誌／卑南學資料彙編第一輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://findbook.com.tw/9789578323995",
+        "https://www.eslite.com/product/1001114432551680",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次05（不含序與導論）；引用頁碼149–192",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [
+        "利嘉"
+      ],
+      "chapter_pages": "149–192",
+      "summary": "以地方農耕復振為研究主題；與南王陸稻假說分開，不作古代作物年代的獨立證明。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "未取得原書全文；頁碼為引用值；不保存原文或受限文化資訊。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "R-BIB-ISBN9789578323995-TOC07",
+      "category": "rituals",
+      "title": "Halavakai：1991年底一個南王卑南族的田野調查報告與筆記",
+      "authors": [
+        "王雅萍"
+      ],
+      "institution": "山海文化雜誌／卑南學資料彙編第一輯",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "evidence_urls": [
+        "https://findbook.com.tw/9789578323995",
+        "https://www.eslite.com/product/1001114432551680",
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+      ],
+      "source_identifier": "ISBN 9789578323995；正文目次07（不含序與導論）；引用頁碼219–252",
+      "record_type": "chapter_bibliographic_candidate",
+      "period": "2014",
+      "tribes": [
+        "南王"
+      ],
+      "chapter_pages": "219–252",
+      "summary": "1991年田野與2014年出版分立；編者導論指出語言理解與文化傳承的關聯，不能推定當代實際制度或詞義。",
+      "evidence_status": "bibliography_and_secondary_review",
+      "notes": "未取得原書全文；頁碼為引用值；不保存原文或受限文化資訊。"
+    },
+    {
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-21",
+      "allowed_use": "public_source_index_only",
+      "id": "PYL-BIB-TENG-2013-PUYUMA-RESEARCH-PROGRAM",
+      "category": "language",
+      "title": "卑南語語言學研究的回顧與展望",
+      "authors": [
+        "鄧芳青"
+      ],
+      "institution": "第一屆卑南學學術研討會",
+      "source_url": "https://pinuyumayian2013.pixnet.net/blog/posts/9091897201",
+      "evidence_urls": [
+        "https://pinuyumayian2013.pixnet.net/blog/posts/9091897201",
+        "https://findbook.com.tw/9789578323995",
+        "https://www.eslite.com/product/1001114432551680"
+      ],
+      "source_identifier": "2013-05-18公開預定稿件清單；議題三",
+      "record_type": "conference_program_candidate",
+      "period": "2013",
+      "tribes": [],
+      "summary": "初步會議稿件清單列有本題；2014出版目次的族語章節只見黃季平及李台元。列獨立會議線索，不計為出版章節，未確認實際發表或未收錄原因。",
+      "evidence_status": "conference_program_search_index_only",
+      "notes": "不得由預定議程推定作者實際出席、發表、出版或語別。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "預定議程與出版目次不可混算",
+      "summary": "2013-05-18稿件清單含鄧芳青語言學回顧；2014第一輯通路目次族語專章只列黃季平、李台元。原始研討會實際議程及全文待查。第一輯正文目次共15項（不含序與導論）；本輪5項候選＋既有陳文德、黃季平、李台元合計8項，非全文或正式原書覆蓋。"
+    }
+  ],
+  "supplements": [
+    {
+      "id": "H-TCI-SA10000043864-CHEN-NAMING",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/733",
+      "source_identifier": "2014:27–62",
+      "summary": "原民會研究回顧與第一輯目次支持名制研究，既有R299不重複；未取得原章。"
+    },
+    {
+      "id": "PYL-BIB-HUANG-2014-PUYUMA-LITERACY",
+      "source_url": "https://www.eslite.com/product/1001114432551680",
+      "summary": "編者導論描述歷史四語別教材編寫團隊，與現行官方語別分類、現代族語能力及教材再利用權分開。"
+    },
+    {
+      "id": "H-TCMB-272058",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272058&indexCode=Culture_Object",
+      "summary": "原頁引用欄分別確認描述文字及該數位物件CC0；撰寫劉莒安、創作郭俊麟、建檔國立臺東生活美學館。地名故事有多種說法，非確定語源；文化權利與訓練另審。",
+      "text_license": "CC0",
+      "media_license": "CC0",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "youtube_checkpoint": {
+    "candidate_count": 2,
+    "duplicate_ids": [
+      "yzVbgYEUQ1o",
+      "BpPtQ7bJJeo"
+    ],
+    "new_records": 0,
+    "metadata_recheck": [
+      {
+        "video_id": "yzVbgYEUQ1o",
+        "canonical_url": "https://www.youtube.com/watch?v=yzVbgYEUQ1o",
+        "checked_at": "2026-12-21T15:06:14+08:00",
+        "metadata_access": true,
+        "http_status": 200,
+        "channel_name": "原住民族文化事業基金會",
+        "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+        "playback_verified": false,
+        "visual_observed": false,
+        "audio_observed": false,
+        "license_status": "pending",
+        "embeddable": null,
+        "publication_status": "review_required",
+        "ai_training_status": "not_cleared",
+        "notes": "知本與利嘉協作者見公開描述，非語別確認；未下載或錄製。"
+      }
+    ],
+    "confirmed_cc": 0,
+    "confirmed_standard": 0,
+    "confirmed_embeddable": 0
+  },
+  "open_questions": [
+    "2013年預定題目是否實際發表、是否另刊或未收錄？",
+    "第一輯原書正式題名、目次及頁碼需核實。",
+    "利嘉農耕地方實踐與歷史作物年代的獨立證據仍缺。"
+  ],
+  "dedup_checkpoint": {
+    "method": "根索引＋GitHub題名、作者、ISBN、video_id檢索；回讀R299、R315、R94及R318；非全庫逐檔掃描。",
+    "known_existing": [
+      "H-TCI-SA10000043864-CHEN-NAMING",
+      "PYL-BIB-HUANG-2014-PUYUMA-LITERACY",
+      "PYL-BIB-LI-2014-PUYUMA-LITERACY-VITALITY",
+      "PYL-BOOK-9789860493177",
+      "PYL-BOOK-9789860556940",
+      "H-TCMB-272058"
+    ]
+  }
+}
