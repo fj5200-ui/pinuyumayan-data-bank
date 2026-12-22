@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R337",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "id": "YT-ppXXKZgj9pM",
+      "category": "language",
+      "title": "卑南族語教學 認識常見動物篇",
+      "institution": "臺東縣政府教育處原住民族教育資源中心",
+      "source_url": "https://www.youtube.com/watch?v=ppXXKZgj9pM",
+      "source_identifier": "ppXXKZgj9pM",
+      "record_type": "youtube_source_index",
+      "video_id": "ppXXKZgj9pM",
+      "canonical_url": "https://www.youtube.com/watch?v=ppXXKZgj9pM",
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "channel_url": "https://www.youtube.com/@%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%94%BF%E5%BA%9C%E6%95%99%E8%82%B2%E8%99%95%E5%8E%9F%E4%BD%8F",
+      "channel_id": null,
+      "published_on": "2021-06-15",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "西群卑南語",
+        "族語教學",
+        "動物"
+      ],
+      "playlist_url": null,
+      "institution_source_url": null,
+      "tribes": [],
+      "dialect": null,
+      "period": "2021",
+      "context": "標題與公開搜尋索引所載發布說明的族語別互相矛盾；不認定實際語別或族群。",
+      "summary": "影片題名指卑南族語，發布說明的語別欄卻標西群阿美語。同系列既有自我介紹及家中物品篇的說明則標西群卑南語；不能用同教師或同系列修正本件標籤。只列待核候選，不供族語分類、詞彙匯入或訓練。",
+      "metadata_checked_at": "2026-12-22T09:06:39.882841+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability_status": "metadata_http_200_playback_unverified",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "text_license": null,
+      "media_license": null,
+      "raw_license": "版權所有：臺東縣原住民族教育資源中心（公開搜尋索引所載發布說明）",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": "臺東縣原住民族教育資源中心（發布說明自述）",
+      "attribution": "臺東縣原住民族教育資源中心；教學者Wunzay（陳登財，發布說明）",
+      "rights_evidence_location": "YouTube發布說明搜尋索引；直接觀看頁未能開啟；中繼資料工具只確認題名及發布者",
+      "rights_evidence_checked_on": "2026-12-22",
+      "license_status": "copyright_notice_platform_license_unknown",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "allowed_uses": {
+        "research_public_index": true,
+        "official_link_candidate": true,
+        "embed": null,
+        "reproduce": false,
+        "adapt": false,
+        "commercial": false,
+        "publish": false,
+        "ai_training": false
+      },
+      "evidence_status": "metadata_retrieved_description_search_only_dialect_conflict",
+      "notes": "精確Video ID及題名搜尋未命中既有紀錄；非全庫掃描。無影音下載或保存。"
+    }
+  ],
+  "corrections": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "related_id": "H-CIP-CUSTOMARY-CIVIL-LAW-1508460644850",
+      "category": "history",
+      "source_url": "https://www.cip.gov.tw/data/news/document/201710/1508460644850-1.pdf?c=5A1F29554C8EDA2366BC1A65707E60D5&fn=A040E0874D83D972D4013F628B47B68E611ED01007C65904F85ECC48BB29D1F3CFC2EC0ED902693DA852238F00A7C162&s=98263AC6E2E260FE#page=284",
+      "source_identifier": "1508460644850-1.pdf:printed256–257",
+      "tribes": [],
+      "dialect": null,
+      "summary": "補R334–336：印刷256–257頁文字層已讀，截圖失敗。彙編區分卑南群與知本群的歷史繼承觀念，並區分家產管理權與家族所有權，不能以單一長女繼承規則概括全族；承接管理責任不必等到死亡。註253、255引2000年中研院編譯文獻311、322頁；註254、256引2009年調查64頁，非新增獨立田野。不作現行法律或部落通則。",
+      "evidence_status": "publisher_pdf_text_layer_printed_256_257_read_visual_failed",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending"
+    }
+  ],
+  "media_rechecks": [],
+  "deduplication": {
+    "method": "根索引、精確Video ID及題名、既有彙編ID定向搜尋；回讀R334、R336、R73，非全庫掃描",
+    "new_video_ids": [
+      "ppXXKZgj9pM"
+    ],
+    "duplicate_video_ids": [
+      "sHmKVkdxDeo",
+      "EXpbdzG3xnM",
+      "LR3NJspHqaI",
+      "VL36pnk6oA4"
+    ],
+    "new_source_candidate_count": 1
+  },
+  "open_questions": [
+    "取得繼承章原頁及財產章324頁",
+    "取得2009年結案報告與2000年歷史編譯文獻",
+    "動物篇發布者確認語別與合法影音辨讀；嵌入及個別授權待查",
+    "E05送審"
+  ],
+  "research_scope": "不動正式研究庫、不發布、不訓練、不重製TTS、不下載串流。"
+}
