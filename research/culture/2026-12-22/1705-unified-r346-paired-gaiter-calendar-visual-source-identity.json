@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R346",
+  "baseline_commit": "dbd69503ec0bab127c17349afe6d322da3fc7de3",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "id": "PVC-NMP-19920500086001",
+      "category": "clothing",
+      "title": "護腳布",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=19920500086001&p=1919",
+      "source_identifier": "19920500086001",
+      "record_type": "museum_object_index",
+      "collection_area": "初鹿（館載地區）",
+      "period": null,
+      "summary": "館方描述黑棉布底、相鄰兩邊貼縫L形繡片及金屬裝飾，上緣打褶並有繫帶，與19920500086002成對。兩部件目錄尺寸與結構相符；各自保存損傷不同，不作原始裝飾。館載尺寸約40×29公分，非人體尺寸。",
+      "paired_identifier": "19920500086002",
+      "evidence_status": "institution_html_direct_read_http_200; identifier_and_pair_verified; visual_not_observed",
+      "response_sha256": "a12976078ed2050572b21e358ee8e9696725c164e1e9fd7bcda1a153d5cff660",
+      "rights_evidence": "所讀頁面未見個別CC授權連結；不得據此判定授權或繼承其他部件授權。",
+      "notes": "定向搜尋只有R345配對引用，根索引未見該館號；全庫唯一性待ID-001。兩館號為獨立部件非兩組服飾。實穿、實物目視、年代及身分資格均待核。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "related_id": "R-BEINAN-20261221-YEAREND-NOTICE-INDEX",
+      "category": "rituals",
+      "source_url": "https://www.beinan.gov.tw/臺東縣卑南鄉「115年度末原住民族部落歲時祭儀」/",
+      "source_identifier": "2026-12-21公告附表",
+      "record_type": "official_calendar_visual_recheck",
+      "evidence_status": "official_page_read; jpeg_http_200; direct_visual_comparison_to_R328",
+      "poster_url": "https://www.beinan.gov.tw/wp-content/uploads/2026/12/messageImage_1797585586522-1030x684.jpg",
+      "poster_sha256": "53f3624759591ef55d1d22af3357af93b451ef844ce7a9416829980c5b86efbd",
+      "poster_bytes": 544541,
+      "poster_retained": false,
+      "summary": "本輪正常公開連線取得公告JPEG，目視六列。與R328所載六列部落標籤、迎賓日、迎賓時間及祭儀起迄全部一致；不是六筆新增，不重複計數。R328未載圖片SHA，不能聲稱位元級相同。未保存圖、地址、座標或限制性程序；不推定族群語別，不將迎賓時間視為全程開放或拍攝權。",
+      "comparison": {
+        "prior_batch": "R328",
+        "prior_blob": "e36605c3264cb0d2126805cb9ca2a429c92e52cf",
+        "rows_matched": 6,
+        "rows_changed": 0,
+        "prior_image_hash_available": false
+      },
+      "notes": "網頁工具附圖不可讀；既有主機PIL不存在，改用既有ffmpeg記憶體內縮圖目視，未安裝套件。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [
+        "知本（館載採集地／演唱背景）"
+      ],
+      "dialect": null,
+      "related_id": "S005",
+      "category": "songs",
+      "source_url": "https://openmuseum.tw/muse/digi_object/6ddcd256e3532ff01c49abe25f2c11a4",
+      "source_identifier": "M0904322",
+      "record_type": "catalog_identity_and_access_recheck",
+      "summary": "同一館藏在臺灣音樂館入口實測HTTP 200但導向validUser，未取得原內容；開放博物館公開索引頁可讀且識別碼吻合。館方明述曲調源自阿美族創作、卑南語改唱；不列為原生祭歌。兩入口同一實體，非獨立互證。",
+      "evidence_status": "alternate_catalog_page_read; primary_entry_redirect_detected; recording_not_observed",
+      "notes": "未登入或繞過驗證頁。查見清單採all-rights篩選，個別錄音、文字、詞曲與改作權仍未清權；不取原音。"
+    }
+  ],
+  "media_rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "related_id": "YT-sHmKVkdxDeo",
+      "category": "language",
+      "title": "卑南族語教學 自我介紹篇",
+      "video_id": "sHmKVkdxDeo",
+      "canonical_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "source_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "channel_url": "https://www.youtube.com/@%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%94%BF%E5%BA%9C%E6%95%99%E8%82%B2%E8%99%95%E5%8E%9F%E4%BD%8F",
+      "channel_id": null,
+      "published_at": "2021-09-07",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "西群卑南語",
+        "族語教學"
+      ],
+      "playlist": null,
+      "declared_dialect": "西群卑南語（發布者說明）",
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-22T17:04:08.659081+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": null,
+      "embeddable": null,
+      "raw_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_evidence": "公開說明標示版權所有：臺東縣原住民族教育資源中心；個別YouTube平台授權未知，不作CC或標準授權認定。",
+      "evidence_status": "existing_video_metadata_rechecked; publisher_description_search_index; audio_not_observed",
+      "notes": "R73既有；同系列EXpbdzG3xnM亦已在R73，公開搜尋索引可查，未執行主機複驗。不得從兩部影片推定R337跨族標示衝突影片語別。"
+    }
+  ],
+  "dedup": {
+    "method": "根索引及精確館號、Video ID、來源識別碼搜尋；直接回讀R345、R328及R73；非全庫逐檔掃描",
+    "new_candidate_count": 1,
+    "duplicate_video_ids": [
+      "sHmKVkdxDeo",
+      "EXpbdzG3xnM"
+    ],
+    "new_video_ids": []
+  },
+  "open_questions": [
+    "兩部件個別授權、實物及實穿證據",
+    "E05及ID-001新送件",
+    "S3真人錄音工作鎖未解除；本輪無抽樣",
+    "四語別真人音文對照及個別影音授權"
+  ],
+  "scope": "只保存去敏研究索引及原創摘要，未改正式庫、未發布、未訓練、未重製TTS。"
+}
