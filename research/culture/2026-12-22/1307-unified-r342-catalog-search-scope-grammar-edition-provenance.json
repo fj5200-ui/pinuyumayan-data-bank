@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R342",
+  "baseline_commit": "854ba9a090b1f9a1ddb03e0bead9b90a7ca14728",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-22",
+      "allowed_use": "public_source_index_only",
+      "id": "H-NMP-CATALOG-SEARCH-MGMQME",
+      "category": "history",
+      "title": "史前館「藏品查詢系統」的發展演進及使用簡介",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/NewsData?NID=MGMQME",
+      "source_identifier": "NID=MGMQME",
+      "record_type": "research_method_source_candidate",
+      "author": "王勁之",
+      "tribes": [],
+      "dialect": null,
+      "period": "原頁標示2020-10-27至2021-12-31",
+      "summary": "館方說明第三代館藏單框搜尋涵蓋多種編目欄位。卑南族警鈴19980100022可因描述提及魯凱族而命中魯凱關鍵詞；此為館方明示的搜尋行為，不是館藏族別變更。研究應保留館載族群、描述提及族群、採集地、比較關係及搜尋命中原因分欄。進階檢索可按欄位查詢。",
+      "evidence_status": "institution_search_index_and_public_html_read_via_Z1",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "notes": "2026-12-22 13:07:31 +08:00 正常公開HTTP 200，所讀回應SHA-256 2284376ece4b3998e00e5821c4215f3e704b06d31bb001674af9b2e721cf41bf；未實際重跑館方搜尋表單。頁尾版權宣告非個別素材授權。精確頁ID及題名搜尋未命中，尚未全庫逐檔，僅候選。",
+      "related_sources": [
+        "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MWMSMQME",
+        "https://data.gov.tw/dataset/35292"
+      ]
+    }
+  ],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-22",
+      "allowed_use": "public_source_index_only",
+      "related_ids": [
+        "PYL-BOOK-9789860493177",
+        "PYL-BOOK-9789860556940"
+      ],
+      "category": "language",
+      "tribes": [],
+      "dialect": null,
+      "source_identifier": "Alilin:Book:417; Alilin:Book:567",
+      "source_url": "https://alilin.cip.gov.tw/Book/567",
+      "record_type": "bibliographic_provenance_recheck",
+      "summary": "R94已有2016-09與2018-05兩個印本ISBN/GPN。本輪兩官方電子書頁分別標出版日期2017-02及2018-08，識別碼417及567；僅確認兩頁存在，印本與電子書的逐版對應仍待版權頁。國家書店二版一刷頁載187頁，國圖107年4月預告書目第59個PDF頁（零基58）載208面；頁數分歧不得臆定定稿頁碼。國圖文字層作者鄧芳青與原民會及作者機構一致，國家書店頁作者鄧方青為異寫。",
+      "evidence_status": "official_ebook_landing_pages_and_print_catalog_read; NCL_pdf_text_read_screenshot_failed; book_content_unread",
+      "related_sources": [
+        "https://alilin.cip.gov.tw/Book/417",
+        "https://alilin.cip.gov.tw/ebook/161847895158995cbb7a6eb/HTML5/pc.html",
+        "https://alilin.cip.gov.tw/ebook/10508169195b6abea120bc2/HTML5/pc.html",
+        "https://ihc.cip.gov.tw/Publication/PubDetail/355",
+        "https://www.govbooks.com.tw/books/117485",
+        "https://isbn.ncl.edu.tw/FCKEDITOR_UploadFiles/1525830575.pdf#page=59",
+        "https://www.ling.sinica.edu.tw/main/zh-tw?act=researcher_manager&code=show_member&memberID=16"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "notes": "417閱讀器開啟失敗；567閱讀器外殼可開但未讀書頁；不將電子書標示日期視為確證另版、不新增印本、未核定四語別規則。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-22",
+      "allowed_use": "public_source_index_only",
+      "related_id": "ARTIFACT-NMP-19980100022",
+      "category": "history",
+      "source_identifier": "19980100022",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MWMSMQME",
+      "tribes": [],
+      "dialect": null,
+      "summary": "館藏搜尋快照列卑南族；館方另以此件說明跨族描述可命中其他族群檢索詞。R124已收錄，不新增警鈴。與臀鈴分器物管理；另阿美族臀鈴19930200116仍排除為卑南族正例。",
+      "evidence_status": "catalog_search_snapshot_and_institution_help_page_read",
+      "text_license": "CC BY（版本未明，館藏描述搜尋快照）",
+      "media_license": "第1及2張 CC BY-NC（版本未明，館藏搜尋快照）",
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "原圖未目視或下載，不套用OGDL目錄權利，不推翻既有文化待審。19930200116來源 https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MEM1MPM2；R24/R105已有排除證據。"
+    }
+  ],
+  "media_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-22",
+      "allowed_use": "public_source_index_only",
+      "related_id": "YT-kQJSnGwTCpc",
+      "category": "songs",
+      "title": "歌謠篇 知本卑南語 10patunun 送別歌",
+      "source_url": "https://www.youtube.com/watch?v=kQJSnGwTCpc",
+      "canonical_url": "https://www.youtube.com/watch?v=kQJSnGwTCpc",
+      "video_id": "kQJSnGwTCpc",
+      "source_identifier": "kQJSnGwTCpc",
+      "channel_name": "族語數位中心",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "published_on": "2014-04-17",
+      "duration_seconds": null,
+      "tribes": [],
+      "dialect": "知本",
+      "dialect_evidence": "發布者題名，未聽辨",
+      "discovery_keywords": [
+        "知本卑南語 歌謠",
+        "卑南族歌謠"
+      ],
+      "playlist_id": null,
+      "source_institution_page": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "checked_at": "2026-12-22T13:06:57.404040+08:00",
+      "http_status": 200,
+      "embeddable": null,
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "族語數位中心",
+      "third_party_rights": "pending",
+      "portrait_rights": "pending",
+      "traditional_cultural_rights": "pending",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "permitted_scope": {
+        "link": "public_source_reference_candidate",
+        "embed": "pending",
+        "reproduction": "not_cleared",
+        "adaptation": "not_cleared",
+        "commercial": "not_cleared",
+        "publish": "review_required",
+        "training": "not_cleared"
+      },
+      "summary": "R58原有影音，Z1 V0.1中繼資料HTTP 200，未播放、未辨讀；平台授權欄未取得。",
+      "notes": "另一候選CuJbS92psQc搜尋既有R332及其他批次，不新增；本輪未作其深度測試。"
+    }
+  ],
+  "corrections": [
+    "來源網站搜尋結果不是族群分類欄；跨族提及作比較證據而非正例。",
+    "電子書平台日期、印本版次、頁碼及書目著錄來源分欄；未見版權頁不做硬性映射。"
+  ],
+  "open_questions": [
+    "E05與ID-001尚無新送件；正式遷移NO-GO。",
+    "待取得兩電子書版權頁及正文，核頁數與版次。",
+    "館藏原頁與圖檔逐件授權版本及文化權利仍待查。"
+  ],
+  "dedup": {
+    "prior_batch": "R94/R124/R58/R24/R332",
+    "search_scope": "精確NID、題名、ISBN、館藏號、Video ID及定向既有檔案回讀；非全庫逐檔",
+    "new_source_candidate_count": 1,
+    "existing_video_ids": [
+      "kQJSnGwTCpc",
+      "CuJbS92psQc"
+    ],
+    "root_record_count": 278,
+    "root_modified": false
+  }
+}
