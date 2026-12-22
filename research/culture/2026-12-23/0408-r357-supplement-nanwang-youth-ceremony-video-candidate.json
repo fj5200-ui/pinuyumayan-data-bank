@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-23",
+  "batch_id": "R357-S1",
+  "baseline_commit": "38b0ef4cbfa081f9e6ee223073366a509bf04e66",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "id": "YT-Lwv56bZwtX4",
+      "category": "culture_youtube",
+      "title": "【傳統文化】揮乾芭蕉葉除穢迎新年 普悠瑪部落少年祭登場！｜卑南族｜少年祭",
+      "institution": "udn video",
+      "source_url": "https://www.youtube.com/watch?v=Lwv56bZwtX4",
+      "source_identifier": "Lwv56bZwtX4",
+      "record_type": "video_index_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026-12-21 (third-party index)",
+      "context": "歲末祭儀報導；標題所稱普悠瑪部落，尚未核影片內容",
+      "summary": "新聞影音索引；Z1直接oEmbed確認題名及發布頻道。第三方公開索引記載發布時間2026-12-21 20:00台灣時間，並轉載影片取得授權署名；不代表本研究取得授權或原始著作權已核。",
+      "video_id": "Lwv56bZwtX4",
+      "canonical_url": "https://www.youtube.com/watch?v=Lwv56bZwtX4",
+      "channel_id": null,
+      "channel_name": "udn video",
+      "channel_url": "https://www.youtube.com/@udn-video",
+      "published_date": "2026-12-21",
+      "published_date_evidence": "third_party_public_index",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "2026卑南族歲末祭儀",
+        "南王少年祭"
+      ],
+      "playlist_id": null,
+      "institution_source_url": null,
+      "related_sources": [
+        "https://youtube.observe.tw/videos/Lwv56bZwtX4"
+      ],
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "availability": null,
+      "timestamps": [],
+      "source_checked_on": "2026-12-23",
+      "checked_at": "2026-12-23T04:08:18.980922+08:00",
+      "evidence_status": "direct_z1_oembed_and_third_party_public_index",
+      "text_license": null,
+      "media_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "索引轉載發布者稱另有影片授權來源；原始權利人、範圍、轉授權均未核",
+      "cultural_restrictions": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "notes": "精確video_id搜尋回傳0，僅列候選，不保證全庫唯一；未用Data API、未讀原影片描述、未實際播放、未聽辨、未下載串流，不據題名確認部落/語別或當年祭期。"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "確認原影片授權、嵌入、文化許可及原始來源。",
+    "ID-001全庫固定版本清冊待送件。"
+  ]
+}
