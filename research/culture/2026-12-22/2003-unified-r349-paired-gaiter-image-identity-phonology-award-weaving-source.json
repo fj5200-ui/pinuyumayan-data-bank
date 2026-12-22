@@ -1,0 +1,215 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R349",
+  "baseline_commit": "1b7a2db23398164fcdaea0b688fe04f37634fecd",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "CRAFT-NMP-EPAPER-319-1200",
+      "category": "clothing",
+      "title": "卑南族的傳統織布技藝：tenun",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=319&nid=1200",
+      "source_identifier": "EPaperContent id=319; nid=1200",
+      "record_type": "museum_research_article_index",
+      "period": null,
+      "context": "王勁之博物館電子報專欄；服飾工藝歷史研究",
+      "summary": "文章討論傳統織布及1950年代末南王採用十字布刺繡的歷史變化，引用王端宜1980年考古人類學刊41期頁41–66及1915年調查之2000年編譯本，並以館藏20043100002為服飾參照。歷史來源及口述證據分立；非新增館藏實體或獨立田野。",
+      "evidence_status": "search_article_text_and_direct_public_html_title_author_reference_check",
+      "metadata": {
+        "direct_http": 200,
+        "html_bytes": 41004,
+        "author": "王勁之",
+        "referenced_object": "20043100002",
+        "article_date": null
+      },
+      "notes": "精確題名及nid=1200定向搜尋未命中；非全庫掃描，列來源候選。僅保存原創摘要、索引；不轉存限制性傳說、技法細節、圖片或原文，部落語別及授權不推定。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "category": "clothing",
+      "title": "初鹿成對護腳布：兩個館號共用相同照片的實證",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=19920500086001&p=1919",
+      "source_identifier": "19920500086001; 19920500086002",
+      "related_ids": [
+        "PVC-NMP-19920500086001",
+        "PVC-NMP-19920500086002"
+      ],
+      "record_type": "catalog_image_identity_recheck",
+      "context": "R345、R346兩部件目錄補證",
+      "summary": "兩個館藏原頁HTTP 200，館號及各自圖像URL對應。兩張公開JPEG各52782 bytes、SHA-256相同；記憶體縮圖實際目視為同一成對器物合照，黑底、相向的L形紅橙色幾何繡飾帶、圓形亮色裝飾列及端部繫帶可見。兩個館號仍為兩個部件；媒體為一個位元級內容群組，非兩份獨立視覺互證。不可由擺放位置判定左右腿、穿戴者身分或完整實穿方式。",
+      "evidence_status": "catalog_html_direct_and_image_bytes_sha256_and_visual_observation",
+      "metadata": {
+        "catalog_urls": [
+          "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=19920500086001&p=1919",
+          "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=19920500086002&p=1919"
+        ],
+        "catalog_http": [
+          200,
+          200
+        ],
+        "image_urls": [
+          "https://icloud.nmp.gov.tw/Attachments/Api/Nmp/19920500086001.jpg",
+          "https://icloud.nmp.gov.tw/Attachments/Api/Nmp/19920500086002.jpg"
+        ],
+        "image_http": [
+          200,
+          200
+        ],
+        "image_bytes": [
+          52782,
+          52782
+        ],
+        "image_sha256": [
+          "698e18f651e2d36033a850d698ee780067116ca50b8f156bf377ab2da06fdab0",
+          "698e18f651e2d36033a850d698ee780067116ca50b8f156bf377ab2da06fdab0"
+        ],
+        "unique_media_content_groups": 1,
+        "catalog_component_count": 2,
+        "visual_observed": true,
+        "wearing_verified": false,
+        "source_images_saved": false,
+        "rights_cleared": false,
+        "checked_at": "2026-12-22T20:02:14+08:00"
+      },
+      "notes": "僅正常公開頁面研究瀏覽；既有FFmpeg記憶體縮圖，原圖不落盤、不提交、不重製。相同照片雜湊不應合併不同文化實體；納入既有ID-001反例。個別圖片授權、原始穿著時期、部落族人核定皆待查。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "category": "language",
+      "title": "葉芳綺2024原始卑南語音韻論文之2025獲獎書目補證",
+      "institution": "台灣語文學會；國立清華大學",
+      "source_url": "https://www.twlls.org.tw/Award.php?Issue=%E7%AC%AC%E5%85%AB%E5%B1%86&tab=Award",
+      "source_identifier": "G021110445070; 2025 第八屆優秀碩士論文獎",
+      "related_id": "PYL-YEH-2024-PHONOLOGY-G021110445070",
+      "record_type": "bibliographic_provenance_recheck",
+      "period": "2024–2025",
+      "summary": "學會2025-10-28公告及指導教授研究群索引支持葉芳綺2024論文獲優秀碩士論文獎；指導教授資料載2024-06-28口試。研究範圍與既有PYL音韻資料關聯，獲獎不是額外田野證據、原始語音測試或四語別通則。學位論文書目與公開摘要所載研究範圍應和實際儀器樣本分立。",
+      "evidence_status": "direct_www_award_html_keyword_verified_and_award_pdf_text; pdf_screenshot_failed; university_advisor_page_read",
+      "metadata": {
+        "award_http": 200,
+        "award_html_bytes": 14734,
+        "award_date": "2025-10-28",
+        "defense_date": "2024-06-28",
+        "non_www_tls": "certificate_hostname_mismatch",
+        "pdf_visual_verified": false,
+        "original_thesis_fulltext_read": false
+      },
+      "related_sources": [
+        "https://www.twlls.org.tw/Attachment/Award/award_1_08.pdf",
+        "https://sites.google.com/faculty.hss.nthu.edu.tw/dr-hsiu-chuan-liao/historical-linguistics-research-group",
+        "https://etd.lib.nycu.edu.tw/cgi-bin/gs32/hugsweb.cgi?o=dnthucdr&s=id%3D%22G021110445070%22.&searchmode=basic"
+      ],
+      "notes": "非www TLS驗證失敗後使用正式www入口，未停用驗證；未取原始語音或論文全文。既有PYL研究不重複計數。個別論文、圖版、語音權利待核。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "category": "history",
+      "title": "傳統織布公告公報刊載日補證",
+      "institution": "行政院公報資訊網",
+      "source_url": "https://gazette.nat.gov.tw/egFront/e_detail.do?metaid=160074",
+      "source_identifier": "metaid=160074; 第031卷第174期; 文授資局傳字第11430093342號",
+      "related_id": "H-BOCH-20250912000001",
+      "record_type": "gazette_index_date_recheck",
+      "summary": "公報搜尋索引顯示刊載日期2025-09-12；R331原雙語公告表目視為2025-09-11，文化資產網日期欄另載2025-09-10。三欄分立，不推定三個事件或生效日。公報原頁本輪仍不可直接取得。",
+      "evidence_status": "gazette_search_index_only_and_r331_receipt_read",
+      "notes": "公告日期、刊載日期與登錄索引日期不得混合；未重讀公告PDF原頁，僅補證。"
+    }
+  ],
+  "media_rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "video_id": "HoHXZPAyM6E",
+      "canonical_url": "https://www.youtube.com/watch?v=HoHXZPAyM6E",
+      "title": "原視 沒有文字 用歌謠唱出歷史傳統 / 卑南古調-桑布伊",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "channel_id": null,
+      "published_date": "2014-03-25",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "知本",
+        "卑南古調",
+        "歌謠"
+      ],
+      "declared_community": "卡地布",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "checked_at": "2026-12-22T20:00:21+08:00",
+      "embeddable": null,
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "related_video_id": "RkBkNOFsinU",
+      "notes": "R61兩影片均已存在；題名與描述相同但Video ID不同，2014-03-27版本僅本輪公開搜尋索引，未判定錄音相同；不列傳統祭歌原始錄音或真人語料，未下載或播放。"
+    }
+  ],
+  "open_questions": [
+    "ID-001：相同JPEG內容群組與不同館藏部件的反例回歸；兩個館號不合併，授權不繼承。",
+    "初鹿兩組護腳布實穿及其餘圖片、年代、穿戴資格與個別權利。",
+    "葉芳綺原論文圖版、儀器樣本分層及合法語音來源。",
+    "織布專欄確切出版日及個別權利；原引用文獻只做合法索引。",
+    "E05無新送審；正式遷移NO-GO。"
+  ],
+  "checkpoint": {
+    "dedup": "根索引278；R06、R61、R31、R331、R345、R346、R348與既有PYL批次直接回讀；定向精確搜尋，不是全庫掃描",
+    "root_write": false,
+    "production_write": false,
+    "raw_media_saved": false,
+    "manifest_note": "only original public index and observation summary; no restricted content or original media"
+  }
+}
