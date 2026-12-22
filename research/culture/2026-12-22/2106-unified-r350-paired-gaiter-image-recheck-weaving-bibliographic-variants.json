@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R350",
+  "baseline_commit": "7668c9b3a85bbb3980bd63ae3aba6033c90246d2",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "category": "clothing",
+      "title": "初鹿多色拼接型護腳布：共享成對合照",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=19920500103001&p=1919",
+      "source_identifier": "19920500103001; 19920500103002",
+      "record_type": "catalog_image_identity_recheck",
+      "related_ids": [
+        "C-NMP-19920500103001"
+      ],
+      "context": "R343/R344既有配對目錄；採集地初鹿，製作者部落及語別未核定",
+      "summary": "兩件館藏原頁各HTTP 200，原頁均有各自館號對應的JPEG連結。兩張JPEG各58403 bytes且SHA-256相同。第一網址圖片經記憶體轉換後實際目視，畫面同時呈現兩件平放護腳布：中間黑色直帶、左右紅與黃綠等直向色帶、深底白點側布及淺色長繫帶，構圖大致對稱。第二網址另行取得相同位元雜湊，未獨立顯示；不得把同一合照計為兩份視覺互證。未見背面及實穿，不能判定左右腿、結法、精確穿戴資格或紋樣文化意涵。與R349另一組黑底L形繡飾金屬裝飾型為不同器物群及不同影像。",
+      "evidence_status": "direct_catalog_and_image_hash_both_visual_one",
+      "metadata": {
+        "catalog_urls": [
+          "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=19920500103001&p=1919",
+          "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=19920500103002&p=1919"
+        ],
+        "catalog_http": [
+          200,
+          200
+        ],
+        "image_link_present": [
+          true,
+          true
+        ],
+        "image_urls": [
+          "https://icloud.nmp.gov.tw/Attachments/Api/Nmp/19920500103001.jpg",
+          "https://icloud.nmp.gov.tw/Attachments/Api/Nmp/19920500103002.jpg"
+        ],
+        "image_http": [
+          200,
+          200
+        ],
+        "image_bytes": [
+          58403,
+          58403
+        ],
+        "image_sha256": [
+          "8fb3289f2a1522c3fd77e2206f94fcd9c8579ae03cebc6bb3e103ad22390b39c",
+          "8fb3289f2a1522c3fd77e2206f94fcd9c8579ae03cebc6bb3e103ad22390b39c"
+        ],
+        "visual_observed": [
+          true,
+          false
+        ],
+        "distinct_byte_groups": 1,
+        "first_attempt_timeout": true,
+        "second_item_separate_request_succeeded": true,
+        "io_psi_first_before": 0,
+        "io_psi_retry_before": 0.19,
+        "io_psi_retry_after": 0.03,
+        "original_image_persisted": false
+      },
+      "notes": "R343第一部件另一典藏入口之文字CC BY與圖像CC BY-NC標示（版本未明）不能直接繼承至此圖像網址或第二部件。原圖僅正常查閱、記憶體內處理，未寫入研究庫。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "category": "history",
+      "title": "1980年卑南族織布研究作者及題名著錄差異",
+      "institution": "國立臺灣大學人類學系",
+      "source_url": "https://anthro.ntu.edu.tw/目錄索引/",
+      "source_identifier": "考古人類學刊第41期（1980.04），目錄第1650–1651行（網頁文字索引）",
+      "record_type": "bibliographic_provenance_recheck",
+      "context": "R349織布專欄與R188歷史服飾引文的異寫核對",
+      "summary": "臺大人類學系期刊官方目錄將文章著錄為王瑞宜《卑南族的織布和衣物》；臺大課程書目則著錄王端宜、同題、第41期41–66頁；史前館王勁之專欄列王端宜《卑南族的織布和衣服》。期號及引文頁碼支持同一文獻的候選關聯，但未取得原刊首頁/目次圖版，不能裁定正式作者姓名或題名。R188的王瑞宜引文與R349王端宜引文都應保存，勿自動改名、合併成兩篇或視為獨立田野互證。另原民會原住民族文獻EJournalCat/733引用王端宜與和衣物題名，為二手研究史。",
+      "evidence_status": "official_journal_index_text_and_secondary_bibliographies_read_original_article_not_obtained",
+      "metadata": {
+        "journal_issue": "41",
+        "journal_date": "1980-04",
+        "pages_claim": "41–66",
+        "author_variants": [
+          "王瑞宜",
+          "王端宜"
+        ],
+        "title_variants": [
+          "卑南族的織布和衣物",
+          "卑南族的織布和衣服"
+        ],
+        "source_urls": [
+          "https://anthro.ntu.edu.tw/目錄索引/",
+          "https://nol.ntu.edu.tw/nol/coursesearch/print_table.php?course_id=125+U2810&dpt_code=1050&semester=102-1&ser_no=29123",
+          "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=319&nid=1200",
+          "https://ihc.cip.gov.tw/EJournal/EJournalCat/733"
+        ],
+        "prior_batches": [
+          "R188",
+          "R349"
+        ],
+        "original_article_obtained": false
+      },
+      "notes": "官方目錄也是後設資料；全文與原刊版權頁未取得，權利未知。"
+    }
+  ],
+  "video_rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "category": "culture_youtube",
+      "id": "H-TTCULT-LOOM-LhDBdx76SV0",
+      "video_id": "LhDBdx76SV0",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "source_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "source_identifier": "LhDBdx76SV0",
+      "title": "臺東縣文化資產─卑南族傳統織布技藝(tenun)",
+      "channel_name": "東縣文化處文資科",
+      "channel_url": "https://www.youtube.com/@%E6%9D%B1%E7%B8%A3%E6%96%87%E5%8C%96%E8%99%95%E6%96%87%E8%B3%87%E7%A7%91",
+      "channel_id": null,
+      "published_at": "2025-12-17",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "織布",
+        "tenun"
+      ],
+      "playlist": null,
+      "institution": "臺東縣政府文化處（發布說明）",
+      "source_institution_page": null,
+      "record_type": "video_metadata_recheck",
+      "summary": "既有根索引；發布說明為下賓朗工藝保存者與當代工具改良的研究入口。未辨讀影音，不依描述認定實際演唱/語別、技術通則或獨立授權。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamp": null,
+      "original_license_mark": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "影像製作等權利須另核",
+      "cultural_restrictions": "待族人核定",
+      "checked_at": "2026-12-22T21:04:11.323831+08:00",
+      "http_status": 200,
+      "evidence_status": "public_search_and_Z1_metadata_verified",
+      "notes": "未使用YouTube Data API v3，無影片個別license、embeddable證據；未下載影音。"
+    }
+  ],
+  "corrections": [
+    {
+      "finding": "R349館方專欄所載王端宜不是原刊作者名稱的最終證明；R188引用王瑞宜、臺大期刊目錄同作王瑞宜，保留異寫候選關聯，待原刊首頁核定。",
+      "status": "review_required"
+    }
+  ],
+  "deduplication": {
+    "method": "根索引逐列回讀、GitHub定向姓名/Video ID搜尋、R188/R349/R343/R344/R60/R195/R301既有檔案回讀，非全庫逐檔掃描",
+    "new_entity_count": 0,
+    "new_video_count": 0,
+    "duplicate_video_ids": [
+      "LhDBdx76SV0",
+      "kEYCIZqPke0",
+      "LR3NJspHqaI",
+      "VL36pnk6oA4"
+    ],
+    "metadata_verified_count": 1,
+    "root_update": false
+  },
+  "open_questions": [
+    "原刊1980年第41期41–66頁原件及版權頁",
+    "初鹿兩組四件護腳布實穿、背面、文化資格及個別授權",
+    "S3媒體鎖持有，未取真人錄音",
+    "E05與ID-001無新送審證據"
+  ],
+  "governance": {
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "formal_migration": "NO-GO",
+    "formal_database_writes": 0,
+    "product_changes": 0
+  },
+  "host_checks": {
+    "S3": {
+      "checked_at": "2026-12-22T21:03:43+08:00",
+      "indices_readable": 4,
+      "media_worker_lock_held": true,
+      "io_some_avg10": 0,
+      "human_audio_samples": 0
+    },
+    "Z1": {
+      "checked_at": "2026-12-22T21:03:47+08:00",
+      "io_some_avg10": 0,
+      "analysis_selftest_receipt": "pass",
+      "asr_selftest_receipt": "pass",
+      "accuracy_verified": false
+    }
+  },
+  "festival_recheck": {
+    "url": "https://www.beinan.gov.tw/臺東縣卑南鄉「115年度末原住民族部落歲時祭儀」/",
+    "announcement_date": "2026-12-21",
+    "status": "public_text_search_index_read; no new confirmed dates; image not rechecked"
+  }
+}
