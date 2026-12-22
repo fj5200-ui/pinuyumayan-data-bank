@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R338",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "tribes": [],
+      "dialect": null,
+      "id": "C-TTIERC-112-CHULU-CLOTHING-20230824",
+      "category": "clothing",
+      "title": "衣飾文化大不同(卑南族)",
+      "institution": "臺東縣原住民教育資源中心",
+      "source_url": "https://ttierc.boe.ttct.edu.tw/published/%E8%A1%A3%E9%A3%BE%E6%96%87%E5%8C%96%E5%A4%A7%E4%B8%8D%E5%90%8C%E5%8D%91%E5%8D%97%E6%97%8F/",
+      "source_identifier": "TTIERC:112:初鹿國小:2023-08-24/25:衣飾文化大不同",
+      "record_type": "education_project_index",
+      "period": "2023-08-24至25",
+      "context": "初鹿國小教學活動；參與人數欄25",
+      "summary": "機構搜尋快照記載服飾認識及十字繡課程，含學童練習作品。教學地點不能推定全部素材或參與者的部落歸屬；教學作品不等於傳統實物或階級穿戴證據。",
+      "evidence_status": "institution_search_snapshot_only_direct_open_failed",
+      "notes": "未目視實物或活動照片；未取得個別圖文授權。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "tribes": [],
+      "dialect": null,
+      "id": "PYL-TTIERC-111-LUYE-TEACHER-COMMUNITY-20220924",
+      "category": "language",
+      "title": "卑南族魯凱族教支人員教學輔導社群實施計畫",
+      "institution": "臺東縣原住民教育資源中心",
+      "source_url": "https://ttierc.boe.ttct.edu.tw/published/%E5%8D%91%E5%8D%97%E6%97%8F%E9%AD%AF%E5%87%B1%E6%97%8F%E6%95%99%E6%94%AF%E4%BA%BA%E5%93%A1%E6%95%99%E5%AD%B8%E8%BC%94%E5%B0%8E%E7%A4%BE%E7%BE%A4%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB/",
+      "source_identifier": "TTIERC:111:初鹿國中:2022-09-24/2023-05-06:教學輔導社群",
+      "record_type": "education_project_index",
+      "period": "2022-09-24至2023-05-06",
+      "context": "跨族教師研習計畫；參與人數欄20",
+      "summary": "公開課程索引顯示卑南語音韻及句型等研習主題。跨族計畫名稱不代表所有課程均屬卑南族，也不能據計畫名稱推定語別、詞義或語法。",
+      "evidence_status": "institution_search_snapshot_only_direct_open_failed",
+      "notes": "未取得講義、授權、音訊或個別講者的語別證據。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "tribes": [],
+      "dialect": null,
+      "related_id": "H-CIP-CUSTOMARY-CIVIL-LAW-1508460644850",
+      "category": "history",
+      "source_identifier": "1508460644850-1.pdf:printed324:note309",
+      "source_url": "https://www.cip.gov.tw/data/news/document/201710/1508460644850-1.pdf?c=5A1F29554C8EDA2366BC1A65707E60D5&fn=A040E0874D83D972D4013F628B47B68E611ED01007C65904F85ECC48BB29D1F3CFC2EC0ED902693DA852238F00A7C162&s=98263AC6E2E260FE#page=352",
+      "summary": "印刷324頁卑南族小節文字層及註309已讀：作者將土地財產關係理解為個人、家族及部落之間的社會關係，並區分家族共有與管理者；屬2017彙編對2009年報告61頁之整理，不是新增獨立田野。該頁前段承接其他族別，不能歸入卑南族；不作現行法或各部落通則。",
+      "evidence_status": "publisher_pdf_text_layer_read_visual_failed",
+      "notes": "PDF原頁351及352零基頁截圖均失敗。印刷354頁比較表亦重述同項摘要，非獨立證據。"
+    }
+  ],
+  "media_rechecks": [],
+  "corrections": [
+    {
+      "topic": "去重索引可靠性",
+      "summary": "本輪GitHub程式碼搜尋ppXXKZgj9pM回傳空，但直接回讀R337已存在該ID，證明單次搜尋陰性不能證實全庫未收錄；新候選僅稱定向去重未命中。"
+    }
+  ],
+  "deduplication": {
+    "method": "根索引278筆、精確題名定向搜尋、R337及R288固定既有檔案回讀；非全庫掃描",
+    "new_candidate_count": 2,
+    "duplicate_video_ids": [
+      "ppXXKZgj9pM",
+      "EXpbdzG3xnM",
+      "sVXmUNpfyg8"
+    ],
+    "new_video_ids": [],
+    "video_playback_verified_count": 0,
+    "video_license_verified_count": 0
+  },
+  "open_questions": [
+    "取得兩件教育計畫原頁及個別圖文權利，避免將跨族課程或學童作品作傳統文化證據",
+    "取得2009報告61頁與2017印刷324頁圖版",
+    "R337動物篇語別矛盾仍待發布者或實際聽辨確認",
+    "E05仍待送件"
+  ],
+  "research_scope": "只存公開來源索引及原創摘要，不動正式研究庫、不發布、不訓練、不重製TTS、不下載串流。"
+}
