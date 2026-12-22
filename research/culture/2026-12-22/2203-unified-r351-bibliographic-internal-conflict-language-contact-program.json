@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R351",
+  "baseline_commit": "f0eafcba04da8bd878a31f660ab61a1c47a55bfe",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-SEALS33-20240616-YEH-CHUANG-CONTACT",
+      "category": "language",
+      "title": "The history of language contact between Paiwan and Puyuma",
+      "institution": "SEALS 33；國立清華大學（作者所屬）",
+      "source_url": "https://sites.google.com/view/seals33/national-languages",
+      "source_identifier": "SEALS33:2024-06-16:Yeh-Chuang",
+      "record_type": "conference_program_index_candidate",
+      "period": "2024-06-16",
+      "context": "跨語言接觸研究，不能以排灣語補造卑南語",
+      "summary": "官方會議國家語言專區列葉芳綺與莊立揚共同研究排灣語及卑南語接觸史，列於2024年6月16日。此為會議節目證據，摘要入口未成功取得；不推定研究結論、特定借詞、四語別或與葉2024論文使用獨立田野資料。",
+      "evidence_status": "official_program_read_abstract_unavailable",
+      "notes": "根索引及精確英文題名/SEALS 33定向搜尋無命中，不等於全庫唯一性；候選待ID-001清冊。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "category": "clothing",
+      "title": "1980年織布研究：同一事典條目內部姓名與題名不一致",
+      "institution": "臺灣原住民族事典",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10047&race=0&search=&writer=",
+      "source_identifier": "10047",
+      "record_type": "bibliographic_internal_conflict_recheck",
+      "related_ids": [
+        "C-ALCD-10047"
+      ],
+      "period": "1980文獻著錄",
+      "summary": "Z1直接取得同一原頁HTTP 200，55108 bytes，HTML可見文字各命中王端宜與王瑞宜一次。文獻紀錄正文稱王端宜、織布與衣物，參考文獻則王瑞宜、織布和衣物（41期41–66頁）。同一條目的兩個欄位並非獨立來源，不能以多數決定原作者，待原刊首頁。",
+      "evidence_status": "direct_html_internal_conflict",
+      "metadata": {
+        "html_sha256": "620754a77f9442d431c760893f34db76f7c919dbac477efde5e29692fcc7020b",
+        "html_bytes": 55108,
+        "http_status": 200,
+        "author_occurrences": {
+          "王瑞宜": 1,
+          "王端宜": 1
+        },
+        "original_article_obtained": false
+      },
+      "notes": "既有根索引 C-ALCD-10047，補證非新增實體。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "category": "history",
+      "title": "謝世忠2007年考古人類學刊研究史：作者表與篇名表異寫",
+      "institution": "國立臺灣大學學術期刊資料庫",
+      "source_url": "https://ejournal.press.ntu.edu.tw/index.php?act=Article%2Fpdf%2F4324",
+      "source_identifier": "4324；第66期25–52頁；印刷頁43作者表及44附件五",
+      "record_type": "bibliographic_recheck",
+      "summary": "謝世忠〈認識、理解與建構—《考古人類學刊》的半世紀原住民研究〉的PDF文字擷取顯示作者篇數表列王端宜2篇，附件五卑南族條目則將1980年織布和衣物第41期列王瑞宜。作者篇數表並未逐一對應篇名，不足以認定兩名同一人；該文亦不是1980原刊。Z1直接下載到記憶體確認PDF格式與雜湊，但pdftotext未安裝，網頁截圖亦失敗。",
+      "evidence_status": "pdf_index_text_and_direct_byte_hash_not_visual",
+      "metadata": {
+        "pdf_bytes": 2279371,
+        "pdf_sha256": "953f3b0382a7632fba2fd0dc6f3bdecd11ad3875e4c699ca7057dd1b53df133d",
+        "http_status": 200,
+        "original_1980_article_obtained": false,
+        "visual_observed": false,
+        "local_text_extraction": "pdftotext unavailable",
+        "source_pdf_persisted": false
+      },
+      "notes": "不把作者統計與特定論文著錄當作同一層證據；不重製原文。"
+    }
+  ],
+  "video_candidates": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-fPJAJqogTTY",
+      "category": "culture_youtube",
+      "title": "【看見族語－卑南族語】20260503｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_identifier": "fPJAJqogTTY",
+      "video_id": "fPJAJqogTTY",
+      "source_url": "https://www.youtube.com/watch?v=fPJAJqogTTY",
+      "canonical_url": "https://www.youtube.com/watch?v=fPJAJqogTTY",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_at": "2026-05-03",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "西群",
+        "卑南語",
+        "教學"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "record_type": "video_index_candidate",
+      "summary": "原視卑南族語節目公開來源索引；中繼資料實查標題與上傳者，不推定語別、內容或真人語料。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "availability": null,
+      "embeddable": null,
+      "timestamp": null,
+      "original_license_mark": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": null,
+      "third_party_rights": "待查",
+      "cultural_restrictions": "待族人核定",
+      "checked_at": "2026-12-22T22:02:55.760049+08:00",
+      "http_status": 200,
+      "evidence_status": "public_search_and_Z1_metadata_verified_candidate",
+      "notes": "根索引及Video ID、20260503定向搜尋無命中；全庫去重待ID-001，未用Data API核權，不下載影音。"
+    }
+  ],
+  "corrections": [
+    {
+      "finding": "同一來源可同時含互相矛盾的作者著錄；保留原欄位及版本，不依出現次數、同一網站或作者統計強行合併。",
+      "status": "review_required"
+    }
+  ],
+  "deduplication": {
+    "method": "根索引、定向GitHub搜尋、R188/R297/R347/R350檔案回讀；非全庫掃描",
+    "new_source_candidates": 1,
+    "new_video_candidates": 1,
+    "existing_video_ids": [
+      "LR3NJspHqaI",
+      "eJTqBatgkuo"
+    ],
+    "root_update": false
+  },
+  "host_checks": {
+    "S3": {
+      "checked_at": "2026-12-22T22:01:32+08:00",
+      "indices_readable": 4,
+      "media_worker_lock_held": true,
+      "io_some_avg10": 0,
+      "human_audio_samples": 0
+    },
+    "Z1": {
+      "checked_at": "2026-12-22T22:01:35+08:00",
+      "io_some_avg10": 0,
+      "analysis_selftest_receipt": "pass",
+      "asr_selftest_receipt": "pass",
+      "accuracy_verified": false
+    }
+  },
+  "festival_recheck": {
+    "url": "https://www.beinan.gov.tw/臺東縣卑南鄉「115年度末原住民族部落歲時祭儀」/",
+    "announcement_date": "2026-12-21",
+    "status": "public search result; no newly confirmed dates; attachment not reread"
+  },
+  "open_questions": [
+    "原刊1980年第41期首頁及版權頁",
+    "SEALS33摘要、原始資料及個別權利",
+    "初鹿服飾實穿證據",
+    "S3媒體鎖解除後按原門檻選樣",
+    "E05與ID-001新送審證據"
+  ],
+  "governance": {
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "formal_migration": "NO-GO",
+    "formal_database_writes": 0,
+    "product_changes": 0
+  }
+}
