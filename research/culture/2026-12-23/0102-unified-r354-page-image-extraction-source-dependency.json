@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-23",
+  "batch_id": "R354",
+  "baseline_commit": "ce13a024dc2047e784cd2fe2068dc02ed004f40f",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "allowed_use": "public_source_index_only",
+      "category": "clothing",
+      "related_record_id": "PVC-R188-1987-NANWANG-AGE-DRESS",
+      "source_url": "https://www.ethno.sinica.edu.tw/ip01/016%20ch5.pdf#page=60",
+      "source_identifier": "1987《臺灣土著祭儀及歌舞民俗活動之研究》第五章第四節，印刷頁253–254（PDF第60–61頁）",
+      "title": "南王聚落年齡組織之服飾",
+      "institution": "中央研究院民族學研究所",
+      "tribes": [
+        "南王"
+      ],
+      "period": "1987",
+      "context": "1980服飾研究的明示引用關係",
+      "evidence_status": "pdf_page_images_visually_checked",
+      "summary": "兩頁原頁圖像實見王端宜著錄，且作者明確說明服飾描述主要引用該1980文章，再加入自身的社會文化分析。故1987章節中的引用性服飾描述不得與1980原刊計成兩份獨立實物或田野互證；歷史規格不覆寫當代核定。原刊首頁未得。",
+      "notes": "R188已收錄此章及歷史階級差異；本輪新增的是明示來源依賴與作者異寫的圖版證據，非新增章節或服飾實體。PDF未上傳；章節個別再利用授權待查。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "allowed_use": "public_source_index_only",
+      "category": "history",
+      "source_url": "https://homepage.ntu.edu.tw/~anthro/syllabus/951_125%20M2390.pdf#page=10",
+      "source_identifier": "95學年度第1學期《台灣南島民族人類學研究》課程綱要，印刷頁10（PDF第10頁）",
+      "title": "1980織布文獻書目：PDF文字擷取與原頁衝突",
+      "institution": "國立臺灣大學人類學系",
+      "tribes": [],
+      "period": "2006",
+      "context": "同一文件同頁著錄欄位的取得方式差異",
+      "evidence_status": "pdf_page_image_and_extracted_text_compared",
+      "summary": "公開檢索及PDF文字擷取把該書目作者呈現為王瑞宜；直接目視第10頁原頁圖像，作者實為王端宜。同一行題名與第41期41–66頁對應一致。此為擷取結果與圖像不一致的實證；無法由此確定是OCR、轉錄或索引管線哪一階段造成。不可將兩種讀取結果計成兩個來源，亦不能據此裁定1980原刊作者。",
+      "notes": "原頁目視應優先校正該課綱自身的著錄，並保留原擷取值供稽核。其他官方期刊目錄仍載王瑞宜，原始論文未得。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "allowed_use": "public_source_index_only",
+      "category": "history",
+      "source_url": "https://ejournal.press.ntu.edu.tw/index.php?act=Article%2Fpdf%2F4324#page=20",
+      "source_identifier": "謝世忠2007，第66期，印刷頁43–44",
+      "title": "既有作者統計表及篇名表證據限定",
+      "institution": "國立臺灣大學",
+      "tribes": [],
+      "evidence_status": "pdf_extracted_text_only_screenshot_failed",
+      "summary": "R351所載作者統計表、篇名表異寫仍只有文字擷取證據；本輪兩頁截圖請求失敗。鑒於課綱已出現文字擷取與原頁差異，不能將R351該PDF的兩個著錄提升為已目視的印刷矛盾。保留待核。"
+    }
+  ],
+  "video_rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "allowed_use": "public_source_index_only",
+      "category": "culture_youtube",
+      "id": "YT-kEYCIZqPke0",
+      "video_id": "kEYCIZqPke0",
+      "canonical_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "title": "最後一位保存卑南族織布工藝！致力文化傳承的人間國寶－孫菊花｜原視《Mahalinga好好講》精華版短影音",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "channel_id": null,
+      "published_at": "2026-01-08",
+      "duration_seconds": null,
+      "tribes": [],
+      "publisher_context": "下賓朗",
+      "discovery_keywords": [
+        "卑南族",
+        "傳統織布"
+      ],
+      "playlist": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "metadata_checked_at": "2026-12-23T01:00:34.123788+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_original": null,
+      "summary": "R60既有影片；本輪Z1正常公開中繼資料取得成功。標題中的唯一性描述仍為發布者自述，未以人口研究確認；未取得個別授權。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "allowed_use": "public_source_index_only",
+      "category": "culture_youtube",
+      "id": "H-TTCULT-LOOM-LhDBdx76SV0",
+      "video_id": "LhDBdx76SV0",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "title": "臺東縣文化資產─卑南族傳統織布技藝(tenun)",
+      "channel_name": "東縣文化處文資科",
+      "channel_id": null,
+      "published_at": "2025-12-17",
+      "duration_seconds": null,
+      "tribes": [],
+      "publisher_context": "下賓朗",
+      "discovery_keywords": [
+        "卑南族",
+        "傳統織布"
+      ],
+      "metadata_access": false,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_original": null,
+      "summary": "根索引及R32已存在；本輪公開搜尋描述可讀，直接影片頁未取得，不重複入庫。"
+    }
+  ],
+  "corrections": [
+    {
+      "finding": "R350/R351書目異寫應再區分真正原頁著錄衝突與擷取錯讀。2006臺大課綱第10頁原圖王端宜、擷取王瑞宜是同一文件的通道差異，不能視作獨立來源。1987章節明示依賴1980文章，不以多份後續引用推高獨立田野證據數。",
+      "status": "review_required"
+    }
+  ],
+  "deduplication": {
+    "new_entities": 0,
+    "video_candidates": 2,
+    "existing_video_ids": [
+      "kEYCIZqPke0",
+      "LhDBdx76SV0"
+    ],
+    "new_video_count": 0,
+    "scope": "根索引完整解析；R188、R350、R351、R60及R32原檔回讀與定向搜尋；非全庫逐檔清冊。"
+  },
+  "festival_recheck": {
+    "source_url": "https://www.beinan.gov.tw/臺東縣卑南鄉「115年度末原住民族部落歲時祭儀」/",
+    "announcement_date": "2026-12-21",
+    "source_page_read": true,
+    "attachment_rechecked": false,
+    "new_confirmed_dates": 0
+  },
+  "governance": {
+    "e05": "本輪實讀開放Issue及#11留言，無新送審留言，正式遷移維持NO-GO",
+    "id001": "既有#18共4留言，未見新送審；本輪實證適合補充擷取/圖像差異回歸",
+    "root_modified": false,
+    "publication_grants": 0,
+    "training_grants": 0,
+    "production_writes": 0
+  },
+  "open_questions": [
+    "1980原刊首頁及作者姓名、題名核定",
+    "2007印刷頁43–44直接圖版仍待查",
+    "個別PDF及影片授權、實際播放與聽辨",
+    "固定版本全庫去重清冊"
+  ]
+}
