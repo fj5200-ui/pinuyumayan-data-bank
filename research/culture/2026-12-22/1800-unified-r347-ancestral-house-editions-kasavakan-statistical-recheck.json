@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R347",
+  "baseline_commit": "3e4c2da42a1092d61c411908271f04eb66f18033",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "id": "H-BIB-CHIAO-1961-RIKAVUNG-SOCIAL-ORGANIZATION",
+      "category": "history",
+      "title": "卑南族呂家社的社會組織",
+      "institution": "國立臺灣大學考古人類學研究所（引用資料所載）",
+      "authors": [
+        "喬健"
+      ],
+      "source_url": "https://digiarch.sinica.edu.tw/digiarch3/content/repository/resource_content.jsp?oid=1779915",
+      "source_identifier": "喬健1961碩士論文（原件館號未知）",
+      "record_type": "cited_thesis_bibliographic_candidate",
+      "period": "1961",
+      "summary": "1972作者摘要指出前三節沿用1960田野及1961碩士論文；國圖引文索引及後來博碩士論文參考書目列出論文題名與臺大。只作上游研究來源候選，不當作全文已取或第二份獨立田野。",
+      "evidence_urls": [
+        "https://tci.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclresource&s=id%3D%22SA10000001021%22.&searchmode=basic&tcihsspage=tcisearch_opt1_search",
+        "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22097NTTTC749001%22.&searchmode=basic",
+        "https://homepage.ntu.edu.tw/~anthro/master_section/thesis.html"
+      ],
+      "evidence_status": "author_abstract_and_secondary_bibliography; original_thesis_not_obtained",
+      "notes": "臺大公開歷年論文清冊碩士部分最早列1965，搜尋喬健、呂家、1961均無命中，不據此否定1961論文存在。精確題名搜尋及根索引未命中；全庫唯一性待ID-001。歷史呂家社不推定現行語別。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "id": "H-BIB-ISBN9789570808995-CHIAO-1986-REPRINT-INDEX",
+      "category": "history",
+      "title": "臺灣土著社會文化研究論文集",
+      "institution": "國家圖書館／聯經出版",
+      "editor": "黃應貴",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/65/bd/47.html",
+      "source_identifier": "00/65/bd/47; ISBN 9789570808995; 聯經書號16100509; NCID BA44291436",
+      "record_type": "bibliographic_edition_candidate",
+      "period": "1986初版；CiNii著錄依1998年第4刷",
+      "summary": "國圖聯合目錄載1986初版701頁；聯經2025書目PDF第29頁列書號與ISBN，臺大101-1課程閱讀表載喬健1986章頁253–277。另一學位論文書目載253–278，原書未核；1972期刊與1986收錄版不得當作獨立田野。",
+      "evidence_urls": [
+        "https://events.linkingbooks.com.tw/site/catalog/2025allcatalog.pdf#page=29",
+        "https://nol.ntu.edu.tw/nol/coursesearch/print_table.php?course_id=105+33200&dpt_code=1050&semester=101-1&ser_no=95015",
+        "https://ci.nii.ac.jp/ncid/BA44291436",
+        "https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22089NTHU0010001%22.&searchmode=basic"
+      ],
+      "evidence_status": "institutional_catalog_and_publisher_pdf_text_read; chapter_citations_only; original_book_not_obtained",
+      "rights_evidence": "國圖聯合目錄明示圖文授權另洽出版者或作者，未清權。",
+      "notes": "CiNii為搜尋快照，原頁開啟失敗；出版社PDF截圖失敗。ISBN、NCID、題名定向搜尋未命中，不等於全庫唯一。書目容器索引，非新增文化事實或原始田野。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "id": "YT-eVmJgSEkuH4",
+      "category": "culture_youtube",
+      "title": "知本卑南語閱讀文本：楊喚夏夜（305集，上集原型版）",
+      "institution": "族語教材語法自學分享（上傳者）",
+      "source_url": "https://www.youtube.com/watch?v=eVmJgSEkuH4",
+      "source_identifier": "eVmJgSEkuH4",
+      "record_type": "youtube_metadata_candidate",
+      "video_id": "eVmJgSEkuH4",
+      "canonical_url": "https://www.youtube.com/watch?v=eVmJgSEkuH4",
+      "channel_name": "族語教材語法自學分享",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E6%97%8F%E8%AA%9E7-9%E9%9A%8E%E6%95%99%E6%9D%90%E8%87%AA%E5%AD%B8%E5%88%86%E4%BA%AB",
+      "published_at": "2026-06-08",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "知本卑南語",
+        "族語教學",
+        "楊喚夏夜"
+      ],
+      "playlist": null,
+      "source_referral_url": "https://web.klokah.tw/nine/learn.php",
+      "declared_dialect": "知本（上傳者題名）",
+      "summary": "上傳者標為知本閱讀文本教學原型版並指向族語E樂園；與R299建和同題教材不同Video ID，語別宣稱不同，不能合併或以教材題名驗證語別。",
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-22T17:59:08.788869+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": null,
+      "embeddable": null,
+      "raw_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_evidence": "未取得個別影片平台授權、原文改編/翻譯、聲音、圖像與教材授權；上傳者指向教材網站不證明轉授權。",
+      "evidence_status": "public_search_and_oembed_metadata_read; source_content_not_observed",
+      "notes": "未保存描述內原文或譯文、未下載影音；精確Video ID搜尋無命中，根索引無命中，候選待全庫清冊。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": "ACL publication CC BY 4.0, third-party exclusions",
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": "建和",
+      "related_id": "PYL-BIB-WATTY-YAO-WATTY-2025-KASAVAKAN-CASE",
+      "category": "language",
+      "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf#page=8",
+      "source_identifier": "2025.tlt-1.8 p.71 Figure 8; R303 and R328",
+      "record_type": "aggregate_statistical_reproduction",
+      "declared_dialect": "Kasavakan（論文）",
+      "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_evidence": "https://aclanthology.org/faq/copyright/；外部TSV仍未清權，無下載或匯入。",
+      "summary": "依R303已從圖8比例與正文推得2×2計數，獨立以超幾何分布計算雙側Fisher檢驗。歧義組40主題化/22非主題化、非歧義組12/19，N=93，OR=2.8787878788，p=0.0263870891，與作者OR2.88、p=.026一致。這是彙總數值重算，非原始語料級重現。",
+      "evidence_status": "prior_figure_counts_readback; current_pdf_text_read; independent_aggregate_calculation; screenshot_failed",
+      "calculation": {
+        "table": [
+          [
+            40,
+            22
+          ],
+          [
+            12,
+            19
+          ]
+        ],
+        "rows": [
+          "ambiguous",
+          "non_ambiguous"
+        ],
+        "columns": [
+          "topicalized",
+          "not_topicalized"
+        ],
+        "method": "Two-sided Fisher exact probability ordering; P(X=x)=C(62,x)C(31,52-x)/C(93,52); sum probabilities <= observed probability",
+        "odds_ratio": 2.878787878787879,
+        "p_value": 0.026387089098945233,
+        "denominator": 93
+      },
+      "notes": "R303/R328原有統計與ACL授權，不計新增資產。母體377為特定引導和接受度資料，不等於自然語料、所有四語別或全部正確句。不得以統計相關性建立強制語序規則。"
+    }
+  ],
+  "dedup": {
+    "method": "根索引、精確題名、ISBN、NCID、Video ID定向搜尋，回讀R345、R303、R328、R301、R113、R299；非全庫逐檔掃描",
+    "new_candidate_count": 3,
+    "new_video_ids": [
+      "eVmJgSEkuH4"
+    ],
+    "existing_video_ids": [
+      "LR3NJspHqaI",
+      "eJTqBatgkuo"
+    ],
+    "existing_ritual_notice": "2026-12-21卑南鄉公所；原頁仍可讀，R346原圖已目視，本輪不重做",
+    "existing_news": "ERA 2561350 R309搜尋命中"
+  },
+  "open_questions": [
+    "1961論文原始館號及全文權利",
+    "1972與1986版章節頁碼與版權頁",
+    "同題不同語別教材來源、實際語別及個別權利",
+    "建和原始TSV授權與族人同意",
+    "E05與ID-001回件",
+    "S3真人音訊工作鎖與音文對照"
+  ],
+  "scope": "公開索引及原創短摘要；不改正式庫、產品、發布、訓練、TTS；未保存原始影音或第三方語料。"
+}
