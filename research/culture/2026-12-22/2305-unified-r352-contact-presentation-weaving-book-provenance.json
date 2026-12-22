@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R352",
+  "baseline_commit": "83cfbf5cdac3f6f1976e51f56ab333761ce812b8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-BIB-IOE-PUB-6866",
+      "category": "history",
+      "title": "衣飾與族群認同：以南王卑南人的織與繡為例",
+      "institution": "中央研究院民族學研究所",
+      "source_url": "https://digiarch.sinica.edu.tw/digiarch3/content/repository/resource_content.jsp?oid=1773180",
+      "source_identifier": "ioe:pub:6866",
+      "record_type": "bibliographic_candidate",
+      "period": "2004",
+      "context": "陳文德；黃應貴編《物與物質文化》章節；歷史工藝與社會關係",
+      "summary": "中研院作者摘要將南王傳統織製衣飾與20世紀中期發展的刺繡衣飾置於歷史和社會關係脈絡中分析。兩種技藝可以並存，文化認同與工藝轉變不宜簡化為材質替換。僅限作者研究的南王情境。",
+      "evidence_status": "institutional_author_abstract_read_fulltext_not_read",
+      "notes": "中研院摘要的英文敘述提及1950年代初開始，中文敘述著重1950年代後期顯著發展；開始與普及是不同事件。後設CC欄空白，未取得全文；既有精確ID及題名定向搜尋未命中，不證明全庫唯一。章頁63–110有臺大與臺東大學課綱佐證；事典10047參考文獻列3–110，待原書目次確認。",
+      "related_sources": [
+        "https://infosys.nttu.edu.tw/n_CoursePublic/PublicCourseSchedule.aspx?a207id=15042",
+        "https://nol.ntu.edu.tw/nol/coursesearch/print_table.php?class=&course_id=105+42000&dpt_code=P180&lang=CH&semester=101-2&ser_no=12156",
+        "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=10047&race=0&search=&writer="
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "H-BIB-ISBN9789570172270",
+      "category": "history",
+      "title": "物與物質文化",
+      "institution": "中央研究院民族學研究所",
+      "source_url": "https://www.govbooks.com.tw/books/69397",
+      "source_identifier": "ISBN:9789570172270;GPN:1009301395",
+      "record_type": "parent_volume_bibliographic_candidate",
+      "period": "2004-05",
+      "context": "黃應貴編；包含南王衣飾研究章節及其他族群研究",
+      "summary": "國家書店出版資訊確認ISBN與GPN，2004年5月；頁數欄500。Google Books同ISBN書目列455頁。差異可能出於著錄口徑，無原件不裁定。保留章節與全書分層，不計為第二份獨立田野證據。",
+      "evidence_status": "catalog_pages_read_no_original_volume",
+      "notes": "全書涉及不同族群，不作卑南族專屬內容。未核原書版權頁與末頁，未清權；ISBN及題名搜尋未命中僅候選。",
+      "related_sources": [
+        "https://books.google.com/books?id=oimBAAAAIAAJ",
+        "https://books.google.com/books?id=mtILAAAAYAAJ"
+      ]
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "record_id": "PYL-SEALS33-20240616-YEH-CHUANG-CONTACT",
+      "source_url": "https://www.academia.edu/126188468/The_History_of_Language_Contact_Between_Paiwan_and_Puyuma_SEALS_33_",
+      "related_source": "https://sites.google.com/view/seals33/national-languages",
+      "source_identifier": "Academia:126188468",
+      "record_type": "presentation_abstract_and_index_recheck",
+      "summary": "公開簡介稱2024-06-16會議簡報結合兩人的學位論文及研究，討論兩語接觸。搜尋索引標示47頁；可讀參考書目尾頁文字標示兩位作者、日期及47/47頁。簡報與R351會議節目可建立候選關聯，不能把簡報與兩份學位論文作獨立田野互證。未取得完整簡報或資料集，未裁定借詞及聲韻結果。",
+      "evidence_status": "public_abstract_search_index_and_reference_excerpt_read",
+      "notes": "官方節目作者及題名相符；上傳網站不是官方會議摘要入口，未驗上傳人身分、全文及權利；不引入辭典詞條或原始語料。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "video_id": "CYQ2QAbBVmY",
+      "canonical_url": "https://www.youtube.com/watch?v=CYQ2QAbBVmY",
+      "title": "看見族語 -【族語歌在唱】卑南族｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_date": "2025-02-09",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "http_status": 200,
+      "checked_at": "2026-12-22T23:04:14.911246+08:00",
+      "duration_seconds": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "summary": "發布說明涉及大巴六九長輩的歌謠與對離鄉親友的思念；核定部落、語別、曲目及授權仍待個別驗證。R96原檔已收錄，不重複新增。",
+      "evidence_status": "z1_metadata_observed"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "video_id": "ZXQVNzHrb74",
+      "canonical_url": "https://www.youtube.com/watch?v=ZXQVNzHrb74",
+      "title": "107原村-歌謠採集：【Likavung利嘉部落】歡樂年祭",
+      "published_date": "2019-03-24",
+      "channel_name": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "metadata_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "summary": "搜尋索引有詞曲署名與採集計畫，屬有署名作品研究候選；不推定原生祭歌或語別。R67已收錄，本輪原片頁不可讀，僅查搜尋索引；不保存歌詞。",
+      "evidence_status": "search_index_only"
+    }
+  ],
+  "deduplication": {
+    "method": "根索引與精確ID/題名搜尋，直接回讀R351、R67、R96，非固定全庫逐檔掃描",
+    "new_bibliographic_candidates": 2,
+    "existing_video_ids": [
+      "ZXQVNzHrb74",
+      "CYQ2QAbBVmY"
+    ],
+    "new_video_ids": [],
+    "full_inventory_verified": false
+  },
+  "festival_recheck": {
+    "source_url": "https://www.beinan.gov.tw/臺東縣卑南鄉「115年度末原住民族部落歲時祭儀」/",
+    "published_date": "2026-12-21",
+    "source_page_read": true,
+    "image_rechecked": false,
+    "new_dates_verified": 0
+  },
+  "open_questions": [
+    "原書版權頁、目次、章節首末頁及頁數著錄",
+    "SEALS簡報全文及個別授權、兩份學位論文資料重疊程度",
+    "1980年原刊首頁仍未取得",
+    "E05及ID-001尚無新送審"
+  ],
+  "governance": {
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "formal_migration": "NO-GO",
+    "formal_database_writes": 0,
+    "product_changes": 0
+  }
+}
