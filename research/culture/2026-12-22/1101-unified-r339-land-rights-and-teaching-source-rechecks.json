@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R339",
+  "baseline_commit": "b1980f05e24a684398579b88f5f712dd0012f545",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "tribes": [],
+      "dialect": null,
+      "related_id": "H-CIP-CUSTOMARY-CIVIL-LAW-1508460644850",
+      "category": "history",
+      "source_identifier": "1508460644850-1.pdf:printed411-414:notes387-391",
+      "source_url": "https://www.cip.gov.tw/data/news/document/201710/1508460644850-1.pdf?c=5A1F29554C8EDA2366BC1A65707E60D5&fn=A040E0874D83D972D4013F628B47B68E611ED01007C65904F85ECC48BB29D1F3CFC2EC0ED902693DA852238F00A7C162&s=98263AC6E2E260FE#page=439",
+      "summary": "卑南族小節印刷411–414頁文字層（19627–19699行）分開討論家為土地權利主體、使用與管領、共有及個體承接的制度關係。所有權非無條件排他；作者區分主要與次要權利、核心與附隨權利。單一繼承人不能直接推定個人私產。此為2017研究彙編整理2009報告59、63、61頁（註387–391），非新增獨立田野；不作當代各部落規則或現行法。頁首其他族別及414頁魯凱族標題後排除。",
+      "evidence_status": "publisher_pdf_text_layer_read_visual_failed",
+      "notes": "四次頁面截圖（零基417、438、439、440）失敗；不存敏感地點、受限細節或全文。印刷390頁仍待讀。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "tribes": [],
+      "dialect": null,
+      "category": "language",
+      "source_identifier": "TSMhiResource-005000",
+      "source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-005000/",
+      "related_sources": [
+        "https://tpiercenter.tp.edu.tw/nss/p/advanced",
+        "https://tpiercenter.tp.edu.tw/nss/p/vocabulary"
+      ],
+      "summary": "教育部資源頁標示2026-10-13，實際原頁HTTP200及介紹文字已讀，為臺北市原教中心同一教材網站的轉介索引，不作新增獨立教材。R70已記載入門學習本標西群、中高級標卑南語未明語別；不得套用建和發音影片的語別。原教中心兩頁HTTP200但靜態解析未取得教材正文；搜尋快照支持原分類。",
+      "evidence_status": "referrer_page_read_provider_search_snapshot",
+      "notes": "教育部頁尾標示版權所有；非個別教材授權。未取得教材全文或實際發音。R70原有來源關聯保留。"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "tribes": [],
+      "dialect": null,
+      "related_id": "PYL-NTHU-KASAVAKAN-COMP-2024",
+      "category": "language",
+      "source_identifier": "G021071975140",
+      "source_url": "https://etd.lib.nycu.edu.tw/cgi-bin/gs32/hugsweb.cgi?o=dnthucdr&s=id%3D%22G021071975140%22.&searchmode=basic",
+      "related_sources": [
+        "https://gitll.site.nthu.edu.tw/p/406-1137-292857%2Cr11465.php?Lang=zh-tw"
+      ],
+      "summary": "清大論文索引摘要支持建和比較句與教學研究，系所清冊標示11302畢業、指導葉美利；姓名字形洪艷玉／洪艶玉按各來源保留。R01及R30已有研究，無新獨立文獻；未取得全文、未驗證例句或音訊。",
+      "evidence_status": "institution_search_snapshot_only",
+      "notes": "全文入口直接開啟失敗；不推定其他語別。"
+    }
+  ],
+  "media_rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "tribes": [],
+      "dialect": null,
+      "related_id": "YT-MrHhHJluRRw",
+      "category": "language",
+      "video_id": "MrHhHJluRRw",
+      "canonical_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "source_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "title": "卑南族語(建和)發音示範 ft.臺北原教中心",
+      "channel_name": "不賴唷族語",
+      "channel_url": "https://www.youtube.com/@bulayu",
+      "channel_id": null,
+      "published_on": "2022-12-06",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "建和卑南語",
+        "族語發音"
+      ],
+      "source_institution_page": "https://tpiercenter.tp.edu.tw/nss/p/vocabulary",
+      "playlist_id": null,
+      "declared_dialect": "建和",
+      "summary": "既有R57影音，公開中繼資料HTTP200確認題名及發布者；實際語別未聽辨。",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-22T11:00:36.386692+08:00",
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timecodes": [],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "pending",
+      "community_permission": "pending",
+      "evidence_status": "public_metadata_only",
+      "notes": "不從HTTP200推定可嵌入或授權。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "R338搜尋假陰性追蹤",
+      "summary": "本輪同一精確Video ID ppXXKZgj9pM搜尋返回2個檔案（R337原紀錄及R338引用）。這只證明當輪已檢索到，不能否定前輪假陰性或保證全庫完備。固定Git tree回傳truncated=false，576個樹項中research/ JSON blob 462個，其中language 88個。僅定向讀取12個既有研究批次（不含R338），並非掃描462檔內容；建議依固定tree/blob及逐項穩定ID建立隔離清冊，引用與實體分開。"
+    }
+  ],
+  "deduplication": {
+    "method": "固定樹及根索引，精確搜尋、R01/R30/R57/R70/R90/R195/R326/R338等原檔回讀；非全庫逐檔",
+    "new_candidate_count": 0,
+    "duplicate_video_ids": [
+      "MrHhHJluRRw",
+      "5R6EPhgK58Q"
+    ],
+    "new_video_ids": [],
+    "video_metadata_verified_count": 1,
+    "video_playback_verified_count": 0,
+    "video_license_verified_count": 0
+  },
+  "open_questions": [
+    "取得2009原始報告59、61、63頁及2017原頁390、411–414",
+    "取得建和比較句全文與合法語料",
+    "教材級權利及個別語別待核",
+    "E05待新送審證據",
+    "建立固定commit的穩定ID清冊與反例驗收"
+  ],
+  "research_scope": "僅公開來源索引、去敏原創短摘要；不動正式庫、不發布、不訓練、不重製TTS、不下載串流。"
+}
