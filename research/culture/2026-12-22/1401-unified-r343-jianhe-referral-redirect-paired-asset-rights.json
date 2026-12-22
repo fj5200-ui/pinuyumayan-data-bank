@@ -24,7 +24,7 @@
       "declared_dialect": "建和",
       "period": "2019-10-18（頁面日期）",
       "context": "初階聽說影音學習資源轉介",
-      "summary": "教育部資源頁標示初級聽說用途，連結至舊族語E樂園建和歌謠清單。原頁已讀，舊連結在Z1兩次HTTP 200僅傳回72 bytes的HTML meta refresh，導向新版域名下的首頁而非指定清單；不得以HTTP 200認定清單內容已讀或當前可用。轉介頁描述提到原視，但兩筆既有少年歌YouTube中繼資料標示族語數位中心上傳，轉介敘述、製作者及上傳者須分欄，不能據此判定原視持有個別影音權利。",
+      "summary": "教育部資源頁標示初級聽說用途，連結至舊族語E樂園建和歌謠清單。原頁已讀，舊連結在Z1兩次HTTP 200僅傳回72 bytes的HTML meta refresh，導向web.klokah.tw 首頁而非指定清單；不得以HTTP 200認定清單內容已讀或當前可用。轉介頁描述提到原視，但兩筆既有少年歌YouTube中繼資料標示族語數位中心上傳，轉介敘述、製作者及上傳者須分欄，不能據此判定原視持有個別影音權利。",
       "evidence_status": "official_referral_page_read; legacy_link_redirect_body_observed_twice; target_playlist_content_not_read_via_this_link",
       "text_license": null,
       "media_license": null,
@@ -84,7 +84,7 @@
         "cakuvakuvan"
       ],
       "playlist": null,
-      "institution_source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-000408/",
+      "institution_source_url": "https://web.klokah.tw/video/watch.php?vid=1187",
       "tribes": [],
       "dialect": null,
       "declared_dialect": "建和",
@@ -107,7 +107,7 @@
       "third_party_rights": null,
       "cultural_restrictions": null,
       "summary": "既有R190影音中繼資料由搜尋快照升級至直接工具取得；未驗內容或授權。",
-      "notes": "R266已關聯舊E樂園1187；未重驗錄音同一性。"
+      "notes": "R266已關聯舊E樂園1187；未重驗錄音同一性。 教育部轉介頁為相關清單入口，非單片來源。"
     },
     {
       "publication_status": "review_required",
@@ -159,6 +159,10 @@
     {
       "scope": "來源可用性",
       "summary": "HTTP 200 若僅為meta refresh、首頁或其他非目標內容，不得標為目標資源原頁實讀。來源層級分為轉介、清單、單片、內容與授權。"
+    },
+    {
+      "scope": "交付前勘誤",
+      "summary": "web.klokah.tw 為重導目標域名，不據此認定新版網站；單片來源沿用R266關聯候選。初版提交保留於Git歷史。"
     }
   ],
   "dedup_checkpoint": {
