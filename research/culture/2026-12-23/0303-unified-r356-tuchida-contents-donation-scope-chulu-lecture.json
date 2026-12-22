@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-23",
+  "batch_id": "R356",
+  "baseline_commit": "f664fe5c20493464bfe4ba8fd427109add46adf0",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "text_license": "Parent item CC BY 4.0 source claim; chapter and embedded data scope pending",
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "id": "PYL-BIB-TUFS-B611-SWADESH-P19",
+      "category": "language",
+      "title": "台湾原住民9言語におけるSwadesh基礎語彙対照表：土田滋博士のフィールドノートデータに基づいて",
+      "institution": "東京外国語大学アジア・アフリカ言語文化研究所",
+      "source_url": "https://tufs.repo.nii.ac.jp/records/2001702",
+      "source_identifier": "B611; DOI 10.15026/0002001702 (parent); printed page 19 (chapter start)",
+      "record_type": "comparative_chapter_bibliographic_candidate",
+      "tribes": [],
+      "period": "2026-03-31",
+      "context": "歷史卑南語比較研究的待核文獻入口",
+      "evidence_status": "parent_pdf_downloaded_toc_text_extracted_not_visually_verified",
+      "summary": "深谷康佳、髙橋洋成、塩原朝子合著之九語基本詞彙比較章節，目次列起頁19；下一章起頁31。未核章內九語名單、卑南語是否納入或地方語別，不計入卑南語詞彙及獨立田野證據。",
+      "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "章節候選非獨立出版品或新田野。父書PDF已取得並限前六頁文字擷取，圖版未目視；不保存詞表、原始錄音或全文。",
+      "related_sources": [
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I034688774",
+        "https://biblio.aa-ken.jp/books/detail/978-4-86337-611-3"
+      ]
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "text_license": "CC BY 4.0 institutional item source claim",
+      "media_license": null,
+      "license_status": "source_claim_verified_scope_pending",
+      "allowed_use": "public_source_index_only",
+      "related_record_id": "PYL-BIB-TUFS-B611-2001702",
+      "category": "language",
+      "title": "B611 原始PDF及目次補證",
+      "institution": "東京外国語大学／日本國立國會圖書館",
+      "source_url": "https://tufs.repo.nii.ac.jp/records/2001702",
+      "source_identifier": "2001702; DOI 10.15026/0002001702; NDLBibID 034688774; KL135-R1",
+      "tribes": [],
+      "evidence_status": "original_pdf_integrity_and_first6_page_text_extraction",
+      "summary": "原始PDF HTTP200，7254546 bytes，SHA-256 a243d44f2886191b167fa38e206a40c70b09eb76030f3065ee07929acb9ae5f0；前六PDF頁以既有工具擷取文字成功，目次列引言及六篇研究，起頁依序1、3、19、31、47、83、103。無題名直接專論卑南語；九語比較及阿美語比較章可能相關但未讀正文，不排除內文包含卑南語。版權頁文字部分亂碼，原頁截圖失敗，不核其精確內容。",
+      "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "notes": "機構原頁權利名稱及URI均查得；前六頁文字抽取非全文閱讀。PDF暫存於受控臨時目錄後清理，未上傳原件；資源負載保護觸發後停止主機媒體及PDF操作。",
+      "related_sources": [
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I034688774"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "related_record_id": "PYL-BIB-TSUCHIDA-1980-TAMALAKAW-ACD",
+      "category": "language",
+      "title": "2026年臺日南島語研究資料移交補證",
+      "institution": "國家圖書館／東京外国語大学",
+      "source_url": "https://www.aa.tufs.ac.jp/en/events/detail/e441/",
+      "source_identifier": "e441; 2026-06-19; NCL 2026-06-22 press notice",
+      "tribes": [],
+      "evidence_status": "official_event_page_read_and_donation_catalog_index_crosscheck",
+      "summary": "日方原頁列2026-06-19贈與儀式及學術會議，國圖6月22日公告涉及小川、淺井、土田三位學者資料。國圖重要捐贈表6月19日第一批約229件的說明僅列小川及淺井舊藏及相關資料，不能將229全數算為土田或卑南語。國圖大事記另有6月23日著錄日期，與日方及國圖新聞記載儀式6月19日不同，保留來源欄位；個別館藏識別及語言待核。",
+      "notes": "為R355歷史保存流向之增量；2023年個人受贈與2026年機構移交分立；不宣稱新增卑南語原件或取得使用權。",
+      "related_sources": [
+        "https://ccs.ncl.edu.tw/news/0Q166578716789711437",
+        "https://trccs.ncl.edu.tw/trccsc/trccsnewweb?ID=4&PAGE=2nd_news&SECU=412262114&VIEWREC=news%3A0%40%40900240839",
+        "https://www.ncl.edu.tw/xweb-tw/XMDoc?XsmSId=0Q035497827368898201",
+        "https://www.ncl.edu.tw/xweb-tw/timeline?page=8"
+      ]
+    }
+  ],
+  "video_rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "id": "R-NTHU-Q25IR0hqjAY",
+      "category": "culture_youtube",
+      "video_id": "Q25IR0hqjAY",
+      "canonical_url": "https://www.youtube.com/watch?v=Q25IR0hqjAY",
+      "title": "第七季 原住民族傳統文化智慧講座－卑南族陳登財「初鹿部落年祭」",
+      "channel_name": "國立清華大學原住民族科學發展中心",
+      "channel_url": "https://www.youtube.com/@%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E5%8E%9F%E4%BD%8F-q9u",
+      "channel_id": null,
+      "published_at": "2026-04-20",
+      "duration_seconds": null,
+      "tribes": [],
+      "publisher_context": "初鹿",
+      "discovery_keywords": [
+        "卑南族",
+        "初鹿",
+        "年祭"
+      ],
+      "metadata_access": true,
+      "http_status": 200,
+      "metadata_checked_at": "2026-12-23T03:01:44.074681+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_original": null,
+      "summary": "既有根索引R-NTHU-Q25IR0hqjAY，本輪主辦方題名及頻道經正常中繼資料核驗。發布說明屬講座摘要，不等於實際聽辨、逐字稿或年度祭期；不公開受限儀式細節。",
+      "notes": "來源未提供個別license與embeddable實證，維持待查。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "id": "YT-jvxS-t394BU",
+      "category": "culture_youtube",
+      "video_id": "jvxS-t394BU",
+      "canonical_url": "https://www.youtube.com/watch?v=jvxS-t394BU",
+      "title": "第一季原住民族傳統文化智慧講座--卑南族 林進星 「美麗花環 - 卑南族傳統文化智慧」",
+      "channel_name": "國立清華大學原住民族科學發展中心",
+      "channel_id": null,
+      "published_at": "2024-08-20",
+      "duration_seconds": null,
+      "tribes": [],
+      "publisher_context": "初鹿",
+      "discovery_keywords": [
+        "卑南族",
+        "初鹿",
+        "文化"
+      ],
+      "metadata_access": false,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_original": null,
+      "summary": "R62既有影片，搜尋索引可讀，直接頁失敗；發布說明另涉及初鹿鞦韆文化，未重複新增，不認定實際服飾或技法。"
+    }
+  ],
+  "deduplication": {
+    "new_chapter_bibliographic_candidates": 1,
+    "new_video_candidates": 0,
+    "existing_video_ids": [
+      "Q25IR0hqjAY",
+      "jvxS-t394BU"
+    ],
+    "scope": "根索引解析、R355、R62、初鹿祭儀原始研究回讀及精確Swadesh、DOI、NDL、事件識別碼搜尋；搜尋可能假陰性，不宣稱全庫唯一。"
+  },
+  "festival_recheck": {
+    "source_url": "https://www.beinan.gov.tw/%E8%87%BA%E6%9D%B1%E7%B8%A3%E5%8D%91%E5%8D%97%E9%84%89%E3%80%8C115%E5%B9%B4%E5%BA%A6%E6%9C%AB%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E9%83%A8%E8%90%BD%E6%AD%B2%E6%99%82%E7%A5%AD%E5%84%80%E3%80%8D/",
+    "announcement_date": "2026-12-21",
+    "source_page_read": true,
+    "attachment_rechecked": false,
+    "new_confirmed_dates": 0
+  },
+  "governance": {
+    "e05": "#11仍無新送件或留言；四既有verdict已回讀",
+    "id001": "#18五則既有補證留言；未見新送審",
+    "root_modified": false,
+    "publication_grants": 0,
+    "training_grants": 0,
+    "production_writes": 0
+  },
+  "corrections": [
+    "R355出版品僅目錄已讀，R356提升為原始PDF已取得及前六頁文字擷取，尚未核正文或原頁圖像。",
+    "2023個人受贈與2026機構移交分開，229件非土田或卑南語件數。"
+  ],
+  "open_questions": [
+    "確認九語比較章頁19起的實際語言名單、採集地、資料授權與詞彙分類。",
+    "確認2026年捐贈逐件館藏與卑南語關聯，釐清日期著錄。",
+    "E05與ID-001新送審；真人音文待工作鎖及權利允許。"
+  ]
+}
