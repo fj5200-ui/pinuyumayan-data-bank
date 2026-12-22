@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "task": "卑南族文化研究與數位資產研發",
+  "research_date": "2026-12-22",
+  "batch_id": "R336",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "id": "PYL-BIB-TENG-2022-9786269606641",
+      "category": "language",
+      "title": "卑南語詞類及其教學",
+      "institution": "原住民族語言研究發展基金會；中央研究院語言學研究所",
+      "source_url": "https://www.ling.sinica.edu.tw/main/zh-tw?act=researcher_manager&code=show_member&memberID=16",
+      "source_identifier": "ISBN 9786269606641; 24T-1110617",
+      "record_type": "bibliographic_and_rights_notice_index",
+      "tribes": [],
+      "dialect": null,
+      "period": "2022-05（館藏書目）",
+      "context": "詞類研究及教學方法；非詞典或已授權語料",
+      "summary": "作者機構著作表與臺東原教資源中心館藏清單第99項一致記鄧芳青及正題；中研院技轉名錄以同覽號連結著作。技轉公告PDF文字層載2022-04-07、非專屬已授權且可洽談；不等於本研究獲授權。國圖書目搜尋文字層載196面及ISBN，作者姓氏擷取與機構HTML不同；PDF原頁未能目視，不將異文認定為原件印刷錯誤。未讀專書全文、未確認語別或例句權利。",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "rights_notice_url": "https://ticket.apps.sinica.edu.tw/pdfs/1049/24T-1110617_ch.pdf",
+      "related_sources": [
+        "https://iptt.sinica.edu.tw/pages/3476",
+        "https://www.ascdc.sinica.edu.tw/patent/page/2",
+        "https://ttierc.boe.ttct.edu.tw/popular-services/cultural-book/",
+        "https://isbn.ncl.edu.tw/FCKEDITOR_UploadFiles/1651649507.pdf#page=64"
+      ],
+      "evidence_status": "institutional_bibliography_and_rights_notice_text_read_pdf_visual_unavailable",
+      "notes": "題名/覽號/ISBN定向搜尋未命中既有研究；非全庫掃描。"
+    }
+  ],
+  "corrections": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "related_id": "H-CIP-CUSTOMARY-CIVIL-LAW-1508460644850",
+      "category": "history",
+      "tribes": [],
+      "dialect": null,
+      "source_url": "https://www.cip.gov.tw/data/news/document/201710/1508460644850-1.pdf?c=5A1F29554C8EDA2366BC1A65707E60D5&fn=A040E0874D83D972D4013F628B47B68E611ED01007C65904F85ECC48BB29D1F3CFC2EC0ED902693DA852238F00A7C162&s=98263AC6E2E260FE#page=196",
+      "summary": "補R334/R335：印刷168–170頁婚姻章節PDF文字層可讀，圖版仍未取得。可分婚約、適婚條件、婚居、婚姻程序及家戶組織，正文與註163–171顯示引用2009委託調查及2000民族所編譯歷史慣習，不能視為現行法或當代每部落實況，也不另算獨立田野。印刷169頁註168與170頁正文財物交換用詞的拉丁字母轉錄不同，先列文字層疑義，待原頁和語別核對，不訂正字、不保存詳細受限內容。",
+      "evidence_status": "publisher_pdf_text_layer_read_printed_168_170_visual_failed",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "category": "clothing",
+      "source_identifier": "108000001149; M104001",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001149&indexCode=MOCCOLLECTIONS",
+      "summary": "搜尋快照所列文字與數位物件均限原平台瀏覽，與R166/R183/R252既有記錄一致；直接開頁失敗，非原頁最新授權複驗。女性護腿布與男性褲片不可因同名合併。",
+      "text_license": "受著作權法保護-僅限於本平台有限度公開瀏覽（搜尋快照）",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽（搜尋快照）",
+      "license_status": "restricted",
+      "evidence_status": "search_snapshot_only"
+    },
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "category": "clothing",
+      "source_identifier": "107000024838",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000024838&indexCode=MOCCOLLECTIONS",
+      "summary": "搜尋快照顯示描述CC BY 3.0 TW+、數位物件CC BY-NC 3.0 TW+；已查R170存在，不新增。直接開頁失敗；不外推部落、文化權利，不保存媒體。",
+      "text_license": "CC BY 3.0 TW +（搜尋快照）",
+      "media_license": "CC BY-NC 3.0 TW +（搜尋快照）",
+      "license_status": "pending",
+      "evidence_status": "search_snapshot_only"
+    }
+  ],
+  "media_rechecks": [
+    {
+      "source_checked_on": "2026-12-22",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "video_id": "LR3NJspHqaI",
+      "canonical_url": "https://www.youtube.com/watch?v=LR3NJspHqaI",
+      "title": "【族語新聞－卑南族語】20261220｜原住民族電視台",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_date": "2026-12-20",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "族語新聞"
+      ],
+      "playlist_url": null,
+      "original_institution_page": "https://news.ipcf.org.tw/program-category/ethnic-language-news",
+      "tribes": [],
+      "dialect": null,
+      "category": "culture_youtube",
+      "summary": "既有新聞索引，公開來源中繼資料與原視節目索引核對；未播放或辨讀。",
+      "checked_at": "2026-12-22T08:02:33.449537+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網（發布者）",
+      "third_party_rights": "unknown",
+      "cultural_restrictions": "review_required",
+      "license_status": "pending",
+      "media_saved": false
+    }
+  ],
+  "deduplication": {
+    "method": "根索引、書名/ISBN/覽號及館藏號/Video ID定向搜尋；回讀R335與既有檔案搜尋摘要，非全庫掃描",
+    "new_source_candidate_count": 1,
+    "new_video_ids": [],
+    "duplicate_video_ids": [
+      "LR3NJspHqaI",
+      "VL36pnk6oA4"
+    ]
+  },
+  "open_questions": [
+    "2017彙編婚姻章原頁、繼承與財產章節",
+    "2009原報告合法取得",
+    "專書原封面與版權頁、授權範圍及語別",
+    "E05送審",
+    "其餘部落正式祭期"
+  ],
+  "research_scope": "不動正式研究庫、不發布、不訓練、不重製TTS、不下載串流。"
+}
