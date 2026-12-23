@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-23",
+  "batch_id": "R375",
+  "base_commit": "6da659722f9b2d8954e79a7e9f4efe55745f1968",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "media_license": null,
+      "id": "R-CAND-CIP-11500136161-DRAFT",
+      "category": "rituals",
+      "title": "原住民族歲時祭儀放假日期草案（2026-04-10）",
+      "institution": "原住民族委員會／行政院公報",
+      "source_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032063/ch02/type3/gov13/num5/Eg.pdf#page=3",
+      "source_identifier": "原民綜字第11500136161號",
+      "record_type": "administrative_draft_bibliographic_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026",
+      "context": "行政假期草案，非各部落實際祭期",
+      "summary": "公告日期2026-04-10，公報第032卷063期。附表文字層卑南族年祭欄顯示1月1日至1月5日與12月15日至翌年12月31日；末段年份措辭需原圖及正式修正附表複核，不能逕作跨整年期間或有效日期。2025-11-03年度公告另有跨年日期；2026-07-09修正公告正文已讀但附件未取得。地方12月21日公告正文仍可讀，附圖未辨讀。",
+      "evidence_status": "draft_pdf_text_read_screenshot_failed; final_notice_html_read_attachment_unavailable; exact_document_number_search_zero_not_full_inventory",
+      "text_license": null,
+      "license_status": "official_document_scope_not_reviewed_no_cc_assumption",
+      "notes": "延續R371版本鏈；搜尋零命中不是全庫唯一性證明。保存公報索引及短摘要，不轉載附表全文。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "media_license": null,
+      "related_id": "PYL-CAND-GRAMBANK-PUYU1239-V103",
+      "category": "language",
+      "title": "Teng 2008原書四頁與Grambank名詞標記功能對照",
+      "institution": "Pacific Linguistics／Australian National University",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=68",
+      "source_identifier": "ISBN 9780858835870",
+      "record_type": "primary_grammar_source_recheck",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": "南王（原書研究範圍）",
+      "summary": "R374未取得原書，本輪由含頁碼索引入口成功核讀PDF文字層。印刷頁47–48例1–4比較主語選擇、50表4.2列普通／人名／處所名詞標記，94 §5.2指出名詞前標記或領屬形式承載格與定指性，數在不同名詞類的表達不同；146表8.1及例3–6顯示主語標記並非只靠名詞組標記，且格位與定指性及語態相關。這支持GB020/021有相關原文基礎，但不代表完整符合Grambank逐項判碼門檻；GB022/023仍需語用無標記語序及完整反例查證。",
+      "evidence_status": "original_pdf_text_read_printed_pages_47_48_50_94_146; screenshot_failed; no_audio",
+      "text_license": null,
+      "license_status": "edition_copyright_not_cleared",
+      "details": {
+        "printed_pages": [
+          47,
+          48,
+          50,
+          94,
+          146
+        ],
+        "prior_R374_values": [
+          "GB020=1",
+          "GB021=1",
+          "GB022=1",
+          "GB023=0"
+        ],
+        "live_values_refetched": false,
+        "full_fixed_values_verified": false,
+        "original_examples_reproduced": false
+      },
+      "notes": "區分原作者分析與跨語言編碼，不重複收錄專書或推廣至其他三語別。"
+    }
+  ],
+  "rights_recheck": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "media_license": "CC BY-NC 3.0 TW + (object-level source index; individual images pending)",
+      "related_id": "PVC-PYL-R226-APUTR",
+      "category": "clothing",
+      "title": "知本花環記憶庫與原始連結識別核對",
+      "institution": "國家文化記憶庫／國立臺灣史前文化博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS",
+      "source_identifier": "16000004148",
+      "record_type": "catalog_rights_recheck",
+      "tribes": [
+        "知本（描述標示）"
+      ],
+      "dialect": null,
+      "summary": "原頁文字CC BY 3.0 TW及其後版本、數位物件索引CC BY-NC 3.0 TW及其後版本，兩張圖索引未目視。原始連結指向20010200034（網址識別碼解碼），開啟失敗，既有R226/R313已記；不能與南王20010200033合併，亦不能將知本描述套用南王苦行青年。",
+      "text_license": "CC BY 3.0 TW +",
+      "text_license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "media_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "source_label_scope_only",
+      "evidence_status": "memory_catalog_html_read; search_citation; source_link_unavailable; R226_R313_read"
+    }
+  ],
+  "video_rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "media_license": null,
+      "related_id": "YT-sHmKVkdxDeo",
+      "category": "language",
+      "title": "卑南族語教學 自我介紹篇",
+      "institution": "臺東縣政府教育處原住民族教育資源中心",
+      "source_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "canonical_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "source_identifier": "sHmKVkdxDeo",
+      "video_id": "sHmKVkdxDeo",
+      "record_type": "video_index_recheck",
+      "channel_id": null,
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "channel_url": null,
+      "published_on": "2021-09-07",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "西群卑南語",
+        "族語教學"
+      ],
+      "tribes": [],
+      "dialect": "西群（發布說明）",
+      "metadata_access": false,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "copyright_notice_platform_license_unknown",
+      "rights_holder": "臺東縣原住民族教育資源中心（發布說明）",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "summary": "R73原檔確認已有；公開搜尋描述顯示教學者及版權所有，觀看頁開啟失敗，Z1保守I/O門檻跳過，未確認個別YouTube授權或嵌入。",
+      "evidence_status": "search_index_read_prior_R73_read; direct_page_failed"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "media_license": null,
+      "related_id": "YT-MrHhHJluRRw",
+      "category": "language",
+      "title": "卑南族語(建和)發音示範",
+      "institution": "不賴唷族語",
+      "source_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "canonical_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "source_identifier": "MrHhHJluRRw",
+      "video_id": "MrHhHJluRRw",
+      "record_type": "video_index_recheck",
+      "channel_id": null,
+      "channel_name": "不賴唷族語",
+      "channel_url": "https://www.youtube.com/@bulayu",
+      "published_on": "2022-12-06",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "建和卑南語",
+        "發音"
+      ],
+      "tribes": [],
+      "dialect": "建和（發布標題）",
+      "metadata_access": false,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "summary": "R57原檔確認已有；公開搜尋描述為教材發音教學，原觀看頁開啟失敗；個別權利及語別未實際聽辨。",
+      "evidence_status": "search_index_read_prior_R57_read; direct_page_failed"
+    }
+  ],
+  "corrections": [
+    "原書47、50、94、146的前輪缺口本輪取得文字層；不聲稱已完成四個GB特徵的所有判碼測試。",
+    "2026-04-10草案文字層日期異常不能用來取代正式公告，待原圖。"
+  ],
+  "open_questions": [
+    "原PDF截圖、固定版數值表、完整三例判碼與語用語序、其他三語別。",
+    "2026-07-09正式附表與4月草案原圖。",
+    "E05及ID-001無新送件；S3鎖仍持有。"
+  ],
+  "checks": {
+    "root_count": 278,
+    "root_review_required_not_cleared": 278,
+    "selected_video_count": 2,
+    "existing_video_count": 2,
+    "new_video_count": 0,
+    "s3_readable_indexes": 4,
+    "s3_worker_lock": "FLOCK WRITE observed; no audio",
+    "z1_io_some_avg10": 0,
+    "z1_io_some_avg300": 1.91,
+    "z1_metadata": "skipped conservative gate",
+    "root_modified": false,
+    "production_writes": 0
+  }
+}
