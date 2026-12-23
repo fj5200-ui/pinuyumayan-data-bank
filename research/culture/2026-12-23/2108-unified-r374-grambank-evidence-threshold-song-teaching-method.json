@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-23",
+  "batch_id": "R374",
+  "base_commit": "ee663a7a5bbdd08eb09d7f8f53a1ae0888661ed6",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "media_license": null,
+      "related_id": "PYL-CAND-GRAMBANK-PUYU1239-V103",
+      "category": "language",
+      "title": "Grambank 名詞標記特徵證據門檻與現行值",
+      "institution": "Grambank Consortium",
+      "source_url": "https://grambank.clld.org/parameters/GB021",
+      "source_identifier": "puyu1239",
+      "record_type": "typological_coding_method_recheck",
+      "tribes": [],
+      "dialect": null,
+      "text_license": "CC BY 4.0 (Grambank only)",
+      "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "dataset_license_verified_scope_limited",
+      "summary": "實讀GB020–023官方定義。GB021正碼通常須至少三例；規則亦容許不足三例時記0並註記，分析不足或例證不足致無法判斷時記?，故0不能自動提升成已獨立證明不存在，需保留編碼理由。GB022/023依無標記語序判定並與GB020/021功能定義連動。現行卑南語網站四項值為1/1/1/0，均引Teng 2008；GB020評註另有94、146頁，GB021有47、50頁，GB022/023無頁碼。原書本輪未取得，不將類型學article等同英語冠詞或跨四語別推廣。",
+      "evidence_status": "four_official_method_pages_read; live_json_hash_matched_previous_receipt; primary_grammar_unavailable",
+      "details": {
+        "definition_urls": [
+          "https://grambank.clld.org/parameters/GB020",
+          "https://grambank.clld.org/parameters/GB021",
+          "https://grambank.clld.org/parameters/GB022",
+          "https://grambank.clld.org/parameters/GB023"
+        ],
+        "live_response_sha256": "0088857fd3322606dd193eadb28a5189f011c7b532e6c331aafe6857e033546b",
+        "live_checked_at": "2026-12-23T21:07:19+08:00",
+        "live_total": 103,
+        "selected": [
+          [
+            "GB020",
+            "1",
+            "50",
+            "94,146 additional comment"
+          ],
+          [
+            "GB021",
+            "1",
+            "47,50",
+            null
+          ],
+          [
+            "GB022",
+            "1",
+            null,
+            null
+          ],
+          [
+            "GB023",
+            "0",
+            null,
+            null
+          ]
+        ],
+        "first_attempt": "HTTP 200 non-JSON 9896 bytes; retry with JSON accept and X-Requested-With succeeded 67904 bytes",
+        "original_source_access": "web open failed",
+        "fixed_values_downloaded": false
+      },
+      "notes": "保留來源實際編碼與本地驗證狀態分欄；不將網站版本視為固定v1.0.3全部資料。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "media_license": null,
+      "related_id": "language-ihc-685",
+      "category": "language",
+      "title": "南王語言巢音樂與動作研究之證據設計補註",
+      "institution": "原住民族委員會《原住民族文獻》",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/685",
+      "source_identifier": "ihc:EJournalCat:685",
+      "record_type": "article_method_recheck",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": "南王",
+      "text_license": null,
+      "license_status": "pending",
+      "summary": "吳曉瑩2023年文章第55期前言與第三節直接核讀：作者自述2022年多次觀察，某課堂比較及二十餘次語言巢觀察為質性個案，而非有基線與對照分組的成效試驗。應區分田野觀察、作者解釋與所引用的其他語言實驗；保留教學改編與原曲來源，不輸出歌詞、譜面、照片或學生資料。",
+      "evidence_status": "publisher_html_read; prior_R134_read",
+      "notes": "此為既有文獻方法補證，不新增書目。個別文字、曲譜、圖像、聲音權利仍待核。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "media_license": null,
+      "related_id": "S001",
+      "category": "songs",
+      "title": "南王歌謠M0904304館藏場景複查",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/9a2af782eaa2a62da8c64dbc05860ffa",
+      "source_identifier": "M0904304",
+      "record_type": "catalog_recheck",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "license_status": "pending",
+      "summary": "館方原頁區分農事題材與休息時演唱，不能只依題材判成勞動同步歌。根索引S001已有，非新增實體；相關工作歌頁本輪開啟失敗。未聽辨原音，未核權。",
+      "evidence_status": "original_catalog_html_read; root_match"
+    }
+  ],
+  "video_rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "media_license": null,
+      "related_id": "YT-CuJbS92psQc",
+      "category": "songs",
+      "title": "卑南族凱旋歌（公播版）",
+      "institution": "美哉Pinuyumayan",
+      "source_url": "https://www.youtube.com/watch?v=CuJbS92psQc",
+      "source_identifier": "CuJbS92psQc",
+      "video_id": "CuJbS92psQc",
+      "canonical_url": "https://www.youtube.com/watch?v=CuJbS92psQc",
+      "record_type": "video_metadata_recheck",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_on": "2025-09-28",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "凱旋歌",
+        "Pinuyumayan"
+      ],
+      "tribes": [],
+      "dialect": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "text_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "summary": "Z1既有工具21:06:12 HTTP 200。發布說明區分傳唱版本、演唱團隊及語言指導，不能以團隊部落判定影片語別。公播版字樣不是CC或再利用權利證明。R57原檔及既有歌謠索引已命中，無新增。教育廣播電臺2026-08-16節目搜尋索引稱使用該頻道音訊；R131既有權利紀錄命中，但本輪節目原頁打開失敗，不能確認使用的是同一影片音軌。",
+      "evidence_status": "publisher_search_description; Z1_metadata_http_200; existing_R57_read",
+      "rights_notes": "詞曲、編曲、錄音、演出、肖像及文化權利分立；個別YouTube license/embeddable未取得，不下載。"
+    }
+  ],
+  "corrections": [
+    "R373固定版195特徵與現行103列之差仍不可當缺漏。GB021方法顯示0不必然等於已證不存在，保留證據門檻與理由。"
+  ],
+  "open_questions": [
+    "原書47、50、94、146頁及至少三個可合法分析的例證尚待核；GB022/023缺頁碼。",
+    "個別影音授權及文化權利、固定版values表、四語別真人音文對照。",
+    "E05及ID-001未有新送審件。"
+  ],
+  "checks": {
+    "root_count": 278,
+    "root_review_required_not_cleared": 278,
+    "selected_video_count": 1,
+    "existing_video_count": 1,
+    "new_video_count": 0,
+    "s3_readable_indexes": 4,
+    "s3_worker_lock": "FLOCK WRITE observed; no audio processing",
+    "z1_metadata_http": 200,
+    "root_modified": false,
+    "production_writes": 0
+  }
+}
