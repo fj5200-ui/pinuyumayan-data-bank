@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-24",
+  "batch_id": "R384",
+  "base_commit": "bf6b1edcf49407ba02eedddbefb9ea697110927e",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "id": "YT-saf0boCyfMg",
+      "category": "songs",
+      "title": "卑南族下賓朗部落大獵祭祭歌：北風肆虐 penaspas, bailalao of Mangayaw 3",
+      "institution": "Zeelandia Kasteel（公開發布帳號，非已核定權利人）",
+      "source_url": "https://www.youtube.com/watch?v=saf0boCyfMg",
+      "source_identifier": "saf0boCyfMg",
+      "record_type": "youtube_index_candidate",
+      "tribes": [
+        "下賓朗（發布題名標示，未獨立核定）"
+      ],
+      "dialect": null,
+      "period": "2018-02-04（上傳日期）",
+      "summary": "公開發布題名標示下賓朗大獵祭相關歌曲；僅保留最小索引，不保存祭歌內容、程序、原音或位置。實際演唱者、曲目版本及文化限制未核定。",
+      "evidence_status": "search_description_and_Z1_metadata_HTTP200_no_playback",
+      "video_id": "saf0boCyfMg",
+      "canonical_url": "https://www.youtube.com/watch?v=saf0boCyfMg",
+      "channel_name": "Zeelandia Kasteel",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@zeelandiakasteel7865",
+      "published_on": "2018-02-04",
+      "duration_seconds": null,
+      "playlist": null,
+      "source_institution_page": null,
+      "discovery_keywords": [
+        "卑南族",
+        "下賓朗",
+        "歌謠"
+      ],
+      "metadata_access": true,
+      "http_status": 200,
+      "metadata_checked_at": "2026-12-24T07:05:13.384918+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "available": null,
+      "embeddable": null,
+      "raw_license": null,
+      "license_version": null,
+      "rights_holder": null,
+      "verified_timestamps": [],
+      "cultural_restrictions": "待部落確認，不授權展示、重製、改作或訓練",
+      "notes": "精確ID兩次搜尋與關鍵詞搜尋無命中，根索引無命中；全庫唯一性未證實。直接觀看頁不可讀，無Data API權利欄位。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "record_id": "PYL-2026-ILRDF-38/39/40/41",
+      "category": "language",
+      "title": "R186四語別Excel歷史收據與認證教材代號命名空間複驗",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "source_identifier": "ILRDF-2026-four-dialect-workbook-receipts",
+      "tribes": [],
+      "dialect": null,
+      "record_type": "historical_receipt_and_identifier_namespace_recheck",
+      "summary": "R186原檔已記載四份2026工作簿曾取檔、CRC/SHA256及選定儲存格驗證；R380–383的未取得限當輪，不能表述為歷來未取得。PDF成員僅列目錄、未取檔。本輪重讀歷史收據與現行官方下載頁，未重取工作簿，不宣稱新雜湊或逐列對照。認證教材下載頁代號37–40與R186詞表文件38–41錯開，必須以來源命名空間及語別聯合識別。",
+      "evidence_status": "repository_original_receipt_read_and_official_resource_and_certification_pages_read_no_binary_recheck",
+      "historical_receipt": {
+        "path": "research/culture/2026-12-13/0603-unified-r186-official-four-dialect-lexicon-pinaski.json",
+        "workbooks": [
+          {
+            "dialect": "南王",
+            "lexicon_code": 38,
+            "certification_code": 37,
+            "sha256": "099d60de63aa4d09086d12a01f6019f8c6b8266699d08f3be468181e5965f96c",
+            "bytes": 53243
+          },
+          {
+            "dialect": "知本",
+            "lexicon_code": 39,
+            "certification_code": 38,
+            "sha256": "a6aaa602426756920d82c6cb3a2e66ba96549d5bba3208e2de60ccfabeb11f78",
+            "bytes": 52935
+          },
+          {
+            "dialect": "西群",
+            "lexicon_code": 40,
+            "certification_code": 39,
+            "sha256": "150b14d630135834f34c130ba10b1e5b66562aa8f63de124d11f6952d1bb5afa",
+            "bytes": 52622
+          },
+          {
+            "dialect": "建和",
+            "lexicon_code": 41,
+            "certification_code": 40,
+            "sha256": "1901e01adcdb0d029ab9f52182d06555962e6e8285b9186b40ad7a5913244780",
+            "bytes": 52078
+          }
+        ],
+        "nonempty_sheet_rows_each": 1133,
+        "not_unique_lexeme_count": true,
+        "pdf_member_retrieval": false
+      },
+      "reference_urls": [
+        "https://lokahsu.ilrdf.org.tw/web_lokahsu/testnotifications/booksystem",
+        "https://glossary.ilrdf.org.tw/"
+      ],
+      "notes": "2026-05-20維運公告由搜尋索引取得，現行下載頁直接核讀且保留著作權聲明。未取得整表再散布/訓練權，未重新下載。"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "record_id": "SONG-IHC-201-LU-VERSIONS-R142",
+      "category": "songs",
+      "title": "南王互助社歌與版圖歌的曲源分層",
+      "institution": "原住民族委員會《原住民族文獻》",
+      "source_url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/201",
+      "source_identifier": "IHC-EJournalCat-201",
+      "tribes": [
+        "南王",
+        "寶桑（版圖歌活動背景）"
+      ],
+      "dialect": null,
+      "record_type": "work_derivation_evidence_recheck",
+      "summary": "徐睿楷2014年第18期作品表記載互助社歌1970年、曲源為日本民謠改編；文章另記錄同作品卡匣版本別名。2018版圖歌發布者述1995聯合活動借用互助社歌旋律、另寫族語詞；陳俊斌2025年第65期第二節述日本曲源、林清美填詞，註5明示歌詞及譯文取自2018影片，不能將轉引歌詞視為獨立語料。三者構成候選曲源鏈，原日本曲名、各版本實際旋律一致性及完整權利鏈未證立。",
+      "evidence_status": "two_journal_html_source_pages_read_and_video_publisher_description_read_no_audio",
+      "reference_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/799",
+        "https://www.youtube.com/watch?v=XajqPXdNIuA"
+      ],
+      "notes": "保留各作品、改編、錄音、演出及影片獨立權利；不收歌詞、樂譜或原音。R142已有2014文章實體，H009已有2025文章。2014文章與2025文章同刊不同作者；是否引用同一曲源證據仍未知。"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "record_id": "YT-XajqPXdNIuA",
+      "category": "songs",
+      "title": "卑南版圖歌公播版中繼資料及日期來源複驗",
+      "institution": "臺東縣卑南族民族自治事務促進發展協會（據文獻與發布描述）",
+      "source_url": "https://www.youtube.com/watch?v=XajqPXdNIuA",
+      "source_identifier": "XajqPXdNIuA",
+      "tribes": [],
+      "dialect": null,
+      "record_type": "youtube_metadata_and_date_recheck",
+      "video_id": "XajqPXdNIuA",
+      "canonical_url": "https://www.youtube.com/watch?v=XajqPXdNIuA",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_on": "2018-09-28",
+      "description_date": "2018-09-29",
+      "bibliographic_year": 2018,
+      "bibliographic_online_date_label": "2025-08-01",
+      "duration_seconds": null,
+      "playlist": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "metadata_checked_at": "2026-12-24T07:04:40.073572+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "available": null,
+      "embeddable": null,
+      "raw_license": null,
+      "license_version": null,
+      "rights_holder": null,
+      "verified_timestamps": [],
+      "summary": "既有2026年12月7日研究索引已收錄本片；上傳索引、影片描述及2025文獻書目日期分立，書目所列上線日與影片上傳索引不同，不擅自定義其含義。公播版題名不是明確再利用授權。",
+      "evidence_status": "original_research_record_read_and_Z1_metadata_HTTP200_no_playback",
+      "notes": "2018原作南王語別為發布者自述，實際演唱語別未聽辨。影片、詞曲、改編及文化權利均待查。",
+      "reference_urls": [
+        "https://ihc.cip.gov.tw/EJournal/EJournalCat/799"
+      ]
+    }
+  ],
+  "corrections": [
+    "R186已取得四份2026 Excel之歷史收據，修正R380–383可能令人誤解為歷史上從未取得；本輪未重取、未重算SHA256，PDF原頁對照仍未完成。",
+    "認證教材代號與學習詞表文件代號分屬不同命名空間，不能裸數值關聯。",
+    "版圖歌資料所列公播版及書目日期均不等同明確權利或獨立原始語料。"
+  ],
+  "open_questions": [
+    "四份同版本PDF原頁和Excel逐列核驗、版本與個別再利用權",
+    "日本曲源原件與互助社歌、版圖歌曲譜及權利鏈",
+    "影片權利、文化限制、實際播放及四語別音文對照",
+    "CULTURE-004-E05 P0 與 CULTURE-ID-001 新送審件未見"
+  ],
+  "checkpoint": {
+    "youtube": {
+      "selected": 2,
+      "existing": 1,
+      "candidates": 1,
+      "metadata_success": 2,
+      "playback": 0,
+      "visual": 0,
+      "audio": 0,
+      "embeddable_confirmed": 0,
+      "cc_confirmed": 0,
+      "standard_license_confirmed": 0,
+      "license_pending": 2,
+      "full_dedup": false
+    },
+    "s3": {
+      "sample_count": 0,
+      "media_worker_locked": true,
+      "readable_indexes": 4,
+      "production_writes": 0
+    },
+    "root": {
+      "count": 278,
+      "category_counts": {
+        "history": 82,
+        "rituals": 42,
+        "clothing": 100,
+        "songs": 54
+      },
+      "review_required_and_not_cleared": 278
+    },
+    "exchange": {
+      "readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+      "p0_issue_11_comments": 0,
+      "id_issue_18_comments": 6,
+      "verdict_rewrite": false,
+      "formal_migration": "NO-GO"
+    }
+  }
+}
