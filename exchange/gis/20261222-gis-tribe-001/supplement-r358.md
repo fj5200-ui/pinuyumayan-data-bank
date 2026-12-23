@@ -1,0 +1,8 @@
+# R358｜GIS-TRIBE-001 村里欄差異補證（2026-12-23）
+
+研究限定，非 Muse 送件裁決，不重開 E04。R317 原始資料未保留；為核定 R357 無法複驗的7組村里差異，19:57:13–14台灣時間 Z1 在低負載門檻內唯讀一次取得官方7093 JSON（HTTP200，278350 bytes），原始 SHA256 7055011d7a0ae8ee3056a1e753f773d9b06c08d61e189edebb46db41bc39c3ae 與 R317 完全相符；R18舊投影 SHA256 7fef8c2598f576690ec972a42ade010a82cb59b2c5f2db31431f0bb333e6224f 相符。全國740、臺東舊新各187、原始唯一比較鍵184交集。7/7差異重現：1組分隔符或token順序差異（兩側均2 token）；6組非純格式差異（1組3→1、5組2→1）。僅診斷欄位，不認定實際村里、部落範圍或文化領域變更，不自動合併或刪除。CPU/I/O/memory PSI avg10 前、中、後皆0%，原始資料在記憶體處理，未保存或上傳原始村里、鄰、座標、私人資料，未寫遠端。
+
+2組名稱方向歧義補證：長濱鄉阿美族大俱來，原欄含 Tapowaray或Saranawan，事典11357 同列兩名，國家文化記憶庫272176僅列Tapowaray。應分開中文、來源羅馬字候選及別名，不把「或」當拼音、不拆為兩部落；族語正字待核。池上鄉阿美族甲道，來源欄為Ciataw與Ciataw甲道部落，原民會官方索引明列Ciataw甲道部落；只列身分欄候選，不覆寫原文，不核定文化或位置。二案均非卑南族。
+來源：https://data.gov.tw/dataset/7093（原民會OGDL 1.0）；https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=11357&race=0&search=%E6%96%B0%E7%A4%BE&writer=（再利用未核）；https://tcmb.culture.tw/zh-tw/detail?id=272176&indexCode=Culture_Object（頁面聲明物件/描述CC0，郭俊麟/劉宛儒、國立臺東生活美學館，原始物件未核）；https://www.cip.gov.tw/zh-tw/news/data-list/7CDD0E527E32B424/47DCC78D5EC386CD96EC7EA4291B1657-info.html（索引，個別公報授權另核）。
+
+本地研究程式正常/-O各10/10，SQLite備份6/6，10/10封存成員SHA256，ZIP SHA256 8470729b8ddd725a52743ac1ca31022b51935290dc5b05b02c5e43bf84b93880；本對話交付，本地commit 4f2ee93c7a9b7c3d44ba1e502882d65d8d86d065。遠端聚合收據人工轉錄，非原始附件。R352本體仍缺，不提升全庫累計。review_required/not_cleared，位置、媒體、發布、訓練核准新增0；不改正式庫、不取施工鎖、不動服務。回滾不採本增量，保留歷史。
