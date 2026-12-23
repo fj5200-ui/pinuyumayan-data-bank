@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / PVC / CULTURE-YT",
+  "research_date": "2026-12-23",
+  "batch_id": "R363-1003-calendar-source-rights-label-language-recheck",
+  "base_commit": "f1575e8361f5d38b0408574e290fa2f54222d3b0",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "root_count": 278,
+  "records": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "機構明示日曆表可自行下載使用；非已確認CC",
+      "dialect": null,
+      "tribes": [],
+      "id": "R-CAND-DGPA-13114-20260930",
+      "category": "rituals",
+      "title": "116年政府行政機關辦公日曆表圖檔：歲時祭儀放假日期參照",
+      "institution": "行政院人事行政總處",
+      "source_url": "https://www.dgpa.gov.tw/information?pid=13114&uid=14",
+      "source_identifier": "DGPA:13114",
+      "record_type": "government_calendar_reference",
+      "period": "2027",
+      "context": "2026-09-30公告圖檔，非部落實際祭程",
+      "summary": "官方圖檔下載說明實讀，允許下載使用並說明自行修改造成損害的責任。第4版PDF文字層引用2026-07-09原民綜字第1150028707號，卑南族年祭欄列1/1–1/5及12/15–12/31。這是行政放假日期，不是各部落活動時程或參觀許可。",
+      "evidence_status": "official_landing_page_and_pdf_text_read_screenshot_failed",
+      "notes": "PDF第2頁截圖及同版GIF取得失敗，其他日期跨欄排版不據擷取結果定論。主管機關法規原頁實讀，附件取檔失敗；不把衍生行政日曆與原民會公告算成獨立田野證據。精確13114與PDF網址片段搜尋0命中，非全庫唯一證明。",
+      "related_sources": [
+        "https://www.dgpa.gov.tw/uploads/dgpa/files/202609/116%E5%B9%B4%E8%BE%A6%E5%85%AC%E6%97%A5%E6%9B%86%E8%A1%A8-4.pdf",
+        "https://law.cip.gov.tw/LawContent.aspx?id=GL000494"
+      ]
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": "既有CC0標示；本輪原頁替代文字與圖檔名稱補證，未新增清權",
+      "dialect": null,
+      "tribes": [
+        "南王"
+      ],
+      "related_id": "C-NMTH-2003.012.0079",
+      "category": "clothing",
+      "source_identifier": "2003.012.0079",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0079",
+      "evidence_status": "catalogue_html_read_label_alias_observed",
+      "finding": "R317僅搜尋索引，本次原頁實讀：圖片授權圖像替代文字為無涉及著作權，連結目標為 /images/CC0.png；搜尋索引顯示CC0公眾領域貢獻宣告。圖檔本身取得失敗。保存原標示、圖檔路徑和擷取方式，不把替代文字與檔名當兩個獨立權利聲明，也不認定已撤權或已新增清權。館載白底雙口袋及歷史背後交叉繫法不覆蓋使用者核定當代規則。",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://collections.nmth.gov.tw/images/CC0.png"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [
+        "建和"
+      ],
+      "related_id": "R-CIP-1090805000007",
+      "category": "rituals",
+      "source_identifier": "1090805000007 / 卑IJ000083",
+      "source_url": "https://www.titic.cip.gov.tw/public/order/1090805000007/text/%E8%AD%89%E6%9B%B8.pdf",
+      "evidence_status": "certificate_text_rechecked_screenshot_failed",
+      "finding": "既有2022-05-23專用權公告文字再次核對，分類I及J，權利人為建和部落；內容公開欄為是，不是使用授權。舊根索引已有原圖目視收據，本輪未成功截圖；不新增實體。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [
+        "利嘉"
+      ],
+      "related_id": "520145026719813",
+      "category": "language",
+      "source_identifier": "520145026719813:p22:example5",
+      "source_url": "https://ccj.pku.edu.cn/Article/DownLoad?id=520145026719813&type=ArticleFile",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "finding": "江豪文2023印刷頁22例5對照肯定及否定主焦句：人稱後附形式依小句首成分改變宿主，非永遠附於動詞。原作者主要資料為利嘉田野，不能映射為四語別共通規則。既有文獻複查，不新增原文或原音。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "related_id": "YT-lBgYMKk6KdY",
+      "category": "language",
+      "source_identifier": "lBgYMKk6KdY",
+      "source_url": "https://www.youtube.com/watch?v=lBgYMKk6KdY",
+      "video_id": "lBgYMKk6KdY",
+      "canonical_url": "https://www.youtube.com/watch?v=lBgYMKk6KdY",
+      "title": "133集建和/知本/西群卑南語 3-6唱歌與跳舞",
+      "channel_name": "族語教材語法自學分享",
+      "published_at": "2025-02-02",
+      "claimed_dialects": [
+        "建和",
+        "知本",
+        "西群"
+      ],
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "checked_at": "2026-12-23T10:02:04.227641+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": "發布者聲稱調整原教材；未核權",
+      "finding": "R102既有實體回讀；Z1公開中繼資料重新成功，非官方原版或母語發音驗證。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "related_id": "YT-jvxS-t394BU",
+      "category": "history",
+      "source_identifier": "jvxS-t394BU",
+      "video_id": "jvxS-t394BU",
+      "source_url": "https://www.youtube.com/watch?v=jvxS-t394BU",
+      "published_at": "2024-08-20",
+      "channel_name": "國立清華大學原住民族科學發展中心",
+      "metadata_access": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "finding": "R62既有實體回讀；公開搜尋索引說明涉及初鹿鞦韆文化，未核影片本身或個別授權。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "related_id": "R358-calendar",
+      "category": "rituals",
+      "source_url": "https://www.beinan.gov.tw/臺東縣卑南鄉「115年度末原住民族部落歲時祭儀」/",
+      "evidence_status": "official_image_visually_rechecked",
+      "finding": "2026-12-21公告原頁及附圖實際目視，六部落名稱、祭儀期間、迎賓日期及時間與R358一致。不保存地址座標或原圖；行政區內各族部落不混。"
+    }
+  ],
+  "corrections": [
+    "CC0圖檔替代文字與圖示資源名稱分存，不能僅靠不同字串判為撤權。",
+    "放假日期、部落祭儀期間、迎賓及訪客限制四種資料分立。"
+  ],
+  "open_questions": [
+    "日曆原頁圖版未取得，需核對跨欄範圍；原民會附件取檔失敗。",
+    "四語別真人語料分析未進行；需等既有媒體工作不衝突並核權。",
+    "P0 E05與ID-001仍待新送件。"
+  ],
+  "deduplication": {
+    "method": "根索引、精確來源ID/網址搜尋及既有固定版本研究原檔回讀；非全庫掃描",
+    "new_candidates": 1,
+    "video_candidates": 2,
+    "video_deduplicated": 2,
+    "video_metadata_rechecked": 1
+  },
+  "guardrails": {
+    "formal_migration": "NO-GO",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "no_raw_media": true
+  },
+  "root_update": "none"
+}
