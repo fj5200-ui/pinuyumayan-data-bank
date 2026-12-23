@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-24",
+  "batch_id": "R379",
+  "base_commit": "f96e8460e7aa763d404341131c4ac7f45d1277eb",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "id": "PYL-CAND-CHAN-NUM-PUYUMA-19930321",
+      "category": "language",
+      "title": "1993年南王卑南語數詞比較資料索引",
+      "institution": "Numeral Systems of the World's Languages / Eugene S. L. Chan",
+      "source_url": "https://lingweb.eva.mpg.de/channumerals/Puyuma.htm",
+      "source_identifier": "Puyuma.htm; contributor date 1993-03-21",
+      "record_type": "academic_numeral_source_candidate",
+      "tribes": [],
+      "dialect": "南王（來源標示 Pinan）",
+      "period": "1993-03-21（資料提供日期）",
+      "context": "PYL11；歷史數詞記錄",
+      "summary": "資料頁署名李壬癸與土田滋提供，區分純數數、數物及數人，另列複合數詞；使用音標式轉寫，不當現行正字。日期為資料提供日期，不推定田野日期或網站發布日期。頁面附帶人口描述無可核實的現行統計日期，不納入當代統計。",
+      "evidence_status": "public_source_text_read_targeted_search_no_match_full_inventory_not_verified",
+      "notes": "精確URL與日期關鍵詞搜尋無命中；根索引無此URL，未完成全庫去重。專案首頁自述非營利，不等於授權；未見個別再利用條款，未收錄完整數詞表或原音。1993資料與Li 2006研究可能同研究鏈，獨立田野關係未知。",
+      "cross_references": [
+        {
+          "source_url": "https://lingweb.eva.mpg.de/channumerals/",
+          "source_identifier": "project overview; author and transcription method"
+        }
+      ]
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "category": "language",
+      "related_id": "PYL-BIB-ZEITOUN-TENG-FERRELL-2010-NUM-858",
+      "title": "2010數詞論文的語別及自由／附著詞形補證",
+      "institution": "Language and Linguistics / Academia Sinica",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/3a41365d2674723b9e2db80a0f10eadc.pdf",
+      "source_identifier": "11.4:853–884; pp.855–856,858,868,871–872,875",
+      "record_type": "grammar_source_recheck",
+      "tribes": [],
+      "dialect": null,
+      "period": "2010",
+      "summary": "第856頁例2的知本數詞材料明示源自Li 2006，不能當2010獨立新田野；其非人計數與人數形態的後綴差異，須與第858頁南王人數前綴分開。第871–872頁例32和表4顯示南王1–9中2、4、5、6四項自由與附著形態有區別；第875頁另載事件次數構式。1993三類計數與R111所述四功能分類範圍不同，不互相否定。",
+      "evidence_status": "pdf_text_read_screenshot_failed_prior_record_read",
+      "notes": "原文第858頁對a-的分析為暫定；不批量轉載表格、不擅定現代正字、不推及建和、西群。前輪2010文獻已有紀錄，本次只補不同頁段與方法。",
+      "cross_references": [
+        {
+          "source_identifier": "PYL-BIB-ZEITOUN-TENG-FERRELL-2010-NUM-858",
+          "source_url": "https://github.com/fj5200-ui/pinuyumayan-data-bank/blob/bf1462dd6975e11b4ea334f79ce78c1e2e7343ba/research/language/2026-12-02/160031-pyl07-11-ep-senior-numerals-487a1bba.json"
+        },
+        {
+          "source_identifier": "R111",
+          "source_url": "https://github.com/fj5200-ui/pinuyumayan-data-bank/blob/bf1462dd6975e11b4ea334f79ce78c1e2e7343ba/research/culture/2026-12-10/0357-unified-r111-numeral-woodcraft-timeline.json"
+        }
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "category": "rituals",
+      "related_id": "R-CIP-1090805000007",
+      "title": "建和鞦韆文化登記識別交叉核對",
+      "institution": "原住民族委員會",
+      "source_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg028095/ch02/type3/gov13/num3/Eg.htm",
+      "source_identifier": "1090805000007; 原民教字第11100233821號; 卑IJ000083",
+      "record_type": "rights_governance_recheck",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": "2022-05-23",
+      "summary": "行政院公報搜尋索引與官方111年底登記總表第19頁一致，屬同一行政登記事實，類別為I民俗技藝與J其他文化成果表達。權人為建和部落，內容公開不等於授權。與南王故事教材或初鹿鞦韆不自動合併。",
+      "evidence_status": "official_search_index_and_register_pdf_text_read_screenshot_failed_prior_root_and_R363_verified",
+      "notes": "公報直接開啟及總表截圖失敗；未核最新全量登記清冊、未取得個別使用同意；不擴張權利範圍或標CC。",
+      "cross_references": [
+        {
+          "source_url": "https://www.titic.cip.gov.tw/public/order/1090805000007/text/%E8%AD%89%E6%9B%B8.pdf",
+          "source_identifier": "既有證書及R363"
+        }
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "category": "songs",
+      "related_id": "S002",
+      "title": "1967年盤帶圖像權利複查",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/b53f595a20dab8890cce95d31d270f55",
+      "source_identifier": "dacm201401_sr08",
+      "record_type": "asset_rights_scope_recheck",
+      "tribes": [],
+      "dialect": null,
+      "period": "1967-06-11–17",
+      "summary": "原始頁圖像標示著作權利所有；原音授權仍未取得。館方列十項曲目與兩處採錄地，不等於十筆已辨讀歌曲或兩個已核定的演唱者部落。",
+      "evidence_status": "catalog_text_read_prior_R359_and_root_verified_no_audio_or_image_observation",
+      "notes": "本次為既有權利複查，非新清權。"
+    }
+  ],
+  "video_rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "category": "language",
+      "related_id": "YT-Ewz0n2UUdbE",
+      "title": "族語微影片-【Likavung利嘉部落】數數篇",
+      "institution": "美哉Pinuyumayan（發布者）",
+      "source_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "source_identifier": "Ewz0n2UUdbE",
+      "video_id": "Ewz0n2UUdbE",
+      "canonical_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "channel_name": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_at": "2022-10-17",
+      "duration_seconds": null,
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": "西群（發布者標示）",
+      "record_type": "video_metadata_recheck",
+      "summary": "發布說明列三類計數；原R83已有索引，R364已有複查；本輪只核公開搜尋描述，未取得新詞形、原音或權利。",
+      "discovery_keywords": [
+        "西群卑南語",
+        "數字",
+        "利嘉"
+      ],
+      "metadata_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": null,
+      "embeddable": null,
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": null,
+      "cultural_restrictions": "肖像及教學文化權利另核",
+      "rights_evidence_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "rights_evidence_checked_on": "2026-12-24",
+      "evidence_status": "publisher_search_description_only_direct_open_failed_prior_R83_verified"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "category": "language",
+      "related_id": "PYL-SOURCE-LIKAVUNG-2023-FWO-JIKGGJC",
+      "title": "112年族語短片：流行篇",
+      "institution": "卑南族語言推動組織（發布描述）",
+      "source_url": "https://www.youtube.com/watch?v=FWo-Ji_kGJc",
+      "source_identifier": "FWo-Ji_kGJc",
+      "video_id": "FWo-Ji_kGJc",
+      "canonical_url": "https://www.youtube.com/watch?v=FWo-Ji_kGJc",
+      "channel_name": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "channel_id": null,
+      "channel_url": null,
+      "published_at": "2023-08-17",
+      "duration_seconds": null,
+      "tribes": [],
+      "dialect": "西群（發布者標示）",
+      "record_type": "video_metadata_recheck",
+      "summary": "發布描述明示西群及翻譯指導，含當代流行內容，未驗改編與音樂權利，不歸傳統歌謠。既有2026-12-03 PYL原檔與R72複查確認，無新實體。",
+      "discovery_keywords": [
+        "西群卑南語",
+        "族語短片"
+      ],
+      "metadata_access": false,
+      "metadata_error": "HTTP 401",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp_verified": null,
+      "embeddable": null,
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": null,
+      "rights_evidence_url": "https://www.youtube.com/watch?v=FWo-Ji_kGJc",
+      "rights_evidence_checked_on": "2026-12-24",
+      "evidence_status": "publisher_search_description_only_metadata_HTTP_401_prior_original_verified"
+    }
+  ],
+  "corrections": [
+    "數詞研究保留語用功能、自由／附著形態、語別、轉寫版本與資料來源依賴，三類計數不排除另有事件次數。",
+    "同一登記事實的證書、公報及總表不計三項獨立文化證據。"
+  ],
+  "open_questions": [
+    "1993資料與Li 2006是否共享田野來源、現代正字及個別授權",
+    "四語別真人音文與數詞構詞對照",
+    "E05及ID-001新送審證據仍待；不變更遷移裁決",
+    "全庫固定版本去重尚未完成"
+  ],
+  "checkpoint": {
+    "query_groups": [
+      "Puyuma numeral classifiers",
+      "卑南族傳統智慧創作登記",
+      "西群卑南語數數與族語短片",
+      "2026歲末祭儀"
+    ],
+    "candidate_entities": 1,
+    "full_inventory_verified": false,
+    "video_duplicates": 2,
+    "video_metadata_success": 0,
+    "video_metadata_attempts": 1,
+    "video_license_pending": 2,
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  }
+}
