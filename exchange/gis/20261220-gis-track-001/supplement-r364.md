@@ -1,0 +1,7 @@
+# R364｜GIS-TRACK-001 路況跨來源增量補證
+2026-12-24 Asia/Taipei。既有 request 固定 dc5102780e5954e0ae46f24250b71374b28c3f06 / blob 6f98b60a473a8481571a115a5372b637f9c7a8df。非 Muse 送審裁決、非新派工。
+
+- 170 浸水營東段：D50 JSON 網頁解析（https://data.moa.gov.tw/Service/OpenData/ForestRtOpen.aspx?IsTransData=1&UnitId=D50）公告 2026-06-01 暫停開放；管理機關頁 https://recreation.forest.gov.tw/trail/RT?tr_id=170 列2026-10-29至12-31工程暫停、另行公告開放。上述為R279既知。
+- 新交叉證據：觀光署平台 https://media.taiwan.net.tw/zh-tw/portal/travel/details/trail_345040000g_017000 顯示同名、同提供者、同長度13200m、同海拔1450m及達仁鄉，卻將營運標為永久停止、步道類型第0級；林業保育署主責頁難度2。觀光頁搜尋摘錄更新2026-12-19 01:28，直接開頁顯示2026-11-29 01:31，屬不同快照；JSON未取得。保留原值及語義差異，不推定0/2必然同欄映射，不核定費率（觀光頁標需費用但收費欄空）。現行路況採主責機關暫停開放的觀察，年底到期不等於重新開放；永久停止屬矛盾觀察，不當永久廢止。禁止自動覆寫、合併、重新開放。
+- D51基本名錄（https://data.gov.tw/dataset/71520）與D50路況（https://data.gov.tw/dataset/71522）均OGDL 1.0。網頁解析可讀，但Z1兩原端點各一次逾時，無原始bytes/SHA256。D51查找9筆臺東縣位置欄、分署公開表7筆，分母不同，不以缺列判開放。121目錄（https://data.gov.tw/dataset/31124）、122西段與207前段獨立，不把121軌跡或其他段落套至170。未取得原始幾何。
+- 研究包（原對話保存）R364-trail-state-audit.zip SHA256 bcb0533650c875bf3e2ead8a8a2b78bdbf6ba59e947f5c6e1eb302e2ff7b9ca9，本地commit 2fd3c4f6007eae170f8fb6697787fdbc2b1e0f93；15項正常及-O測試，SQLite來源8/8、觀察10/10備份對帳。非PostGIS，非原始文件雜湊。未核個別媒體授權；全數review_required/not_cleared，不改正式庫、不發布、不訓練、不重開E04或R33。
