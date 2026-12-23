@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / CULTURE-YT",
+  "research_date": "2026-12-23",
+  "batch_id": "R373",
+  "base_commit": "63fab64ee0763627a00213f49359be5cf19cbbb2",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": "CC BY 4.0 (dataset only)",
+      "media_license": null,
+      "license_status": "dataset_license_verified_scope_limited",
+      "related_id": "PYL-CAND-GRAMBANK-PUYU1239-V103",
+      "category": "language",
+      "title": "Grambank 卑南語現行網站特徵實測與固定版代碼核對",
+      "institution": "Grambank Consortium",
+      "source_url": "https://grambank.clld.org/languages/puyu1239",
+      "source_identifier": "puyu1239",
+      "record_type": "typological_dataset_source_recheck",
+      "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "summary": "直接讀取公開網站前端所用資料端點，兩次解析回應雜湊一致。網站回報103列、103唯一特徵ID，值0=53、1=43、2=1、3=2、?=4；103列來源均標Teng 2008。固定v1.0.3 parameters.csv另核195個唯一GB ID，codes.csv證明2/3為特徵專屬枚舉，不可轉布林。兩來源版本未對齊，不能把103列當固定版本全量，也不能將差額一律當未知。未逐項回原書核定或推及其他語別。",
+      "evidence_status": "live_public_endpoint_json_parsed; repeat_response_hash_match; fixed_tag_metadata_parameters_codes_license_read; original_grammar_feature_validation_pending",
+      "live_evidence": {
+        "url": "https://grambank.clld.org/values?language=puyu1239&iDisplayStart=0&iDisplayLength=200&sEcho=1",
+        "response_sha256": "0088857fd3322606dd193eadb28a5189f011c7b532e6c331aafe6857e033546b",
+        "checked_at": "2026-12-23T20:01:26+08:00",
+        "total_records_reported": 103,
+        "unique_ids": 103,
+        "counts": {
+          "0": 53,
+          "1": 43,
+          "2": 1,
+          "3": 2,
+          "?": 4
+        },
+        "source_label_counts": {
+          "Teng 2008": 103
+        },
+        "selected_codes": [
+          [
+            "GB020",
+            "1",
+            "50"
+          ],
+          [
+            "GB021",
+            "1",
+            "47, 50"
+          ],
+          [
+            "GB022",
+            "1",
+            null
+          ],
+          [
+            "GB079",
+            "1",
+            "31, 108"
+          ],
+          [
+            "GB160",
+            "1",
+            "45"
+          ],
+          [
+            "GB024",
+            "3",
+            null
+          ],
+          [
+            "GB065",
+            "3",
+            null
+          ],
+          [
+            "GB130",
+            "2",
+            null
+          ],
+          [
+            "GB046",
+            "?",
+            null
+          ],
+          [
+            "GB095",
+            "?",
+            null
+          ],
+          [
+            "GB096",
+            "?",
+            null
+          ],
+          [
+            "GB098",
+            "?",
+            null
+          ]
+        ]
+      },
+      "fixed_version": {
+        "tag": "v1.0.3",
+        "metadata_blob": "e56642ceca60c4707574877cb45e7328a9aefe9c",
+        "parameters_blob": "52ecd8d4e5d3941d9c7fcfbec6e0774a0d61ad0c",
+        "codes_blob": "6a4192cd19a688788bf01b54df4f11949c7a1f0a",
+        "license_blob": "2fb94156cd39cad415432aeb1ac5b38d5cb53e1e",
+        "parameter_ids": 195,
+        "values_csv_bytes_from_http_head": 51545673,
+        "values_csv_downloaded": false
+      },
+      "notes": "為維持低負載，未下載51MB固定版values.csv；僅保留去敏統計、少量特徵ID和值與頁碼，不保留原始語料、座標或全表。固定版GB024-3與GB065-3代表兩種次序皆有；GB130-2代表VS。現行網站結果仍須與固定版和原書對照。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "related_id": "S-TMI-M0907618",
+      "category": "songs",
+      "title": "Senay(3) 採集地與演唱群分欄複查",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/d09afdd5cfabc14339847dedd3a042b3",
+      "source_identifier": "M0907618",
+      "record_type": "song_provenance_recheck",
+      "summary": "館方搜尋索引同時列知本與建和採集地，演唱欄則明示建和老人會；研究計畫涵蓋兩部落。採集地、計畫範圍、演唱群及歌曲題材分開，不由其推定語別或共同演唱。R28及固定根索引皆已有同ID，零新增。",
+      "evidence_status": "institution_search_index; prior_R28_and_root_record_read; original_page_open_failed; audio_not_observed",
+      "notes": "未取得原音或樂譜，權利待查，未輸出完整歌詞或位置座標。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "related_id": "C-NMP-19920300078",
+      "category": "clothing",
+      "title": "附鈴臀飾數量與尺寸欄位複查",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwNzg&SYSUID=16",
+      "source_identifier": "19920300078",
+      "record_type": "artifact_source_recheck",
+      "summary": "兩個館方搜尋索引均描述四鈴及不同尺寸欄；根索引已有175.5×8.2與173×8.3公分差異。與順益M103800及M016800的七鈴個件區別，不能統一鈴數或以形制判族。",
+      "evidence_status": "two_institution_search_indexes_same_source; prior_root_and_R274_read; original_page_open_failed; no_new_image_observation",
+      "notes": "圖像索引標CC BY-NC但版本未核，不視為清權；兩頁同一機構不可計獨立互證。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": "jianhe",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "related_id": "TSMhiResource-000408",
+      "category": "language",
+      "title": "建和歌謠課程官方轉介頁權利複查",
+      "institution": "教育部",
+      "source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-000408/",
+      "source_identifier": "TSMhiResource-000408",
+      "record_type": "curriculum_source_recheck",
+      "summary": "2019-10-18轉介頁直接核讀，標明族語E樂園影音中心原民會版權，頁尾教育部保留權利；轉介不是個別影片授權，也非單片內容證據。R343已保存同資源。",
+      "evidence_status": "official_page_text_read; prior_R343_read"
+    }
+  ],
+  "video_rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": "jianhe",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "related_id": "CULTURE-YT-R190-GXEDmUPZPDg",
+      "category": "audiovisual",
+      "record_type": "video_metadata_recheck",
+      "video_id": "GXEDmUPZPDg",
+      "canonical_url": "https://www.youtube.com/watch?v=GXEDmUPZPDg",
+      "source_url": "https://www.youtube.com/watch?v=GXEDmUPZPDg",
+      "title": "歌謠篇 建和卑南語 08tu senay da cakuvakuvan 少年歌之二-童謠",
+      "channel_name": "族語數位中心",
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "channel_id": null,
+      "published_at": "2014-04-17",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "建和卑南語",
+        "少年歌"
+      ],
+      "source_institution_page": "https://mhi.moe.edu.tw/resource/TSMhiResource-000408/",
+      "playlist": null,
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-23T20:02:43+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "video_available": null,
+      "embeddable": null,
+      "original_license_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": null,
+      "cultural_restrictions": null,
+      "timestamps": [],
+      "summary": "既有影片中繼資料直接複查，語別依發布者題名，未比對錄音同一性。",
+      "evidence_status": "Z1_public_metadata_http200; prior_R190_R343_read"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": "jianhe",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "related_id": "CULTURE-YT-R190-6o6AOBuZt8Y",
+      "category": "audiovisual",
+      "record_type": "video_metadata_recheck",
+      "video_id": "6o6AOBuZt8Y",
+      "canonical_url": "https://www.youtube.com/watch?v=6o6AOBuZt8Y",
+      "source_url": "https://www.youtube.com/watch?v=6o6AOBuZt8Y",
+      "title": "歌謠篇 建和卑南語 08tu senay da cakuvakuvan 少年歌之二 童謠《傳唱篇》",
+      "channel_name": "族語數位中心",
+      "channel_id": null,
+      "published_at": "2016-01-26",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "建和卑南語",
+        "少年歌"
+      ],
+      "source_institution_page": "https://mhi.moe.edu.tw/resource/TSMhiResource-000408/",
+      "metadata_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "original_license_label": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "timestamps": [],
+      "summary": "本輪僅搜尋索引，既有另一上傳ID。未核兩者錄音內容是否相同。",
+      "evidence_status": "public_search_index; prior_R190_R343_read"
+    }
+  ],
+  "corrections": [
+    "語法特徵值不是單一布林欄位；未知值不可默認0。網站回應與固定版定義分離。"
+  ],
+  "open_questions": [
+    "固定v1.0.3 Puyuma values.csv逐項核驗與原始文獻對照。",
+    "個別影音授權及部落文化審核。",
+    "CULTURE-004-E05與CULTURE-ID-001尚待新送審。"
+  ],
+  "checks": {
+    "full_corpus_dedup": false,
+    "production_writes": 0,
+    "root_modified": false
+  }
+}
