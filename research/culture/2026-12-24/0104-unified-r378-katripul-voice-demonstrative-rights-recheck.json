@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-24",
+  "batch_id": "R378",
+  "base_commit": "6359aa0981c9d538a5a3526247fc8678174cfeba",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "tribes": [],
+      "dialect": "知本（研究主要取樣）",
+      "related_id": "PYL-EP-CTX-ZHIBEN-CLOTHING-CARE-MODIFICATION-20261204",
+      "category": "language",
+      "title": "知本語態、論元與指示詞位置的原始文獻補證",
+      "institution": "Stacy Fang-ching Teng／De Gruyter Mouton",
+      "source_url": "https://doi.org/10.1515/9783110730753-002",
+      "source_identifier": "10.1515/9783110730753-002",
+      "record_type": "grammar_source_recheck",
+      "period": "2024",
+      "context": "Prominence in Austronesian pp.19–54；本輪讀取公開預覽印刷頁19、21–26",
+      "summary": "作者以自然文本而非單靠誘導例句研究語態選擇，涉及資訊結構、指涉特性與事件結構。表1區分三格、名詞類別與定指性；形態上多語態不等於句法對稱，作者以動詞索引及關係子句等診斷區分核心論元。第26頁註8將指示詞說為居前，其他名詞修飾語位置較彈性；與R377湯2007引用黃2000a的前後置例證形成需核對的來源差異，不能先判定方言差異或任一作者錯誤。該文採三語別研究分類，不取代本案四語別治理。",
+      "evidence_status": "publisher_preview_text_read_screenshots_failed_prior_reference_verified_not_new_entity",
+      "notes": "預覽未涵蓋全文；未重算語料或例句，未取得原音及再利用許可。R377與本件的術語、指示詞分類、資料年代及樣本語別須逐項對照。",
+      "cross_references": [
+        {
+          "source_url": "https://api.pageplace.de/preview/DT0400.9783110730753_A48815038/preview-9783110730753_A48815038.pdf",
+          "source_identifier": "印刷頁19,21–26，表1、註3、8"
+        },
+        {
+          "source_url": "https://www.ling.sinica.edu.tw/main/zh-tw?act=researcher_manager&code=show_member&memberID=16",
+          "source_identifier": "作者2024年出版書目"
+        },
+        {
+          "source_url": "https://github.com/fj5200-ui/pinuyumayan-data-bank/blob/6359aa0981c9d538a5a3526247fc8678174cfeba/research/language/2026-12-04/080444-pyl05-06-07-12-15-20-clothing-care-modification-487a1bba.json",
+          "source_identifier": "既有引用 blob ce831efdefbd6a62ffc1e2836a58ae5013533fa5"
+        }
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "tribes": [],
+      "dialect": "南王（出版社內容介紹）",
+      "category": "language",
+      "title": "黃美金2000卑南語參考語法書目與合法館藏追索",
+      "institution": "CiNii Books／遠流",
+      "source_url": "https://ci.nii.ac.jp/ncid/BA50751428",
+      "source_identifier": "NCID BA50751428; ISBN 9573238969 / 9789573238966",
+      "record_type": "bibliographic_recheck",
+      "period": "2000-02",
+      "summary": "CiNii搜尋索引列xiv,255頁、參考書目223–238頁、8件館藏；Google Books列255頁、密西根大學館藏及2007年數位化；零售頁列272頁。不同頁數口徑並存，不推定有不同正文版本。尚無可核讀原書全文或授權。",
+      "evidence_status": "bibliographic_search_indexes_read_cinii_direct_open_failed_no_fulltext",
+      "notes": "未購買、未借閱、未請求授權；同一ISBN不重複建立書籍實體。",
+      "cross_references": [
+        {
+          "source_url": "https://books.google.com/books?id=ZUQxAAAAMAAJ"
+        },
+        {
+          "source_url": "https://www.sanmin.com.tw/product/index/000106754"
+        },
+        {
+          "source_url": "https://www.kingstone.com.tw/basic/2018020211908/?actid=&lid=book_publish_press_class_14002"
+        }
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": "CC0（描述）",
+      "media_license": "CC BY-NC 3.0 TW +（數位物件原標示）",
+      "license_status": "source_claim_verified_cultural_and_reuse_review_pending",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "related_id": "H-TCMB-268619",
+      "category": "history",
+      "title": "知本歷史房舍館藏分類與權利回讀",
+      "institution": "國立臺東生活美學館／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=268619&indexCode=Culture_Object",
+      "source_identifier": "268619",
+      "record_type": "existing_catalog_recheck",
+      "period": "1931-06-28（出版）",
+      "summary": "原題保留歷史分類；館方現代說明另辨認卑南族。根索引與R241既有補證均存在；本輪權利標示一致。出版日非拍攝日，未目視原圖，不據文字直接重建房舍。",
+      "evidence_status": "catalog_original_text_read_root_and_prior_recheck_verified_no_image",
+      "notes": "描述作者曾乙正，數位物件創作者欄勝山吉作。",
+      "text_license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "tribes": [],
+      "dialect": null,
+      "category": "history",
+      "title": "傳統智慧創作權利與CC授權分層核對",
+      "institution": "法務部全國法規資料庫／原住民族委員會",
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0130021",
+      "source_identifier": "D0130021 art.4,9,10,13,15,16",
+      "record_type": "rights_governance_recheck",
+      "summary": "專用權須認定登記；授權依約定範圍，不明部分不得推定已授權；已公開作品的必要研究等例外非全面再利用權。CC及文化權利須分立；本輪未逐件核對卑南族專用權登記，不能宣告任何具體素材清權。",
+      "evidence_status": "official_statute_text_read_no_asset_registration_check",
+      "notes": "不擅標CC；官方QA為輔助，非個案授權。",
+      "cross_references": [
+        {
+          "source_url": "https://www.titic.cip.gov.tw/app/QA"
+        }
+      ]
+    }
+  ],
+  "video_rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "tribes": [],
+      "dialect": "知本（教材標示）",
+      "related_id": "YT-ctkDMZNoJhY",
+      "category": "language",
+      "title": "圖畫故事篇 知本卑南語7-ranuv (小夥伴)",
+      "institution": "族語數位中心",
+      "source_url": "https://www.youtube.com/watch?v=ctkDMZNoJhY",
+      "source_identifier": "ctkDMZNoJhY",
+      "video_id": "ctkDMZNoJhY",
+      "canonical_url": "https://www.youtube.com/watch?v=ctkDMZNoJhY",
+      "channel_name": "族語數位中心",
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "channel_id": null,
+      "published_on": null,
+      "duration_seconds": null,
+      "source_institution_page": "https://web.klokah.tw/video/list.php?lid=222&p=1",
+      "record_type": "video_metadata_recheck",
+      "discovery_keywords": [
+        "知本卑南語",
+        "圖畫故事篇"
+      ],
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "metadata_checked_at": "2026-12-24T01:03:05.416956+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "verified_timestamps": [],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "summary": "Z1中繼資料回傳題名、發布者及頻道URL與R58一致；族語E樂園公開搜尋索引標示知本及雙語字幕，個別影音未播放。官方授權說明第九條第二款排除影音中心一般CC BY-NC-SA 4.0；YouTube版本授權須獨立核對。",
+      "evidence_status": "direct_metadata_http_200_prior_R58_verified_policy_read_no_playback",
+      "notes": "政策：https://web.klokah.tw/creativeCommons/；非新實體，未取得個別授權或嵌入狀態。"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "tribes": [],
+      "dialect": null,
+      "related_id": "YT-WbYj_rXJLJo",
+      "category": "language",
+      "title": "【看見族語－卑南族語】20260329｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=WbYj_rXJLJo",
+      "source_identifier": "WbYj_rXJLJo",
+      "video_id": "WbYj_rXJLJo",
+      "canonical_url": "https://www.youtube.com/watch?v=WbYj_rXJLJo",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": null,
+      "channel_id": null,
+      "published_on": "2026-03-29",
+      "duration_seconds": null,
+      "record_type": "video_index_recheck",
+      "discovery_keywords": [
+        "看見族語",
+        "卑南族語"
+      ],
+      "metadata_access": false,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "verified_timestamps": [],
+      "summary": "搜尋索引確認既有單集，R295原檔已收錄。觀看頁未能開啟，未推定語別、播放狀態或授權。",
+      "evidence_status": "search_index_read_prior_R295_verified_direct_watch_failed"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "黃2000原書未取得；Teng2024第26頁註8與Tang2007例證的詞序差異，須核語別、詞類、功能及年代。",
+    "#11、#18尚無新送審；不解除P0或重寫裁決。",
+    "Z1本輪低壓只查1筆metadata；S3持鎖，未抽樣。",
+    "全庫去重尚未完成，所有本輪補證均不算新增文化實體。"
+  ],
+  "run_checks": {
+    "exchange_readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+    "open_issue_count": 18,
+    "culture_issue_comments": {
+      "1": 1,
+      "2": 1,
+      "5": 79,
+      "8": 1,
+      "9": 1,
+      "11": 0,
+      "18": 6
+    },
+    "culture_top_level_directories": 4,
+    "root_records": 278,
+    "root_all_review_required_not_cleared": 278,
+    "sources": 8,
+    "new_entities": 0,
+    "rechecks": 4,
+    "video_rechecks": 2,
+    "video_metadata_success": 1,
+    "video_playback": 0,
+    "s3_index_readable": 4,
+    "s3_lock_present": true,
+    "actual_audio_samples": 0,
+    "formal_migration": "NO-GO"
+  }
+}
