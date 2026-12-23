@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-23",
+  "batch_id": "R362",
+  "base_commit": "c4f3e6bc8fbc5ca40563e57dc705f6b82cca65ec",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "root_count": 278,
+  "records": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "R-CAND-SETN-1960056-20261222",
+      "category": "rituals",
+      "title": "知本歲末祭儀期間訪客限制（新聞來源候選）",
+      "institution": "三立新聞網；鏡週刊轉載",
+      "source_url": "https://www.mirrormedia.mg/external/setn_1960056",
+      "source_identifier": "1960056",
+      "record_type": "news_source_index",
+      "tribes": [
+        "卡大地布（知本）"
+      ],
+      "dialect": null,
+      "period": "2026-12",
+      "context": "公開新聞報導之文化活動訪客限制",
+      "summary": "12月22日新聞報導部落於歲末祭儀期間限制外來訪客；報導轉述12月12、13日及24至31日為祭儀時段。這是新聞轉述，未取得部落原始公告，不是完整祭程或公開參觀許可。僅保存公開索引與概括性文化限制，不存敏感地點、路徑或程序。",
+      "evidence_status": "syndicated_article_read_original_unavailable",
+      "notes": "原三立頁直接讀取失敗；自由時報原頁亦失敗，其第三方索引報導同一事件，獨立採訪程度未核。定向搜尋新聞ID及關鍵詞0命中，不證全庫唯一。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "id": "PYL-ZEITOUN-NONVERBAL-PREDICATION-4-7-R362",
+      "category": "language",
+      "title": "南王核心論元與詞類語境：非動詞述語研究補證",
+      "institution": "Elizabeth Zeitoun；中央研究院語言學研究所",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/c63c38402100e679f04eecefaeaf7ea8.pdf",
+      "source_identifier": "DOI 10.1515/9783112209677-030; printed pp.1070,1072 ex.4,7",
+      "record_type": "linguistic_reference_supplement",
+      "tribes": [],
+      "dialect": "南王",
+      "period": "2026出版書目",
+      "context": "PYL格位、人稱、構詞與名詞述語",
+      "summary": "例4比較動詞上的核心論元人稱標記與名詞片語格標；例7顯示同一衍生形式在不同句法結構中可作動詞或名詞。分別引用Teng 2009:147及Teng 2008:58，不作獨立田野互證。",
+      "evidence_status": "pdf_text_read_screenshot_failed",
+      "notes": "出版商索引1067–1102；中研院作者書目1059–1094，保留差異及PDF印刷頁碼；不改寫原始語料、不收錄完整例句、不推及其他語別。既有R48/R299與12月3日原檔已讀，為同文獻補證非新書目。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "existing_record_ids": [
+        "C-CAND-NTM-AT000155-001",
+        "C-CAND-NTM-AT000155-002",
+        "PVC-NTM-AT000156-CONFLICT"
+      ],
+      "source_urls": [
+        "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MLMWMGMHMD",
+        "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MAMI04MG",
+        "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MLMYMSMPME"
+      ],
+      "evidence_status": "search_index_only",
+      "finding": "三館號皆已有候選；結構欄與描述族群衝突仍見於搜尋索引。AT000155-001與002各有不同尺寸著錄，描述卻稱尺寸相同；保留原值，不自行合併或裁決。001索引第7至10張標僅限公開瀏覽；不延伸到其他圖檔或部件。原頁直讀失敗，無原圖目視。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "existing_record_id": "YT-eYUkLy09hyo",
+      "video_id": "eYUkLy09hyo",
+      "canonical_url": "https://www.youtube.com/watch?v=eYUkLy09hyo",
+      "title": "卡大地布 大獵祭",
+      "channel_name": "臺東縣政府原住民族行政處",
+      "channel_url": "https://www.youtube.com/@%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%94%BF%E5%BA%9C%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E8%A1%8C",
+      "published_on": "2023-10-19",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-23T09:02:01.721831+08:00",
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending_individual_license",
+      "notes": "R71既有記錄，發布說明含製作單位，不是授權；不重複新增。"
+    },
+    {
+      "source_checked_on": "2026-12-23",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "text_license": null,
+      "media_license": null,
+      "existing_record_id": "YT-XUy8owxts9c",
+      "video_id": "XUy8owxts9c",
+      "canonical_url": "https://www.youtube.com/watch?v=XUy8owxts9c",
+      "title": "卡大地布部落大獵祭 4天狩獵行動登場",
+      "channel_name": "原住民族文化事業基金會",
+      "published_on": "2018-12-28",
+      "tribes": [
+        "卡大地布（知本）"
+      ],
+      "dialect": null,
+      "metadata_access": null,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending_individual_license",
+      "notes": "R58既有紀錄；本輪搜尋索引可讀、原頁讀取失敗；不同年代不可套用到2026。"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "同名館藏與語法引用治理",
+      "finding": "同對部件的館方描述聲稱尺寸一致，不應覆蓋個別實測尺寸著錄。PDF印刷頁與作者清冊頁段不一致，須分存；不同例句引自同一上游研究不能算獨立田野證據。"
+    }
+  ],
+  "open_questions": [
+    "知本部落當年度原始公開公告及訪客限制適用範圍",
+    "館方族群、尺寸與具名檔案權利核定",
+    "Teng原文及非動詞述語出版版頁碼",
+    "CULTURE-004-E05及ID-001待送件"
+  ],
+  "deduplication": {
+    "method": "根索引解析、定向搜尋與既有原檔回讀",
+    "full_inventory_verified": false
+  },
+  "root_update": false
+}
