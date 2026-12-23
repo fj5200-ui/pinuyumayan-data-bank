@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PVC / PYL / CULTURE-YT",
+  "research_date": "2026-12-24",
+  "batch_id": "R385",
+  "base_commit": "4a6a94747cdebe1235921e471868f06b9ff24491",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "id": "C-CAND-NTM-AT004237",
+      "category": "clothing",
+      "title": "男子短褲",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=M6MQMEMBM8M2",
+      "source_identifier": "AT004237",
+      "record_type": "museum_catalog_candidate",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "context": "PVC 男子短褲與後敞褲分層",
+      "summary": "館藏描述為黑棉布數片接縫之短褲，背面與褲管邊緣有刺繡，需另以帶子固定腰部；館載詞形 paketu，語別未詳。尺寸636×420 mm。與R81史前館20010200013所載短褲是不同館藏；不可把短褲當作外層後敞褲片，也不推定年代與部落。",
+      "evidence_status": "official_index_and_Z1_original_HTML_HTTP200; no visual inspection",
+      "notes": "Z1 07:57:23取得原頁27032 bytes，07:57:57重新核對八張圖的獨立權利標示。精確館號及GID搜尋、根索引均無命中，完整快照唯一性未證；不入根索引。",
+      "rights_assets": [
+        {
+          "asset_ids": [
+            "D001",
+            "D002",
+            "D003",
+            "D004"
+          ],
+          "slide_numbers": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "original_license": "CC BY-NC",
+          "license_version": null,
+          "license_uri": null,
+          "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+          "status": "source_label_verified_version_pending"
+        },
+        {
+          "asset_ids": [
+            "U-001",
+            "U-002",
+            "U-003",
+            "U-004"
+          ],
+          "slide_numbers": [
+            1,
+            6,
+            7,
+            8
+          ],
+          "original_license": "僅限公開瀏覽",
+          "status": "restricted",
+          "license_uri": null,
+          "badge_source_uri": null
+        }
+      ],
+      "visual_observed": false,
+      "source_rights_note": "原頁每張圖有獨立標示；版本未顯示，不猜3.0/4.0；不得用同件其他圖CC推定受限圖。未下載原圖。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "related_id": "C-NTM-AT000164",
+      "category": "clothing",
+      "title": "長裙館藏分類衝突複驗",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAxNjQ%3D&SYSUID=13",
+      "source_identifier": "AT000164",
+      "record_type": "catalog_conflict_recheck",
+      "tribes": [],
+      "dialect": null,
+      "summary": "現行搜尋索引仍顯示結構欄阿美族女子長裙與描述卑南族男子短裙/女子內裙衝突；R212原檔已隔離，本輪不宣稱首次發現。直接開啟失敗，僅索引層複驗。",
+      "evidence_status": "search_index_and_R212_read"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "related_id": "PYL-CIP-11300502531-R22-P46-47",
+      "category": "language",
+      "title": "書寫系統草案與核定生效版本",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/964B9BFAAA44B32A/B2B42DBDE795CEE4F1902311059684DE-info.html",
+      "source_identifier": "11300502531",
+      "record_type": "orthography_version_recheck",
+      "tribes": [],
+      "dialect": null,
+      "summary": "2024-03-25公報是預告草案；2024-10-21原民教字第11300502531號正式生效且三年緩衝。本輪重讀草案文字層、正式公告索引及R22核定圖版歷史收據，草案截圖失敗，不冒稱重新目視正式附件。南王ll與其餘三語別lr分立，原始拼寫不覆蓋。",
+      "evidence_status": "draft_text_read_final_notice_index_and_prior_receipt_read",
+      "reference_urls": [
+        "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030196/ch02/type1/gov13/num1/Eg.htm",
+        "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030055/ch02/type3/gov13/num3/Eg.htm"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "related_id": "S-NTNU-1967-VOL8",
+      "category": "songs",
+      "title": "聽見1967第八輯出版機構與曲目層級補證",
+      "institution": "國立臺灣師範大學",
+      "source_url": "https://pr.ntnu.edu.tw/ntnunews/index.php?id=22546&mode=data",
+      "source_identifier": "NTNU-news-22546",
+      "record_type": "album_provenance_recheck",
+      "tribes": [
+        "南王",
+        "巴布麓",
+        "初鹿",
+        "知本",
+        "下賓朗"
+      ],
+      "dialect": null,
+      "summary": "2024-05-20校方公共事務中心原文明列5月17日發表會、322頁、五部落、50位歌者及135首，與R278所引國語日報數字一致，但兩者可能同源。R161/R278既有119/41與135/50口徑仍不合併。PMDB頁日期2024-02-29，連結8–142共135個目錄項，非135個已取得音檔；牧牛歌及虛詞歌—牧牛歌兩獨立頁ID，頁內細節開啟失敗；不得推定同一作品或不同錄音。專輯包含跨族題名，不由專輯判定單曲族群。",
+      "evidence_status": "university_original_and_album_index_read_no_audio",
+      "reference_urls": [
+        "https://pmdb.taipei/xcmusicvideo/album?sid=0P213587195831249340&type=0&xsmsid=0P101553381369260888",
+        "https://pmdb.taipei/database/music/0p213588122878446686",
+        "https://pmdb.taipei/database/music/0p213588121155729614"
+      ],
+      "audio_observed": false,
+      "visual_observed": false,
+      "playback_verified": false
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "related_id": "YT-JS_G6Bwa48c",
+      "category": "songs",
+      "title": "原民古謠傳承 部落好聲音不墜",
+      "institution": "大愛新聞DaaiNews",
+      "source_url": "https://www.youtube.com/watch?v=JS_G6Bwa48c",
+      "source_identifier": "JS_G6Bwa48c",
+      "record_type": "video_metadata_recheck",
+      "tribes": [
+        "知本",
+        "下賓朗"
+      ],
+      "dialect": null,
+      "video_id": "JS_G6Bwa48c",
+      "canonical_url": "https://www.youtube.com/watch?v=JS_G6Bwa48c",
+      "channel_name": "大愛新聞DaaiNews",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@DaaiWorldNews",
+      "published_on": "2024-05-17",
+      "duration_seconds": null,
+      "playlist": null,
+      "source_institution_page": "https://pr.ntnu.edu.tw/ntnunews/index.php?id=22546&mode=data",
+      "metadata_access": true,
+      "http_status": 200,
+      "metadata_checked_at": "2026-12-24T07:56:57.689912+08:00",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "available": null,
+      "embeddable": null,
+      "raw_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "verified_timestamps": [],
+      "summary": "R94已收錄，2024出版報導，包含排灣族與卑南族，不是1967原始錄音。與校方發表會新聞建立同事件來源關聯，不當獨立音文證據。",
+      "evidence_status": "R94_read_Z1_metadata_HTTP200_no_playback"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "館藏個別圖檔權利",
+      "finding": "AT004237四張CC BY-NC版本待查、四張限公開瀏覽；不得整件同權利或以縮圖存在作為再利用權證明。"
+    }
+  ],
+  "checkpoint": {
+    "root_count": 278,
+    "source_count": 8,
+    "root_review_required_not_cleared": 278,
+    "new_candidate_count": 1,
+    "existing_rechecks": 4,
+    "new_video_candidates": 0,
+    "existing_video_matches": 2,
+    "video_metadata_success": 1,
+    "full_snapshot_dedup_complete": false,
+    "exchange_readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+    "open_culture_issue_numbers": [
+      1,
+      2,
+      5,
+      8,
+      9,
+      11,
+      18
+    ],
+    "p0_issue_11_comments": 0,
+    "issue_18_comments": 6,
+    "existing_culture_dirs": 4,
+    "public_notice": "2026-12-21卑南鄉公所公告本輪搜尋仍可查；無新祭期變更證據",
+    "s3_audio_samples": 0,
+    "s3_worker_lock_present": true,
+    "production_writes": 0
+  },
+  "open_questions": [
+    "AT004237各圖CC精確版本與著作權人、部落和語別、實物/實穿證據",
+    "同版本四語別Excel與PDF逐列核對",
+    "119/41與135/50範圍、牧牛歌個別曲目來源與錄音權利",
+    "P0 E05與ID-001尚無新送審",
+    "真人音文對照須等安全條件"
+  ]
+}
