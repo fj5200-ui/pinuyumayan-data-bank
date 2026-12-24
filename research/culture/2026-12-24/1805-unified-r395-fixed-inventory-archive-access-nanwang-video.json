@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE｜R395 固定版本分批清冊、館藏合法閱覽及南王影音",
+  "research_date": "2026-12-24",
+  "batch_id": "R395",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "tribes": [],
+      "dialect": "南王",
+      "category": "language",
+      "dialect_evidence": "發布者題名，非實聽",
+      "record_type": "youtube_video_index_candidate",
+      "video_id": "UB-bHCiCST4",
+      "source_identifier": "UB-bHCiCST4",
+      "source_url": "https://www.youtube.com/watch?v=UB-bHCiCST4",
+      "canonical_url": "https://www.youtube.com/watch?v=UB-bHCiCST4",
+      "title": "卑南族_南王卑南語 第一階第1課 inabayan?你好嗎？",
+      "institution": "原住民族語歌謠",
+      "channel_name": "原住民族語歌謠",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E8%AA%9E%E6%AD%8C%E8%AC%A0",
+      "published_on": "2023-03-12",
+      "duration_seconds": null,
+      "playlist": null,
+      "source_institution_page": null,
+      "discovery_keywords": [
+        "南王",
+        "卑南語",
+        "族語教學"
+      ],
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "verified_timestamps": [],
+      "embeddable": null,
+      "raw_license": null,
+      "license_version": null,
+      "rights_holder": null,
+      "metadata_checked_at": "2026-12-24T18:04:49+08:00",
+      "http_status": 200,
+      "evidence_status": "public_search_and_z1_oembed_no_playback",
+      "summary": "第一階問候教學歌謠候選；發布說明稱改編猜拳歌，原曲與改作權尚待核。",
+      "notes": "精確ID搜尋0、固定根索引0；非全庫唯一性證明。題名之歷史拼寫不直接等同現行核定正字。未取得平台license/embeddable、第三方詞曲、文化同意；不下載、不播放。",
+      "id": "YT-UB-bHCiCST4"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "tribes": [],
+      "dialect": "南王",
+      "related_id": "YT-moQylUg2zfg",
+      "category": "language",
+      "dialect_evidence": "發布者題名，非實聽",
+      "record_type": "video_rights_recheck",
+      "video_id": "moQylUg2zfg",
+      "source_identifier": "moQylUg2zfg",
+      "source_url": "https://www.youtube.com/watch?v=moQylUg2zfg",
+      "canonical_url": "https://www.youtube.com/watch?v=moQylUg2zfg",
+      "title": "空中族語教室-12卑南族南王卑南語-01基礎入門篇-01 書寫符號",
+      "institution": "空中族語教室",
+      "channel_name": "空中族語教室",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E7%A9%BA%E4%B8%AD%E6%97%8F%E8%AA%9E%E6%95%99%E5%AE%A4",
+      "published_on": "2017-01-24",
+      "duration_seconds": null,
+      "playlist": null,
+      "source_institution_page": null,
+      "discovery_keywords": [
+        "南王",
+        "卑南語",
+        "族語教學"
+      ],
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "verified_timestamps": [],
+      "embeddable": null,
+      "raw_license": "發布說明聲明版權所有",
+      "license_version": null,
+      "rights_holder": "原住民族委員會（發布者聲明）",
+      "metadata_checked_at": "2026-12-24T18:04:49+08:00",
+      "http_status": 200,
+      "evidence_status": "public_search_and_z1_oembed_no_playback",
+      "summary": "既有書寫入門教材，R64實體與R87權利複查使用不同id但video_id一致；不重算為第二影音或2024後正字證據。",
+      "notes": "平台標準/CC與嵌入待查。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/fj5200-ui/pinuyumayan-data-bank/blob/6185b9e162897fa29e715b2b493fc4672affc4a8/research/culture/2026-12-08/0501-unified-r64-kite-bib-rights.json",
+          "source_identifier": "R64; YT-moQylUg2zfg; blob efca10d8557db44e56423be8cfe2e0835985aa20"
+        },
+        {
+          "source_url": "https://github.com/fj5200-ui/pinuyumayan-data-bank/blob/6185b9e162897fa29e715b2b493fc4672affc4a8/research/culture/2026-12-09/0358-unified-r87-likavung-concert-bell-embroidery.json",
+          "source_identifier": "R87; YT-moQylUg2zfg-R87; blob b734b5c79ee05c467214c4833650c6607c5ae47b"
+        }
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "tribes": [],
+      "dialect": null,
+      "category": "songs",
+      "record_type": "institutional_access_and_rights_policy_recheck",
+      "source_identifier": "NCFTA Auth",
+      "title": "臺灣音樂館館藏合法閱覽與個別授權追索",
+      "institution": "國立傳統藝術中心",
+      "source_url": "https://collections.culture.tw/ncfta_collectionsweb/Auth",
+      "summary": "R393/R394八件即時藏品取件0/8，轉採正式閱覽及權利管道。授權只涵蓋機構擁有或可合法授權的範圍，非營利亦須申明用途；當次利用限制，其他用途另申請。臺音資料館頁說明閉架調閱、館內閱覽及館際數量限制；不能以閱覽權取代重製、改作、網路公開或訓練權。未送申請、未付費、未取得任何個別權利。",
+      "evidence_status": "institution_policy_search_index_and_direct_html_markers; service_page_web_read",
+      "evidence": {
+        "http_status": 200,
+        "bytes": 22727,
+        "sha256": "e573592ffb07f88c003dfa4dc0b9cfc724a4c316d049074e676c04c2d6003e65",
+        "checked_at": "2026-12-24T18:04:51+08:00",
+        "markers_verified": 5
+      },
+      "cross_references": [
+        {
+          "source_url": "https://collections.culture.tw/ncfta_collectionsweb/Index",
+          "source_identifier": "官方首頁"
+        },
+        {
+          "source_url": "https://tttc.ncfta.gov.tw/home/zh-tw/Aboutinfo",
+          "source_identifier": "臺音資料館使用須知"
+        },
+        {
+          "source_url": "https://event.culture.tw/NCFTA/portal/ArtistSpace/R0502MAction?spaceId=6A002",
+          "source_identifier": "傳藝資料館（不同館）閱覽預約"
+        }
+      ],
+      "notes": "臺音資料館官頁列閉架每次10件、跨館每人5件且3天前申辦，實際受理及費用仍待館方確認；一般諮詢官方首頁列分機2319。不得假稱申請或取得權利。"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "tribes": [],
+      "dialect": null,
+      "category": "songs",
+      "related_id": "SONG-TMI-M0000474",
+      "record_type": "music_catalog_reference_recheck",
+      "source_identifier": "M0000474",
+      "source_url": "https://openmuseum.tw/muse/digi_object/685cbe1670552a6889f7b86fd48d56a6",
+      "title": "兒歌",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "summary": "搜尋快照列非儀式童謠及製作、錄製、出版欄；R125既有紀錄已收錄。區分傳統詞曲、錄製及出版權，採集部落、語別及錄音權仍未知。",
+      "evidence_status": "search_index_and_prior_fixed_json_read_only",
+      "notes": "本輪未重試受阻館藏原頁、未取得音訊或授權。",
+      "cross_references": [
+        {
+          "source_url": "https://github.com/fj5200-ui/pinuyumayan-data-bank/blob/6185b9e162897fa29e715b2b493fc4672affc4a8/research/culture/2026-12-10/1803-unified-r125-katratripulr-song-rights-epark-provenance.json",
+          "source_identifier": "R125; blob cd5c109d00ba0f7b5d1e25904070421dae231ad7"
+        }
+      ]
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "E05尚無新送審通知，維持正式遷移NO-GO。",
+    "ID-001需逐批掃描其餘507個固定版JSON，含related_id與來源版本、機構及URL正規化；本輪掃描未完成全庫驗收。",
+    "館方個別權利與合法原件取得仍待確認；未送申請。",
+    "四語別真人音訊仍受工作鎖阻擋。"
+  ],
+  "evidence": {
+    "fixed_tree": {
+      "commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+      "truncated": false,
+      "research_json_blobs": 519,
+      "culture_exchange_directories": 4,
+      "selection": "2026-12-24 路徑排序後末12個JSON",
+      "verified_count": 12,
+      "failed_count": 0,
+      "manifest": [
+        {
+          "path": "research/culture/2026-12-24/0604-unified-r383-katripul-page-boundary-ogdl-video.json",
+          "blob": "f9ed2cd7472d08a20a25826eb8ad74074a4b55e3",
+          "sha256": "d38eb6cb8372b4576913425114661d6d6c3cae9c3ac8e6a79a3841d388380e04"
+        },
+        {
+          "path": "research/culture/2026-12-24/0705-unified-r384-excel-receipt-code-namespace-song-provenance.json",
+          "blob": "ac975ed55afdb74bc2a0f245e91aa8bf35e64ccc",
+          "sha256": "022d6628ab7ccb9decd2023e6175f00e75706885380a2a7d1752d9e2bc006673"
+        },
+        {
+          "path": "research/culture/2026-12-24/0758-unified-r385-paketu-asset-rights-album-provenance.json",
+          "blob": "1cedd8032187a61a1bb0072119666841f698c6c4",
+          "sha256": "feada0a5268faca26345c660df9689133ccbb6f112e5c40e844c5ed88a173db9"
+        },
+        {
+          "path": "research/culture/2026-12-24/0902-unified-r386-exhibition-katring-measurement-source-rights.json",
+          "blob": "ef2c6047e7683cea54a68ec541bf087e1c05f2aa",
+          "sha256": "b0ab1e27ca2bd7db577d84f7c923cd7429605c382db5aa101dd46cf9ff921894"
+        },
+        {
+          "path": "research/culture/2026-12-24/1007-unified-r387-pinaski-song-book-radio-catalog-conflict.json",
+          "blob": "fda94c927f260add27ea3924ff2e6c9b333ac667",
+          "sha256": "e7def94461cfa695592c602716f698c08b2d4aae3e724c217967d44537df35e4"
+        },
+        {
+          "path": "research/culture/2026-12-24/1103-unified-r388-orthography-namespace-bibliography-revival.json",
+          "blob": "66c4147587f9227b37e4c8905fb4f75b38f1826c",
+          "sha256": "779ae1494db86189a768a8de7c2d6adc966a59c3070c03f7291473e7acbf5022"
+        },
+        {
+          "path": "research/culture/2026-12-24/1201-unified-r389-normalization-collisions-resource-guard-rechecks.json",
+          "blob": "f550bc675924e5b6426b711ed6b2c570377ac76c",
+          "sha256": "936404065336d6622727726ce2acaa4e15da8a512a3e8a3cc97abdb997a0c9ed"
+        },
+        {
+          "path": "research/culture/2026-12-24/1302-unified-r390-katripul-2026-extraction-kasavakan-rights-yearend.json",
+          "blob": "26bbb7266746837ecd395043af515c35811635ab",
+          "sha256": "9d9a297e89f3964e024e3da71918e86a5d7b87d4b98977ef9d2056148e67f0f9"
+        },
+        {
+          "path": "research/culture/2026-12-24/1408-unified-r391-archive-redirect-rights-inventory-western-metadata.json",
+          "blob": "3bb9e725080df21b11221b4895a6c8c7361efd7f",
+          "sha256": "40f3835c1c571b01a3329ce63d2062798dbcc2b41bc0fb8e3fc40bc8b33c45be"
+        },
+        {
+          "path": "research/culture/2026-12-24/1506-unified-r392-rights-gap-priority-apron-badge-video.json",
+          "blob": "6f32e07747991bee80f6531ac209fed98d107dbb",
+          "sha256": "d5c166d3c3f95d57b0c4af5fcbbd121c5d36c70e3134db044764c1b605dca88a"
+        },
+        {
+          "path": "research/culture/2026-12-24/1559-unified-r393-song-rights-access-related-media.json",
+          "blob": "797bf3c5981ca87bd10274f6edfc1a2b9d7c1ad6",
+          "sha256": "63107626fef0d819796c550dcf2ddaefbb0c084bbf9a41ee4baa6315db72f9d3"
+        },
+        {
+          "path": "research/culture/2026-12-24/1706-unified-r394-jianhe-extraction-crossversion-song-rights.json",
+          "blob": "52a0ae48be3facabb6381b01ee5b576ed9d1284b",
+          "sha256": "4737cdcc755377026527e1fd96efceae716757c37405ed1395f6563e36c21cac"
+        }
+      ],
+      "container_counts": {
+        "records": 11,
+        "rechecks": 53,
+        "corrections": 16,
+        "references": 0
+      },
+      "exact_id_repeat_groups": 0,
+      "exact_video_id_repeat_groups": 0,
+      "limitations": "僅四個頂層容器計數及其id/video_id欄，未核related_id、跨引用、URL或全庫語義；11列非11個獨立實體。另直接回讀R64/R87見不同id同video_id。"
+    },
+    "root_count": 278,
+    "root_all_review_required_not_cleared": 278,
+    "root_modified": false,
+    "new_youtube_candidates": 1,
+    "duplicate_youtube": 1,
+    "metadata_attempts": 2,
+    "metadata_success": 2,
+    "playback_verified": 0,
+    "resource": {
+      "z1_nice": 15,
+      "z1_ionice": "idle",
+      "z1_observed_some_avg10": 0,
+      "z1_observed_some_avg300": [
+        0.11,
+        0.15
+      ],
+      "z1_guard": "per-request pre/post checks only, no continuous cancellation tested",
+      "s3_media_lock": "held",
+      "s3_io_some_avg10": 0,
+      "s3_io_some_avg300": 0,
+      "s3_index_readable": 4,
+      "real_audio_samples": 0
+    },
+    "festival": {
+      "source": "https://www.beinan.gov.tw/臺東縣卑南鄉「115年度末原住民族部落歲時祭儀」/",
+      "news": "https://udn.com/news/story/7328/9959550",
+      "new_schedule_change_evidence": false
+    },
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  }
+}
