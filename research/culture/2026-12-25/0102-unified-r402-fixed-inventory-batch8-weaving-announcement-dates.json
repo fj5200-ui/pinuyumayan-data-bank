@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "task": "unified_culture_research",
+  "research_date": "2026-12-25",
+  "batch_id": "R402",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-25",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-99mrttYyv6Y",
+      "video_id": "99mrttYyv6Y",
+      "source_identifier": "99mrttYyv6Y",
+      "canonical_url": "https://www.youtube.com/watch?v=99mrttYyv6Y",
+      "source_url": "https://www.youtube.com/watch?v=99mrttYyv6Y",
+      "category": "culture_youtube",
+      "record_type": "youtube_video_index_candidate",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "channel_id": null,
+      "duration_seconds": null,
+      "playlist_id": null,
+      "timestamps": [],
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "title": "卑南族 孫菊花女士 卑南織布",
+      "institution": "YouTube uploader daga868",
+      "channel_name": "daga868",
+      "channel_url": "https://www.youtube.com/@daga868",
+      "published_on": "2009-02-19",
+      "tribes": [],
+      "discovery_keywords": [
+        "卑南族",
+        "織布",
+        "孫菊花"
+      ],
+      "summary": "早期織布影音來源候選；標題與公開中繼資料一致，未播放或判定實際內容、部落、語別、拍攝日期、拍攝者及個別權利。",
+      "evidence_status": "search_index_and_oembed_metadata",
+      "oembed_sha256": "7c0df60ab1b00b9fbcafd26517d1faac60278198d931eded5b73962dfd71a88a",
+      "notes": "GitHub精確搜尋0，非全庫唯一性證明；不下載、不轉載、不訓練。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-25",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-kEYCIZqPke0",
+      "video_id": "kEYCIZqPke0",
+      "source_identifier": "kEYCIZqPke0",
+      "canonical_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "source_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "category": "culture_youtube",
+      "record_type": "youtube_metadata_recheck",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "channel_id": null,
+      "duration_seconds": null,
+      "playlist_id": null,
+      "timestamps": [],
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "related_id": "YT-kEYCIZqPke0",
+      "title": "原視Mahalinga好好講：卑南族織布工藝短片",
+      "institution": "原住民族文化事業基金會",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_on": "2026-01-08",
+      "tribes": [
+        "下賓朗"
+      ],
+      "summary": "R60原始紀錄命中；與2025年中央登錄及授證來源對照，片名最後一位不能視為完整現存技藝人數普查。",
+      "evidence_status": "oembed_and_historical_record_read",
+      "oembed_sha256": "f39764bccbbad9d2128e7fe2b0e55f912eb54acfb4cbab3ba8a0c75e20c795a2"
+    },
+    {
+      "source_checked_on": "2026-12-25",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "R402-BOCH-TENUN-DATES",
+      "category": "history",
+      "record_type": "source_recheck",
+      "source_identifier": "20250912000001",
+      "institution": "文化部文化資產局",
+      "title": "重要傳統工藝公告及授證日期分離",
+      "source_url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/",
+      "tribes": [
+        "下賓朗"
+      ],
+      "summary": "2024-02-23地方登錄、2025-09-10中央公告日期、2025-09-12公報刊日、2025-10-12授證典禮為不同事件；媒體2025年10月認定敘述不可替代正式公告日期。登錄與授證不等於個別影音開放授權。",
+      "evidence_status": "official_search_snapshots_direct_open_failed",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=20240229000001&indexCode=BOCH_CountryCulture_42",
+        "https://gazette.nat.gov.tw/egFront/e_detail.do?metaid=160074",
+        "https://www.cna.com.tw/postwrite/chi/414970"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-25",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": "CC BY-NC（版本未確認）",
+      "dialect": null,
+      "id": "R402-NMP-20010200011",
+      "category": "clothing",
+      "record_type": "museum_object_recheck",
+      "title": "男子無袖長上衣",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "20010200011",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTE%3D&SYSUID=16",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "2001年委製南王長老級長衣；館方描述支持斜領對襟、繩帶、內襯及下襬裝飾。原始HTML核對館號、族語名稱、授權標示，未目視五張圖，不將單件樣式套所有長老。",
+      "evidence_status": "direct_html_markers_and_search_description",
+      "html_sha256": "7a9bbf459739d08a936d6c878130070273568f7b6f7ecfe7930deaadb0f9dbfa"
+    },
+    {
+      "source_checked_on": "2026-12-25",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "R402-PYL-POSSESSION-SECONDARY",
+      "category": "language",
+      "record_type": "bibliographic_candidate_recheck",
+      "title": "謝富惠文獻頁82引用之卑南語領屬分裂",
+      "institution": "臺灣語文研究",
+      "source_url": "https://www.twlls.org.tw/Attachment/Journal/12.1-3.pdf#page=12",
+      "source_identifier": "12.1-3.pdf#page=12",
+      "tribes": [],
+      "summary": "搜尋快照第82印刷頁轉述Teng 2014南王領屬標記分布並引用Tsuchida泰安例；主要直系尊親屬與其他親屬分類不同，不推及全部語別。原PDF讀取與截圖失敗，原始Teng文獻未重讀；僅二手文獻候選索引。",
+      "evidence_status": "search_snapshot_only",
+      "audio_observed": false
+    }
+  ],
+  "corrections": [
+    {
+      "id": "R402-ID-001-SEARCH-NEGATIVE",
+      "finding": "151302精確GitHub搜尋0但R401固定版本原檔含該識別碼；另巢狀陣列有作者、部落、引用、關聯來源和影音去重清單，非文化實體。不得用搜尋零結果作為唯一性證明。",
+      "prior_receipt": "research/culture/2026-12-25/0002-unified-r401-fixed-inventory-batch7-weaving-rights-source-chain.json",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "政府151302原頁本輪網頁失敗及Z1逾時；不重複新增。",
+    "99mrttYyv6Y全庫去重、個別授權、部落及語別待查。",
+    "謝富惠PDF頁面、Teng原文與真人音文待複驗。",
+    "CULTURE-004-E05未送件，正式遷移NO-GO。"
+  ],
+  "evidence": {
+    "fixed_inventory_total": 519,
+    "prior_receipts_read": 7,
+    "prior_unique_paths": 83,
+    "overlap": 0,
+    "batch_direct_pass": 12,
+    "cumulative_receipt_and_direct": 95,
+    "remaining": 424,
+    "hash_test_vectors": "SHA-1/SHA-256 abc PASS",
+    "manifest": [
+      {
+        "path": "research/culture/2026-12-20/2101-unified-r301-relative-nominalization-house-land-news.json",
+        "bytes": 9339,
+        "git_blob_sha": "a17df877656f0f13cc5132c32137337b5f0f1a0d",
+        "sha256": "2e364214eef560ae8ec553a7b1e3f2abfa10917e57c781d74df37e652405890b",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 4,
+          "corrections": 0,
+          "open_questions": 2
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/2207-unified-r302-katipol-kinship-conjunction-denominators.json",
+        "bytes": 7334,
+        "git_blob_sha": "00ae954c6cfa24f600de1b8bcf8b0c5c1d99cb75",
+        "sha256": "cc4defab3ecdde672ff8d9abf567017f7c1db75337570fbf51b27eff59256d3e",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 1,
+          "rechecks": 1,
+          "corrections": 0,
+          "open_questions": 2
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/2302-unified-r303-matrilineal-urban-kinship-kasavakan-dataset-rights.json",
+        "bytes": 10614,
+        "git_blob_sha": "cdfe024e75c38f4cde6760c49d2229918927321e",
+        "sha256": "802e0df2d72d9ba53e7865b8a7894c10f9459d31997608ce98c947c29c63cbff",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 3,
+          "rechecks": 1,
+          "corrections": 0,
+          "open_questions": 2,
+          "youtube_rechecks": 1
+        }
+      },
+      {
+        "path": "research/culture/2026-12-21/0004-unified-r304-rikavong-bibliography-urban-cultural-transmission.json",
+        "bytes": 8818,
+        "git_blob_sha": "0e9894776dcbf95cc8dc5806424826f2e8dc17c5",
+        "sha256": "5b5f19259aacaa0beef4da0845f575c941c1c6205d52745f8d3da6dc1dd48031",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 3,
+          "rechecks": 1,
+          "open_questions": 2,
+          "corrections": 0
+        }
+      },
+      {
+        "path": "research/culture/2026-12-21/0100-unified-r305-tamalakaw-bibliography-urban-education-history.json",
+        "bytes": 10973,
+        "git_blob_sha": "b1a4b87f833d5117ae3d57bb8ffde7fab23b4c59",
+        "sha256": "b7c058cdbb3635d4ab2b5bdfb0335ffeba830b88fd032027bf5f9ba13a4b97e6",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 4,
+          "rechecks": 1,
+          "open_questions": 2,
+          "corrections": 0,
+          "limitations": 4
+        }
+      },
+      {
+        "path": "research/culture/2026-12-21/0200-unified-r306-chulu-language-bibliography-likavung-governance.json",
+        "bytes": 8330,
+        "git_blob_sha": "4f5d66fc9a9dad5ac112dc72bb059c775ef1c5b9",
+        "sha256": "329a4707467bd87c48ce2f968c499b88ba1af39f11eb9916c53641a1723ee159",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 3,
+          "corrections": 1,
+          "open_questions": 2
+        }
+      },
+      {
+        "path": "research/culture/2026-12-21/0301-unified-r307-puyuma-studies-volume6-bibliography.json",
+        "bytes": 14514,
+        "git_blob_sha": "adfdfdb007d939ade69e4a38930e168a6dfd049d",
+        "sha256": "966c2927d2d651842a52937af5a2507362991830eced8e3333cb6cbb14f4c376",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 5,
+          "corrections": 1,
+          "open_questions": 2
+        }
+      },
+      {
+        "path": "research/culture/2026-12-21/0404-unified-r308-volume6-birth-song-possessive-split.json",
+        "bytes": 11500,
+        "git_blob_sha": "67a01503d31c6be2c1e7ebfd920fe8aa23e46d5c",
+        "sha256": "3cac0e5cd061b549ca9b79f69ff486ad526d4e867ee419c31b0adc21a9779cf4",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 4,
+          "corrections": 1,
+          "related_sources": 2,
+          "open_questions": 2
+        }
+      },
+      {
+        "path": "research/culture/2026-12-21/0500-unified-r309-volume6-coverage-language-news.json",
+        "bytes": 16870,
+        "git_blob_sha": "1e2009ebfe2f12964ce3986d0adb587e842c7d91",
+        "sha256": "188c8d54ca6a6def66ecde4d813f664c47a6edabceacf86563f70339057601d1",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 9,
+          "corrections": 1,
+          "open_questions": 2
+        }
+      },
+      {
+        "path": "research/culture/2026-12-21/0605-unified-r310-volume5-kinship-language-correction.json",
+        "bytes": 16169,
+        "git_blob_sha": "f94c02c72c82d32c683a431bd5ae8d25279ac5e9",
+        "sha256": "dd9713f763f60a5ab9007e92557a097b2ea3e3ab78baacb28e7330c52d6b128f",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 8,
+          "corrections": 1,
+          "open_questions": 2,
+          "youtube_rechecks": 1
+        }
+      },
+      {
+        "path": "research/culture/2026-12-21/0700-unified-r311-volume5-bibliography-misaur-comparison.json",
+        "bytes": 14233,
+        "git_blob_sha": "53d707cd492747f67d42b6c15e4190319aa0c0f3",
+        "sha256": "08da36542946fd945ac10669aca12cc0daefa872c9134c6b58aa420eec7d6abc",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 7,
+          "corrections": 1,
+          "rights_rechecks": 1,
+          "open_questions": 2,
+          "youtube_rechecks": 1
+        }
+      },
+      {
+        "path": "research/culture/2026-12-21/0804-unified-r312-volume4-language-literature-bibliography.json",
+        "bytes": 14691,
+        "git_blob_sha": "78eabeaf2f34eb15849c2c61049f139cb09d451d",
+        "sha256": "1035f6376040082c89b39d25f459342dd7f4f25aff49e1917fe01967a9192437",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 6,
+          "corrections": 2,
+          "supplements": 2,
+          "rights_recheck": 1,
+          "open_questions": 2
+        }
+      }
+    ],
+    "top_level_array_totals": {
+      "records": 57,
+      "corrections": 8,
+      "open_questions": 24,
+      "rechecks": 4,
+      "youtube_rechecks": 3,
+      "limitations": 4,
+      "related_sources": 2,
+      "rights_rechecks": 1,
+      "supplements": 2,
+      "rights_recheck": 1
+    },
+    "nested_array_examples": [
+      "records[].authors",
+      "records[].tribes",
+      "records[].evidence_urls",
+      "open_questions[].related_record_ids",
+      "dedup.existing_video_ids",
+      "youtube_rechecks.metadata_sample.tribes"
+    ],
+    "nested_arrays_counted_as_entities": false,
+    "resource_summary": "S3媒體鎖持有，未取樣；Z1低優先級、前置與分段PSI檢查，四次請求後均未超限，政府頁逾時；未驗連續中止。",
+    "exchange_readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+    "migration": "NO-GO"
+  }
+}
