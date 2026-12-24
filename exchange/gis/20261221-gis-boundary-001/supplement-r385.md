@@ -1,0 +1,8 @@
+# R385｜歷史縣鄉界面積與重疊診斷
+2026-12-24 Asia/Taipei；既有 GIS-BOUNDARY-001 #16 增量補證，非 Muse 送件裁決或新派工。固定開工交換 commit b556abdbf91b1df3f712e0591a228045a2d9a81d；README blob 8b63053c146d948521f2e3994aedab3754ece727。
+
+Z1 V0.2 兩歷史衍生 CRS84 GeoJSON SHA256 實算一致：縣 25a1ef2fcd0c09f5dabe070fbd64490e0084cba8795c2724a9be335e2d6a183e、鄉 4ab5da8297a75c3e3fd2cb272642693a91f04299a739897dffc8d7ae029d5196。390 全國圖徵中臺東1縣16鄉，含綠島蘭嶼。固定23°近似平面，逐圖徵奇偶環填充、掃描線面積積分：3900非垂直邊，4487子區間。km²：縣3588.445273、鄉加總3588.325253、鄉聯集3587.703607、交集3587.025914、縣有鄉無1.419359、鄉有縣無0.677693、對稱差2.097052、鄉間重疊覆蓋0.621646（重複計量超額同值）。加總淨差−0.120020，明顯掩蓋相反方向差異與重疊。球面梯形環積分另算縣3592.036687、鄉加總3591.916049，差−0.120637；非橢球測地面積。兩算法皆非正式界址、OGC 幾何有效性或 PostGIS 驗收。合成 Shapely 對照正常/-O 各10/10（含25個固定隨機矩形反例），不宣稱實際歷史幾何已用 GEOS 複驗。遠端 flock、nice、20秒上限；IO Full avg10/60 前後0%，Production API Restarting(1)，不做重型施工。
+
+重新查證 R313 既有公告：2026-12-01 中英文公告及英文附件 PDF 第1頁截圖，僅新北板橋兩里（異動日2026-11-26），非臺東縣鄉界新版本證據。https://www.nlsc.gov.tw/NLSC_Content.aspx?n=1454&s=343647&sms=9680 ；https://www.moi.gov.tw/English/News_Content.aspx?n=7627&s=343652&sms=9125 。7441/7442 目錄 OGDL 1.0，SHP 下載仍無法取得，原始 PRJ 未核。Termalin 歷史檔下載連結 ready，但本地 DNS 失敗；未移轉原始幾何。僅保留去敏聚合收據，正式採用、媒體、發布、訓練均未核准。不以行政界替代傳統領域，不自動吸附修補或合併。原始資料取得與 GEOS/PostGIS 獨立複驗仍待辦，不重開 E04。
+
+原對話交付 R385-boundary-area-overlay-audit.zip SHA256 91928c29cfba73ce99b54ac981be43387aec1b07bd67d77da7d8bcd8e24abd23；本地隔離 commit 17565db9dcf7151a96b29e14056444ce3a4d74ae；遠端聚合轉錄 remote-receipt.json SHA256 081db114babbf16764b2e76dc6af1d2c7f07e9f0a357645921d17fec20a8853d。父封存16/16、SQLite備份逐表11/11、當輪封存18/18。非原始幾何位元副本。回滾：不採用R385、保留R384。review_required / not_cleared。
