@@ -1,0 +1,278 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE｜R395 固定版本分批清冊、館藏合法閱覽及南王影音",
+  "research_date": "2026-12-24T19:08:00+08:00",
+  "batch_id": "R396",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "related_id": "YT-9UAHmP-B8JA",
+      "category": "language",
+      "title": "生活說族語 12西群卑南語 12農漁獵活動",
+      "video_id": "9UAHmP-B8JA",
+      "canonical_url": "https://www.youtube.com/watch?v=9UAHmP-B8JA",
+      "source_url": "https://www.youtube.com/watch?v=9UAHmP-B8JA",
+      "institution": "klokah2020族語e樂園",
+      "channel_name": "klokah2020族語e樂園",
+      "channel_url": "https://www.youtube.com/@klokahe",
+      "channel_id": null,
+      "published_date": "2021-01-06",
+      "duration": null,
+      "tribes": [],
+      "dialect": "西群",
+      "discovery_keywords": [
+        "西群卑南語",
+        "生活說族語"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "summary": "R60既有影音實體；本輪oEmbed成功；第二季教育部合輯不得當作本片成員證據。",
+      "checked_at": "2026-12-24T19:07:57.162010+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timecodes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "allowed_use": "僅研究來源索引候選",
+      "evidence_status": "metadata_verified_existing_entity",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-24"
+    },
+    {
+      "related_id": "YT-L1ohz2UMXP0",
+      "category": "language",
+      "title": "生活說族語 12西群卑南語 05學校生活",
+      "video_id": "L1ohz2UMXP0",
+      "canonical_url": "https://www.youtube.com/watch?v=L1ohz2UMXP0",
+      "source_url": "https://www.youtube.com/watch?v=L1ohz2UMXP0",
+      "institution": "klokah2020族語e樂園",
+      "channel_name": "klokah2020族語e樂園",
+      "channel_url": "https://www.youtube.com/@klokahe",
+      "channel_id": null,
+      "published_date": "2021-01-06",
+      "duration": null,
+      "tribes": [],
+      "dialect": "西群",
+      "discovery_keywords": [
+        "西群卑南語",
+        "生活說族語"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "summary": "R60既有影音實體；本輪oEmbed成功；第二季教育部合輯不得當作本片成員證據。",
+      "checked_at": "2026-12-24T19:07:57.466128+08:00",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timecodes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "allowed_use": "僅研究來源索引候選",
+      "evidence_status": "metadata_verified_existing_entity",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-24"
+    },
+    {
+      "related_id": "PYL-SOURCE-MOE-XIQUN-TSMHIRESOURCE-000069",
+      "category": "language",
+      "title": "西群卑南語生活說族語第二季合輯",
+      "institution": "教育部本土語言資源網",
+      "source_identifier": "TSMhiResource-000069",
+      "source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-000069/",
+      "tribes": [],
+      "dialect": "西群",
+      "summary": "原始HTML 200，標題及三項文字標記相符。第二季合輯與2021年兩支影片的名稱/集次不能證明同一版本或成員關係。",
+      "evidence_status": "institution_html_identity_markers_verified",
+      "http_status": 200,
+      "bytes": 57482,
+      "sha256": "1e9e3458e5eb3250103841170ba36adcfbf4c6c91a781bd7e03ff062246e5e22",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-24"
+    },
+    {
+      "related_id": "C-NMP-19920300078",
+      "category": "clothing",
+      "title": "臀飾",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "19920300078",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwNzg&SYSUID=16",
+      "tribes": [],
+      "dialect": null,
+      "summary": "原始HTML 200，館號及兩組尺寸數字並存；結構化欄175.5×8.2cm與描述173×8.3cm不能自動擇一；公開搜尋快照標示兩張圖CC BY-NC，精確版本未核。四鈴只適用本件。",
+      "evidence_status": "institution_html_markers_and_search_snapshot",
+      "http_status": 200,
+      "bytes": 35046,
+      "sha256": "d65106e07c00e40d8032d69b7a91cec5ae4d4ba98e720d265b74663bddcb8afd",
+      "text_license": null,
+      "media_license": "CC BY-NC (圖檔標示，版本未核)",
+      "license_status": "pending",
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-24"
+    },
+    {
+      "category": "clothing",
+      "title": "非卑南族正例：阿美族臀鈴",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "19930200116",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MEM1MPM2",
+      "tribes": [],
+      "dialect": null,
+      "summary": "原始HTML 200，館號、阿美族、花蓮富里及CC BY-NC標記存在；館方搜尋快照結構化族群為阿美族。R24、R105已排除，不新增文化實體，只作分類回歸負例；不得挪用為卑南族服飾。",
+      "evidence_status": "institution_html_identity_markers_and_search_snapshot",
+      "http_status": 200,
+      "bytes": 23481,
+      "sha256": "38ae1c739dbf944819e459d947166cb5cc99eb4fb61d88bcb2439b0316577b22",
+      "text_license": null,
+      "media_license": "CC BY-NC (圖檔標示，版本未核)",
+      "license_status": "pending",
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-24"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "固定版本清冊",
+      "detail": "本輪新增12檔直接字節取得與Git blob/SHA256/JSON解析驗證；與R395收據互斥，累計24/519。未跨批掃描全部ID，不能宣稱全庫去重。"
+    }
+  ],
+  "open_questions": [
+    "其餘495檔固定版本逐檔驗證；跨容器、related_id與版本/來源關聯去重",
+    "個別影音平台授權及嵌入狀態、第二季合輯逐集正式成員",
+    "館藏尺寸口徑及CC BY-NC版本、個別圖像與文化權利"
+  ],
+  "evidence": {
+    "fixed_tree": {
+      "commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+      "truncated": false,
+      "research_json_blobs": 519,
+      "previous_batch_commit": "077af6c2e38714e12f25c05b3100df0661b5229d",
+      "previous_manifest_path": "research/culture/2026-12-24/1805-unified-r395-fixed-inventory-archive-access-nanwang-video.json",
+      "previous_verified_receipt_count": 12,
+      "verified_this_round": 12,
+      "failed_this_round": 0,
+      "cumulative_unique_verified_paths": 24,
+      "remaining": 495,
+      "manifest": [
+        {
+          "path": "research/culture/2026-12-24/0505-unified-r382-nanwang-extraction-paired-bell-video-provenance.json",
+          "blob": "722e4966924be609d6a74fbad0f156cb18c26fb3",
+          "sha256": "d1144164a9a9f4574d1c854f9683d55a786e74e21f20fde281ede274fbb9902d"
+        },
+        {
+          "path": "research/culture/2026-12-24/0406-unified-r381-western-numeral-extraction-bell-rights.json",
+          "blob": "899f8d45dc5d56b00fd64eaeca6f76b2e9902dfe",
+          "sha256": "598f266636a4717b4d8df1eb7b228bee2bed7714ced770c1dac6f917718af01c"
+        },
+        {
+          "path": "research/culture/2026-12-24/0259-unified-r380-jianhe-numeral-table-shield-object-provenance.json",
+          "blob": "e2cd5d4b2c5286c93319b162f7f25d05454414a8",
+          "sha256": "e77e726a27b7383e1a9c728e6742b14a5de19bc913e63e04da36138365e19e03"
+        },
+        {
+          "path": "research/culture/2026-12-24/0203-unified-r379-numeral-1993-bound-forms-rights.json",
+          "blob": "c7483111590e6fb87719064fe5ef2e9db87d0f40",
+          "sha256": "40de856228bcd88a4105fe2cc70ad08c7c11f744e5b7ddcb62f68fa05f910d10"
+        },
+        {
+          "path": "research/culture/2026-12-24/0104-unified-r378-katripul-voice-demonstrative-rights-recheck.json",
+          "blob": "1c58bd10f3a5b122a0877cca21141e99cd1b0882",
+          "sha256": "0858de0106a51fbb18517efc15531e4b7396787d5faa81dc0220edaf685298c1"
+        },
+        {
+          "path": "research/culture/2026-12-24/0001-unified-r377-demonstrative-citation-shield-rights-video.json",
+          "blob": "904182dcb073207f0f73df4c9c0e4ee1720cf04a",
+          "sha256": "d27ff0939d0a4a02478d5b00c7f087e27f23df3e7b88b3fd7700cc166ac6cdf3"
+        },
+        {
+          "path": "research/culture/2026-12-23/2302-unified-r376-pronominal-feature-calendar-final-oral-history.json",
+          "blob": "00a27dee3718d7784a590c87294c3639018e4c14",
+          "sha256": "720f55c99eb22d31563cb6a4beb808c4af32351778170587febf0e029fa1355d"
+        },
+        {
+          "path": "research/culture/2026-12-23/2204-unified-r375-grammar-primary-page-calendar-draft-rights.json",
+          "blob": "a64c99ebfce3e1861eb2c93f6d6888af5829868b",
+          "sha256": "9ee3588d584ab8af3d2f10079c4ff0979e9e538c1d171f6b6be95cc329472a99"
+        },
+        {
+          "path": "research/culture/2026-12-23/2108-unified-r374-grambank-evidence-threshold-song-teaching-method.json",
+          "blob": "9016ee7ef0ea5b34b7607104c003f9e2db17408c",
+          "sha256": "e6fc844fc25ff81e165ecfbd77d5e421fef18405b1e88f928a9b2c4ace3f7fe1"
+        },
+        {
+          "path": "research/culture/2026-12-23/2003-unified-r373-grambank-live-feature-codes-song-provenance.json",
+          "blob": "692382e8aba08dca115f04f213bdb8aef70a8f0e",
+          "sha256": "de36aaa970dbe22ba592affc7145ec32946592b3f2ecc0d7351bfc1ca25fcc29"
+        },
+        {
+          "path": "research/culture/2026-12-23/1903-unified-r372-grambank-version-license-story-index.json",
+          "blob": "3c75ee037130199d62abf5d9f35fba33aa5b7de9",
+          "sha256": "5e5b462c185023c3041b205e5c209624d7d6647c186a237e9660ff54bd9766c7"
+        },
+        {
+          "path": "research/culture/2026-12-23/1758-unified-r371-nanwang-linker-calendar-draft-version-loom.json",
+          "blob": "cf25938e26befe73cd4cde3cd948b45fae6c4677",
+          "sha256": "dbfab71f0bb0bf1ee7d00936b5cf44c497ea64aae977f3eabcf80af3f3e4a142"
+        }
+      ],
+      "container_counts": {
+        "records": 18,
+        "rechecks": 32,
+        "corrections": 8,
+        "references": 0
+      },
+      "exact_id_repeat_groups_within_batch": 0,
+      "exact_video_id_repeat_groups_within_batch": 0,
+      "limitations": "前12檔使用歷史收據，不重讀其字節；新12檔直接驗證。非全庫實體去重或文化正確性驗收。"
+    },
+    "root_count": 278,
+    "root_pending": 278,
+    "source_count": 8,
+    "root_modified": false,
+    "exchange_readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+    "open_issue_count": 18,
+    "p0_issue_11_comments": 0,
+    "culture_exchange_known_dirs_checked": 4,
+    "metadata_attempts": 2,
+    "metadata_success": 2,
+    "new_youtube_candidates": 0,
+    "duplicate_youtube": 2,
+    "playback_verified": 0,
+    "real_audio_samples": 0,
+    "resource": "Z1每項前後低優先級與資源閘；S3啟動受資源及既有鎖阻擋，未執行抽樣。未驗證長時連續中止。",
+    "festival": {
+      "source": "https://www.beinan.gov.tw/臺東縣卑南鄉「115年度末原住民族部落歲時祭儀」/",
+      "news": "https://udn.com/news/story/7328/9959550",
+      "new_schedule_change_evidence": false
+    },
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "source_checked_on": "2026-12-24"
+  }
+}
