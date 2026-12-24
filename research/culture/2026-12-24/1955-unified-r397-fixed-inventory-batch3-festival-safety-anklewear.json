@@ -1,0 +1,360 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE｜固定版本第三批完整性驗證與歲時祭儀安全提醒、服飾權利補證",
+  "research_date": "2026-12-24",
+  "batch_id": "R397",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "tribes": [],
+      "dialect": null,
+      "id": "R-CAND-YAM-20261224470410",
+      "category": "rituals",
+      "title": "臺東縣府提醒卑南族年祭、大獵祭期間避開知本野溪溫泉周邊",
+      "institution": "Talknews說新聞／蕃新聞",
+      "source_identifier": "20261224470410",
+      "source_url": "https://n.yam.com/Article/20261224470410",
+      "record_type": "news_source_index_candidate",
+      "period": "2026-12-24 19:48+08:00",
+      "summary": "媒體轉述縣府歲末祭儀期間的訪客安全及文化尊重提醒。非逐部落祭程或法定放假日；縣府原始公告尚未取得。附圖自標AI示意，排除文化視覺證據。",
+      "evidence_status": "news_page_text_read_primary_notice_unverified",
+      "notes": "精確來源ID搜尋無命中不證明全庫唯一；不保存敏感場域細節或新聞原圖。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "video_id": "nikYWi_uJeo",
+      "title": "南王部落少年祭登場 除穢刺草猴揭大獵祭序",
+      "channel_name": "原視新聞網 TITV News",
+      "published_on": "2026-12-19",
+      "category": "rituals",
+      "source_institution_page": "https://news.ipcf.org.tw/218076",
+      "prior": "R287",
+      "summary": "南王少年祭相關報導影音；原視文字與影音為同一發布鏈，不作獨立互證。",
+      "related_id": "YT-nikYWi_uJeo",
+      "source_identifier": "nikYWi_uJeo",
+      "source_url": "https://www.youtube.com/watch?v=nikYWi_uJeo",
+      "canonical_url": "https://www.youtube.com/watch?v=nikYWi_uJeo",
+      "institution": "原視新聞網 TITV News",
+      "record_type": "youtube_search_index_recheck",
+      "channel_id": null,
+      "channel_url": null,
+      "duration_seconds": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "卑南族",
+        "知本卑南語",
+        "2026歲時祭儀"
+      ],
+      "metadata_access": false,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "video_availability": null,
+      "timecodes": [],
+      "rights_holder": null,
+      "raw_license": null,
+      "license_version": null,
+      "evidence_status": "public_search_index_only",
+      "notes": "未查YouTube API或oEmbed，未播片；不可推定平台授權或文化同意。"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "tribes": [
+        "卡大地布"
+      ],
+      "dialect": null,
+      "video_id": "O1MYUmrgGJg",
+      "title": "族語微影片【Katratripulr 卡大地布(知本部落)】Dawa",
+      "channel_name": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "published_on": "2021-11-24",
+      "category": "language",
+      "prior": "R86 reference inventory",
+      "summary": "發布描述指向卡大地布部落，實際語別與權利未驗證；參照清冊已有該ID，不重複新增。",
+      "related_id": "YT-O1MYUmrgGJg",
+      "source_identifier": "O1MYUmrgGJg",
+      "source_url": "https://www.youtube.com/watch?v=O1MYUmrgGJg",
+      "canonical_url": "https://www.youtube.com/watch?v=O1MYUmrgGJg",
+      "institution": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "record_type": "youtube_search_index_recheck",
+      "channel_id": null,
+      "channel_url": null,
+      "duration_seconds": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "卑南族",
+        "知本卑南語",
+        "2026歲時祭儀"
+      ],
+      "metadata_access": false,
+      "search_index_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "video_availability": null,
+      "timecodes": [],
+      "rights_holder": null,
+      "raw_license": null,
+      "license_version": null,
+      "evidence_status": "public_search_index_only",
+      "notes": "未查YouTube API或oEmbed，未播片；不可推定平台授權或文化同意。"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": "CC BY（版本待核）",
+      "media_license": "CC BY-NC（版本待核）",
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "related_id": "NMP-20010200015",
+      "category": "clothing",
+      "title": "兔毛足飾",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "20010200015",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+      "record_type": "museum_search_index_recheck",
+      "summary": "館藏說明涉及2001年委製的成對足飾；文字CC BY、圖片CC BY-NC分立，精確版本未確認。不可推定全族各階層皆可用。",
+      "evidence_status": "search_index_only_direct_open_failed",
+      "notes": "根索引及R165等已見館號；未目視圖片，非獨立第二機構證據。"
+    }
+  ],
+  "corrections": [
+    {
+      "topic": "access_scope",
+      "summary": "公開新聞的訪客安全提醒不等於完整祭程或法定禁止；同一媒體文字與影音不計為獨立來源。"
+    }
+  ],
+  "open_questions": [
+    "R369與R370受資源啟動閘阻擋，待可用時再驗；不得計入通過",
+    "E05新送審件仍未取得",
+    "四語別原音及權利待核",
+    "原始縣府公告待查"
+  ],
+  "evidence": {
+    "fixed_tree": {
+      "commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+      "truncated": false,
+      "research_json_blobs": 519,
+      "prior_receipts": 24,
+      "verified_this_round": 10,
+      "blocked_this_round": 2,
+      "cumulative_verified_paths": 34,
+      "remaining": 485,
+      "manifest": [
+        {
+          "path": "research/culture/2026-12-23/0605-unified-r359-archive-access-bibliography-image-rights.json",
+          "expected_blob": "bddf77b13f5b2ae30897642228c707064ecf13fd",
+          "actual_blob": "bddf77b13f5b2ae30897642228c707064ecf13fd",
+          "sha256": "ed13a30a358df3bdf19af4e75275fc86b7dba30ba25a4733be845c47ac3f5ca8",
+          "bytes": 11837,
+          "counts": {
+            "records": 1,
+            "rechecks": 3,
+            "corrections": 1,
+            "references": 0
+          },
+          "pass": true
+        },
+        {
+          "path": "research/culture/2026-12-23/0705-unified-r360-welcome-song-identity-bibliography-policy.json",
+          "expected_blob": "d445bb60eeab290189d7091ca7990c91c2462a0c",
+          "actual_blob": "d445bb60eeab290189d7091ca7990c91c2462a0c",
+          "sha256": "bf8f658fcd7bb74d588f44ed596a7eef8957ed3caa5af05f2cce8002ba3bfad8",
+          "bytes": 11448,
+          "counts": {
+            "records": 1,
+            "rechecks": 3,
+            "corrections": 2,
+            "references": 0
+          },
+          "pass": true
+        },
+        {
+          "path": "research/culture/2026-12-23/0803-unified-r361-love-song-catalogue-garment-group-cultural-boundary.json",
+          "expected_blob": "b06ea33d66a794243c90f8ddc98ff7002307909e",
+          "actual_blob": "b06ea33d66a794243c90f8ddc98ff7002307909e",
+          "sha256": "74fb3288ad428639a7a0f56260156b5c20f79596849897f6965c0ae95b7ed029",
+          "bytes": 11606,
+          "counts": {
+            "records": 1,
+            "rechecks": 2,
+            "corrections": 0,
+            "references": 0
+          },
+          "pass": true
+        },
+        {
+          "path": "research/culture/2026-12-23/0900-unified-r362-zhihben-access-predication-catalogue-recheck.json",
+          "expected_blob": "f4381615d994b490ab306e1d1a3c9656d501fb4b",
+          "actual_blob": "f4381615d994b490ab306e1d1a3c9656d501fb4b",
+          "sha256": "fbf521cd51ca4e6184595bc58f1b5b6ee7b22708dfaee5cae1d3da635c4235d9",
+          "bytes": 6864,
+          "counts": {
+            "records": 2,
+            "rechecks": 3,
+            "corrections": 1,
+            "references": 0
+          },
+          "pass": true
+        },
+        {
+          "path": "research/culture/2026-12-23/1003-unified-r363-calendar-source-rights-label-language-recheck.json",
+          "expected_blob": "a58fa1c3212dc54541136040281137658b644bc3",
+          "actual_blob": "a58fa1c3212dc54541136040281137658b644bc3",
+          "sha256": "3992c6d6a8e0be2f317461e2de972669d517a50f170143930a89135e8dad4623",
+          "bytes": 8888,
+          "counts": {
+            "records": 1,
+            "rechecks": 6,
+            "corrections": 2,
+            "references": 0
+          },
+          "pass": true
+        },
+        {
+          "path": "research/culture/2026-12-23/1105-unified-r364-rikavung-allomorphy-comparative-catalogue-guard.json",
+          "expected_blob": "494a39246306da77caf030ff56bc43c4737d0cdc",
+          "actual_blob": "494a39246306da77caf030ff56bc43c4737d0cdc",
+          "sha256": "8e3aecb8048971065197ffa12c1910331feb0ed6d157aaa5cce164f3b87816fd",
+          "bytes": 10052,
+          "counts": {
+            "records": 1,
+            "rechecks": 5,
+            "corrections": 0,
+            "references": 0
+          },
+          "pass": true
+        },
+        {
+          "path": "research/culture/2026-12-23/1159-unified-r365-calendar-layout-source-dependency.json",
+          "expected_blob": "e3ff1f8fc85719c1bcee5372b126f08fcfd51892",
+          "actual_blob": "e3ff1f8fc85719c1bcee5372b126f08fcfd51892",
+          "sha256": "641743a4bac90c67b4e67eae89aae5c1abed952fdc09a2581a7a1295a82c70b3",
+          "bytes": 11679,
+          "counts": {
+            "records": 1,
+            "rechecks": 3,
+            "corrections": 1,
+            "references": 0
+          },
+          "pass": true
+        },
+        {
+          "path": "research/culture/2026-12-23/1300-unified-r366-jianhe-manual-edition-catalogue-conflict.json",
+          "expected_blob": "428f980c7c1daf7f7665e4353943fec7563312a4",
+          "actual_blob": "428f980c7c1daf7f7665e4353943fec7563312a4",
+          "sha256": "4d5945f5fe28e7f86dfccc7bfd92e62c16715f2c9c713570ca3019784dc955ef",
+          "bytes": 12570,
+          "counts": {
+            "records": 2,
+            "rechecks": 4,
+            "corrections": 1,
+            "references": 0
+          },
+          "pass": true
+        },
+        {
+          "path": "research/culture/2026-12-23/1401-unified-r367-nanwang-adverbs-bamboo-lunchbox-source-identity.json",
+          "expected_blob": "916f43d7761c551dcd94f1cdd1ad6a2b0529007c",
+          "actual_blob": "916f43d7761c551dcd94f1cdd1ad6a2b0529007c",
+          "sha256": "bed28046a1eabeee00e9cbd7363f73681a0448b7f93b9795507279b0279d1d29",
+          "bytes": 10095,
+          "counts": {
+            "records": 2,
+            "rechecks": 1,
+            "corrections": 2,
+            "references": 0
+          },
+          "pass": true
+        },
+        {
+          "path": "research/culture/2026-12-23/1505-unified-r368-adverbial-verb-classification-identity-regression.json",
+          "expected_blob": "6a1b100e9213e533c106713a20abf5eab663cf9e",
+          "actual_blob": "6a1b100e9213e533c106713a20abf5eab663cf9e",
+          "sha256": "5be5d5805d552d7b3ffc5a43deacfd7820ac0d5c5ae3702df4b65a27ccb022e8",
+          "bytes": 11559,
+          "counts": {
+            "records": 0,
+            "rechecks": 3,
+            "corrections": 1,
+            "references": 0
+          },
+          "pass": true
+        }
+      ],
+      "blocked_paths": [
+        "research/culture/2026-12-23/1600-unified-r369-adverbial-verb-citation-provenance-basket-distinction.json",
+        "research/culture/2026-12-23/1700-unified-r370-nominal-modifiers-license-scope-loom-separation.json"
+      ],
+      "container_counts": {
+        "records": 12,
+        "rechecks": 33,
+        "corrections": 11,
+        "references": 0
+      },
+      "limitations": "前24以既有manifest收據核對，與本次R359–368路徑不重疊；非全庫實體去重。資源閘中止後未續用主機。"
+    },
+    "root_count": 278,
+    "root_pending": 278,
+    "source_count": 8,
+    "exchange_readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+    "culture_exchange_dirs": 4,
+    "open_issues": 18,
+    "p0_issue_11_comments": 0,
+    "resource": "研究主機逐次啟動檢查阻擋最後2檔，操作後超限；無連續中止驗證。真人音訊既有工作鎖持有，未抽樣或讀索引。",
+    "youtube": {
+      "selected": 2,
+      "known_reference_ids": 2,
+      "new_candidates": 0,
+      "api_verified": 0,
+      "playback_verified": 0
+    },
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  }
+}
