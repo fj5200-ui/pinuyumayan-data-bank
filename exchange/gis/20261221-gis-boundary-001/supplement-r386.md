@@ -1,0 +1,8 @@
+# R386｜歷史鄉鎮行政界重疊歸因
+2026-12-24 Asia/Taipei；既有 GIS-BOUNDARY-001 #16 增量補證，非 Muse 送審裁決。開工固定 commit afcf9a8aa5f27317b7af1680cd0a4eed5bbc9658、README blob 8b63053c146d948521f2e3994aedab3754ece727；前案 R385 已核讀，不重開 E04。
+
+Z1 V0.2 兩歷史 CRS84 GeoJSON 原檔 SHA256 2/2 相符（縣 25a1ef2fcd0c09f5dabe070fbd64490e0084cba8795c2724a9be335e2d6a183e；鄉 4ab5da8297a75c3e3fd2cb272642693a91f04299a739897dffc8d7ae029d5196）。沿用R385固定23°近似平面奇偶掃描線，擴充逐對及覆蓋重數歸因：16鄉鎮120組可能配對中23組正面積；兩重覆蓋0.621645800 km²、三重以上0（本算法），最大鹿野/延平0.080833655、關山/鹿野0.080066722、海端/延平0.056723543、東河/延平0.047646439、關山/池上0.045373345 km²；前五合計約49.97%。14/16鄉鎮有超出歷史縣界的正面積，鄉鎮分別加總0.677901352 km²、聯集0.677693376 km²（不可混用）。縣界內未覆蓋1.419358749 km²。重現R385三項聚合值，非獨立GEOS/PostGIS或正式界址驗收。不自動修補、合併或改變行政管轄。
+
+官方歷史公告2020-03-30 https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=184687&sms=11699 及附件 https://ws.moi.gov.tw/Download.ashx?n=Tlc3MTY1MzUucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9OTFNDL3VwbG9hZGZpbGUvTlc3MTY1MzUucGRm ：文字列太麻里、金峰兩鄉兩案109_0002、109_0003，共4臺東列；截圖工具失敗、原始PDF未取得，不能判定為當前圖層差異原因。7441/7442 目錄 OGDL1.0，原PRJ仍未取得；內政部FAQ Q1560確認行政界線成果可免費免申請依OGDL取得。五來源觀察，局部3新鍵、193鍵/225歷程，非451全庫。
+
+Z1開工23:51:36 IO Full avg10/60 0.05/0.04%，分析前後0/0%，Beta200、Production API Restarting(1)，GIS flock、20秒上限、低優先序、呼叫2769ms；未重型施工。R385父封存18/18，合成 GEOS 對照正常/-O 各9/9（含25固定隨機案例），SQLite備份15/15表、父11表逐列不變，當輪清冊16/16。原對話交付 ZIP SHA256 f57c3bf5257f21d3c47bdc225b5603d6b95d055162fba2fc690a63017342d3bf；本地 commit bb7358d26ec517fa72d1d8e31ae83f4e88cc675e；聚合轉錄收據 SHA256 7a451c9e184ab0afd1647151c73f4e96c391224327e35bfebde67cb099f5f958。無原始幾何或敏感點位附上。官方原始SHP/GML/PRJ與同檔GEOS/PostGIS/橢球複驗仍待補證；維持 review_required / not_cleared，無發布、訓練、正式採用，不以行政界取代傳統領域。回滾不採R386、保留R385。
