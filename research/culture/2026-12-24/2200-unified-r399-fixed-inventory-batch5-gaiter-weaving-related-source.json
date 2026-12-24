@@ -1,0 +1,352 @@
+{
+  "schema_version": "1.0",
+  "task": "unified-culture-research",
+  "research_date": "2026-12-24",
+  "batch_id": "R399",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "culture_review": "待族人審核",
+      "id": "R399-RECHECK-NMP-19930200032",
+      "related_id": "C-NMP-19930200032",
+      "category": "clothing",
+      "source_identifier": "19930200032",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MDM1MKM2",
+      "tribes": [],
+      "dialect": null,
+      "summary": "館方描述支持膝部和足踝固定帶、腰帶與褲片的結構；採集地未知，不推定部落或當代階級。未目視原圖。",
+      "text_license": "CC BY (version unknown)",
+      "media_license": "CC BY-NC (version unknown)",
+      "evidence_status": "original_html_marker_check_and_search_excerpt",
+      "http_status": 200,
+      "bytes": 26098,
+      "sha256": "fc049a23c1bedea7fea6e0640eb9d864d908b8222eca814be8793e10c08ebd3b"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "culture_review": "待族人審核",
+      "id": "R399-RECHECK-NTM-AT003114-001",
+      "category": "culture",
+      "source_identifier": "AT003114-001",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=M4M6MXM2",
+      "tribes": [],
+      "dialect": null,
+      "summary": "館方記錄木製打緯板及織布用途，描述中的南王用語不證明物件採集於南王；採集部落未明。既有R27固定檔精確識別碼命中。",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "original_html_marker_check_and_search_excerpt",
+      "http_status": 200,
+      "bytes": 30863,
+      "sha256": "88aa99244ca06467580cda0e08ca548aa80694d5a9f7a7de836c3f1f5e0d1fee",
+      "prior_blob": "7ab3758359673f653ec1d025db55c3cb81ad9a7e"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "culture_review": "待族人審核",
+      "id": "R399-RELATED-TDNEWS-94511",
+      "category": "rituals",
+      "source_identifier": "94511",
+      "source_url": "https://taitung.news/archives/94511",
+      "title": "南王部落年終除穢相關報導",
+      "institution": "台東電子報",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "published_date": "2026-12-24",
+      "summary": "同一南王少年祭社區祈福事件的關聯報導，轉述警方說法；不另計文化事件或獨立田野互證。搜尋未命中但全庫未完掃，僅候選關聯來源。",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "public_article_read",
+      "related_source": "https://video.udn.com/news/1334833"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "culture_review": "待族人審核",
+      "id": "R399-RECHECK-YT-sHmKVkdxDeo",
+      "category": "language",
+      "video_id": "sHmKVkdxDeo",
+      "canonical_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "source_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "title": "卑南族語教學 自我介紹篇",
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "published_date": "2021-09-07",
+      "tribes": [],
+      "dialect": "西群",
+      "dialect_evidence": "發布者標示，未獨立聽辨",
+      "summary": "既有影音中繼資料複驗，不重複新增。",
+      "prior_blob": "5950f55cf8c9ff31fa407279f3245fadfbea4c8f",
+      "source_rights_claim": "發布者聲明版權所有",
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "allowed_use": "公開來源索引候選；重製、改作、發布、訓練未核准"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "culture_review": "待族人審核",
+      "id": "R399-RECHECK-YT-MrHhHJluRRw",
+      "category": "language",
+      "video_id": "MrHhHJluRRw",
+      "canonical_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "source_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "title": "卑南族語(建和)發音示範",
+      "channel_name": "不賴唷族語",
+      "published_date": "2022-12-06",
+      "tribes": [],
+      "dialect": "建和",
+      "dialect_evidence": "發布者標示，未獨立聽辨",
+      "summary": "既有影音中繼資料複驗，不重複新增。",
+      "prior_blob": "03367f84e943348bf09397e3c6e62c74e6f82457",
+      "source_rights_claim": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "allowed_use": "公開來源索引候選；重製、改作、發布、訓練未核准"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "E05新送審尚未出現，遷移NO-GO",
+    "固定基準全庫去重未完成",
+    "館藏個別授權版本、文化權利及實穿未核",
+    "S3媒體鎖未釋放，未抽樣",
+    "PSI讀取分段檢查非連續超限中止驗收"
+  ],
+  "evidence": {
+    "fixed_inventory": {
+      "total": 519,
+      "truncated": false,
+      "previous_receipt_count": 47,
+      "previous_receipt": "184853cd793f99c5c66bba6afd344727b061d0e8",
+      "batch_pass": 12,
+      "cumulative_reported": 59,
+      "remaining": 460,
+      "counts": {
+        "records": 13,
+        "rechecks": 22,
+        "corrections": 6
+      },
+      "manifest": [
+        {
+          "path": "research/culture/2026-12-22/0906-unified-r337-inheritance-rights-dialect-metadata-conflict.json",
+          "blob_sha": "5d428be8e1f7df65d403b615062e3698d775a8cc",
+          "sha256": "56370b2198e2412e4898786f73a85ef6249ab55cbe58f90fc381ffdcce48633c",
+          "bytes": 5618,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 1,
+            "corrections": 0,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/1000-unified-r338-property-rights-source-boundary-education.json",
+          "blob_sha": "015155164370a7038f72bffa1130c869b92a12cb",
+          "sha256": "69603b200c103cb97edcf020e464bf5048f1937551c4457bfb75667ff872a198",
+          "bytes": 5714,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 2,
+            "rechecks": 1,
+            "corrections": 1,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/1101-unified-r339-land-rights-and-teaching-source-rechecks.json",
+          "blob_sha": "8827dc939635f9224daacf4b90b414c297368c28",
+          "sha256": "e8dfdd3bba4bc39d4060f648100f0d008e7d8674f213dd47daac7864fcdedc64",
+          "bytes": 7559,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 0,
+            "rechecks": 3,
+            "corrections": 1,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/1159-unified-r340-land-table-klokah-policy-referral.json",
+          "blob_sha": "2d823203b4efcd233a55ddd6979c52412bef1e37",
+          "sha256": "054460797afa392c36cfc0b59c8af6773232360ab1a3af8cdb9c9044d8803afc",
+          "bytes": 8144,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 3,
+            "corrections": 0,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/1300-unified-r341-paired-song-bibliography-comparative-abstract.json",
+          "blob_sha": "f95c67e155c268af17b4f657ed7b985cb07744f2",
+          "sha256": "7eacb686ae93a7f09c410af04b9d0bed9a6b687ae010ded389d184189c862fd7",
+          "bytes": 6118,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 1,
+            "corrections": 0,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/1307-unified-r342-catalog-search-scope-grammar-edition-provenance.json",
+          "blob_sha": "dc85413cabccd5a27c2f2c48ef0c64c5761e2ed6",
+          "sha256": "32613a756eb870762cad29048f7a11c4a77b879d18fc19246767e8686ae3df44",
+          "bytes": 8626,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 2,
+            "corrections": 2,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/1401-unified-r343-jianhe-referral-redirect-paired-asset-rights.json",
+          "blob_sha": "d12b9b282b044c5388e916621ff6edf63ec69081",
+          "sha256": "9f7bba8ecc050aa824a621383680e18b7584d63d5d1e1119299d73142e5e9d57",
+          "bytes": 8891,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 1,
+            "corrections": 2,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/1500-unified-r344-orthography-provenance-paired-catalog-access.json",
+          "blob_sha": "bd24102a24e24ad5b62ec31da163899b946ce2ae",
+          "sha256": "12d618e54bc021cfd4272d47823deb5cbe1a3eb913f778ac3881d24c83302d64",
+          "bytes": 8078,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 0,
+            "rechecks": 3,
+            "corrections": null,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/1603-unified-r345-gaiter-structure-song-project-provenance.json",
+          "blob_sha": "309feacfc0920ee05bc1f15d111ba71760546a09",
+          "sha256": "0c3e1d5f8166338388ba45f1e06f27debfeece9b7edde0721b8cfaeb3adc9f45",
+          "bytes": 8594,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 2,
+            "rechecks": 1,
+            "corrections": 0,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/1705-unified-r346-paired-gaiter-calendar-visual-source-identity.json",
+          "blob_sha": "529ecf532d033cc22a94343abf9314b98282cc22",
+          "sha256": "7b018e7eed774bf7c4b56610ad8800326aba6a162e3e1347ec52658906c4a118",
+          "bytes": 7707,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 2,
+            "corrections": null,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/1800-unified-r347-ancestral-house-editions-kasavakan-statistical-recheck.json",
+          "blob_sha": "9dcc55081c3f0cfcc64cf69978c9be507295d048",
+          "sha256": "536d5f8758a77ad235a827a5fb9cb1f097f90a731f5fa153f7d8c136ab1bdb0d",
+          "bytes": 9935,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 3,
+            "rechecks": 1,
+            "corrections": null,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/1858-unified-r348-kasavakan-dataset-rights-museum-image-policy.json",
+          "blob_sha": "a03a3e855862f76a05fd7a43d1617db209291312",
+          "sha256": "b9eb418dc050f31205270622b5d70d5378d5c46ba9c261a9d206a8c407dd6d3e",
+          "bytes": 8103,
+          "git_blob_match": true,
+          "json_parse": true,
+          "counts": {
+            "records": 0,
+            "rechecks": 3,
+            "corrections": null,
+            "references": null
+          }
+        }
+      ]
+    },
+    "root": {
+      "count": 278,
+      "review_required": 278,
+      "not_cleared": 278,
+      "both_license_null": 173
+    },
+    "exchange": {
+      "readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+      "p0_issue": 11,
+      "p0_comments": 0,
+      "culture_directories": 4
+    },
+    "resource": {
+      "z1_initial_psi_some_avg10": 0,
+      "z1_after_psi_some_avg10": 0,
+      "s3_initial_psi_some_avg10": 0,
+      "s3_initial_psi_some_avg300": 0.12,
+      "s3_media_lock_held": true,
+      "s3_samples": 0
+    },
+    "limitations": "本次直接驗12檔；前47檔採R398收據，未重驗全部。缺少或非陣列容器保留null。未改根索引或正式研究庫。"
+  }
+}
