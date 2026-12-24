@@ -1,0 +1,373 @@
+{
+  "schema_version": "1.0",
+  "task": "unified_culture_research",
+  "research_date": "2026-12-24",
+  "batch_id": "R398",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-24",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-riTplPA3TOs-R398-recheck",
+      "related_id": "YT-riTplPA3TOs",
+      "video_id": "riTplPA3TOs",
+      "category": "language",
+      "record_type": "video_rights_recheck",
+      "canonical_url": "https://www.youtube.com/watch?v=riTplPA3TOs",
+      "source_url": "https://www.youtube.com/watch?v=riTplPA3TOs",
+      "title": "知本卑南語我的朋友（284集，原型版）",
+      "institution": "族語教材語法自學分享",
+      "channel_name": "族語教材語法自學分享",
+      "channel_url": "https://www.youtube.com/@%E6%97%8F%E8%AA%9E7-9%E9%9A%8E%E6%95%99%E6%9D%90%E8%87%AA%E5%AD%B8%E5%88%86%E4%BA%AB",
+      "channel_id": null,
+      "published_at": "2026-05-18",
+      "duration": null,
+      "declared_dialect": "知本",
+      "discovery_keywords": [
+        "知本卑南語",
+        "我的朋友",
+        "教學"
+      ],
+      "metadata_access": true,
+      "metadata_method": "public search index and oEmbed HTTP 200",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "summary": "第三方教學解說列為來源候選，不能替代原教材與學術文獻。不同影片ID保留；同系列及教材版本關聯待核。",
+      "allowed_use": "public_source_index_only",
+      "notes": "R86 reference inventory already lists exact video ID; 284 also in R369. No new video entity; no platform license or full source verification."
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-24",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "YT-GHPoJmOG8qY-R398-recheck",
+      "related_id": "YT-GHPoJmOG8qY",
+      "video_id": "GHPoJmOG8qY",
+      "category": "language",
+      "record_type": "video_rights_recheck",
+      "canonical_url": "https://www.youtube.com/watch?v=GHPoJmOG8qY",
+      "source_url": "https://www.youtube.com/watch?v=GHPoJmOG8qY",
+      "title": "知本卑南語我的朋友（294集，標題稱青年版；描述首句稱原型版）",
+      "institution": "族語教材語法自學分享",
+      "channel_name": "族語教材語法自學分享",
+      "channel_url": "https://www.youtube.com/@%E6%97%8F%E8%AA%9E7-9%E9%9A%8E%E6%95%99%E6%9D%90%E8%87%AA%E5%AD%B8%E5%88%86%E4%BA%AB",
+      "channel_id": null,
+      "published_at": "2026-05-29",
+      "duration": null,
+      "declared_dialect": "知本",
+      "discovery_keywords": [
+        "知本卑南語",
+        "我的朋友",
+        "教學"
+      ],
+      "metadata_access": true,
+      "metadata_method": "public search index and oEmbed HTTP 200",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "summary": "第三方教學解說列為來源候選，不能替代原教材與學術文獻。不同影片ID保留；同系列及教材版本關聯待核。",
+      "allowed_use": "public_source_index_only",
+      "notes": "R86 reference inventory already lists exact video ID; 284 also in R369. No new video entity; no platform license or full source verification."
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-24",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "R398-festival-press-origin",
+      "related_id": "R-CAND-YAM-20261224470410",
+      "category": "rituals",
+      "record_type": "source_provenance_recheck",
+      "institution": "臺東縣政府（中央社訊息平台搜尋索引列名）",
+      "source_url": "https://www.cna.com.tw/Postwrite/chinese?page=1",
+      "alternate_url": "https://nb.aotter.net/post/6b2cf593f024e373eb0c2d15",
+      "title": "歲末祭儀訪客安全宣導來源關聯",
+      "evidence_status": "search_index_and_republished_text_only",
+      "summary": "中央社訊息平台搜尋索引列臺東縣政府2026-12-24 18:28:04投稿；轉載正文與R397媒體報導同一宣導來源鏈。直接開啟索引回傳前一日頁面，尚未取得縣府原始公告或中央社個別稿件，不當作獨立互證。",
+      "license_status": "pending"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-24",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "id": "R398-bib-artwork-source-layers",
+      "category": "clothing",
+      "record_type": "source_provenance_recheck",
+      "title": "胸兜歷史實物與畫作的證據層級",
+      "institution": "順益台灣原住民博物館／國立臺灣史前文化博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=883",
+      "alternate_url": "https://collections.culture.tw/Object?RNO=MTk5MzA2MDAwMDQ%3D&SYSUID=16",
+      "source_identifiers": [
+        "M103400",
+        "19930600004"
+      ],
+      "evidence_status": "public_catalog_search_index_only",
+      "summary": "賓朗村歷史胸兜與1993年卑南族少女畫作須分開。館方詮釋指出歷史穿戴與當代樣式可能變化，不以藝術作品或單件館藏推翻當代部落穿法；畫作不等同實穿照片。",
+      "license_status": "pending",
+      "notes": "畫作館藏描述CC BY及影像CC BY-NC標示，版本未核；順益個別授權未核。兩來源本輪原頁開啟失敗，未目視原圖。"
+    }
+  ],
+  "corrections": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-24",
+      "id": "R398-round-not-file-key",
+      "summary": "R357同一輪次有兩個獨立路徑及不同blob，首輪以輪次定位得2個候選而中止；第二次按完整路徑逐檔核對兩者皆通過。輪次不作檔案唯一鍵，不自動合併補件。"
+    }
+  ],
+  "open_questions": [
+    "P0 E05 尚未收到修訂送件，維持遷移NO-GO。",
+    "固定版本餘472檔未驗；跨容器、跨批及語義去重仍待完成。",
+    "兩支影片的個別平台授權、語別人工核定、教材版本及第三方權利待查。",
+    "縣府原始公告與中央社個別稿件待取得。",
+    "館藏原始圖像及精確授權版本待核。"
+  ],
+  "evidence": {
+    "fixed_tree": {
+      "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+      "total": 519,
+      "truncated": false,
+      "prior_receipt_files": 34,
+      "direct_files": 13,
+      "cumulative": 47,
+      "remaining": 472,
+      "prior_receipt_commits": [
+        "077af6c2e38714e12f25c05b3100df0661b5229d",
+        "3a8c9cdfde0074709b4ab6495a102b03d7692288",
+        "4a42caf4b338d9a24599703d858d75ac35ad1d3b"
+      ],
+      "manifest": [
+        {
+          "path": "research/culture/2026-12-22/2003-unified-r349-paired-gaiter-image-identity-phonology-award-weaving-source.json",
+          "git_blob_sha_expected": "89fdaf8d25b0a5ffc45830956633079477a6b088",
+          "git_blob_sha_actual": "89fdaf8d25b0a5ffc45830956633079477a6b088",
+          "sha256": "b172b8c8c572f274bf5085ad0191f9a0ce0e527af09960ac444601bc8d793cc0",
+          "bytes": 10760,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 3,
+            "corrections": null,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/2106-unified-r350-paired-gaiter-image-recheck-weaving-bibliographic-variants.json",
+          "git_blob_sha_expected": "547e9774f09c5f905c0d97e359b887de2c058b51",
+          "git_blob_sha_actual": "547e9774f09c5f905c0d97e359b887de2c058b51",
+          "sha256": "5d07fd02cdf4c17f705647e374c35d736b04e1cad020c328fb268bf961a43cb3",
+          "bytes": 10054,
+          "json_parse": true,
+          "counts": {
+            "records": 0,
+            "rechecks": 2,
+            "corrections": 1,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/2203-unified-r351-bibliographic-internal-conflict-language-contact-program.json",
+          "git_blob_sha_expected": "c2cf33ec4f8242eaa5f822752ad0052cbfc978cf",
+          "git_blob_sha_actual": "c2cf33ec4f8242eaa5f822752ad0052cbfc978cf",
+          "sha256": "5d203ccad30db5155b635a3efc8596cd7ede2be7e7869afbc4bc762960950e7b",
+          "bytes": 8927,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 2,
+            "corrections": 1,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-22/2305-unified-r352-contact-presentation-weaving-book-provenance.json",
+          "git_blob_sha_expected": "d68eb19595fc7ae65a8559db8a6d794cfd93a32a",
+          "git_blob_sha_actual": "d68eb19595fc7ae65a8559db8a6d794cfd93a32a",
+          "sha256": "ddb2ff9f44a068c78543d75aa71252f3220a259c979a9ebafe13f2e1fee6a83b",
+          "bytes": 8801,
+          "json_parse": true,
+          "counts": {
+            "records": 2,
+            "rechecks": 1,
+            "corrections": null,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-23/0002-unified-r353-comparative-thesis-pattern-method-animation-provenance.json",
+          "git_blob_sha_expected": "eb214f062bd37a6f7164d6ef14aed80e4aa1dd63",
+          "git_blob_sha_actual": "eb214f062bd37a6f7164d6ef14aed80e4aa1dd63",
+          "sha256": "200a96fce2849627f68a8401418819b55eefcc854566ad39d60e3392063cf7bf",
+          "bytes": 13874,
+          "json_parse": true,
+          "counts": {
+            "records": 5,
+            "rechecks": 1,
+            "corrections": 0,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-23/0102-unified-r354-page-image-extraction-source-dependency.json",
+          "git_blob_sha_expected": "29d3c6d838f9eb889772afe2a61d875b29967c2c",
+          "git_blob_sha_actual": "29d3c6d838f9eb889772afe2a61d875b29967c2c",
+          "sha256": "d1d2c294363fde64851eb7f3c79e4b26db666fa449cfd4c51b44c79d7938873e",
+          "bytes": 8789,
+          "json_parse": true,
+          "counts": {
+            "records": 0,
+            "rechecks": 3,
+            "corrections": 1,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-23/0159-unified-r355-chulu-house-tuchida-archive-provenance.json",
+          "git_blob_sha_expected": "0b7028f2c510a9f0fcc1242be998a6098fdfcae3",
+          "git_blob_sha_actual": "0b7028f2c510a9f0fcc1242be998a6098fdfcae3",
+          "sha256": "267ac272000766b362abcb9d8e90fd770e7c42d605dd358374b5465ba1b53cc5",
+          "bytes": 11143,
+          "json_parse": true,
+          "counts": {
+            "records": 2,
+            "rechecks": 2,
+            "corrections": null,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-23/0303-unified-r356-tuchida-contents-donation-scope-chulu-lecture.json",
+          "git_blob_sha_expected": "ddbb360880027184e41c15e814596f712616c116",
+          "git_blob_sha_actual": "ddbb360880027184e41c15e814596f712616c116",
+          "sha256": "8e5c020f683eb9b501c9c1c5a61df907f0e33b3b009c6e95385b067a0a262ea8",
+          "bytes": 10514,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 2,
+            "corrections": 2,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-23/0405-unified-r357-tuchida-nine-language-scope-house-bibliography.json",
+          "git_blob_sha_expected": "092cb7ab9c9bde8d567010f3fddd1eb193fb15eb",
+          "git_blob_sha_actual": "092cb7ab9c9bde8d567010f3fddd1eb193fb15eb",
+          "sha256": "85618b708654d7d3359d6c9704c0682006004d069fec38b766567736f489f9c5",
+          "bytes": 11826,
+          "json_parse": true,
+          "counts": {
+            "records": 0,
+            "rechecks": 3,
+            "corrections": 1,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-23/0408-r357-supplement-nanwang-youth-ceremony-video-candidate.json",
+          "git_blob_sha_expected": "f2957e45c94b1428e34f7db8ad9fdf908b0f8cba",
+          "git_blob_sha_actual": "f2957e45c94b1428e34f7db8ad9fdf908b0f8cba",
+          "sha256": "4f65a798c1f35160d596a2ad1ac85de32294179957a970e566bfc3fb6f8bbfa9",
+          "bytes": 3099,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": null,
+            "corrections": 0,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-23/0502-unified-r358-tsuchida-recording-inventory-calendar-recheck.json",
+          "git_blob_sha_expected": "391b260f2c8fcf6115d24c6dc960eb08348b5e73",
+          "git_blob_sha_actual": "391b260f2c8fcf6115d24c6dc960eb08348b5e73",
+          "sha256": "7d3e7bf745140049793fe7eb0ce1bba9674c191e844aada6491f0f4aff183185",
+          "bytes": 11366,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 2,
+            "corrections": 1,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-23/1600-unified-r369-adverbial-verb-citation-provenance-basket-distinction.json",
+          "git_blob_sha_expected": "8ec30a9c586865ed3e5f69db5aad4b64fc92a5b6",
+          "git_blob_sha_actual": "8ec30a9c586865ed3e5f69db5aad4b64fc92a5b6",
+          "sha256": "487acf4c1ed98db941db4e2d9f631464635a5133763e14a38f9ac23825c14255",
+          "bytes": 11589,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 2,
+            "corrections": 0,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-23/1700-unified-r370-nominal-modifiers-license-scope-loom-separation.json",
+          "git_blob_sha_expected": "060dd1db54ce375cd55c33dc1e86ad373f1b9153",
+          "git_blob_sha_actual": "060dd1db54ce375cd55c33dc1e86ad373f1b9153",
+          "sha256": "020aaf61b82011886c1284bc4249bc3a7bc7045c222f0095b1f4aa0e7a68a99a",
+          "bytes": 11334,
+          "json_parse": true,
+          "counts": {
+            "records": 1,
+            "rechecks": 2,
+            "corrections": 0,
+            "references": null
+          }
+        }
+      ],
+      "container_counts": {
+        "records": 16,
+        "rechecks": 25,
+        "corrections": 7,
+        "references": 0
+      },
+      "absent_or_non_array_count_is_null": true,
+      "round_collision": "R357 two paths; both verified; R369/R370 recovered"
+    },
+    "root_count": 278,
+    "source_count": 8,
+    "root_pending": 278,
+    "root_modified": false,
+    "new_youtube_candidates": 0,
+    "duplicate_youtube": 2,
+    "metadata_success": 2,
+    "playback_verified": 0,
+    "real_audio_samples": 0,
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "source_checked_on": "2026-12-24"
+  }
+}
