@@ -1,0 +1,477 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE-ID-001 seventh fixed inventory batch and public evidence rechecks",
+  "research_date": "2026-12-25",
+  "batch_id": "R401",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-25",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "id": "R-CAND-TAITUNG-151302",
+      "category": "rituals",
+      "title": "南王少年祭年終除穢之政府新聞來源候選",
+      "institution": "臺東縣政府（轉載頁所列來源）",
+      "source_identifier": "151302",
+      "source_url": "https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=151302",
+      "record_type": "related_source_candidate",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "period": "2026-12",
+      "context": "同一既有事件關聯來源，非新事件",
+      "summary": "好視新聞網2026-12-24搜尋快照列臺東分局發稿及縣府個別網址。縣府原頁與轉載頁直接開啟均未成功；待原頁核對，不計獨立田野互證。",
+      "related_source": "https://newsday.tw/news/636592",
+      "evidence_status": "search_snapshot_only",
+      "text_license": null,
+      "media_license": null,
+      "notes": "精確151302 GitHub搜尋無命中；不證明全庫唯一，不保存新聞照片或人員聯絡資訊。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-25",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "category": "clothing",
+      "source_identifier": "M104700",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=889",
+      "institution": "順益台灣原住民博物館",
+      "title": "織布",
+      "record_type": "existing_recheck",
+      "tribes": [],
+      "dialect": null,
+      "summary": "本輪館方頁面文字實讀；1980製作、1995收藏、120×28 cm未完成織片。館方南王語標示temenun，不等於製作者語別或採集部落；男長衣用途為館方推論。圖紋意涵有不同說法，不可跨服飾統一。R315已有此件，無新實體。",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "source_page_text_read",
+      "related_research": "R315",
+      "visual_observed": false
+    },
+    {
+      "source_checked_on": "2026-12-25",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "category": "clothing",
+      "source_identifier": "107000024838",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000024838&indexCode=MOCCOLLECTIONS",
+      "title": "卑南族女子護腿布",
+      "institution": "國家文化記憶庫／國史館臺灣文獻館",
+      "record_type": "existing_rights_recheck",
+      "tribes": [],
+      "dialect": null,
+      "summary": "搜尋快照分列文字CC BY 3.0 TW+及數位物件CC BY-NC 3.0 TW+，原頁直接開啟失敗。與R336一致，非新清權；另實讀官方3.0 TW兩種授權頁，不將後續版本條款當已核資產版本。",
+      "text_license": "CC BY 3.0 TW +（搜尋快照）",
+      "media_license": "CC BY-NC 3.0 TW +（搜尋快照）",
+      "license_uri_text": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "license_uri_media": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_status": "search_snapshot_only",
+      "related_research": "R336",
+      "visual_observed": false
+    },
+    {
+      "source_checked_on": "2026-12-25",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "category": "language",
+      "record_type": "youtube_recheck",
+      "source_identifier": "OCdenIE3ssU",
+      "video_id": "OCdenIE3ssU",
+      "canonical_url": "https://www.youtube.com/watch?v=OCdenIE3ssU",
+      "source_url": "https://www.youtube.com/watch?v=OCdenIE3ssU",
+      "title": "建和卑南語｜Palakuwan巴拉冠文化｜EP26",
+      "institution": "原視 TITV+",
+      "channel_name": "原視 TITV+",
+      "channel_id": null,
+      "channel_url": null,
+      "published_on": "2023-09-29",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "族語教學"
+      ],
+      "tribes": [],
+      "dialect": null,
+      "dialect_source_claim": "建和",
+      "summary": "節目以建和語標示介紹男子會所；節目說明不可當各部落資格與禁忌通則。",
+      "related_research": "R217",
+      "metadata_access": null,
+      "search_snapshot_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "platform_license": null,
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "search_snapshot_only",
+      "timestamp_verified": false
+    },
+    {
+      "source_checked_on": "2026-12-25",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "category": "language",
+      "record_type": "youtube_recheck",
+      "source_identifier": "MrHhHJluRRw",
+      "video_id": "MrHhHJluRRw",
+      "canonical_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "source_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "title": "卑南族語(建和)發音示範",
+      "institution": "不賴唷族語",
+      "channel_name": "不賴唷族語",
+      "channel_id": null,
+      "channel_url": null,
+      "published_on": "2022-12-06",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "族語教學"
+      ],
+      "tribes": [],
+      "dialect": null,
+      "dialect_source_claim": "建和",
+      "summary": "發布者描述教育資源中心發起的初階發音教學；未聽辨。",
+      "related_research": "R57",
+      "metadata_access": null,
+      "search_snapshot_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "platform_license": null,
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "search_snapshot_only",
+      "timestamp_verified": false
+    }
+  ],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-25",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "summary": "本輪逐檔以GitHub連接器base64取得固定commit原始位元組，不依賴Z1；兩種雜湊實作以abc向量自測通過。第七批另統計全部頂層陣列，發現rights_review、rights_recheck及supplements；不把陣列列數當文化實體。未遞迴掃描所有巢狀容器。"
+    }
+  ],
+  "open_questions": [
+    "P0 E05無新送審，需實際ACL與完整限制集合反例及遷移閘收據。",
+    "政府151302原頁尚未取得。",
+    "個別文化與著作權及四語別音文核定待查。"
+  ],
+  "evidence": {
+    "fixed_inventory": {
+      "tree_total": 519,
+      "truncated": false,
+      "prior_receipts_rechecked": 6,
+      "prior_unique_paths": 71,
+      "overlap_with_new": 0,
+      "verified_this_run": 12,
+      "cumulative": 83,
+      "remaining": 436,
+      "hash_selftest": "SHA-1/SHA-256 abc PASS",
+      "manifest": [
+        {
+          "path": "research/culture/2026-12-21/0859-unified-r313-volume4-index-garland-license.json",
+          "bytes": 22188,
+          "git_blob_sha": "79d344140594c1e02b9dc713c32d18131223019c",
+          "sha256": "c65e7ad16a726aa41e4e6d2b3ff3ac09789b9f1bb6577679cb3e556ad3d58ce9",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 11,
+            "corrections": 2,
+            "rights_recheck": 2,
+            "open_questions": 2
+          },
+          "counts": {
+            "records": 11,
+            "rechecks": null,
+            "corrections": 2,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-21/1000-unified-r314-volume3-language-weaving-bibliography.json",
+          "bytes": 15132,
+          "git_blob_sha": "8169813c50fff45328e583458ba991e053ee4094",
+          "sha256": "de5647109256b00b3347e797a4cf92ac763eef2dbb79cbef95ec4a755e1a976a",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 7,
+            "corrections": 3,
+            "open_questions": 2
+          },
+          "counts": {
+            "records": 7,
+            "rechecks": null,
+            "corrections": 3,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-21/1104-unified-r315-volume3-literacy-weaving-rights.json",
+          "bytes": 19562,
+          "git_blob_sha": "2dd2558734b12680a3768c90df64e6bcf252f8d5",
+          "sha256": "4a5889857e1fd6abb56c402e027ec9dc522dfefcbd7912a8d71710da0d88cab9",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 10,
+            "corrections": 1,
+            "supplements": 2,
+            "open_questions": 2
+          },
+          "counts": {
+            "records": 10,
+            "rechecks": null,
+            "corrections": 1,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-21/1203-unified-r316-volume2-orthography-education.json",
+          "bytes": 11090,
+          "git_blob_sha": "c4458c5e11c3b74218c6ba54fba8ffa61d03fe96",
+          "sha256": "30009be23438517097dfa13a0e6b595a471547475795c161e95e2e3d336c7d1f",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 5,
+            "corrections": 3,
+            "open_questions": 2
+          },
+          "counts": {
+            "records": 5,
+            "rechecks": null,
+            "corrections": 3,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-21/1301-unified-r317-volume2-education-apron-evidence.json",
+          "bytes": 14954,
+          "git_blob_sha": "9f5e88b97bdab9fe94040bc9e23726e78c503b93",
+          "sha256": "9e747a88587afd1b6defb14397f9ae954dd446951a17fbd09900dfe62805b423",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 7,
+            "corrections": 5,
+            "open_questions": 2
+          },
+          "counts": {
+            "records": 7,
+            "rechecks": null,
+            "corrections": 5,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-21/1406-unified-r318-volume2-coverage-western-historical-textbook.json",
+          "bytes": 14530,
+          "git_blob_sha": "fc09f9bcd9d9a530e01df3c8fe26f2e46c1fd062",
+          "sha256": "812c3a72512c5bde3a2cf9a5b7f367b5ccc7f92a406f787ddf4eb9b396cf6289",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 8,
+            "corrections": 4,
+            "open_questions": 3
+          },
+          "counts": {
+            "records": 8,
+            "rechecks": null,
+            "corrections": 4,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-21/1506-unified-r319-volume1-bibliography-conference-provenance.json",
+          "bytes": 12677,
+          "git_blob_sha": "7434676c4e3beff76fd8eb4c21913d2b98996796",
+          "sha256": "dd878b37a7c92710f97651f5193bd339252209add59c086f2d90cd08de048a14",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 6,
+            "corrections": 1,
+            "supplements": 3,
+            "open_questions": 3
+          },
+          "counts": {
+            "records": 6,
+            "rechecks": null,
+            "corrections": 1,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-21/1559-unified-r320-volume1-completion-song-provenance.json",
+          "bytes": 14410,
+          "git_blob_sha": "431eb0eac47b0250daaf12fdfa5777f8943c18b7",
+          "sha256": "edb265d2b9c53847553889f973d5d7416915a621c6315ebc98b0c7de779e01d1",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 8,
+            "corrections": 1,
+            "supplements": 3,
+            "open_questions": 3
+          },
+          "counts": {
+            "records": 8,
+            "rechecks": null,
+            "corrections": 1,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-21/1703-unified-r321-kinship-primary-source-person-marker-functions.json",
+          "bytes": 8731,
+          "git_blob_sha": "e2f8d148ab47656bd1883241a0fd3cf281c8057b",
+          "sha256": "2398ebfe791d7906fd941e042d369fd188d1f44b58b22c837703c463012a0c9d",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 1,
+            "corrections": 2,
+            "rights_recheck": 2,
+            "open_questions": 3
+          },
+          "counts": {
+            "records": 1,
+            "rechecks": null,
+            "corrections": 2,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-21/1806-unified-r322-nanwang-possession-joint-festival-provenance.json",
+          "bytes": 7154,
+          "git_blob_sha": "2fdd8201ff3758be167bdd51c26c5e4158c0692b",
+          "sha256": "c95095b4a76e4da43e9ff6665567196cd56969bb6e03d26b55ee948a5e3d7a3d",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 1,
+            "corrections": 2,
+            "rights_recheck": 2,
+            "open_questions": 3
+          },
+          "counts": {
+            "records": 1,
+            "rechecks": null,
+            "corrections": 2,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-21/1859-unified-r323-tamalakaw-possession-joint-festival-source-rights.json",
+          "bytes": 7489,
+          "git_blob_sha": "3e45a76588aaba03b2f3e312f6494b54f77042c3",
+          "sha256": "786e3907aea701ddcc650930d1e67c605ecb1de48cecb224f3ca16c5e067a835",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 2,
+            "corrections": 1,
+            "rights_review": 1,
+            "open_questions": 4
+          },
+          "counts": {
+            "records": 2,
+            "rechecks": null,
+            "corrections": 1,
+            "references": null
+          }
+        },
+        {
+          "path": "research/culture/2026-12-21/2000-unified-r324-pronominal-bibliography-clothing-rights-media-recheck.json",
+          "bytes": 8723,
+          "git_blob_sha": "2b147edb6f3c8b46cda037acf239c8ce73cfa76e",
+          "sha256": "f127f1bd07736c283665a2c6455ecc3a938f71785cb0bc0318382b81f2d7f62b",
+          "git_blob_match": true,
+          "json_parse": true,
+          "top_level_array_counts": {
+            "records": 2,
+            "corrections": 3,
+            "open_questions": 3
+          },
+          "counts": {
+            "records": 2,
+            "rechecks": null,
+            "corrections": 3,
+            "references": null
+          }
+        }
+      ],
+      "top_level_array_counts": {
+        "records": 68,
+        "corrections": 28,
+        "rights_recheck": 6,
+        "open_questions": 32,
+        "supplements": 8,
+        "rights_review": 1
+      }
+    },
+    "root": {
+      "count": 278,
+      "counts": {
+        "history": 82,
+        "rituals": 42,
+        "clothing": 100,
+        "songs": 54
+      },
+      "sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+      "modified": false
+    },
+    "exchange": {
+      "readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+      "open_issue_count": 18,
+      "p0_issue_11_comments": 0,
+      "culture_dirs": 4,
+      "prior_verdicts_read": 4
+    },
+    "resource": {
+      "z1_research_io_skipped": true,
+      "s3_audio_skipped": true,
+      "reason": "Z1保守五分鐘啟動門檻未通過；S3媒體工作鎖持有。改GitHub與公開網頁，不改主機。"
+    },
+    "youtube": {
+      "selected": 2,
+      "existing_exact": 2,
+      "new_candidates": 0,
+      "search_snapshot": 2,
+      "api_status_checked": 0,
+      "playback_verified": 0
+    },
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared"
+  }
+}
