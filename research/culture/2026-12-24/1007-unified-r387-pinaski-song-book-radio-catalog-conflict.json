@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PVC / CULTURE-YT",
+  "research_date": "2026-12-24",
+  "batch_id": "R387",
+  "base_commit": "8fa0c9b0346be17f8c9bc0eb7f64f24eb33b8f45",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "id": "S-BIB-CAND-ISBN-9786267318485",
+      "category": "songs",
+      "title": "將歌聲種回部落：卑南族畢那斯基的古典重建",
+      "institution": "臺東縣政府",
+      "source_url": "https://isbn.ncl.edu.tw/NEW_ISBNNet/main_DisplayRecord_Popup.php?KeepThis=true&Pact=view&Pkey=1140908%2A0093&TB_iframe=true&height=400&width=780",
+      "source_identifier": "ISBN:9786267318485",
+      "record_type": "bibliography_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "period": "2025-09",
+      "summary": "國圖ISBN原頁記載第一版、240頁、平裝附光碟、已送存，作者孫大川；國家網路書店同ISBN及GPN 1011401005，編著譯者欄另列李吉崇。保存欄位差異，待版權頁釐清角色，不以零售日期另建版本。僅書目，不計曲數、不推定與2025古謠計畫為同一成果。",
+      "evidence_status": "Z1_public_HTML_HTTP200_NCL_31483_bytes_GOVBOOKS_30229_bytes; ISBN_and_title_search_no_hit; root_no_hit",
+      "notes": "未取得書籍或光碟；書籍、錄音、曲目、傳統文化及訓練權分立；全庫去重未完成。",
+      "related_sources": [
+        "https://www.govbooks.com.tw/books/149275"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "id": "S-CAND-NER-26031721385621702",
+      "category": "songs",
+      "title": "將歌聲種回部落",
+      "institution": "國立教育廣播電台",
+      "source_url": "https://www.ner.gov.tw/Program/Episode/26031721385621702/",
+      "source_identifier": "NER:26031721385621702",
+      "record_type": "radio_program_index_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "period": "2026-03-20",
+      "summary": "原始節目頁確認播出日期及孫大川訪談，節目介紹討論前述書籍及古謠整理與部落傳承；屬書籍衍生訪談來源，不計為獨立歌謠或完整原音。",
+      "evidence_status": "Z1_public_HTML_HTTP200_80344_bytes; exact_ID_and_title_search_no_hit; root_no_hit",
+      "notes": "未播放或取得音訊；節目頁可見不代表再發布授權。",
+      "related_sources": [
+        "https://www.govbooks.com.tw/books/149275"
+      ]
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": "僅限公開瀏覽（頁面標示；個別圖檔待查）",
+      "license_status": "restricted",
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "related_id": "PVC-NTM-AT001670-CONFLICT",
+      "category": "clothing",
+      "title": "男子後敞褲族群欄位衝突複驗",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDE2NzA&SYSUID=13",
+      "source_identifier": "AT001670",
+      "record_type": "catalog_conflict_recheck",
+      "tribes": [],
+      "summary": "R36已隔離，本輪直接取得HTML，族群欄排灣族而描述指呂家社及卑南族知本群；保留矛盾，不推定現代部落或語別。館載83×30cm，不用於服飾規格或圖騰定稿。",
+      "evidence_status": "Z1_HTTP200_69401_bytes; R36_read_blob_e7dfab6a33fd6f14c8c9bc6fc1364178ee963bd0; no_visual_observation"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "related_id": "H-TTCULT-LOOM-LhDBdx76SV0",
+      "category": "history",
+      "title": "臺東縣文化資產—卑南族傳統織布技藝",
+      "institution": "東縣文化處文資科（發布帳號）",
+      "source_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "source_identifier": "YouTube:LhDBdx76SV0",
+      "record_type": "video_metadata_recheck",
+      "tribes": [
+        "下賓朗"
+      ],
+      "video_id": "LhDBdx76SV0",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "channel_id": null,
+      "channel_name": "東縣文化處文資科",
+      "channel_url": "https://www.youtube.com/@%E6%9D%B1%E7%B8%A3%E6%96%87%E5%8C%96%E8%99%95%E6%96%87%E8%B3%87%E7%A7%91",
+      "published_date": "2025-12-17",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "織布",
+        "tenun"
+      ],
+      "playlist": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "summary": "根索引已存在；Z1既有工具10:06:13 HTTP200，發布描述說明織機改良與組織圖傳習。不是實際觀察，政府製作不推定CC。",
+      "evidence_status": "Z1_oEmbed_HTTP200; root_ID_confirmed"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "related_id": "YT-kEYCIZqPke0",
+      "category": "history",
+      "title": "原視Mahalinga好好講傳統織布精華版",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "source_identifier": "YouTube:kEYCIZqPke0",
+      "record_type": "video_index_recheck",
+      "tribes": [
+        "下賓朗"
+      ],
+      "video_id": "kEYCIZqPke0",
+      "canonical_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": null,
+      "published_date": "2026-01-08",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "織布",
+        "tenun"
+      ],
+      "playlist": null,
+      "metadata_access": false,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "summary": "既有搜尋命中R60等，原視公開索引標示為第88集精華；登錄公告2025-09-10與10月授證分開，不以發布說明取代行政日期。",
+      "evidence_status": "public_search_index_and_repository_code_search; no_direct_metadata_call",
+      "related_sources": [
+        "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/",
+        "https://news.ipcf.org.tw/185069"
+      ]
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "書籍版權頁及附光碟權利未核；李吉崇貢獻角色待原件。",
+    "2026下賓朗古謠傳習報導稱整理40首及預計次年有聲專輯；原始發布頁與絕對日期未核，不當已出版或已取得曲目。",
+    "AT001670需館方釐清；不得自動以描述覆寫族群欄。",
+    "CULTURE-004-E05及CULTURE-ID-001未見新送審件，遷移NO-GO。"
+  ],
+  "checks": {
+    "s3": "四份索引可讀，worker FLOCK WRITE持有；未取音訊、未重製TTS",
+    "z1": "10:06:13 PSI some/full avg10 0.00%; metadata HTTP200; 10:06:29前0.09%，10:06:38後0.03%；未寫正式服務",
+    "dedup": "root 278；兩新來源候選未命中精確ID或題名搜尋，不宣稱全庫唯一；兩影音均既有；不改根索引"
+  }
+}
