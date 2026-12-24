@@ -1,0 +1,509 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE｜R392 根索引授權缺口分層、胸兜標章原頁補證、影音索引",
+  "research_date": "2026-12-24",
+  "batch_id": "R392",
+  "base_commit": "e4694b1ecdef765980d7a37f536e6490573c15bb",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "id": "YT-n9Nyxl3FP3E",
+      "category": "language",
+      "title": "【看見族語-卑南族語】20241110｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "source_identifier": "youtube:n9Nyxl3FP3E",
+      "record_type": "youtube_index_candidate",
+      "source_url": "https://www.youtube.com/watch?v=n9Nyxl3FP3E",
+      "canonical_url": "https://www.youtube.com/watch?v=n9Nyxl3FP3E",
+      "video_id": "n9Nyxl3FP3E",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_on": "2024-11-10",
+      "period": "2024",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "族語",
+        "看見族語"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "context": "節目公開來源索引",
+      "summary": "原視卑南族語節目；本輪只核對題名及公開中繼資料，未核定部落、四語別、節目實際內容或語音。",
+      "evidence_status": "public_search_index_and_oembed_metadata_verified_not_played_not_full_inventory_dedup",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "metadata_checked_at": "2026-12-24T15:05:47+08:00",
+      "http_status": 200,
+      "availability": "metadata_available_playback_unknown",
+      "embeddable": null,
+      "timestamps": [],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": null,
+      "cultural_permission": "not_cleared",
+      "notes": "GitHub video ID及題名搜尋未命中；固定根索引未命中；全研究庫未逐檔掃描，候選非確認唯一。未取得YouTube Data API status，不下載原始音訊或影片。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "tribes": [
+        "南王（採集地）"
+      ],
+      "text_license": null,
+      "media_license": "CC0（頁面圖片授權標示；個別檔案未核定）",
+      "license_status": "page_badge_verified_individual_assets_unresolved",
+      "related_id": "C-NMTH-2003.012.0079",
+      "category": "clothing",
+      "title": "南王採集歷史胸兜之圖片授權標示原頁補證",
+      "institution": "國立臺灣歷史博物館",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0079",
+      "source_identifier": "2003.012.0079",
+      "record_type": "asset_rights_recheck",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_status": "publisher_page_text_and_live_html_badge_path_verified_no_image_download",
+      "summary": "R20及R47已收錄。索引顯示CC0；較舊頁面擷取的圖片替代文字為無涉及著作權，但標章連結名稱CC0.png。本輪直接取得館方HTML，HTTP200、館號存在，授權圖檔路徑images/cc-licensed/CC0.png，未定位個別照片或下載圖檔。替代文字與標章名稱應分存，不由擷取字串改判PDM。歷史館載背後交叉繫帶不能覆寫當代南王使用者核定。",
+      "evidence": {
+        "http_status": 200,
+        "response_bytes": 103097,
+        "final_url_matches": true,
+        "identifier_present": true,
+        "badge_path": "images/cc-licensed/CC0.png",
+        "badge_alt": "",
+        "badge_title": "",
+        "individual_image_identifiers_observed": 0,
+        "prior_r20_blob": "1285f34f76c45107d409077fd96d7a6c2ef7b462",
+        "prior_r47_blob": "d11c5c0cdb56fb3046a785ecd93bc7e0c4ddc55b"
+      },
+      "notes": "圖片標示不等於描述文字授權，不等於文化利用同意；不將館藏尺寸當衣身裁片尺寸。未目視照片，未升級PVC驗收。"
+    },
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "tribes": [
+        "大巴六九（主辦）"
+      ],
+      "text_license": "All Rights Reserved（網站頁尾）",
+      "media_license": null,
+      "license_status": "restricted_site_text_media_pending",
+      "related_id": "H-TITV-217563",
+      "category": "history",
+      "title": "大巴六九聯合年聚與盾牌頌來源鏈原頁複驗",
+      "institution": "原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/217563",
+      "source_identifier": "TITV:217563",
+      "record_type": "source_recheck",
+      "evidence_status": "institution_article_read_and_related_video_oembed_metadata_verified",
+      "summary": "R288、R377已收錄；原始新聞頁本輪可讀，2026-12-17文章與2026-12-16同題影片屬同機構來源鏈。2027-02-09為預定聯合年聚，與2026歲末部落祭程分開；盾牌頌為新創作，非無名古謠。詞曲、錄音及影音各自權利待核。",
+      "notes": "不得以文章與影片相互引用當獨立田野互證，未取得歌詞、樂譜及音檔。"
+    }
+  ],
+  "video_rechecks": [
+    {
+      "source_checked_on": "2026-12-24",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_use": "public_source_index_only",
+      "dialect": null,
+      "tribes": [
+        "大巴六九（主辦）"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "related_id": "YT-sVXmUNpfyg8",
+      "category": "history",
+      "title": "大巴六九主辦卑南族年聚 首度發表盾牌頌",
+      "institution": "原視新聞網 TITV News",
+      "source_url": "https://www.youtube.com/watch?v=sVXmUNpfyg8",
+      "canonical_url": "https://www.youtube.com/watch?v=sVXmUNpfyg8",
+      "video_id": "sVXmUNpfyg8",
+      "channel_id": null,
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_on": "2026-12-16",
+      "duration_seconds": null,
+      "source_institution_page": "https://news.ipcf.org.tw/217563",
+      "record_type": "video_index_recheck",
+      "metadata_access": true,
+      "metadata_checked_at": "2026-12-24T15:05:47+08:00",
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "evidence_status": "oembed_metadata_verified_prior_R377_failed_metadata",
+      "summary": "本輪補足R377中繼資料未取得缺口，非新歌謠、非新影音。"
+    }
+  ],
+  "rights_gap_inventory": {
+    "scope": "固定根records.json，嚴格兩欄均為JSON null；機構按原始欄位字串分組，未合併異名；非逐資產授權判定",
+    "root_count": 278,
+    "both_null": 173,
+    "by_category": {
+      "history": 47,
+      "rituals": 34,
+      "clothing": 40,
+      "songs": 52
+    },
+    "by_institution": [
+      {
+        "institution": "國立傳統藝術中心臺灣音樂館",
+        "both_null": 39,
+        "total": 40
+      },
+      {
+        "institution": "順益台灣原住民博物館",
+        "both_null": 14,
+        "total": 15
+      },
+      {
+        "institution": "原視新聞網",
+        "both_null": 13,
+        "total": 13
+      },
+      {
+        "institution": "中央研究院民族學研究所博物館",
+        "both_null": 12,
+        "total": 12
+      },
+      {
+        "institution": "臺灣原住民族事典",
+        "both_null": 10,
+        "total": 10
+      },
+      {
+        "institution": "中央研究院民族學研究所",
+        "both_null": 6,
+        "total": 6
+      },
+      {
+        "institution": "國立臺灣史前文化博物館",
+        "both_null": 6,
+        "total": 45
+      },
+      {
+        "institution": "原住民族文化事業基金會／原視新聞網",
+        "both_null": 5,
+        "total": 5
+      },
+      {
+        "institution": "原住民族委員會",
+        "both_null": 3,
+        "total": 3
+      },
+      {
+        "institution": "原住民族文獻會",
+        "both_null": 3,
+        "total": 3
+      },
+      {
+        "institution": "原住民族委員會原住民族文獻會",
+        "both_null": 3,
+        "total": 3
+      },
+      {
+        "institution": "原住民族文化事業基金會／原視新聞",
+        "both_null": 3,
+        "total": 3
+      },
+      {
+        "institution": "臺灣原住民族事典（編輯部）",
+        "both_null": 3,
+        "total": 3
+      },
+      {
+        "institution": "原住民族電視台",
+        "both_null": 3,
+        "total": 3
+      },
+      {
+        "institution": "臺南市原住民文物館",
+        "both_null": 2,
+        "total": 2
+      },
+      {
+        "institution": "原住民族文化事業基金會",
+        "both_null": 2,
+        "total": 2
+      },
+      {
+        "institution": "文化部文化資產局",
+        "both_null": 2,
+        "total": 2
+      },
+      {
+        "institution": "原住民族文化事業基金會（原視新聞）",
+        "both_null": 2,
+        "total": 2
+      },
+      {
+        "institution": "國家文化記憶庫",
+        "both_null": 1,
+        "total": 11
+      },
+      {
+        "institution": "國家圖書館",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "中央研究院數位文化中心",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "中央研究院",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "原住民族文化發展中心",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "原住民族文化園區管理局（原典藏標示）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "臺東縣卑南族民族自治事務促進發展協會；司法院公開資料",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "中央研究院民族學研究所（作者機構）；臺東文獻",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "民視新聞網",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "臺南市原住民文物館／臺南市政府原住民族事務委員會",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "財團法人原住民族語言研究發展基金會",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "農業部農業知識入口網",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "Yahoo新聞刊載地方報導（鄭沾誠）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國立臺灣史前文化博物館（王勁之）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "《東台灣研究》第13期；中研院民族學研究所提供檔案",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國立臺灣博物館／數位典藏國家型科技計畫",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國立臺灣大學臺灣文學研究所",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "林頌恩／卑南學公開研究部落格",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國立清華大學原住民族科學發展中心",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "臺東縣卑南族研究發展學會（林幸福、江堅壽）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "原住民族委員會原住民族文獻會（陳韻如）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國家教育研究院",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "中央社訊息平台（刊載文化部相關訊息）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國家兩廳院",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "臺灣原住民族事典（許勝發）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國立臺灣歷史博物館",
+        "both_null": 1,
+        "total": 5
+      },
+      {
+        "institution": "臺灣原住民族事典（賴靈恩）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "數位典藏與數位學習聯合目錄（原住民族文化園區相關典藏）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "臺灣原住民族圖書資訊中心（巴代著，耶魯國際文化）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國立臺灣師範大學／賴靈恩（國家圖書館論文系統）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "原住民族文獻（高獻庭）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "臺東縣原住民文化創意產業聚落（臺東縣政府）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "公視新聞網",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "臺東大學人文學報（林建成）",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國立臺灣歷史博物館／臺灣女人",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "臺東縣政府文化處",
+        "both_null": 1,
+        "total": 2
+      },
+      {
+        "institution": "文化部",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國立臺灣師範大學民族音樂研究所",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國家科學及技術委員會",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "國立臺灣博物館",
+        "both_null": 1,
+        "total": 3
+      },
+      {
+        "institution": "臺東縣政府文化處文創平台",
+        "both_null": 1,
+        "total": 1
+      },
+      {
+        "institution": "台灣原住民族文化歷史記憶數位典藏／數位典藏與學習聯合目錄",
+        "both_null": 1,
+        "total": 1
+      }
+    ],
+    "top_five_combined": 88,
+    "all_publication_review_required": true,
+    "all_training_not_cleared": true
+  },
+  "corrections": [
+    "圖片標章的替代文字與原始標章路徑分欄保存；不能將一般無著作權描述自動改判PDM或把頁面CC0套用全部資產。",
+    "授權缺口應依分類及來源機構排優先順序；根索引欄位null不等於資料不存在或已確定禁止。"
+  ],
+  "open_questions": [
+    "CULTURE-004-E05未見新送審通知/目錄；正式遷移NO-GO。",
+    "CULTURE-ID-001固定版本全庫去重仍待完成，n9Nyxl3FP3E僅候選。",
+    "個別胸兜圖像識別與文化審核、四語別音文辨讀、影音授權待核。"
+  ],
+  "checkpoint": {
+    "public_search_date": "2026-12-24",
+    "exchange_readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+    "culture_exchange_directories": 4,
+    "p0_issue_11_comments": 0,
+    "issue_18_comments": 6,
+    "video_metadata_checks": 2,
+    "video_metadata_success": 2,
+    "new_video_candidate": 1,
+    "video_recheck": 1,
+    "playback_count": 0,
+    "cc_confirmed_videos": 0,
+    "standard_confirmed_videos": 0,
+    "embeddable_confirmed": 0,
+    "production_writes": 0,
+    "formal_migration": "NO-GO"
+  }
+}
