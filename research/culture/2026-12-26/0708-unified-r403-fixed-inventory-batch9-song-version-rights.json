@@ -1,0 +1,416 @@
+{
+  "schema_version": "1.0",
+  "task": "unified_culture_research",
+  "research_date": "2026-12-26",
+  "batch_id": "R403",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-26",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": "來源圖檔標示 CC BY，版本未核",
+      "dialect": null,
+      "id": "C-NMH-88-00192",
+      "source_identifier": "88-00192",
+      "category": "clothing",
+      "title": "卑南族男子腰帶",
+      "institution": "國立歷史博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTI%3D&SYSUID=14",
+      "record_type": "rights_recheck",
+      "tribes": [],
+      "evidence_status": "source_html_markers_and_prior_record",
+      "html_sha256": "b7ba4d7648453d530591a2c05452202d6a0e3114aeffe37fbbb140050e042532",
+      "summary": "Z1 HTTP200，館號、CC BY與姓名標示四項識別標記確認，HTML未找到精確CC條款URI；不改R49及根索引，不推定文字或部落權利。"
+    },
+    {
+      "source_checked_on": "2026-12-26",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "PVC-KATRING-R403-RECHECK",
+      "source_identifier": "20043100003",
+      "category": "clothing",
+      "title": "史前館護腿褲片文章",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=299&nid=1128",
+      "record_type": "source_recheck",
+      "tribes": [],
+      "html_sha256": "81681322e0bdb68f69e2e149ffaee16357347c468da010c4550ca0dfe3e9b2aa",
+      "evidence_status": "source_html_markers_and_search_index",
+      "summary": "館方文章描述雙片結構與膝踝繫合，另述下賓朗部分成年男性即使已婚仍偏好短褲。僅作文章所述情境的部落差異，非全部族人或當代普查；未目視實物。"
+    }
+  ],
+  "source_candidates": [
+    {
+      "source_checked_on": "2026-12-26",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": "數位版權有權利人標示，未見再利用許可",
+      "dialect": null,
+      "id": "R403-SONG-1980-CANDIDATE",
+      "category": "songs",
+      "title": "美麗的稻穗／豐年，1980知本採錄版",
+      "institution": "數位典藏與數位學習聯合目錄",
+      "source_identifier": "117-040302-0091-004-001s",
+      "source_url": "https://catalog.digitalarchives.tw/item/00/4d/bf/c4.html",
+      "record_type": "source_index_candidate_unresolved_dedup",
+      "tribes": [],
+      "performance_place": "知本",
+      "period": "1980",
+      "summary": "目錄記載許常惠採錄、知本演出及原作品歸陸森寶；數位版權標示國史館與國立臺灣師範大學民族音樂研究所。不能從演出地推定演唱者部落或語別，不能將原曲權利套用錄音；未取得音檔。",
+      "evidence_status": "catalogue_text_read",
+      "dedup_status": "精確搜尋0；未全庫去重"
+    },
+    {
+      "source_checked_on": "2026-12-26",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "R403-SONG-2011-QUARTET-CANDIDATE",
+      "category": "songs",
+      "title": "美麗的稻穗，弦樂四重奏版本",
+      "institution": "國立傳統藝術中心",
+      "source_identifier": "212023010021",
+      "source_url": "https://collections.ncfta.gov.tw/pages/product/view.aspx?id=212023010021",
+      "record_type": "source_index_candidate_unresolved_dedup",
+      "tribes": [],
+      "period": "2011（搜尋索引記載）",
+      "summary": "搜尋索引顯示林道生弦樂四重奏創作與陸森寶原作相關。Z1 HTTP200但五項識別標記全無，不視為原頁取得；個別詞曲、改作、樂譜及錄音權利未核。",
+      "evidence_status": "search_index_only_direct_body_mismatch",
+      "html_sha256": "817d880eff9eb708e91aaddb0755528a08094c71da4593c1f04c2eb21a6e6685",
+      "dedup_status": "精確搜尋0；未全庫去重"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-26",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-PTcgTJF97Og-R403-CANDIDATE",
+      "video_id": "PTcgTJF97Og",
+      "title": "紀曉君 Samingad【野火】Official Music Video",
+      "channel_name": "滾石唱片 ROCK RECORDS",
+      "channel_url": "https://www.youtube.com/@RockRecordsTaipei",
+      "published_on": "2012-06-10",
+      "oembed_sha256": "cce5f845d740bce844078f023b3eca2ff0564373043d67b836c609d2d90ce4cf",
+      "record_type": "youtube_metadata_candidate_unresolved_dedup",
+      "summary": "發行者描述將歌曲來源指向南王傳統歌謠；此為商業發行的MV版本，不能據此推定錄音語別、演唱者部落或傳統曲目的使用權。精確搜尋零命中非全庫唯一性證明，暫不入 records。",
+      "tribes": [],
+      "source_claim_tribes": [
+        "南王"
+      ],
+      "dedup_status": "unresolved_full_inventory",
+      "source_identifier": "PTcgTJF97Og",
+      "canonical_url": "https://www.youtube.com/watch?v=PTcgTJF97Og",
+      "source_url": "https://www.youtube.com/watch?v=PTcgTJF97Og",
+      "institution": "滾石唱片 ROCK RECORDS",
+      "category": "culture_youtube",
+      "discovery_keywords": [
+        "卑南族",
+        "族語",
+        "歌謠"
+      ],
+      "channel_id": null,
+      "duration_seconds": null,
+      "playlist_id": null,
+      "source_institution_url": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "待查",
+      "cultural_restrictions": "待查",
+      "evidence_status": "search_index_and_oembed_metadata",
+      "notes": "oEmbed 200，不等同播放、嵌入或授權核定。未下載或錄製。"
+    },
+    {
+      "source_checked_on": "2026-12-26",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "YT-CYQ2QAbBVmY-R403-RECHECK",
+      "video_id": "CYQ2QAbBVmY",
+      "title": "看見族語 -【族語歌在唱】卑南族｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_on": "2025-02-09",
+      "oembed_sha256": "98a5f5c0e49681674d26487e66cc2c2e33f0242c174b3161981cc253fae544a9",
+      "record_type": "youtube_metadata_recheck",
+      "summary": "大巴六九長輩歌謠節目，R222 已有補證；本次僅複驗中繼資料。發布者部落拼寫與實際語別不得互相推定。",
+      "tribes": [
+        "大巴六九"
+      ],
+      "dedup_status": "existing_R222",
+      "related_path": "research/culture/2026-12-14/1826-unified-r222-epark-source-permission-tamalakaw-song.json",
+      "source_identifier": "CYQ2QAbBVmY",
+      "canonical_url": "https://www.youtube.com/watch?v=CYQ2QAbBVmY",
+      "source_url": "https://www.youtube.com/watch?v=CYQ2QAbBVmY",
+      "institution": "原視新聞網 TITV News",
+      "category": "culture_youtube",
+      "discovery_keywords": [
+        "卑南族",
+        "族語",
+        "歌謠"
+      ],
+      "channel_id": null,
+      "duration_seconds": null,
+      "playlist_id": null,
+      "source_institution_url": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "待查",
+      "cultural_restrictions": "待查",
+      "evidence_status": "search_index_and_oembed_metadata",
+      "notes": "oEmbed 200，不等同播放、嵌入或授權核定。未下載或錄製。"
+    }
+  ],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-26",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "id": "R403-SONG-VERSION-001",
+      "finding": "同名作品分原曲（事典9979描述1958南王創作）、1980知本採錄、2011弦樂四重奏候選；作品、編曲、錄音、採錄地及語別各分層。三者非三首獨立傳統歌謠，不得共用授權。事典Z1 HTTP200且三項標記存在，原頁HTML SHA256 21e1fa3368fce34fd8a88a4a96091d6821182be6a0540c0。",
+      "source_url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=0&id=9979&race=0&search=&writer="
+    }
+  ],
+  "open_questions": [
+    "固定清冊412檔尚未覆蓋；全庫去重及實體數未完成。",
+    "兩支影音未播放或核平台license/embeddable。",
+    "S3工作鎖持有，無真人音檔取樣；保留各語別待核。",
+    "原四重奏網頁內容不相符，僅搜尋索引，不升級授權。"
+  ],
+  "evidence": {
+    "fixed_inventory_total": 519,
+    "prior_receipts_read": 8,
+    "prior_unique_paths": 95,
+    "prior_bad": 0,
+    "overlap": 0,
+    "batch_direct_pass": 12,
+    "cumulative_receipt_and_direct": 107,
+    "remaining": 412,
+    "main_tree_research_json_before_commit": 527,
+    "hash_test_vectors": "SHA-1/SHA-256 abc PASS",
+    "manifest": [
+      {
+        "path": "research/culture/2026-12-20/0858-unified-r289-nanwang-dialogue-makiteng-fiber-art.json",
+        "bytes": 8107,
+        "git_blob_sha": "8e2e6ffe001d862bd40c132f577e042ad4c63767",
+        "sha256": "e8cb68c24364c6daccde4a63e85cf1d4a5951928886f8eb7a8e3897fed3dae02",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 3,
+          "corrections": 1,
+          "open_questions": 3
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/1003-unified-r290-pinik-youth-house-language-animation-moana.json",
+        "bytes": 10626,
+        "git_blob_sha": "8894ce19f6433e3c72aefda2bb60334a4cd5a3fa",
+        "sha256": "53800893c2bdf67ba964b78a0da6dc2951c94cb3b79b4a9160250e5a509c5c75",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 4,
+          "corrections": 1,
+          "open_questions": 3
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/1104-unified-r291-western-alphabet-historical-house-pinik.json",
+        "bytes": 10997,
+        "git_blob_sha": "d80f01085fdeec26f9b47853028f6d91ed35a022",
+        "sha256": "3693be6ab33f5026d0026a6a70773325efb0ad18477621883495c702abc31127",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 4,
+          "corrections": 1,
+          "open_questions": 3
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/1204-unified-r292-ethnobotany-storybook-millet-rights.json",
+        "bytes": 9656,
+        "git_blob_sha": "d1465fc04e957895f9d335d8a8afab98ff4b107a",
+        "sha256": "405fa9f710107340c30ccd5276b2f65cee791e822270dec00e6dcce31ff6dfab",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 4,
+          "corrections": 0,
+          "open_questions": 5
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/1259-unified-r293-podcast-kasavakan-millet-rights.json",
+        "bytes": 10598,
+        "git_blob_sha": "ffac83556695a1993501b4b10170d51e0f1177d2",
+        "sha256": "2acaab98a04eb34b79669ddbbca205ccc511dad41bce70f24065ae02108f4c56",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 4,
+          "corrections": 1,
+          "open_questions": 5
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/1402-unified-r294-language-history-oral-testimony-tenun-video.json",
+        "bytes": 10839,
+        "git_blob_sha": "e4f56436c7c046c7e55717987623aed0bf0892bb",
+        "sha256": "8579075ac1bcb64fbade24510a5d5cae7cbb1fb521f4f9b89219680beb0962d4",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 4,
+          "corrections": 0,
+          "open_questions": 5
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/1504-unified-r295-dialect-api-basketry-language-news.json",
+        "bytes": 6451,
+        "git_blob_sha": "af36ef66612c2faa6ca81f8e2d1dfd30bdcc3b6a",
+        "sha256": "08a658fd165c6d3f40c300800bd9187fc209bbae057f2025bce832ff3aed882e",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 3,
+          "corrections": 1,
+          "open_questions": 3
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/1602-unified-r296-nanwang-case-weaving-video-rights.json",
+        "bytes": 7209,
+        "git_blob_sha": "72c6fcb09acc3a667a9d95b21761e43e60b5b948",
+        "sha256": "ebf9119545d120e2eac5e093be50c8fa979aee9213b9082475dbde7f12f3c631",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 2,
+          "corrections": 1,
+          "open_questions": 3
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/1658-unified-r297-phonetic-variation-kinship-source-gap.json",
+        "bytes": 6972,
+        "git_blob_sha": "e1f21697aa8dd1b494fdf49bf19f63efa8cbbd58",
+        "sha256": "62d6a181dd56e267d9b4749a3e3e8ba1064cfb10ed313656d31fdd689f73f15e",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 3,
+          "corrections": 1,
+          "open_questions": 2
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/1802-unified-r298-kinship-typology-katratripulr-history.json",
+        "bytes": 5071,
+        "git_blob_sha": "4211e93f131774f9db6ff375668e914cf282666f",
+        "sha256": "d5b06467c7613e4d6caa2e1650e65133a9d0ae7a10c6c91def2cb3ce27899566",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 2,
+          "corrections": 0,
+          "open_questions": 2
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/1902-unified-r299-kinship-naming-predication-video-candidates.json",
+        "bytes": 9027,
+        "git_blob_sha": "811bdc8d39cf4712a438cb1a1940485a1e130270",
+        "sha256": "e98510684bc4c90f249877ace711d8bb9ae1891d3e2eb5610a4bbc9551a5cc7c",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 3,
+          "corrections": 1,
+          "open_questions": 2
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/1959-unified-r300-relative-clauses-kinship-theory-video-relation.json",
+        "bytes": 9543,
+        "git_blob_sha": "04585b3ba972d7dd52737914f16c35639e554008",
+        "sha256": "82e313f5bad42b7695029f8a2d2b15b16d56f65d8cf95c78d9d1943b4ecd9bd5",
+        "git_blob_match": true,
+        "json_parse": true,
+        "top_level_array_counts": {
+          "records": 4,
+          "corrections": 0,
+          "open_questions": 2
+        }
+      }
+    ],
+    "top_level_array_totals": {
+      "records": 40,
+      "corrections": 8,
+      "open_questions": 38
+    },
+    "receipt_parse_note": "第一次只按evidence.manifest讀取，7份歷史收據容器不同；改按fixed_tree/fixed_inventory/manifest讀取，8份95路徑均唯一、blob等於固定tree，無交集。歷史檔為收據核對，非本輪重新雜湊。",
+    "resource_summary": "S3四檔存在，既有報告linked_candidates/rows_scanned=49535、scan_complete=true、production_writes=0；worker.lock持有且PSI avg60升高，未取樣。Z1 metadata/HTML低優先級，前後PSI低；V0.2合成音與沉默自測pass非真人辨識準確率。",
+    "exchange_readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+    "migration": "NO-GO",
+    "main_handoff": "平台#1可讀但已closed，#22/#30/PR32 404，歷史文化#7已closed；本輪不重開產品交接，未改產品或正式研究庫。",
+    "checked_through_taipei": "2026-12-26T07:08:52+08:00"
+  }
+}
