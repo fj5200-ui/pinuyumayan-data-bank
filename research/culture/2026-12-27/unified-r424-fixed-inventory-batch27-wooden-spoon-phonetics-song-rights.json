@@ -1,0 +1,353 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-27",
+  "batch_id": "R424",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "category": "history",
+      "record_type": "museum_metadata_recheck",
+      "title": "木匙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "20043000134",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSM1MQMA",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "館方描述同一木匙的歷時詞形與單塊木材工藝；不能視為全族通用詞彙。",
+      "source_checked_on": "2026-12-27",
+      "evidence_status": "source_html_obtained",
+      "text_license": "CC BY label; version not verified",
+      "media_license": "CC BY-NC label in HTML; per-image mapping and version pending",
+      "html_bytes": 27562,
+      "html_sha256": "1b5eaec96dc5378781ca4ffd6f44ed0d34a62a0b39f644c513e99ba7264aa3bf",
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "category": "history",
+      "record_type": "museum_metadata_recheck",
+      "title": "木匙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "19920500334",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M2MSM7M2",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "summary": "館方記載採集地及一體成形木匙，R74已有識別碼引用；採集地不自動證明語別。",
+      "source_checked_on": "2026-12-27",
+      "evidence_status": "source_html_obtained",
+      "text_license": "CC BY label; version not verified",
+      "media_license": "CC BY-NC label in HTML; per-image mapping and version pending",
+      "html_bytes": 23502,
+      "html_sha256": "262027627ac28d1564de3ff99ec117677bf9bcbade172973f1521fd3a18acd3f",
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "category": "history",
+      "record_type": "museum_metadata_recheck",
+      "title": "木匙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "20040100058",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M2MBMCMW",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "館方描述未上漆木匙，未曾使用屬館方推測而非使用史實證。",
+      "source_checked_on": "2026-12-27",
+      "evidence_status": "source_html_obtained",
+      "text_license": "CC BY label; version not verified",
+      "media_license": "CC BY-NC label in HTML; per-image mapping and version pending",
+      "html_bytes": 23304,
+      "html_sha256": "4b82913c77f393a7221ee48c2bf16396519826dc3d39e86fda7afcfc21f04238",
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "category": "language",
+      "title": "A preliminary phonetic study of ‘z’ in Puyuma",
+      "institution": "WCTS-5／中央研究院語言學研究所",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/ckfinder/files/WCTS-5_Booklet_of_abstracts_with_program.pdf#page=46",
+      "source_identifier": "WCTS-5-2025-p46",
+      "tribes": [
+        "下賓朗",
+        "利嘉",
+        "泰安"
+      ],
+      "dialect": "西群卑南語（行政分類；地方差異獨立）",
+      "record_type": "conference_abstract_recheck",
+      "summary": "作者2025年摘要以個別下賓朗語者觀察對照其他地方發音，原因仍待研究；不可將地方或個人差異定為西群統一音值。與2024論文為同作者研究鏈，不當兩個獨立實證。",
+      "source_checked_on": "2026-12-27",
+      "evidence_status": "abstract_text_read_screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "video_id": "xA6RnsI2yzE",
+      "canonical_url": "https://www.youtube.com/watch?v=xA6RnsI2yzE",
+      "title": "114原村：日治時期歌謠採集-插秧歌",
+      "channel_name": "美哉Pinuyumayan",
+      "published_at": "2025-09-01",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "notes": "R81 records實體；R82/R83引用或命中未定層級。發布描述涉及日語歌謠與西群語校對，不等於日治原錄音或西群語演唱。",
+      "source_checked_on": "2026-12-27",
+      "metadata_access": true,
+      "metadata_sha256": "40136a5450f0852cdd85ecce9eb997d1474b1706e8c9c767aadba4dc75778de3",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "sHmKVkdxDeo",
+      "canonical_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "title": "卑南族語教學 自我介紹篇",
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "published_at": "2021-09-07",
+      "tribes": [],
+      "dialect": "西群卑南語",
+      "notes": "R73/R74/R76/R79/R80命中，發布者聲明版權所有。",
+      "source_checked_on": "2026-12-27",
+      "metadata_access": true,
+      "metadata_sha256": "5a98c5867fd42d408c39af523dcd5e71735628794fa27d4a7d2e1b03ead723e2",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "EXpbdzG3xnM",
+      "canonical_url": "https://www.youtube.com/watch?v=EXpbdzG3xnM",
+      "title": "卑南族語教學 家中常見物品篇",
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "published_at": "2021-06-29",
+      "tribes": [],
+      "dialect": "西群卑南語",
+      "notes": "R73/R74/R79/R80命中，發布者聲明版權所有。",
+      "source_checked_on": "2026-12-27",
+      "metadata_access": true,
+      "metadata_sha256": "45245f7c9a7b4c66f4d79078c3eb1da4f2d5779918661269acb40545f8c1c29a",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "summary": "根索引三支影音均未命中，但固定版本研究檔全數命中；不算新增。日語農作歌謠的文化歸屬、歌詞語言、校對語別及錄音日期分欄。"
+    },
+    {
+      "summary": "木匙歷時詞形、物件採集地、語別及館方用途推測不得合併。"
+    }
+  ],
+  "open_questions": [
+    "全庫語義去重與個別圖檔權利未完成",
+    "WCTS摘要個別權利及原始聲學資料未核",
+    "P0 E05無新送件，遷移NO-GO"
+  ],
+  "evidence": {
+    "fixed_inventory": {
+      "fixed_count": 519,
+      "current_count_at_read": 548,
+      "head_at_read": "b79b8d0c32437150367f716a0b1b6a9f1962a785",
+      "history_receipts": 29,
+      "history": 311,
+      "conflicts": 0,
+      "history_errors": 0,
+      "batch": [
+        {
+          "path": "research/culture/2026-12-08/1405-unified-r73-western-language-woodcraft-award.json",
+          "git_blob_sha": "5950f55cf8c9ff31fa407279f3245fadfbea4c8f",
+          "sha256": "9fa7a0194b138449700c1a415719c9d3bc233a0566ef1ffcf7d143a384b99dd7",
+          "bytes": 9091,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": [
+            "sHmKVkdxDeo",
+            "EXpbdzG3xnM"
+          ]
+        },
+        {
+          "path": "research/culture/2026-12-08/1457-unified-r74-jianhe-language-wooden-spoon-rights.json",
+          "git_blob_sha": "18e257aa6b9b81365898e4049cd338e4667b09c4",
+          "sha256": "240ab1f184bd64a1313f39a57f931c8721af1c59f8dc1144445d2aaabd25334b",
+          "bytes": 11529,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": [
+            "19920500334",
+            "sHmKVkdxDeo",
+            "EXpbdzG3xnM"
+          ]
+        },
+        {
+          "path": "research/culture/2026-12-08/1603-unified-r75-klokah-migration-1967-rights.json",
+          "git_blob_sha": "1bdf5faead5e8c954a30bf44bf69a68ba535f338",
+          "sha256": "10e6029ebaa19718e2ca4c9b4c1a75f46462b341686261ace2bde88778159a6d",
+          "bytes": 8968,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-08/1700-unified-r76-likavung-waistbells-mixed-rights.json",
+          "git_blob_sha": "1f8067ba5f6952d54b7f28a57384d2640b193f1d",
+          "sha256": "ba193a202f2acac4495e3d599e4dbf3a9fcd7cebf7715ed4c7befa41e172cd78",
+          "bytes": 15996,
+          "records_count": 6,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": [
+            "sHmKVkdxDeo"
+          ]
+        },
+        {
+          "path": "research/culture/2026-12-08/1803-unified-r77-song-source-provenance-rights.json",
+          "git_blob_sha": "b05cc67a86ffc99527ada72d5cd51021c0e74689",
+          "sha256": "3c3673419325ad560850784a30d914c19f4876b10dd7ec1af57ca353a1fb3f4a",
+          "bytes": 21161,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-08/1859-unified-r78-revival-chulu-bib-rights.json",
+          "git_blob_sha": "b836350fe0ea58b187762f67246f3c88cd6f8af9",
+          "sha256": "b6864e5b41ea6cb6408c83bd5d4f0d057ebf1e428cd02080d316cc1a518c7f2b",
+          "bytes": 12335,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-08/2002-unified-r79-revival-timeline-meetinghouse-rights.json",
+          "git_blob_sha": "8b6258743b46db0ae348470e6efc45199f928621",
+          "sha256": "a44bafd50cacc84f0ca21c8b457b5f493f0622b7afebad7c9ebb1794ffd5ec09",
+          "bytes": 13403,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": [
+            "sHmKVkdxDeo",
+            "EXpbdzG3xnM"
+          ]
+        },
+        {
+          "path": "research/culture/2026-12-08/2100-unified-r80-pinaski-heritage-meetinghouse-terms.json",
+          "git_blob_sha": "fec0aafdcaa7bc2ab6e8e93e410a4d3a5daf6bf3",
+          "sha256": "00f1e09a8ae04a9953d1674e2662aaafa479388813127edd8b87ce75d65eef5f",
+          "bytes": 8515,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": [
+            "sHmKVkdxDeo",
+            "EXpbdzG3xnM"
+          ]
+        },
+        {
+          "path": "research/culture/2026-12-08/2157-unified-r81-pinaski-rice-song-paketu-rights.json",
+          "git_blob_sha": "8e90854fb4b12c390e8e4c4f1afcf7ace0840914",
+          "sha256": "7fcad273086b2f17e39fc2289e2316e8d479ac3f1ed17b550037e78f25449e10",
+          "bytes": 10935,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": [
+            "xA6RnsI2yzE"
+          ]
+        },
+        {
+          "path": "research/culture/2026-12-08/2304-unified-r82-inner-skirt-uncertain-garment-song.json",
+          "git_blob_sha": "8538c2aad3cf2e273165b8999a09c3a0e8d4018e",
+          "sha256": "ef3e1743a4483b3c6eccf7629a3526a728270c8ad1dd7684c02dd51dfb3713e1",
+          "bytes": 9564,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": [
+            "xA6RnsI2yzE"
+          ]
+        },
+        {
+          "path": "research/culture/2026-12-08/2358-unified-r83-skirt-layering-likavung-numerals.json",
+          "git_blob_sha": "aab501886cce62f6caf16b7db2e5b6e036267ab0",
+          "sha256": "d9cfd128e322ded0c15ca1f034007defda60b7bacce8ba1db11c3363efee5688",
+          "bytes": 12466,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": [
+            "xA6RnsI2yzE"
+          ]
+        },
+        {
+          "path": "research/culture/2026-12-09/0105-unified-r84-papulu-song-skirt-rights.json",
+          "git_blob_sha": "4e30c66dd6c8ee4d03694c237add9ba2cb009681",
+          "sha256": "ff1509efe9a2c6bf09745bcf08c0a67aef8185016e07aad7baf6123d40bcac38",
+          "bytes": 9889,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        }
+      ],
+      "total": 323,
+      "remaining": 196,
+      "total_bytes": 143852,
+      "records_count": 48,
+      "sha1_sha256_abc_vectors": true,
+      "old_invalid_receipt": "R405/R273 invalid historical length; retained with R410 correction"
+    },
+    "exchange": {
+      "readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+      "issue11_comments": 0,
+      "issue18_comments_before": 35,
+      "verdicts_read": [
+        8,
+        9
+      ]
+    },
+    "root_records": 278,
+    "root_sources": 8,
+    "root_writes": 0,
+    "research_only": true,
+    "actual_audio_samples": 0,
+    "full_semantic_dedup": false
+  }
+}
