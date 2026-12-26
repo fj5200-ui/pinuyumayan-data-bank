@@ -1,0 +1,383 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-27",
+  "batch_id": "R423",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "2025.tlt-1.8",
+      "source_url": "https://aclanthology.org/2025.tlt-1.8/",
+      "institution": "Association for Computational Linguistics",
+      "title": "Case Syncretism in Kasavakan Puyuma: A Field Data Analysis of Noun Phrase Markers",
+      "authors": [
+        "Deborah Watty",
+        "Yung-Jui Yao",
+        "Jens N. Watty"
+      ],
+      "dialect": "建和",
+      "year": 2025,
+      "pages": "64–73",
+      "response_sha256": "bb52f5aa680dd8ad44daf7163aa0955cb6fe73a11fdb28915a5df26de5f31797",
+      "http_status": 200,
+      "evidence_status": "original HTML and PDF extracted text; screenshot attempts failed",
+      "text_license": "CC BY 4.0 (ACL publication copyright policy and paper copyright attribution)",
+      "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "rights_source": "https://aclanthology.org/faq/copyright/",
+      "media_license": null,
+      "summary": "研究使用五位語者377筆資料，混含引導產生、可接受與拒絕句；建和格位融合及主題化的研究結果限此樣本，不是全族通則。原文第66–67、71–73頁的方法與限制可讀；不保存原句。",
+      "duplicate_status": "full dedup pending"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "deborahwatty/kasavakan_npms",
+      "source_url": "https://github.com/deborahwatty/kasavakan_npms",
+      "institution": "authors' research repository",
+      "dialect": "建和",
+      "evidence_status": "README retrieved, no corpus retrieved",
+      "readme_blob": "3b6d8963f667ebc39572e1d47442ae1a2aaacbae",
+      "license_files_checked": {
+        "LICENSE": 404,
+        "LICENSE.md": 404
+      },
+      "text_license": null,
+      "media_license": null,
+      "summary": "README分列引導、接受、拒絕及語態等標註；README未見授權字樣，兩個常見授權檔路徑404。不得把論文CC BY轉移至獨立語料；其他權利文件尚待核。",
+      "duplicate_status": "full dedup pending"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "20051101290",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M7M6MRMHME",
+      "institution": "國立臺灣史前文化博物館",
+      "http_status": 200,
+      "response_sha256": "80a9fa963ee1d35ee043e04072058ecbf79968461eb19d366e858fdebed2291b",
+      "evidence_status": "original HTML, identifier and conflicting title/description verified",
+      "text_license": null,
+      "media_license": null,
+      "summary": "考古館藏題名為陶甑，描述則對陶甑器型提出疑義；保留原題名與不確定器型，不能據此確認炊具用途或當代卑南族民族歸屬。HTML含CC標記，逐資產對應及版本待核。",
+      "duplicate_status": "full dedup pending"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "99037",
+      "source_url": "https://news.ipcf.org.tw/99037",
+      "institution": "原住民族電視台",
+      "http_status": 200,
+      "response_sha256": "65f19b828ef354fb769428894586ed79feaef127446cefba568ae9b7037bf0fd",
+      "tribes": [
+        "泰安"
+      ],
+      "dialect": null,
+      "evidence_status": "original HTML expected markers",
+      "text_license": null,
+      "media_license": null,
+      "summary": "2023-10-21報導泰安音樂創作及繪本成果展。當代族語創作與傳統古調分開，語別和個別作品授權待查。",
+      "duplicate_status": "full dedup pending"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "jmBj-rXWS5Y",
+      "canonical_url": "https://www.youtube.com/watch?v=jmBj-rXWS5Y",
+      "title": "107原村-歌謠採集：【Mulivelivek初鹿部落】我們的部落",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_date": "2019-03-24",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠",
+        "初鹿",
+        "泰安"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "category": "songs",
+      "summary": "具名詞曲創作，不能將採集計畫一律當無著作權古調。",
+      "response_sha256": "713ce7ed07cef04d43a2763169f5b86f33c95559f0b8250d1170c66486e57e82",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_original": null,
+      "license_version": null,
+      "duplicate_status": "R92 exact ID",
+      "allowed_use": "public source index only; reuse not cleared"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "XajqPXdNIuA",
+      "canonical_url": "https://www.youtube.com/watch?v=XajqPXdNIuA",
+      "title": "bulay nanta Pinuyumayan卑南版圖歌(公播版)",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_date": "2018-09-28",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠",
+        "初鹿",
+        "泰安"
+      ],
+      "playlist": null,
+      "institution_source_url": null,
+      "tribes": [],
+      "dialect": null,
+      "category": "songs",
+      "summary": "公開說明記載原曲與新詞的改編關係；公播版非轉授權，原曲、歌詞、表演、錄音分核。來源稱原作南王語別，實際本版音訊待聽辨。",
+      "response_sha256": "9d0675f06b52cfd0ee04f956724352129821f3ff54295f55590505fdb4ae893d",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_original": null,
+      "license_version": null,
+      "duplicate_status": "R86 reference inventory exact ID",
+      "allowed_use": "public source index only; reuse not cleared"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "M8OI--HBHiA",
+      "canonical_url": "https://www.youtube.com/watch?v=M8OI--HBHiA",
+      "title": "「姆姆的雞寮」成果展 今台東伊塔原旅登場",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_date": "2023-10-21",
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠",
+        "初鹿",
+        "泰安"
+      ],
+      "playlist": null,
+      "institution_source_url": "https://news.ipcf.org.tw/99037",
+      "tribes": [
+        "泰安"
+      ],
+      "dialect": null,
+      "category": "songs",
+      "summary": "2023年當代族語創作歌謠展覽報導；新聞原頁與影音同源候選，不算獨立互證。",
+      "response_sha256": "d4ae45491f9ff9e0106fc876302908f16b88abc9f397e03fa2bedb1dae5ad0e6",
+      "http_status": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamp": null,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_original": null,
+      "license_version": null,
+      "duplicate_status": "candidate; 12 fixed unified files and R86 inventory no ID hit; not full dedup",
+      "allowed_use": "public source index only; reuse not cleared"
+    }
+  ],
+  "corrections": [
+    "建和研究377筆含拒絕句，不能一律當正例或自然口語。論文與獨立資料集權利分開。",
+    "館藏題名與研究描述矛盾不得擅自改原始題名，考古文化不等於當代族群。",
+    "公播版不能推定可重製或訓練。"
+  ],
+  "open_questions": [
+    "E05尚無新送審，遷移NO-GO",
+    "剩餘208固定版本檔案；全庫語義去重未完成",
+    "資料集其他授權證據、逐圖CC版本、三支影音實際播放與權利待核"
+  ],
+  "evidence": {
+    "fixed_inventory": {
+      "fixed_count": 519,
+      "current_count_at_read": 547,
+      "head_at_read": "20634de6ec985e80902babb3e61d0775282f7e10",
+      "history_receipts": 28,
+      "history": 299,
+      "conflicts": 0,
+      "history_errors": 0,
+      "batch": [
+        {
+          "path": "research/culture/2026-12-09/0200-unified-r85-papulu-song-leggings-conflict.json",
+          "git_blob_sha": "e2d3fa8977935d42c7f45322c81a77cf6798cc90",
+          "sha256": "23d1bce12b0d58731505005d4791228504b675a6355d07e84790cbdcedbf1ccc",
+          "bytes": 16051,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/0300-unified-r86-video-provenance-leggings-rights.json",
+          "git_blob_sha": "b35082f72c115e0465fe7430a7c46234deac191b",
+          "sha256": "8db6f48f5b1c33aea5434909edeaad3b7db78e877535dd28b0e8e204d139301a",
+          "bytes": 10344,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/0358-unified-r87-likavung-concert-bell-embroidery.json",
+          "git_blob_sha": "b734b5c79ee05c467214c4833650c6607c5ae47b",
+          "sha256": "5a9b22ddceeaba0d9e1e9bd1e648e6199fb86ef7a233a4eb351ee8efde63ed08",
+          "bytes": 11399,
+          "records_count": 6,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/0504-unified-r88-katatripul-rituals-embroidery-rights.json",
+          "git_blob_sha": "968c8f0f1ee7d20d6131227a1a2f38090a917730",
+          "sha256": "a60cbee790d463315acd946256035818eb97d3773d3d07e7c9c64f0965de5ff3",
+          "bytes": 10655,
+          "records_count": 6,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/0600-unified-r89-katratripulr-name-youth-song-rights.json",
+          "git_blob_sha": "4a517260394f7daa0eeb46c6f330b5f8821b2210",
+          "sha256": "394584d094387a4990384430f1b55aef26488eb20c6993095195374fd874bf8c",
+          "bytes": 9049,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/0657-unified-r90-kasavakan-song-numeral-evidence.json",
+          "git_blob_sha": "bdca15dc4f85132bf7cdca938ce3214128bb6993",
+          "sha256": "aadd95c242553d68358c9e83a38706be0a8334a77ed8dbad1bcd62dd1e4ea791",
+          "bytes": 6433,
+          "records_count": 2,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/0804-unified-r91-western-alias-manuscript-rights.json",
+          "git_blob_sha": "40ffc2caac75095988eb207292b0e1da91f4bdb9",
+          "sha256": "1e1ce5e2aba7e21eea051c956d7a830d2b50b1e833f5bc3d73f9993b691355ac",
+          "bytes": 8482,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/0903-unified-r92-chulu-songs-clothing-greetings.json",
+          "git_blob_sha": "21fb89714e724cfd94a777391db38fa2f674238b",
+          "sha256": "8574e600febc43f90efcf3415632d3cc51e035e148ca4ce99faaf07a51d4ae85",
+          "bytes": 10039,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": [
+            "jmBj-rXWS5Y"
+          ]
+        },
+        {
+          "path": "research/culture/2026-12-09/0958-unified-r93-alripai-danadanaw-tamalrakaw-rights.json",
+          "git_blob_sha": "1b4d11e2fce30e0bdf83d31f5cbb081da0267b4f",
+          "sha256": "f4105d954f9036529f07954c0be7a834f3ab6869544ddb041ff1abb54ce48ff6",
+          "bytes": 10870,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/1100-unified-r94-pinaski-revival-grammar-editions.json",
+          "git_blob_sha": "794c0edd36e4cd876ca1933920379fcaf6beb478",
+          "sha256": "74df49111a683a412aa36689bc22d8c086377c800cbbe1b83b489c53182add54",
+          "bytes": 8749,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/1205-unified-r95-pinaski-chair-song-crossbody-bag.json",
+          "git_blob_sha": "c4c750438aea33c4618c5c345075528e9d5d9ca6",
+          "sha256": "06e448a96329414c0998074e890e5c593d8c2f95b42555debcd310c53f67294f",
+          "bytes": 6764,
+          "records_count": 2,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/1302-unified-r96-bag-jianhe-course-rights.json",
+          "git_blob_sha": "8e1c0761a5fb18e63e244a0b4f55b8d8e491316a",
+          "sha256": "2a49829e2dc91915988470d310c1cb6728f0f85a73b26df162e48345ebd700ac",
+          "bytes": 11391,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false,
+          "identifier_hits": []
+        }
+      ],
+      "total": 311,
+      "remaining": 208,
+      "total_bytes": 120226,
+      "records_count": 47,
+      "sha1_sha256_abc_vectors": true,
+      "old_invalid_receipt": "R405/R273 SHA256 length 61; prior R410 correction retained"
+    },
+    "exchange": {
+      "readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+      "issue11_comments": 0,
+      "issue18_comments_before": 34,
+      "verdicts_read": [
+        8,
+        9
+      ]
+    },
+    "root_records": 278,
+    "root_sources": 8,
+    "root_writes": 0,
+    "research_only": true,
+    "actual_audio_samples": 0,
+    "full_semantic_dedup": false
+  }
+}
