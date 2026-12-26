@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-27",
+  "batch_id": "R426",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-27",
+      "category": "language",
+      "title": "An Overview of Reduplication in Formosan Languages",
+      "institution": "中央研究院",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/dc2dcb1346f991e62e38629df5da542d.pdf#page=15",
+      "source_identifier": "2006-8-005-005-000011-1",
+      "period": "2006",
+      "dialect": "南王",
+      "tribes": [],
+      "record_type": "existing_literature_recheck",
+      "summary": "Zeitoun、Wu 2006，第110–112頁2.7節、表7引用鄧芳青當時未出版研究。區分詞彙化重疊、Ca型、雙音節型、首音節及右向型；功能隨詞類及構式而變，不可直接轉成全語別字串重複規則。既有2026-12-04 PYL檔確認。",
+      "evidence_status": "publisher_pdf_text_read_screenshots_failed",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-27",
+      "category": "songs",
+      "title": "卑南族－懷念年祭（舞臺展演排程）",
+      "institution": "原住民族文化發展中心",
+      "source_url": "https://www.tacp.gov.tw/performance/dance-programs",
+      "source_identifier": "dance-detail/36",
+      "tribes": [],
+      "dialect": null,
+      "record_type": "existing_performance_schedule_recheck",
+      "summary": "官方排程2026-12-27、29、30、31與2027-01-01共9個當日及未來場次，每場40–50分鐘；12-26另有一場歷史排程。節目頁搜尋快照描述舞臺敘事，重新開啟僅有頁尾，不能當完整節目原文或實際演出證明。R415已收錄。",
+      "evidence_status": "official_schedule_read_detail_cached_only",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-27",
+      "category": "history",
+      "title": "政府網站資料開放宣告",
+      "institution": "原住民族文化發展中心",
+      "source_url": "https://www.tacp.gov.tw/open-data",
+      "record_type": "site_policy_recheck",
+      "tribes": [],
+      "dialect": null,
+      "summary": "一般網站資料著作權採政府資料開放授權條款第1版，特別聲明須經同意的影音、圖像、樂譜及專案著作除外。舞臺表演、個別錄影、詞曲、第三方權利及文化權利不由網站宣告直接清除。",
+      "evidence_status": "official_policy_search_text_read",
+      "text_license": "OGDL 1.0 (site scope only)",
+      "media_license": null
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-27",
+      "video_id": "n0cd8uehhvI",
+      "canonical_url": "https://www.youtube.com/watch?v=n0cd8uehhvI",
+      "title": "2020-11-8 陸森寶110週年紀念音樂會：懷念年祭",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_at": "2021-12-24",
+      "metadata_sha256": "62022ef9ff2c8b00115b64e763854a30e59d5336bfc7be40f7f8cad667000d73",
+      "prior": "R248",
+      "declared_dialect": "南王",
+      "dialect": null,
+      "tribes": [
+        "南王"
+      ],
+      "notes": "發布者標示2020演出，2021上傳；創作歌謠，不與2024錄影合併。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-27",
+      "video_id": "ZXQVNzHrb74",
+      "canonical_url": "https://www.youtube.com/watch?v=ZXQVNzHrb74",
+      "title": "107原村-歌謠採集：【Likavung利嘉部落】歡樂年祭",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_at": "2019-03-24",
+      "metadata_sha256": "33f2894d835b0d801c6c6dbe30d80e87b66914cf4d703f5e1e0c810da8a2789d",
+      "prior": "R67",
+      "declared_dialect": null,
+      "dialect": null,
+      "tribes": [
+        "利嘉"
+      ],
+      "notes": "發布者標示具名詞曲作者；2018計畫、2019上傳，實際演唱語別未聽辨。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-27",
+      "video_id": "oLhpGgwc8f0",
+      "canonical_url": "https://www.youtube.com/watch?v=oLhpGgwc8f0",
+      "title": "2024/07/20 21:38:23 懷念年祭 臺東聲音藝術節 多物種的糾纏 紀曉君演唱 最後一首安可曲",
+      "channel_name": "JYLIN2012",
+      "channel_url": "https://www.youtube.com/@JYLIN2012",
+      "published_at": "2024-07-21",
+      "metadata_sha256": "15e505ab96c64084035b84bb89c17a57481d1003f5727faee06b7d5e3bbd9cf7",
+      "prior": "R248",
+      "declared_dialect": null,
+      "dialect": null,
+      "tribes": [],
+      "notes": "發布者標示2024-07-20演出、翌日上傳；與2020版同曲名候選，錄音、編曲及實際語別待核。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null
+    }
+  ],
+  "corrections": [
+    "區分詞彙化重疊與生產性構詞，不以文獻引用當獨立田野。",
+    "舞臺展演排程、實際演出、歌曲作品、錄音版本、部落祭儀分層。"
+  ],
+  "open_questions": [
+    "全庫文化語義去重及剩餘172檔固定版本驗證",
+    "南王構詞原研究、圖版及個別權利",
+    "舞臺節目個別詞曲及表演影音權利",
+    "E05待新送審"
+  ],
+  "evidence": {
+    "fixed_inventory": {
+      "fixed_count": 519,
+      "current_count_at_read": 550,
+      "head_at_read": "688ab2fbe33a76d43e3712d2523452be6d0f3a9b",
+      "receipt_candidates": 36,
+      "history_receipts": 31,
+      "history": 335,
+      "conflicts": 0,
+      "history_errors": 0,
+      "batch": [
+        {
+          "path": "research/culture/2026-12-07/1357-unified-r49-nmh-rights-possession.json",
+          "git_blob_sha": "710d57217139c2cf16cf12473817e466c06066c1",
+          "sha256": "c9d8fbb919d79f6ef9b32458f019a078dec7efe1bc86844313ab359b6f37d3e6",
+          "bytes": 11277,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-07/1501-unified-r50-nmp-rights-titic.json",
+          "git_blob_sha": "15c2824afff90c857b75130587dcf3e872c49d05",
+          "sha256": "aa17e54949bab87a498daa599362fd3230b2a5439322ba0219104584644e46d3",
+          "bytes": 20849,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-07/1556-unified-r51-clothing-rights-belt.json",
+          "git_blob_sha": "eff7cae6d2b2d478371fb090066e18a2958f04ad",
+          "sha256": "3c9308e9ae40e498eb8477ca83c5d951fb7f2add0040cab59a4118b038db3b92",
+          "bytes": 16852,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-07/1655-unified-r52-apron-shawl-song-rights.json",
+          "git_blob_sha": "0bc99ca8d4767f043a01113ac68737d8f67c7ec2",
+          "sha256": "fd5d17b5c2f582a08123e6791c9d66af58598e8229f0630922dff4f5feb749e1",
+          "bytes": 23773,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-07/1802-unified-r53-headwear-bib-rights.json",
+          "git_blob_sha": "bf06700aa63d00599adf8d6f0764ed8469caa72c",
+          "sha256": "c68bac8424db1831502d1447710909968ec8bca09f3e4251cac14413a4454d3a",
+          "bytes": 22940,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-07/1858-unified-r54-hip-bell-song-rights.json",
+          "git_blob_sha": "609309f6b0eafe2b2a9d4b55799940fb795acf01",
+          "sha256": "73af373f6e3d6b71880e40390cc49dddcfa737f587164383b416c569fbbf5d73",
+          "bytes": 12701,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-07/2004-unified-r55-trousers-embroidery-rights.json",
+          "git_blob_sha": "07010e0f591c1592ddeebd6359488bebde634a33",
+          "sha256": "562150d17e5d1d1b69f921410bb912e6c7926f9402f0993d78cd75d87b44f574",
+          "bytes": 23311,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-07/2104-unified-r56-elder-vest-rights.json",
+          "git_blob_sha": "6633aca22d5aa565d43630091bb2851ef714d4c5",
+          "sha256": "03a4d36720b1245dfbb7b51b9d3347ea211806914cd4b07b5f126480dbbd1630",
+          "bytes": 31783,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-07/2158-unified-r57-youtube-index.json",
+          "git_blob_sha": "03367f84e943348bf09397e3c6e62c74e6f82457",
+          "sha256": "6e4d5e5cd2e08b5b4e29480d91349c3165c361bb684e8a0c3cb1a8cd05c67b1a",
+          "bytes": 41151,
+          "records_count": 14,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-07/2256-unified-r58-youtube-zhihben-rights.json",
+          "git_blob_sha": "b97e08ebc1ab9dcada0f13fb604df118265be3c0",
+          "sha256": "e3a6f71b13011079af479e8f1beccb4e8f2c366cf70a629b155cedb93b632c37",
+          "bytes": 17755,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/0001-unified-r59-millet-youtube-rights.json",
+          "git_blob_sha": "7f0ea17f4ab5f12bba3b30b4602c0253c8c8f7d0",
+          "sha256": "77fc1675d769fbef32a2c5fa304d0fa24880a3723920dfa6715a32a9c2c6bb0c",
+          "bytes": 20353,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/0056-unified-r60-western-language-tenun.json",
+          "git_blob_sha": "1b668284f7fa802da6fb0057961bf68e2e6b7665",
+          "sha256": "d2f722fc32383d514fa01fb6bec9dd055246390b40e355a583ec7cf4035f4a2d",
+          "bytes": 35849,
+          "records_count": 10,
+          "passed": true,
+          "overlap": false
+        }
+      ],
+      "union": 347,
+      "total_bytes": 278594,
+      "total_records": 70,
+      "method": "固定Git Tree非截斷；36候選收據檔原始位元組Git Blob核對與JSON解析，31份含合格證據；遞迴檢查path、五種Blob欄位與64字元SHA256；335歷史唯一路徑不等同本輪重新計算內容SHA256；本輪12檔直接計算Git Blob/SHA256，無重疊。"
+    },
+    "exchange": {
+      "readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+      "p0_issue": 11,
+      "new_submission": false,
+      "verdict": "migration_no_go",
+      "issue18_comments_before": 37
+    },
+    "source_dedup": {
+      "R248": "dcad380f11669dc63913d639059975d4c39a907b",
+      "R67": "7f58a5b8482eb04b5f81867fc3dd1ba0b8a55d41",
+      "PYL": "ba50310e0ec333ede117a4ba5b2382e5d903ebcf",
+      "R415": "b311327ba00324666d0589d979318ce434d0e62d"
+    }
+  }
+}
