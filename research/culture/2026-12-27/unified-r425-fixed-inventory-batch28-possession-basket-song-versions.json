@@ -1,0 +1,316 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-27",
+  "batch_id": "R425",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "category": "language",
+      "title": "可讓渡及不可讓渡：淺談卑南語兩種領屬結構",
+      "institution": "中央研究院",
+      "source_url": "https://newsletter.sinica.edu.tw/reviews/file/file/144/14445.pdf",
+      "source_identifier": "週報1652",
+      "tribes": [
+        "南王",
+        "知本",
+        "泰安"
+      ],
+      "dialect": null,
+      "summary": "鄧芳青比較後置屬格的適用範圍：南王限制較多，知本擴至其他親屬，泰安在特定處所構式可擴至身體及一般名詞，但被動句另有限制。不可把泰安地方語法推及所有西群，建和未由本篇證明。R170原檔確認已有來源。",
+      "evidence_status": "publisher_pdf_text_read_screenshots_failed",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-27"
+    },
+    {
+      "category": "history",
+      "title": "竹編飯盤",
+      "institution": "中研院民族所博物館",
+      "source_url": "https://mioe.openmuseum.tw/muse/digi_object/91686d1c3369e1fa730bd6a2b012d349",
+      "source_identifier": "2816",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "1957年3月蒐藏；原題名竹編飯盤，描述材質為藤，保留題名與材質獨立欄位，不擅改原題或推定混合材質。尺寸直徑33.9、高8.1、底徑19公分。個別物件授權未見，原頁公開擷取可讀但Z1直請403。全庫去重尚未完成。",
+      "evidence_status": "web_source_text_read_z1_403",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-27"
+    },
+    {
+      "category": "history",
+      "title": "授權與使用說明",
+      "institution": "中研院民族所博物館",
+      "source_url": "https://mioe.openmuseum.tw/howto",
+      "summary": "館方要求依每件數位物件的實際權利標示使用，網站列舉多種授權不是2816物件授權。Web原頁文字可讀、Z1直請403。",
+      "evidence_status": "web_source_text_read_z1_403",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-27"
+    },
+    {
+      "category": "songs",
+      "title": "姆姆的雞寮成果展",
+      "institution": "原住民族電視台",
+      "source_url": "https://news.ipcf.org.tw/99037",
+      "source_identifier": "99037",
+      "tribes": [
+        "泰安"
+      ],
+      "dialect": null,
+      "summary": "R423既有當代族語創作新聞來源；Z1原頁成功取回並命中題名，與同發布者影音建立候選關聯，詞曲、繪本、表演與錄音權利各自待核。",
+      "evidence_status": "source_html_obtained",
+      "html_bytes": 215661,
+      "html_sha256": "e2a0fecc3dd2823f5f9212dcfee381292f88f87e14e57796c008d5f37e6342bb",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-27"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "video_id": "6o6AOBuZt8Y",
+      "canonical_url": "https://www.youtube.com/watch?v=6o6AOBuZt8Y",
+      "title": "建和卑南語少年歌之二（傳唱篇）",
+      "channel_name": "族語數位中心",
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "published_at": "2016-01-26",
+      "dialect": "建和",
+      "tribes": [
+        "建和"
+      ],
+      "metadata_sha256": "e5f992e76f189a1fbdd3ce2b87efbc99338d6c80b959fc3ae7e030b0b2ae679e",
+      "notes": "R190既有；與2014影片為不同ID，是否同錄音未驗證",
+      "source_checked_on": "2026-12-27",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "GXEDmUPZPDg",
+      "canonical_url": "https://www.youtube.com/watch?v=GXEDmUPZPDg",
+      "title": "建和卑南語少年歌之二",
+      "channel_name": "族語數位中心",
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "published_at": "2014-04-17",
+      "dialect": "建和",
+      "tribes": [
+        "建和"
+      ],
+      "metadata_sha256": "fbbaf6b72432a090f84263076b065a8dcc43446f4eefc99aae4ed7dcf955d66f",
+      "notes": "R190既有，R422亦有複驗",
+      "source_checked_on": "2026-12-27",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "M8OI--HBHiA",
+      "canonical_url": "https://www.youtube.com/watch?v=M8OI--HBHiA",
+      "title": "姆姆的雞寮成果展",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2023-10-21",
+      "dialect": null,
+      "tribes": [
+        "泰安"
+      ],
+      "metadata_sha256": "d4ae45491f9ff9e0106fc876302908f16b88abc9f397e03fa2bedb1dae5ad0e6",
+      "notes": "R423候選已記錄，尚未確認全庫實體去重",
+      "source_checked_on": "2026-12-27",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    "歷史收據初次欄位白名單只核得300個唯一路徑；補入 expected_blob、git_blob_sha_expected 等實際欄位後為323。精確匹配固定樹及64字元SHA256，原始收據Blob直接複算。未重算所有歷史檔SHA256。",
+    "竹編飯盤原題名與藤材描述分欄，保留來源矛盾。",
+    "同歌謠不同video_id不等於不同曲目或相同錄音。"
+  ],
+  "open_questions": [
+    "2816逐資產權利與全庫去重",
+    "領屬研究原PDF截圖及個別授權",
+    "建和兩版歌謠實際聲音比對與權利",
+    "E05未有新送審，正式遷移NO-GO"
+  ],
+  "evidence": {
+    "fixed_inventory": {
+      "fixed_count": 519,
+      "current_count_at_read": 549,
+      "head_at_read": "ad7a8e06cb15b86d9b03294eb505c454ee7e3c95",
+      "history_receipts": 30,
+      "history": 323,
+      "first_parser_history": 300,
+      "alias_counts": {
+        "blob": 24,
+        "expected_blob": 39,
+        "git_blob_sha_expected": 13,
+        "blob_sha": 12,
+        "git_blob_sha": 235
+      },
+      "conflicts": 0,
+      "history_errors": 0,
+      "batch": [
+        {
+          "path": "research/culture/2026-12-08/0205-unified-r61-architecture-song-rights.json",
+          "git_blob_sha": "340c068381d9dc0550368271f46d399017242d46",
+          "sha256": "132d211d207df10de5b48946fd36ef774b3c04178d80105378c679b436e33a7d",
+          "bytes": 22229,
+          "records_count": 8,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/0302-unified-r62-flower-garment-rights.json",
+          "git_blob_sha": "55174407fd79dda0b61c40f26497bd7e57104c41",
+          "sha256": "92548e7e19b438e0ef9f1b496ea72a414ffb2a83394b56680247f0a4747ad8c8",
+          "bytes": 16004,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/0406-unified-r63-woodcraft-oral-history-rights.json",
+          "git_blob_sha": "c643b3c975fe84bc4ff423cc208c13e978c3dcb3",
+          "sha256": "2399245b78042d79aceb9e2100d4ec02ec2e1369483d10c504fe3f2e8a59792d",
+          "bytes": 18446,
+          "records_count": 6,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/0501-unified-r64-kite-bib-rights.json",
+          "git_blob_sha": "efca10d8557db44e56423be8cfe2e0835985aa20",
+          "sha256": "680f32f5158ef25d580f1ef258764d288578486e3a694419c945d412744a047e",
+          "bytes": 19799,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/0600-unified-r65-oral-history-waistband-rights.json",
+          "git_blob_sha": "ae5ac7c2a3700672230915501c8fe77e0573e132",
+          "sha256": "1d2946649a2911627565181fff2a6371d8e7da7c13bdef38804bc99af18d58e9",
+          "bytes": 29639,
+          "records_count": 10,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/0659-unified-r66-chulu-danadanaw-pts-rights.json",
+          "git_blob_sha": "e7cb332d6d44fe502190cbbbc575d8c704e41a5b",
+          "sha256": "106b937c16aa7fcb647f24bb21736b69875b6d1d486dc77e066c2174b807fe7b",
+          "bytes": 13183,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/0804-unified-r67-likavung-song-grammar-rights.json",
+          "git_blob_sha": "7f58a5b8482eb04b5f81867fc3dd1ba0b8a55d41",
+          "sha256": "0b4431a8d9144a6decc12584812d57c86b7ffac73ba97675a2b6e5ad8262ae41",
+          "bytes": 14479,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/0905-unified-r68-papulu-media-cc0.json",
+          "git_blob_sha": "ea0c1748c2a01d8dfc8f4e7c590802f8c86305a4",
+          "sha256": "76bbb116a502e4af624824ffcc2354a119b500282eb5266fec809da7eae96f33",
+          "bytes": 18859,
+          "records_count": 6,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/0958-unified-r69-nanwang-curriculum-food-rights.json",
+          "git_blob_sha": "3c99f5571586157dd5339e0699e25478e62c3e7e",
+          "sha256": "d2397d564e4e0b41eb8dd64bc64881b4e7a6dc52431b9292d06e57e53d345215",
+          "bytes": 73492,
+          "records_count": 22,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/1104-unified-r70-animation-tamalrakaw-food-rights.json",
+          "git_blob_sha": "42951e691600375177bf0c7979d5c5c96a29ca74",
+          "sha256": "dd993ac697db1712643e4aa0c9457f44903ee7ca99df289945e7a1a539f9acb9",
+          "bytes": 60731,
+          "records_count": 22,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/1201-unified-r71-harvest-revival-food-rights.json",
+          "git_blob_sha": "26542740b1b511bdaf002c4c60f6effed93921b9",
+          "sha256": "ef42e9c052d8889866f3a3ddea5f3458b7716e8426e341b7ea5e82a38982ac3b",
+          "bytes": 16784,
+          "records_count": 6,
+          "passed": true,
+          "overlap": false
+        },
+        {
+          "path": "research/culture/2026-12-08/1304-unified-r72-basket-craft-language-rights.json",
+          "git_blob_sha": "b11b353caec050930e4adc277bcecc72ff0a23b6",
+          "sha256": "7e52d8d1486bee2bf22ea0bec27ba9c9dbec418cada694b739ef6af524e96109",
+          "bytes": 8872,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false
+        }
+      ],
+      "total": 335,
+      "remaining": 184,
+      "total_bytes": 312517,
+      "records_count": 100,
+      "sha1_sha256_abc_vectors": true,
+      "old_invalid_receipt": "R405/R273 61字元歷史值保留；R410補證"
+    },
+    "exchange": {
+      "readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+      "issue11_comments": 0,
+      "issue18_comments_before": 36,
+      "verdicts_read": [
+        8,
+        9
+      ]
+    },
+    "root_records": 278,
+    "root_sources": 8,
+    "root_writes": 0,
+    "research_only": true,
+    "actual_audio_samples": 0,
+    "full_semantic_dedup": false
+  }
+}
