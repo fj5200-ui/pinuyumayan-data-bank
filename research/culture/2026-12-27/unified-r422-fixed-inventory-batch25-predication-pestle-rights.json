@@ -1,0 +1,343 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-27",
+  "batch_id": "R422",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "2003.012.0081",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0081",
+      "response_sha256": "d952be24ecffbb1f971d021f6cfe6fb4f3fe149aecdf3b362f2b3c92b4a03201",
+      "summary": "知本採集的歷史民族誌組件，石杵與木臼共一組；母件重量15.72kg。R117原檔已有識別碼；權利未知。",
+      "institution": "國立臺灣歷史博物館",
+      "evidence_status": "original_html_expected_markers",
+      "http_status": 200,
+      "text_license": null,
+      "media_license": null,
+      "duplicate_status": "R117 identifier hit; level unresolved"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "2003.012.0081.0001",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0081.0001",
+      "response_sha256": "023074fd925e43f22d1124647be2a866c2b91d63589c8f97c37aa36cde6ae66a",
+      "summary": "石杵子件2.31kg，石、竹及藤的複合構造；館方記載的詞形不直接視為四語別核定詞彙。",
+      "institution": "國立臺灣歷史博物館",
+      "evidence_status": "original_html_expected_markers",
+      "http_status": 200,
+      "text_license": null,
+      "media_license": null,
+      "duplicate_status": "full_inventory_pending"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "2003.012.0081.0002",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0081.0002",
+      "response_sha256": "dc2d411b954b4a5157becd9b681f961c3a5ec6fd3e3348e130f7ca4be0ee4008",
+      "summary": "木臼子件13.41kg；子件重量相加與母件一致。HTML有PDM標記，未確認逐圖對應，不能繼承至母件。",
+      "institution": "國立臺灣歷史博物館",
+      "evidence_status": "original_html_expected_markers",
+      "http_status": 200,
+      "text_license": null,
+      "media_license": null,
+      "duplicate_status": "full_inventory_pending"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "20051100049",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MXMYMBMCME",
+      "response_sha256": "3aecdf2de82127139f72bb2ed8d3e5a7fa02f1cddb4463a9583ba58bab21c738",
+      "summary": "史前考古標本，非當代卑南族或知本館藏同一實體。HTML有CC BY及CC BY-NC字樣，逐資產與版本未確認。",
+      "institution": "國立臺灣史前文化博物館",
+      "evidence_status": "original_html_expected_markers",
+      "http_status": 200,
+      "text_license": null,
+      "media_license": null,
+      "duplicate_status": "full_inventory_pending"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "Non-verbal predication in Formosan languages",
+      "source_url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/c63c38402100e679f04eecefaeaf7ea8.pdf",
+      "institution": "中央研究院語言學研究所",
+      "summary": "Zeitoun印刷頁1090、1084討論南王名詞謂語分類及否定結構，引用Teng 2008，並非獨立新田野證據。僅原文文字擷取，頁面截圖失敗。",
+      "evidence_status": "pdf_text_excerpt_screenshot_failed",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "10.1515/9783110211757.171",
+      "source_url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110211757.171/html",
+      "institution": "De Gruyter",
+      "summary": "Ross 2008否定動詞句構式，171–194頁；出版者書目可讀但明示全文不可存取，不繞過。",
+      "evidence_status": "publisher_bibliography_only",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_identifier": "Ross-Teng-2005-Concentric-31-1",
+      "source_url": "https://www.ling.sinica.edu.tw/main/zh-tw?act=researcher_manager&code=show_member&memberID=16",
+      "institution": "中央研究院語言學研究所",
+      "summary": "作者正式書目確認南王句型研究119–158頁；出版社PDF入口直接讀取失敗，不宣稱原文驗收。",
+      "evidence_status": "author_bibliography_only",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "GXEDmUPZPDg",
+      "canonical_url": "https://www.youtube.com/watch?v=GXEDmUPZPDg",
+      "title": "建和卑南語少年歌之二",
+      "channel_name": "族語數位中心",
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "published_on": "2014-04-17",
+      "metadata_sha256": "fbbaf6b72432a090f84263076b065a8dcc43446f4eefc99aae4ed7dcf955d66f",
+      "duplicate_status": "R190",
+      "dialect_source_label": "建和",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "LO6t5d4afk0",
+      "canonical_url": "https://www.youtube.com/watch?v=LO6t5d4afk0",
+      "title": "原視東海岸之聲：小米除草完工慶",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_on": "2015-05-26",
+      "metadata_sha256": "1bca1a249adb9b2204172f19222c6df8d488c3fb7039ea137ab1c94e81134c5d",
+      "duplicate_status": "R104,R116",
+      "dialect_source_label": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "Lwv56bZwtX4",
+      "canonical_url": "https://www.youtube.com/watch?v=Lwv56bZwtX4",
+      "title": "普悠瑪部落少年祭新聞",
+      "channel_name": "udn video",
+      "channel_url": "https://www.youtube.com/@udn-video",
+      "published_on": "2026-12-21",
+      "metadata_sha256": "425e19d4ee1073c9f82b600fe98c8d1308c2c39d0f284ad391827c7efbe2f362",
+      "duplicate_status": "R357",
+      "dialect_source_label": null,
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null
+    }
+  ],
+  "corrections": [
+    "母件與子件分別核對重量與權利；PDM標記不跨資產繼承。",
+    "考古文化分類不等同當代民族歸屬。",
+    "名詞謂語的否定不能代替動詞或存在句規則；僅南王研究證據。"
+  ],
+  "open_questions": [
+    "逐圖權利及版本、原始全文、四語別語音、剩餘220固定研究檔案、全庫去重尚未完成。"
+  ],
+  "evidence": {
+    "fixed_inventory": {
+      "fixed_count": 519,
+      "current_count_at_read": 546,
+      "head_at_read": "2a013810d29c3afc9006f46437942d8daf6431f2",
+      "history_receipts": 27,
+      "history": 287,
+      "conflicts": 0,
+      "history_errors": 0,
+      "batch": [
+        {
+          "path": "research/culture/2026-12-09/1359-unified-r97-tenun-preview-skirt-rights.json",
+          "git_blob_sha": "d48ce92465462f009ae7347b6f3307f9febd7d15",
+          "sha256": "d155b4bfe94a49c228ac2c427ed7e0ad375d0606dc4a704d67d92bc31cabe89a",
+          "bytes": 10521,
+          "records_count": 2,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/1458-unified-r98-song-coverage-jianhe-course.json",
+          "git_blob_sha": "4c77ecd33f8fd9ac37b14496e4aff21cd8eb3641",
+          "sha256": "8eea440b620da0ec8ef043f758072ddc7ea32827ee9ffbff3696cb64fa069309",
+          "bytes": 11611,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/1601-unified-r99-ritual-news-katring-rights.json",
+          "git_blob_sha": "3f8eb5bd5027de3b19e11ec912f16c4b152fb297",
+          "sha256": "4ed6883c8d6db5def3a6edd7c43553b0488edccf482f77be01edd7e1497bc75c",
+          "bytes": 12739,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/1702-unified-r100-kawayan-western-course.json",
+          "git_blob_sha": "1a1a652c1a61261af55cb61bc60a2b193d64864b",
+          "sha256": "efc4d349d0af2a9211eb7c714cb9cc1f1842eacc4e50da39e17e45ec0ee78010",
+          "bytes": 5716,
+          "records_count": 2,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/1802-unified-r101-klokah-migration-shared-video.json",
+          "git_blob_sha": "a33aeb6a4fdb2813142b27873bdcfe69dccb507d",
+          "sha256": "3291981424ca56baa8029b549cdeba0d87ce8ff2dcf3cd52849ad5efcd5d4820",
+          "bytes": 12864,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/1857-unified-r102-orthography-nd-ritual-rights.json",
+          "git_blob_sha": "575c9dce3bc348b8707fdcba4c7442cfb5b9958f",
+          "sha256": "763451831a4e0d919aee17ee3f85602778f580aa7d66cf834053f043a09b6bb4",
+          "bytes": 10045,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/2003-unified-r103-concert-kasavakan-lexicon.json",
+          "git_blob_sha": "324dbb34f93b1cc6af6321aa9d4e208ad3d124f0",
+          "sha256": "0348d21899d3069732ec4e442a6cd30db157451906720e6c1fa34b310ad688dd",
+          "bytes": 10384,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/2058-unified-r104-millet-adornment-rights.json",
+          "git_blob_sha": "a5dc51110a61759722ad707e165e5fe8fe11b767",
+          "sha256": "24e8e6bf5d64c6e442d0654682644b728b87ac4113d54138b8c52f7ad65dad7f",
+          "bytes": 13408,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/2158-unified-r105-millet-context-playback.json",
+          "git_blob_sha": "969c72f38ab5c9c6f88b5a4903278cd6f2952d01",
+          "sha256": "15c23b87c1361e0ddaf2fd27e56050e03531e41e43dae8426e9ad818bfb8414c",
+          "bytes": 14994,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-09/2304-unified-r106-buttock-ornament-cross-cultural.json",
+          "git_blob_sha": "221a5d4089c1f564fe4a9bd972668e1bd6d356f1",
+          "sha256": "c8beaf60750489e62afe0feee20fcacf80a00290d30228e80dadf8bf7e198457",
+          "bytes": 7369,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/0004-unified-r107-oral-history-orthography-adornment.json",
+          "git_blob_sha": "f2e9d46c7813088aed159a79ba86f846baefe642",
+          "sha256": "539fa5d8ec34a51a3e7190e0afc58556b99c6293335859b8abc2b063431f3316",
+          "bytes": 13399,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/0105-unified-r108-language-revival-oral-reference.json",
+          "git_blob_sha": "3e3006a92ff7f4f65e9bfd3853283a286fb7adaa",
+          "sha256": "2efda530a86a48eeb43d63cf2553acfcb80c4d5e5311b22c7e27711c74194c5e",
+          "bytes": 7380,
+          "records_count": 2,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        }
+      ],
+      "total": 299,
+      "remaining": 220,
+      "total_bytes": 130430,
+      "records_count": 39,
+      "sha1_sha256_abc_vectors": true,
+      "old_invalid_receipt": "R405/R273 SHA256 length 61; prior R410 correction retained"
+    },
+    "targeted_dedup": {
+      "verified_files": 15,
+      "video_hits": 3,
+      "full_scan": false
+    },
+    "exchange": {
+      "readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+      "issue11_comments": 0,
+      "issue18_comments_before": 33,
+      "verdicts_read": [
+        8,
+        9
+      ]
+    },
+    "root_records": 278,
+    "root_sources": 8,
+    "root_writes": 0,
+    "research_only": true
+  }
+}
