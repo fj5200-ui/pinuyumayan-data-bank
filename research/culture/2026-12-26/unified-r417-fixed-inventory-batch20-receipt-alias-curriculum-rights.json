@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-26",
+  "batch_id": "R417",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-26",
+      "dialect": null,
+      "id": "R417-MOE-000847",
+      "category": "language",
+      "title": "空中族語教室南王卑南語合輯",
+      "institution": "教育部本土語言資源網",
+      "source_identifier": "TSMhiResource-000847",
+      "source_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-000847/",
+      "record_type": "curriculum_source_recheck",
+      "tribes": [],
+      "summary": "原頁明列南王語別；20項節目索引，2024-09-05更新標示。教材含其他族群故事題材，語言與故事文化來源不可混為一欄。未聽辨、未轉錄。R69/R372搜尋命中。",
+      "evidence_status": "official_page_text_read",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-26",
+      "dialect": null,
+      "id": "R417-SHUNYI-M103400",
+      "category": "clothing",
+      "title": "腹兜",
+      "institution": "順益台灣原住民博物館",
+      "source_identifier": "M103400",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=883",
+      "record_type": "existing_collection_recheck",
+      "tribes": [],
+      "summary": "館方目錄敘述歷史物件及交叉繫帶，與使用者核定的當代穿法須分開；不改當代服飾規格。搜尋快照可讀，原頁web取得失敗，未辨讀實物圖。",
+      "evidence_status": "search_catalog_text_only",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-26",
+      "dialect": null,
+      "id": "R417-NMTH-2003.012.0079",
+      "category": "clothing",
+      "title": "卑南族女子胸兜",
+      "institution": "國立臺灣歷史博物館",
+      "source_identifier": "2003.012.0079",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0079",
+      "record_type": "existing_collection_recheck",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "館藏描述採集地南王、歷史年代範圍及背後繫帶；不能取代當代實穿證據。圖片CC0標示見搜尋快照，文字權利未核。原頁web失敗、未辨讀圖。",
+      "evidence_status": "search_catalog_text_only",
+      "text_license": null,
+      "media_license": "CC0（來源標示；原頁及文化權利待核）"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-26",
+      "dialect": null,
+      "id": "R417-TH-8114",
+      "category": "culture",
+      "title": "卑南族竹飯盒",
+      "institution": "國史館臺灣文獻館",
+      "source_identifier": "8114",
+      "source_url": "https://www.th.gov.tw/Epaper_Content/237/8114/",
+      "record_type": "existing_craft_reference_recheck",
+      "tribes": [],
+      "summary": "目錄描述盒底、盒蓋、竹枝框及人字密編，年代待考；不擴張至其他器物或部落。搜尋快照可讀，原頁web失敗。",
+      "evidence_status": "search_catalog_text_only",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-26",
+      "dialect": null,
+      "video_id": "sHmKVkdxDeo",
+      "metadata_access": true,
+      "title": "卑南族語教學 自我介紹篇",
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "channel_url": "https://www.youtube.com/@%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%94%BF%E5%BA%9C%E6%95%99%E8%82%B2%E8%99%95%E5%8E%9F%E4%BD%8F",
+      "metadata_sha256": "5a98c5867fd42d408c39af523dcd5e71735628794fa27d4a7d2e1b03ead723e2",
+      "canonical_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "declared_dialect": "西群",
+      "channel_id": null,
+      "published_date": "2021-09-07",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "西群卑南語 教學",
+        "卑南族 樂舞 文獻"
+      ],
+      "playlist": null,
+      "institution_page": null,
+      "tribes": [],
+      "category": "audiovisual",
+      "summary": "R73既有來源；發布者明列版權所有，非再利用授權。",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamp": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "third_party_rights": "pending"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-26",
+      "dialect": null,
+      "video_id": "EXpbdzG3xnM",
+      "metadata_access": true,
+      "title": "卑南族語教學 家中常見物品篇",
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "channel_url": "https://www.youtube.com/@%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%94%BF%E5%BA%9C%E6%95%99%E8%82%B2%E8%99%95%E5%8E%9F%E4%BD%8F",
+      "metadata_sha256": "45245f7c9a7b4c66f4d79078c3eb1da4f2d5779918661269acb40545f8c1c29a",
+      "canonical_url": "https://www.youtube.com/watch?v=EXpbdzG3xnM",
+      "declared_dialect": "西群",
+      "channel_id": null,
+      "published_date": "2021-06-29",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "西群卑南語 教學",
+        "卑南族 樂舞 文獻"
+      ],
+      "playlist": null,
+      "institution_page": null,
+      "tribes": [],
+      "category": "audiovisual",
+      "summary": "R73既有來源；發布者明列版權所有，非再利用授權。",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamp": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "third_party_rights": "pending"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-26",
+      "dialect": null,
+      "video_id": "YQgOouGPUFA",
+      "metadata_access": false,
+      "error": "HTTP Error 401: Unauthorized",
+      "canonical_url": "https://www.youtube.com/watch?v=YQgOouGPUFA",
+      "declared_dialect": null,
+      "channel_id": null,
+      "published_date": null,
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "西群卑南語 教學",
+        "卑南族 樂舞 文獻"
+      ],
+      "playlist": null,
+      "institution_page": "https://ihc.cip.gov.tw/EJournal/EJournalCat/799",
+      "tribes": [],
+      "category": "audiovisual",
+      "summary": "R86既有搜尋命中、文獻引用；未聽辨或清權。",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamp": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "third_party_rights": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "summary": "以22份固定收據重新聚合，加入blob_sha別名；可實際比較有無別名的集合差異。R399使用該欄位，R415與R416應分開計。此前聚合總數差異不得推定原檔遺失。原歷史收據保持不變。"
+    }
+  ],
+  "open_questions": [
+    "E05無新送審，遷移NO-GO",
+    "歷史收據聚合修正不等於歷史原始檔重驗",
+    "S3工作鎖仍使用中，未取樣",
+    "影音授權及實際語別未核"
+  ],
+  "evidence": {
+    "fixed_inventory": {
+      "fixed_count": 519,
+      "current_count": 541,
+      "receipts": [
+        {
+          "batch": "R395",
+          "receipt_blob": "e7d2cd801d2c777f9e3a258bd3cb1935ef9ba1da",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 12
+        },
+        {
+          "batch": "R396",
+          "receipt_blob": "35b37400a774c0199d5c68dd384e698b09d454ec",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 24
+        },
+        {
+          "batch": "R397",
+          "receipt_blob": "2561132aa6949221cf12803ab4ddcf85084e56c1",
+          "matched": 10,
+          "without_blob_sha": 10,
+          "union": 34
+        },
+        {
+          "batch": "R398",
+          "receipt_blob": "1302b3db86fc79b2ded024222e3c3e432fc0e27e",
+          "matched": 13,
+          "without_blob_sha": 13,
+          "union": 47
+        },
+        {
+          "batch": "R399",
+          "receipt_blob": "765e3ca07bfd150f18eb361232d425f5b3ff00a1",
+          "matched": 12,
+          "without_blob_sha": 0,
+          "union": 59
+        },
+        {
+          "batch": "R400",
+          "receipt_blob": "74239b4b64811d2df9599b8eacecb1c7b690f71a",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 71
+        },
+        {
+          "batch": "R401",
+          "receipt_blob": "efaa4ec908ad565b9a1e01359eef10e2ec04511e",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 83
+        },
+        {
+          "batch": "R402",
+          "receipt_blob": "f8ebe21cd3f1490edee29994a9be8ea280180c3a",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 95
+        },
+        {
+          "batch": "R403",
+          "receipt_blob": "19174d8896618711b7d87fef63055e077083dba4",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 107
+        },
+        {
+          "batch": "R404",
+          "receipt_blob": "904e89de185c93f0747d9bd741c810b5719c16f4",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 119
+        },
+        {
+          "batch": "R405",
+          "receipt_blob": "97cefccb92b7f1a6a1b435e5013f1cd5328f0483",
+          "matched": 11,
+          "without_blob_sha": 11,
+          "union": 130
+        },
+        {
+          "batch": "R406",
+          "receipt_blob": "ee7987b3034426e0fab46caf61ac9ca5446f99b9",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 142
+        },
+        {
+          "batch": "R407",
+          "receipt_blob": "16eb86ab7cf12540208d143355bdb7fbf279f686",
+          "matched": 3,
+          "without_blob_sha": 3,
+          "union": 145
+        },
+        {
+          "batch": "R408",
+          "receipt_blob": "ecb0b81906ab1b5471f3207a5d1e4791f7db5144",
+          "matched": 4,
+          "without_blob_sha": 4,
+          "union": 149
+        },
+        {
+          "batch": "R409",
+          "receipt_blob": "73c1ee0cd6fe8fc0f26fc08ed24b3901eb838f5b",
+          "matched": 5,
+          "without_blob_sha": 5,
+          "union": 154
+        },
+        {
+          "batch": "R410",
+          "receipt_blob": "be59c2b9d28087a07e2af1e2d6db3c687f792d79",
+          "matched": 13,
+          "without_blob_sha": 13,
+          "union": 167
+        },
+        {
+          "batch": "R411",
+          "receipt_blob": "a791b613a2a232c39f14f691723774e4eb207ba7",
+          "matched": 7,
+          "without_blob_sha": 7,
+          "union": 174
+        },
+        {
+          "batch": "R412",
+          "receipt_blob": "a47dcff14670338b57461cb784b8f64d786ba1af",
+          "matched": 5,
+          "without_blob_sha": 5,
+          "union": 179
+        },
+        {
+          "batch": "R413",
+          "receipt_blob": "ed2a718a5a61e0f3eec07a7a0290904c89235e99",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 191
+        },
+        {
+          "batch": "R414",
+          "receipt_blob": "e83ce0060684855bf52a511920c99fb6d100f8e2",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 203
+        },
+        {
+          "batch": "R415",
+          "receipt_blob": "b311327ba00324666d0589d979318ce434d0e62d",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 215
+        },
+        {
+          "batch": "R416",
+          "receipt_blob": "705b34520740acde324428a3d2f072b55ba12fb1",
+          "matched": 12,
+          "without_blob_sha": 12,
+          "union": 227
+        }
+      ],
+      "history": 227,
+      "without_blob_sha": 215,
+      "conflicts": 0,
+      "errors": [],
+      "bad": [
+        {
+          "batch": "R405",
+          "path": "research/culture/2026-12-16/2004-unified-r273-zhiben-flower-song-katring-visual.json",
+          "digest_length": 61
+        }
+      ],
+      "batch": [
+        {
+          "path": "research/culture/2026-12-12/0105-unified-r157-danadanaw-bilingual-revival-orthography.json",
+          "git_blob_sha": "ba010386bfc65e4e67a5658d26060568ca8a5c22",
+          "expected_blob": "ba010386bfc65e4e67a5658d26060568ca8a5c22",
+          "sha256": "3edcab833f3e4ccc5ce5d41c2f95899cb3ae2e70d9c3967bef549acda85663e8",
+          "bytes": 12859,
+          "records_count": 3,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        },
+        {
+          "path": "research/culture/2026-12-12/0200-unified-r158-pinaski-alripai-meetinghouse-history.json",
+          "git_blob_sha": "891cc6c8de7019a580cd8e3f8e6c910b13f16083",
+          "expected_blob": "891cc6c8de7019a580cd8e3f8e6c910b13f16083",
+          "sha256": "9e80fc2b2d41ed642d262218349b3e1cbbf821d7a16b7e29921af11bf7342010",
+          "bytes": 15775,
+          "records_count": 5,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        },
+        {
+          "path": "research/culture/2026-12-12/0303-unified-r159-alripai-reunion-language-provenance.json",
+          "git_blob_sha": "60c1bacfa485a2c74f1bed762238350a0b9c3c32",
+          "expected_blob": "60c1bacfa485a2c74f1bed762238350a0b9c3c32",
+          "sha256": "5ff909f618a41c28209b791a263431ba65355d5f120afe75fbb1f805d7d6b7d4",
+          "bytes": 12669,
+          "records_count": 4,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        },
+        {
+          "path": "research/culture/2026-12-12/0406-unified-r160-pinaski-oral-history-cognition.json",
+          "git_blob_sha": "5f9ad33bddb8bcb543e3a357d2a2af3d5e63d366",
+          "expected_blob": "5f9ad33bddb8bcb543e3a357d2a2af3d5e63d366",
+          "sha256": "1a8bf72530e878e980970a29a4c2e44f26ee37d4a577215ffb147788c9219240",
+          "bytes": 12461,
+          "records_count": 4,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        },
+        {
+          "path": "research/culture/2026-12-12/0458-unified-r161-kasavakan-sowing-food-isrc.json",
+          "git_blob_sha": "0206f711b6a4e640f7950510b6049d9b9c304fb9",
+          "expected_blob": "0206f711b6a4e640f7950510b6049d9b9c304fb9",
+          "sha256": "7a3a036cfdd7d9cfd9117e2294844a7ed3ad25294de6c43f56490be8ce0abd19",
+          "bytes": 17527,
+          "records_count": 7,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        },
+        {
+          "path": "research/culture/2026-12-12/0600-unified-r162-katatipul-sowing-kasavakan-food.json",
+          "git_blob_sha": "a2e5e414b44c92d0545a7806b53567763b1f1fc0",
+          "expected_blob": "a2e5e414b44c92d0545a7806b53567763b1f1fc0",
+          "sha256": "59348a001a4e046020131cf0b729c04e7d6b0331e763af7b68db0a315b0e91b0",
+          "bytes": 12899,
+          "records_count": 5,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        },
+        {
+          "path": "research/culture/2026-12-12/0707-unified-r163-basket-agriculture-cross-cultural-food.json",
+          "git_blob_sha": "f1e931efc18fc40d3f0f6f29d963cd77eeda19db",
+          "expected_blob": "f1e931efc18fc40d3f0f6f29d963cd77eeda19db",
+          "sha256": "c2e6202215cb496a62d792b22f3c5d53ff82e587c8a997dcd48f3f5f204f838d",
+          "bytes": 7762,
+          "records_count": 3,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        },
+        {
+          "path": "research/culture/2026-12-12/0800-unified-r164-chulu-vakar-rattan-craft.json",
+          "git_blob_sha": "c6539835eafc1f3d786ea2eaf7ed2945c93d5b01",
+          "expected_blob": "c6539835eafc1f3d786ea2eaf7ed2945c93d5b01",
+          "sha256": "a0e98176d9f3cd94e6535bc840ca827e0c2769d9d7a56658becb58b510a8fc3d",
+          "bytes": 7275,
+          "records_count": 3,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        },
+        {
+          "path": "research/culture/2026-12-12/0906-unified-r165-anklewear-and-dawu-kinship.json",
+          "git_blob_sha": "b86ca9703d4f4ba174c250d52ade0cdf89a4827f",
+          "expected_blob": "b86ca9703d4f4ba174c250d52ade0cdf89a4827f",
+          "sha256": "ce51e2c63f8331d2d97df5ce2acc2342e479445d2b588c766560d18dab0c5ea3",
+          "bytes": 12532,
+          "records_count": 4,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        },
+        {
+          "path": "research/culture/2026-12-12/1006-unified-r166-leggings-conflict-house-repair.json",
+          "git_blob_sha": "6fd028740e97064212c6bb4fddb5fb7d599edb50",
+          "expected_blob": "6fd028740e97064212c6bb4fddb5fb7d599edb50",
+          "sha256": "90945d57efe581a6507de19f5733581b61a05e4ce077954ee654ccdb569df183",
+          "bytes": 24993,
+          "records_count": 6,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        },
+        {
+          "path": "research/culture/2026-12-12/1059-unified-r167-leggings-pdm-building-exhibit.json",
+          "git_blob_sha": "dbe3b695d03e36264ef84f0c6df5810cb817e91d",
+          "expected_blob": "dbe3b695d03e36264ef84f0c6df5810cb817e91d",
+          "sha256": "64480433257a47fb3365c720e6b04a74915957cd041b148a45903fb2ab9e347e",
+          "bytes": 19413,
+          "records_count": 5,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        },
+        {
+          "path": "research/culture/2026-12-12/1205-unified-r168-leggings-uncertain-provenance-architecture.json",
+          "git_blob_sha": "f527f5845c7aeecc4e8e1691572bf8bab028e105",
+          "expected_blob": "f527f5845c7aeecc4e8e1691572bf8bab028e105",
+          "sha256": "c835a5283db00d2d7236d48695ea2c634dea2190dec61589ad71399224e44b74",
+          "bytes": 13491,
+          "records_count": 4,
+          "overlap": false,
+          "passed": true,
+          "pass_": true
+        }
+      ],
+      "total": 239,
+      "prior": {
+        "69": {
+          "TSMhiResource-000847": true
+        },
+        "73": {
+          "sHmKVkdxDeo": true,
+          "EXpbdzG3xnM": true
+        },
+        "86": {
+          "YQgOouGPUFA": true
+        },
+        "367": {
+          "8114": true
+        }
+      },
+      "sha1_sha256_abc_vectors": "pass"
+    },
+    "license_policy": "https://web.klokah.tw/creativeCommons/",
+    "s3": {
+      "receipt_linked_candidates": 49535,
+      "receipt_rows_scanned": 49535,
+      "receipt_scan_complete": true,
+      "receipt_production_writes": 0,
+      "sample_count": 0,
+      "lock_held": true
+    }
+  }
+}
