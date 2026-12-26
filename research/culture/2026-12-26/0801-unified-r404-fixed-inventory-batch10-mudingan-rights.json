@@ -1,0 +1,304 @@
+{
+  "schema_version": "1.0",
+  "task": "unified_culture_research",
+  "research_date": "2026-12-26",
+  "batch_id": "R404",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "source_candidates": [
+    {
+      "source_checked_on": "2026-12-26",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "tribes": [],
+      "allowed_use": "public_source_index_only",
+      "id": "YT-fb9YsxixslQ-R404-CANDIDATE",
+      "category": "language",
+      "title": "【2018母語巢 師資培訓成果影片】卑南語歌唱教學 mudingan臉old",
+      "institution": "臺北市原住民族語言學習網母語巢",
+      "source_identifier": "fb9YsxixslQ",
+      "record_type": "youtube_metadata_candidate_unresolved_dedup",
+      "source_url": "https://www.youtube.com/watch?v=fb9YsxixslQ",
+      "canonical_url": "https://www.youtube.com/watch?v=fb9YsxixslQ",
+      "video_id": "fb9YsxixslQ",
+      "channel_name": "臺北市原住民族語言學習網母語巢",
+      "channel_url": "https://www.youtube.com/@%E8%87%BA%E5%8C%97%E5%B8%82%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E8%AA%9E%E8%A8%80%E5%AD%B8",
+      "channel_id": null,
+      "published_on": null,
+      "source_page_date": "2018-09-09",
+      "duration_seconds": null,
+      "playlist_id": null,
+      "source_institution_url": "https://mhi.cityinfo.com.tw/resource/TSMhiResource-000610/",
+      "discovery_keywords": [
+        "卑南族",
+        "族語",
+        "歌謠",
+        "mudingan"
+      ],
+      "summary": "資源網介紹為歌唱教學，具雙語字幕的來源描述，非實際聽辨。原頁嵌入ID與oEmbed相符；oEmbed題名帶old，不推定其他版本或上傳日。來源頁日期非影片上傳日。",
+      "evidence_status": "institution_html_and_oembed_metadata",
+      "source_html_sha256": "4b9e560532a068ef24feb5690904442e1309b32eca40218a5cf0e7cbef496844",
+      "oembed_sha256": "d5212946ec6d8d08eedfc9aef24ec2d392df5f944fec79f5538854cb74669582",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "license_status": "pending",
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "rights_holder": null,
+      "third_party_rights": "待查",
+      "cultural_restrictions": "待查",
+      "dedup_status": "root and exact search zero; full inventory unresolved"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-26",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "tribes": [],
+      "allowed_use": "public_source_index_only",
+      "id": "R404-C-SHUNGYE-M104100",
+      "category": "clothing",
+      "title": "女子胸兜 M104100：原館與文化記憶庫分層",
+      "institution": "順益台灣原住民博物館",
+      "source_identifier": "M104100 / 108000001151",
+      "record_type": "source_recheck",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1618&lang=zh-tw",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=108000001151&indexCode=MOCCOLLECTIONS"
+      ],
+      "source_html_sha256": "3dc0eb91162bbe2301bb9712d073c3d63d83ccebd430f812d6620e8f4292ed4e",
+      "related_html_sha256": "0c5c461829c1b45d022588bba0d95e4fc6e016d7a269b878c9fd6a962c2de437",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "original_museum_pending_related_portal_restricted",
+      "summary": "R332既有判定回查：文化記憶庫文字/數位物件限制瀏覽；原館個別權利未知。頁面全域CC0字串與具體限制同現，不能用全頁關鍵詞授權。館藏交叉繫帶記載不覆寫使用者對當代南王修正；未目視或取得照片。"
+    },
+    {
+      "source_checked_on": "2026-12-26",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "tribes": [],
+      "allowed_use": "public_source_index_only",
+      "id": "R404-NMTH-2003.012.0079",
+      "category": "clothing",
+      "title": "歷史胸兜圖片權利原頁複驗",
+      "institution": "國立臺灣歷史博物館",
+      "source_identifier": "2003.012.0079",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0079",
+      "record_type": "rights_recheck",
+      "text_license": null,
+      "media_license": "CC0頁面標示，個別照片待核",
+      "license_status": "page_badge_only",
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "source_html_sha256": "11540787ca9947006562655fa6a02aff53bce4eb8847588a1e909bfc94bb4fe2",
+      "summary": "R392已核標章；本輪HTTP200，館號、CC0、交叉繫帶文字存在。未取得新個別圖檔權利，非新增館藏。"
+    }
+  ],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-26",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "dialect": null,
+      "tribes": [],
+      "allowed_use": "public_source_index_only",
+      "id": "R404-ID-MANIFEST-KEYS",
+      "finding": "首次歷史清冊抽取僅辨 git_blob_sha/blob_sha，漏掉R395/396的blob、R397的expected_blob/actual_blob、R398的git_blob_sha_expected/actual；初次計60非完整覆蓋。重新回讀9份固定收據，共107條唯一固定tree匹配路徑，本輪12檔與其無交集。路徑值比對不是重跑歷史檔案SHA256。"
+    }
+  ],
+  "open_questions": [
+    "固定版尚400檔未覆蓋，完整實體去重未完成。",
+    "S3工作鎖持有，本輪未取樣、未聽辨。",
+    "影片授權、嵌入狀態、上傳時間及語別待查；族語E樂園Zemawa原頁HTTP200未取得可確認YouTube ID。",
+    "文化庫遷移NO-GO，#11尚無新送件。"
+  ],
+  "evidence": {
+    "head_at_read": "811e109abf88b6c45d2be18b45ccec8ad39e582b",
+    "fixed_inventory_total": 519,
+    "prior_receipts_read": 9,
+    "prior_unique_paths": 107,
+    "overlap": 0,
+    "batch_direct_pass": 12,
+    "cumulative_receipt_and_direct": 119,
+    "remaining": 400,
+    "main_tree_research_json_before_commit": 528,
+    "hash_test_vectors": "SHA1/SHA256 abc PASS",
+    "manifest": [
+      {
+        "path": "research/culture/2026-12-16/2357-unified-r277-zhiben-egret-elder-vest-evidence.json",
+        "bytes": 11790,
+        "git_blob_sha": "7c4f0329742e69a1f066984112d35f81be22391c",
+        "sha256": "c1c0558f604e6ad98df10dd2202b4f0f3bcacdfba435f0c7fe39419cff08cd63",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 4,
+          "corrections": 1,
+          "open_questions": 4
+        }
+      },
+      {
+        "path": "research/culture/2026-12-17/0105-unified-r278-west-egret-candidates-sinilretrav-album-counts.json",
+        "bytes": 10293,
+        "git_blob_sha": "7976002c32390a1eff756df5cacb8da38be73cc4",
+        "sha256": "31a0693b911d6fd696132a3806b442c0e0e3da98c224123a40eb17947e3becc5",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 0,
+          "corrections": 1,
+          "open_questions": 4
+        }
+      },
+      {
+        "path": "research/culture/2026-12-17/0157-unified-r279-west-egret-dedup-dagatim.json",
+        "bytes": 13297,
+        "git_blob_sha": "c71eeb9c86c396e3fd02243e4192b25f7b6dec27",
+        "sha256": "2be5026464fcd05a1717d5dcc62ff36e02d91fc3940e08423b76f1bc278737cf",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 4,
+          "corrections": 2,
+          "open_questions": 4
+        }
+      },
+      {
+        "path": "research/culture/2026-12-17/0300-unified-r280-nanwang-youth-song-holiday-source-reconciliation.json",
+        "bytes": 12396,
+        "git_blob_sha": "ca0e53eededec702a21506ff10d1376a27bd4bbd",
+        "sha256": "57e44472c8dcb07480d55236076a8c9b345d99afe4143e7ae39be9ec20923819",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 3,
+          "corrections": 1,
+          "open_questions": 3
+        }
+      },
+      {
+        "path": "research/culture/2026-12-17/0405-unified-r281-nanwang-youth-song-two-grammar-rights.json",
+        "bytes": 14987,
+        "git_blob_sha": "aec37713736de0ee16be3bf8bed8ae9efdea126f",
+        "sha256": "d549fee399203d028e5d9fcdd2a2a4ee6739f34d217756455d8a74d0f9972ea0",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 3,
+          "corrections": 1,
+          "open_questions": 5
+        }
+      },
+      {
+        "path": "research/culture/2026-12-17/0500-unified-r282-nanwang-youth-dance-mixed-asset-rights.json",
+        "bytes": 14869,
+        "git_blob_sha": "13c6146bb6e706f3092d8fe41217794c4141ca37",
+        "sha256": "a39c95797dce189a2828ea5bde7a2b4f56d8a0a0dbf07efb0ed56bec43161bb7",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 3,
+          "corrections": 1,
+          "open_questions": 4
+        }
+      },
+      {
+        "path": "research/culture/2026-12-17/0558-unified-r283-nanwang-reunion-song-lexical-cultural-rights.json",
+        "bytes": 14561,
+        "git_blob_sha": "2dfa196c5766dafb8a0712d9542988993d03f745",
+        "sha256": "436293cae59dc664601bf0b89bfe5a7bc33356e4912bf1cb544cab7a0f4c369c",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 3,
+          "corrections": 0,
+          "open_questions": 4
+        }
+      },
+      {
+        "path": "research/culture/2026-12-17/0701-unified-r284-nanwang-farewell-candidates-catalog-conflict.json",
+        "bytes": 13685,
+        "git_blob_sha": "6928204087c5295aecab9bddf9117e270d499620",
+        "sha256": "1a0b81d019724d020744e3dd53a7cdb1199aa338851a1f8cb26b57163eb674ab",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 0,
+          "corrections": 1,
+          "open_questions": 3
+        }
+      },
+      {
+        "path": "research/culture/2026-12-17/0802-unified-r285-farewell-dedup-parallel-catalog.json",
+        "bytes": 15359,
+        "git_blob_sha": "e061ab57124fc5e2cbbf45f83f58035512fe4e1b",
+        "sha256": "2d6fa553562bd77dcf22b32fdff868a899113090afe3f682f621f76b1ed3a5ec",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 4,
+          "corrections": 2,
+          "open_questions": 5
+        }
+      },
+      {
+        "path": "research/culture/2026-12-17/0901-unified-r286-garment-rights-negative-matches-jianhe-checkpoint.json",
+        "bytes": 8654,
+        "git_blob_sha": "34ef9df6b868f9a2be3ea47c92b3ccc16e9ef43e",
+        "sha256": "0ea0e747531176a3f84cbf7221dba4a5d620f773e0b34ce51ce41608b49ce746",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 0,
+          "corrections": 2,
+          "open_questions": 4
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/0657-unified-r287-nanwang-ritual-jianhe-education-rights.json",
+        "bytes": 7905,
+        "git_blob_sha": "f8225b5f0b88646f08548c9ea90b812cca3af703",
+        "sha256": "6524c586c206317a3b479aeadbb94145a848a64b7dd0c2e0fdc6869404ccee2e",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 4,
+          "corrections": 1,
+          "open_questions": 5
+        }
+      },
+      {
+        "path": "research/culture/2026-12-20/0802-unified-r288-shield-song-year-gathering-ebook.json",
+        "bytes": 7754,
+        "git_blob_sha": "a24254356e82e5e1eeaf17ccc7d1f3c93c674d48",
+        "sha256": "937746a05cc44e3a452720c9520ba2e03b5f42c3e118b320c9202fad95c42ea9",
+        "git_blob_match": true,
+        "json_parse": true,
+        "counts": {
+          "records": 3,
+          "corrections": 1,
+          "open_questions": 3
+        }
+      }
+    ],
+    "exchange_readme_sha": "8b63053c146d948521f2e3994aedab3754ece727"
+  }
+}
