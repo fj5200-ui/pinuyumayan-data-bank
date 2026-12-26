@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-27",
+  "batch_id": "R421",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_identifier": "19940200178",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MAMSMCMD",
+      "institution": "國立臺灣史前文化博物館",
+      "summary": "館藏文字描述淺形藤籃與口緣加固及提耳結構；不由單件推論所有部落。",
+      "evidence_status": "original_html_markers_and_index",
+      "http_status": 200,
+      "response_sha256": "4948c2afde78f5b8acea3070ebbbf69cba9917c62effd97f5d25e203fac4243d",
+      "text_license": "CC BY label; version unverified",
+      "media_license": "CC BY-NC marker in HTML; individual file and version unverified",
+      "duplicate_status": "full_inventory_pending",
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "19940200138",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MDMGMNMD",
+      "institution": "國立臺灣史前文化博物館",
+      "summary": "方底圓籃之結構與淺形器物不同，R115既有原檔命中。",
+      "http_status": 200,
+      "response_sha256": "130e5682a1b6ca8c4c04f76299c4140117d304b9b4ac1e381c6974ef39dba505",
+      "text_license": "CC BY label; version unverified",
+      "media_license": "CC BY-NC marker in HTML; individual file and version unverified",
+      "duplicate_status": "R115 original file match",
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "20170010374",
+      "source_url": "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=MYMAMHMD",
+      "institution": "臺中市纖維工藝博物館",
+      "summary": "有蓋藤編盒，館方依密編與有蓋構造推測收納用途，非實際使用觀察。",
+      "http_status": 200,
+      "response_sha256": "39d9dc8277aa7279f3f3325ef3a5787e83967f1eff228a0a500b9e2cfd0da162",
+      "text_license": null,
+      "media_license": null,
+      "duplicate_status": "full_inventory_pending",
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "24T-1110617",
+      "source_url": "https://ticket.apps.sinica.edu.tw/pdfs/1049/24T-1110617_ch.pdf",
+      "institution": "中央研究院",
+      "summary": "詞類教學書之技轉索引標示既有非專屬授權及可洽談；不代表本研究已獲授權。作者中文名及書名擷取與作者正式書目有差異，未取得頁面截圖，不自行修正文獻。",
+      "evidence_status": "pdf_extracted_text_only_screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "10.1075/consl.00012.ten",
+      "source_url": "https://benjamins.com/catalog/consl.00012.ten",
+      "institution": "John Benjamins",
+      "summary": "2020年知本卑南語三種降低施事凸顯之前綴研究；出版者摘要可讀，全文需授權，不能推廣到其他語別。",
+      "evidence_status": "publisher_abstract_only",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "A10027358",
+      "source_url": "https://www.ling.sinica.edu.tw/item/zh-tw?act=journal&article_id=322&code=download",
+      "institution": "中央研究院語言學研究所",
+      "summary": "2009格位形式融合論文原始書目連結已定位，直接全文取得失敗，仍僅摘要證據。",
+      "evidence_status": "official_bibliography_link_fulltext_failed",
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "video_id": "kQJSnGwTCpc",
+      "canonical_url": "https://www.youtube.com/watch?v=kQJSnGwTCpc",
+      "title": "歌謠篇 知本卑南語 10patunun 送別歌",
+      "channel_name": "族語數位中心",
+      "published_on": "2014-04-17",
+      "dialect_source_label": "知本",
+      "duplicate_status": "R58,R67 original files",
+      "metadata_sha256": "e718545d3d8122f7fea2b40849440b190e4c836cc25210a1a13266b1c1542876",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "EXpbdzG3xnM",
+      "canonical_url": "https://www.youtube.com/watch?v=EXpbdzG3xnM",
+      "title": "卑南族語教學 家中常見物品篇",
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "published_on": "2021-06-29",
+      "dialect_source_label": "西群",
+      "duplicate_status": "R73 original file",
+      "metadata_sha256": "45245f7c9a7b4c66f4d79078c3eb1da4f2d5779918661269acb40545f8c1c29a",
+      "rights_note": "publisher copyright notice",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "Lwv56bZwtX4",
+      "canonical_url": "https://www.youtube.com/watch?v=Lwv56bZwtX4",
+      "title": "普悠瑪部落少年祭登場",
+      "channel_name": "udn video",
+      "published_on": "2026-12-21",
+      "dialect_source_label": null,
+      "duplicate_status": "R357 supplement original file",
+      "metadata_sha256": "425e19d4ee1073c9f82b600fe98c8d1308c2c39d0f284ad391827c7efbe2f362",
+      "rights_note": "third-party attribution not onward permission",
+      "metadata_access": true,
+      "http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "scope": "receipt parsing",
+      "summary": "僅讀 fixed_inventory.batch 得72，遺漏舊格式；遞迴檢查固定path、Git blob及SHA256後26份收據合計275唯一檔；R405/R273 61字元異常不覆蓋，R410補驗。無多值衝突。"
+    }
+  ],
+  "open_questions": [
+    "個別館藏圖檔授權版本及文化限制",
+    "兩個歷史影音候選仍待全庫去重",
+    "格位及知本語態原文合法取得",
+    "S3工作鎖持有，真人音訊未取樣"
+  ],
+  "evidence": {
+    "fixed_inventory": {
+      "fixed_count": 519,
+      "current_count_at_read": 545,
+      "head_at_read": "a33595372f2f3fbc4c71487f95f63bdc1a872274",
+      "history_receipts": 26,
+      "history": 275,
+      "conflicts": 0,
+      "batch": [
+        {
+          "path": "research/culture/2026-12-10/0204-unified-r109-bib-and-revival-versions.json",
+          "git_blob_sha": "6dbd9a3dd8016e1d1341977aa140bac9ace1f834",
+          "sha256": "abf80ba8dc39ba480217fb75eec44889df86b5847b5dd454dd6e4c4e74fa7a4a",
+          "bytes": 12040,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/0259-unified-r110-annual-results-katring-rights.json",
+          "git_blob_sha": "602df339ee199b17c74c923b8a72c6ffc32b0038",
+          "sha256": "763eddaee879d5d288db643a16b3456448cf1cab1a45973a4204de404c77c911",
+          "bytes": 14286,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/0357-unified-r111-numeral-woodcraft-timeline.json",
+          "git_blob_sha": "b8e8fa34854234e4e283860d427b7fa1c55c255a",
+          "sha256": "813ec1b4393567ea9c9eb0cecaa02a40155d2770dc1fc1218d520fcfccee7e7f",
+          "bytes": 8329,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/0501-unified-r112-historical-alphabet-basket-rights.json",
+          "git_blob_sha": "be68a52e78dadd6aed571cf56d85b6528b767397",
+          "sha256": "d404366609d66f5b52bd6e3e22fb57221c1c7a61080ae3c78ed0fff84706fb7a",
+          "bytes": 9806,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/0603-unified-r113-language-news-basket-individual-rights.json",
+          "git_blob_sha": "acacbac93fda3941fdf95d87e556b593f1e4978b",
+          "sha256": "08d069facf88ca22e29d00c4b0b55c5b5129672582a546dcdf76422a1e3516b4",
+          "bytes": 9667,
+          "records_count": 3,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/0705-unified-r114-news-numerals-klokah-rights.json",
+          "git_blob_sha": "9ee1ab49810f5575f5aca52d14b8dc52c8f725a5",
+          "sha256": "70841c7371d6afc363a57c41ce59251f14cfa8437468487df20d2069d76ec14e",
+          "bytes": 19115,
+          "records_count": 7,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/0806-unified-r115-numeral-editions-rattan-rights.json",
+          "git_blob_sha": "e6119e72017285d56851b3518cc8c61e29ece073",
+          "sha256": "e59aa57e9c56f391ae055733b2cc40bd4da040149558da741ba17ec45ba74b29",
+          "bytes": 19107,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/0902-unified-r116-western-language-millet-pestle.json",
+          "git_blob_sha": "4a6d0f10282ce9b13c13ed2b4c36a4da3cb6af47",
+          "sha256": "2cb93d17f13bd8b6160ded2704e7360cf0046332e90a510a2b15fbe84e4d6595",
+          "bytes": 14418,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/0959-unified-r117-western-dialogue-millet-component-rights.json",
+          "git_blob_sha": "8019c244b2f38eb5806d39711ac250f36e44415a",
+          "sha256": "e29281995286f9361ec9855bb5c211a0a29c2e0c129c1fe292b0b4236eb737cc",
+          "bytes": 15037,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/1104-unified-r118-western-weather-millet-sea-ritual.json",
+          "git_blob_sha": "ff11fd61a70c82d298814e129c73fc6c4738e525",
+          "sha256": "d1aef192dcb7405b2b90096dc57a155ad4f0d99c541d60b10980d916c938f538",
+          "bytes": 12966,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/1207-unified-r119-ritual-video-inventory-western-orthography.json",
+          "git_blob_sha": "5d88ce479d81f5173c678be9b727f86a96f5142b",
+          "sha256": "9bd8aaa4420a0ef24cd03e57420685e89209f864391122c083baae5be71d3332",
+          "bytes": 12808,
+          "records_count": 4,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        },
+        {
+          "path": "research/culture/2026-12-10/1307-unified-r120-chulu-year-ritual-western-context.json",
+          "git_blob_sha": "6f4f01fafe721bf92a90ade792a5efe5654fcdaf",
+          "sha256": "230ff9ae13318a145cdd33b701dbb157701d20a0a062a38920f4ddf49a341e64",
+          "bytes": 19013,
+          "records_count": 5,
+          "passed": true,
+          "overlap": false,
+          "video_candidate_hits": []
+        }
+      ],
+      "total": 287,
+      "remaining": 232,
+      "sha1_sha256_abc_vectors": true,
+      "total_bytes": 166592,
+      "records_count": 51,
+      "old_invalid_receipt": "R405/R273 SHA256 length 61; R410 correction"
+    },
+    "exchange": {
+      "readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+      "issue11_comments": 0,
+      "issue18_comments_before": 32,
+      "verdicts_read": [
+        8,
+        9
+      ]
+    },
+    "root_records": 278,
+    "root_sources": 8,
+    "root_writes": 0,
+    "research_only": true
+  }
+}
