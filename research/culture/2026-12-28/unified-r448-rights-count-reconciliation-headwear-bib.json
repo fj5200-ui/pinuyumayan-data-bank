@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R448",
+  "base_commit": "6ec47c13dee2b98e20f91fa0955992adc6d3adfa",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_identifier": "19940200189",
+      "title": "頭巾",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M2MZMCMD",
+      "institution": "國立臺灣史前文化博物館",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "http": 200,
+      "http_bytes": 24112,
+      "sha256": "426df59ef7a3680f5dd2993e9fc09c18fdf8709afe32ec261f648b0213f95cfb",
+      "evidence_status": "direct_html_literal_markers_and_prior_records",
+      "observed_labels": [
+        "CC BY",
+        "CC BY-NC"
+      ],
+      "exact_license_version": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "summary": "頁面文字同時含兩種CC標記，不能僅以字串命中裁決個別檔案。既有R10/R20及R53是同件館藏不同來源的研究與權利補證；保留原來源與版本。",
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "19940200189",
+      "title": "頭巾",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NDAyMDAxODk&SYSUID=16",
+      "institution": "國立臺灣史前文化博物館",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "http": 200,
+      "http_bytes": 34903,
+      "sha256": "f3dd1260376cae8d8bff75910c91f581ddaa28aa78cb66280f3476bf41bbb4b3",
+      "evidence_status": "direct_html_literal_markers_and_prior_records",
+      "observed_labels": [
+        "CC BY",
+        "CC BY-NC"
+      ],
+      "exact_license_version": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "summary": "頁面文字同時含兩種CC標記，不能僅以字串命中裁決個別檔案。既有R10/R20及R53是同件館藏不同來源的研究與權利補證；保留原來源與版本。",
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "20043000054",
+      "title": "女子胸兜",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMZMHMA",
+      "institution": "國立臺灣史前文化博物館",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "http": 200,
+      "http_bytes": 26007,
+      "sha256": "66dc59f5bb4788eddb8670cdef6c497b32107c3a2cedb515a37775fece80b2d4",
+      "evidence_status": "direct_html_literal_markers_and_prior_records",
+      "observed_labels": [
+        "CC BY",
+        "CC BY-NC"
+      ],
+      "exact_license_version": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "summary": "頁面文字同時含兩種CC標記，不能僅以字串命中裁決個別檔案。既有R10/R20及R53是同件館藏不同來源的研究與權利補證；保留原來源與版本。",
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "20043000054",
+      "title": "女子胸兜",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwNDMwMDAwNTQ%3D&SYSUID=16",
+      "institution": "國立臺灣史前文化博物館",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "http": 200,
+      "http_bytes": 36243,
+      "sha256": "2854145743b939fe70440861a7380d93ddc8144836b1d97ced33f8cf5b28a14d",
+      "evidence_status": "direct_html_literal_markers_and_prior_records",
+      "observed_labels": [
+        "CC BY",
+        "CC BY-NC"
+      ],
+      "exact_license_version": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "summary": "頁面文字同時含兩種CC標記，不能僅以字串命中裁決個別檔案。既有R10/R20及R53是同件館藏不同來源的研究與權利補證；保留原來源與版本。",
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "id": "H-TCMB-288657",
+      "source_identifier": "288657",
+      "title": "卑南族成年會所",
+      "institution": "國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=288657&indexCode=Culture_Object",
+      "text_license": "OGDL 1.0",
+      "media_license": "CC BY-NC 3.0 TW +（官方搜尋快照原標示）",
+      "evidence_status": "official_catalog_cached_page_and_search_snapshot_plus_R43_R48_original_records",
+      "summary": "館方描述文字與數位物件權利分開。兩舊紀錄皆同一來源，授權字面差異主要是適用範圍及空白，非已證實實質權利衝突；不解除審核。",
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "KLOKAH:video:2166",
+      "title": "國中句型篇 看圖說話 西群卑南語",
+      "institution": "族語E樂園",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=2166",
+      "declared_dialect": "西群",
+      "dialect": null,
+      "tribes": [],
+      "http": 200,
+      "http_bytes": 16020,
+      "sha256": "4a34aae1197512412b168e703aedefc76d2ba6d5eadfc1903832530d152f96e4",
+      "evidence_status": "direct_html_dialect_marker_and_official_cached_page",
+      "license_status": "pending_general_cc_excluded",
+      "summary": "官方頁語別欄西群，系列標籤初鹿；兩欄保留，不把部落與語別等同。未逐句核驗。",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "TITV:217563",
+      "title": "大巴六九主辦卑南族年聚 首度發表盾牌頌",
+      "institution": "原視新聞網",
+      "source_url": "https://news.ipcf.org.tw/217563",
+      "published_date": "2026-12-17",
+      "summary": "原視報導指出盾牌頌為本屆聯合年聚新作，活動預定2027-02-09，與歲末各部落年祭分開。既有研究引用，不新增事件。",
+      "evidence_status": "official_news_page_read",
+      "tribes": [
+        "大巴六九"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "video_id": "sVXmUNpfyg8",
+      "canonical_url": "https://www.youtube.com/watch?v=sVXmUNpfyg8",
+      "title": "大巴六九主辦卑南族年聚 首度發表盾牌頌",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_date": "2026-12-16",
+      "duration": null,
+      "tribes": [
+        "大巴六九"
+      ],
+      "dialect": null,
+      "source_page": "https://news.ipcf.org.tw/217563",
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_sha256": "ed570732f98846778f229d8618928038f80503c3f8202933ce25881f20af9897",
+      "prior_path_hits": 7,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "timecodes": [],
+      "summary": "既有研究檔案引用命中；公開中繼資料複核，不確認播放、權利或新實體。",
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "MVcec9_7988",
+      "canonical_url": "https://www.youtube.com/watch?v=MVcec9_7988",
+      "title": "吟唱部落 Tamalrakaw｜行走TIT 第25集",
+      "channel_name": "公視新聞網",
+      "channel_url": "https://www.youtube.com/@PNNPTS",
+      "channel_id": null,
+      "published_date": "2023-03-11",
+      "duration": null,
+      "tribes": [
+        "大巴六九"
+      ],
+      "dialect": null,
+      "source_page": null,
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_sha256": "77838c53aa1d0fe116f87749bcdddca31e9e3abfee49bd64123c764c9e49530b",
+      "prior_path_hits": 1,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "timecodes": [],
+      "summary": "既有研究檔案引用命中；公開中繼資料複核，不確認播放、權利或新實體。",
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "Dbx-_QP6swQ",
+      "canonical_url": "https://www.youtube.com/watch?v=Dbx-_QP6swQ",
+      "title": "知本卑南族傳說【菸草傳說】動畫",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_date": "2023-06-08",
+      "duration": null,
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "source_page": null,
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_sha256": "65f5c35c8486c4b977a89b368c3dab023d68083418969e39e24e45877b3a49dd",
+      "prior_path_hits": 8,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "timecodes": [],
+      "summary": "既有研究檔案引用命中；公開中繼資料複核，不確認播放、權利或新實體。",
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "target_batch": "R446",
+      "old_count": 22,
+      "corrected_count": 23,
+      "affected_id": "H-TCMB-288657",
+      "reason": "同一非空授權值比較規則重跑569、571、572檔三快照皆23組，集合完全一致，檔案僅新增；R43與R48原始records含兩種文字及媒體字面值。R446報告22組屬統計或轉錄缺漏，非新資料造成；舊實作未保存完整腳本，不能確定缺漏發生在哪一行。",
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "其餘重複ID語義關聯仍待逐組查證",
+    "頭巾與胸兜各圖原始權利版本及跨來源授權待核",
+    "胸兜館方歷史描述與使用者核定繫帶方式不一致，保留時期/實物差異，需實穿確認",
+    "P0 E05未送審，遷移NO-GO"
+  ],
+  "evidence": {
+    "comparison_rule": "Group top-level records by exact nonblank string id; among groups with >1 row count each group once if distinct canonical JSON values of nonempty text_license or media_license >1; exclude null, empty string, empty list and empty dict. SHA256 raw bytes per research JSON to compare paths. No per-file Git tree verification this round.",
+    "snapshots": [
+      {
+        "commit": "5219282af69f19d711fdce465b64d0b21af63072",
+        "files": 569,
+        "groups": 42,
+        "rights": 23,
+        "archive_sha256": "68d7c20e91cb0938b05d2cddb6a7d24c6fc4eff0af9b2f8be13e22af6e554db7"
+      },
+      {
+        "commit": "68a96674e8f7dbb977f2617d7022c205d350959a",
+        "files": 571,
+        "groups": 42,
+        "rights": 23,
+        "added": 2,
+        "changed": 0,
+        "removed": 0,
+        "archive_sha256": "74c57ac6723f2c234d069aaf2d987234352ecf36f228e4accb071ec14d05101c"
+      },
+      {
+        "commit": "6ec47c13dee2b98e20f91fa0955992adc6d3adfa",
+        "files": 572,
+        "groups": 42,
+        "rights": 23,
+        "added": 1,
+        "changed": 0,
+        "removed": 0,
+        "archive_sha256": "cd11af3c6ecdb1332b69709049f2a1e99544e8fdb308c0b29670b794552b3738"
+      }
+    ],
+    "rights_set_equal": true,
+    "source_records": [
+      "research/culture/2026-12-07/0800-unified-r43-assembly-house-flower-lexeme.json",
+      "research/culture/2026-12-07/1258-unified-r48-architecture-rights-predication.json"
+    ],
+    "p0": "Issue #11 open, zero comments, E04 verdict retained; no migration",
+    "root_count": 278,
+    "source_count": 8,
+    "policy": "https://web.klokah.tw/creativeCommons/"
+  }
+}
