@@ -1,0 +1,647 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-27",
+  "batch_id": "R444",
+  "base_commit": "984805c7bee6db0d34a2fb66b4efbd0c33520930",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "10.1515/9783110730753-002",
+      "title": "The role of prominence in Katripul Puyuma",
+      "source_url": "https://doi.org/10.1515/9783110730753-002",
+      "dialect": "知本",
+      "evidence_status": "author institution bibliography + public preview text; screenshots failed; DOI direct open failed",
+      "summary": "知本語態選擇須分辨資訊結構、指涉與事件結構。核心論元有動詞上的人稱索引，不能僅依語義或單一格位判定；不套用其他語別。",
+      "prior_path": "research/language/2026-12-04/080444-pyl05-06-07-12-15-20-clothing-care-modification-487a1bba.json",
+      "preview_url": "https://api.pageplace.de/preview/DT0400.9783110730753_A48815038/preview-9783110730753_A48815038.pdf",
+      "pages": "19,21,25",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "M0904167",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e8097f2ad02a51e1ea8e4329af2d0fa8",
+      "summary": "館名含賓朗村、採集地欄標南王里、說明亦涉及南王；不可逕選單一部落。原頁開啟失敗，依典藏搜尋節錄及R141原檔。",
+      "tribes": null,
+      "dialect": null,
+      "prior_batch": "R141"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "M0000078",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/b9d24bf3a25190b51de0652a2f50c9e5",
+      "summary": "初鹿工作歌典藏；館方描述可作歌謠類別線索，未聽辨；原頁開啟失敗。",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "prior_batch": "R197"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "151302",
+      "source_url": "https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=151302",
+      "summary": "R401已存在；12月24日發布鏈及12月26日影片候選可能屬同一事件；官方原頁直接開啟失敗、Z1逾時，事件日期仍未核定。",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "prior_batch": "R401"
+    }
+  ],
+  "youtube_candidates": [
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "video_id": "F669jXCiu9A",
+      "canonical_url": "https://www.youtube.com/watch?v=F669jXCiu9A",
+      "title": "亞洲全球新聞（記者陳佩君/台東分局報導）部落少年帶著祝福衝進派出所",
+      "channel_id": null,
+      "channel_name": "亞洲全球新聞",
+      "channel_url": "https://www.youtube.com/@%E4%BA%9E%E6%B4%B2%E5%85%A8%E7%90%83%E6%96%B0%E8%81%9E-c1m",
+      "published_on": "2026-12-26",
+      "duration": null,
+      "discovery_query": "南王 少年祭 2026 12月／南王傳統歌謠",
+      "playlist": null,
+      "source_institution_url": "https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=151302",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "category": "ritual_news",
+      "summary": "近期新聞影音，可能與既有南王除穢事件屬同一報導來源鏈；未實際辨讀。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": null,
+      "oembed_http": 200,
+      "oembed_sha256": "605b546622bdf938f9c0b1e5a8661fc2b8dfa3debdcbb3bbc98bbd96031ec985",
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "third_party_rights": "待查；未取得個別影音及文化權利",
+      "allowed_use": "public index only; no asset reuse",
+      "dedup": "GitHub 搜尋零結果、增量後41檔無命中；全庫直接掃描未完成，不宣稱新實體"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "video_id": "vz5ep7zTwJ0",
+      "canonical_url": "https://www.youtube.com/watch?v=vz5ep7zTwJ0",
+      "title": "析傳媒新聞（記者陳文娟/台東分局報導）南王部落年終除穢　為東警祈福迎新年",
+      "channel_id": null,
+      "channel_name": "亞洲全球新聞",
+      "channel_url": "https://www.youtube.com/@%E4%BA%9E%E6%B4%B2%E5%85%A8%E7%90%83%E6%96%B0%E8%81%9E-c1m",
+      "published_on": "2026-12-26",
+      "duration": null,
+      "discovery_query": "南王 少年祭 2026 12月／南王傳統歌謠",
+      "playlist": null,
+      "source_institution_url": "https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=151302",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "category": "ritual_news",
+      "summary": "近期新聞影音，可能與既有南王除穢事件屬同一報導來源鏈；未實際辨讀。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": null,
+      "oembed_http": 200,
+      "oembed_sha256": "cd877a1851ee756aff2637808cbfb4c23c96976156d23921af585f05d1393ad9",
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "third_party_rights": "待查；未取得個別影音及文化權利",
+      "allowed_use": "public index only; no asset reuse",
+      "dedup": "GitHub 搜尋零結果、增量後41檔無命中；全庫直接掃描未完成，不宣稱新實體"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "video_id": "3nDb0EbHVyA",
+      "canonical_url": "https://www.youtube.com/watch?v=3nDb0EbHVyA",
+      "title": "〔演講+導覽〕「對偶歌之—卑南族南王部落傳統歌謠之旅」陳俊斌教授 — 國科會人文沙龍系列講座 第097場",
+      "channel_id": null,
+      "channel_name": "國科會人文沙龍計畫",
+      "channel_url": "https://www.youtube.com/@nstcsalon",
+      "published_on": "2025-08-21",
+      "duration": null,
+      "discovery_query": "南王 少年祭 2026 12月／南王傳統歌謠",
+      "playlist": null,
+      "source_institution_url": "https://www.youtube.com/@nstcsalon",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "category": "song_lecture",
+      "summary": "公開講座中繼資料；第三方片段另核。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": null,
+      "oembed_http": 200,
+      "oembed_sha256": "bb039ac8b04dbdccb5b50b58a7158ff830d93e8c9330daed53b5d86127e15382",
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "third_party_rights": "待查；未取得個別影音及文化權利",
+      "allowed_use": "public index only; no asset reuse",
+      "dedup": "R413 原檔 youtube_rechecks 命中"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "兩則12月26日影片全庫精確ID去重未完成，暫列候選非records。",
+    "M0904167題名與採集地欄不一致，部落及語別不可推定。",
+    "全庫語義關聯及撤權治理尚待獨立驗收。"
+  ],
+  "evidence": {
+    "inventory": {
+      "previous_fixed_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+      "target_commit": "984805c7bee6db0d34a2fb66b4efbd0c33520930",
+      "previous_count": 519,
+      "target_count": 568,
+      "added": 49,
+      "modified": 0,
+      "removed": 0,
+      "unchanged": 519,
+      "truncated": false,
+      "direct_pass": 49,
+      "direct_fail": 0,
+      "bytes": 740830,
+      "method": "兩個固定 Git Tree 非截斷比較；新增49檔以原始位元組、SHA1 Git blob、SHA256、size及JSON解析。因首次人工轉錄SHA格式校驗失敗，重新以機器直接回傳，不寫入不合格收據。519沿用R443收據聯集及本輪tree同blob對帳，不重掃。",
+      "rows": [
+        {
+          "path": "research/culture/2026-12-24/1805-unified-r395-fixed-inventory-archive-access-nanwang-video.json",
+          "bytes": 14611,
+          "blob": "e7d2cd801d2c777f9e3a258bd3cb1935ef9ba1da",
+          "sha256": "6c63182f6f7d871533f0fd16217b882736fc0b3bae1cb79711476a3de41edeb8",
+          "records_count": 1,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-24/1908-unified-r396-fixed-inventory-batch2-western-video-clothing-exclusion.json",
+          "bytes": 12524,
+          "blob": "35b37400a774c0199d5c68dd384e698b09d454ec",
+          "sha256": "31849717f78e61964194e61a5362c30dfe53f3bb00e316c96d933b675af7a437",
+          "records_count": 0,
+          "rechecks_count": 5
+        },
+        {
+          "path": "research/culture/2026-12-24/1955-unified-r397-fixed-inventory-batch3-festival-safety-anklewear.json",
+          "bytes": 14290,
+          "blob": "2561132aa6949221cf12803ab4ddcf85084e56c1",
+          "sha256": "476c4fab3739e666d8d7a23a09035d83c838f2f4f0142418d2e1e10a98690df2",
+          "records_count": 1,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-24/2056-unified-r398-fixed-inventory-batch4-round-collision-grammar-festival-source.json",
+          "bytes": 15915,
+          "blob": "1302b3db86fc79b2ded024222e3c3e432fc0e27e",
+          "sha256": "f808a541680e76d2d5f3294d099e2c28f94acb7b09283ba71dba575a85e0e0ba",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-24/2200-unified-r399-fixed-inventory-batch5-gaiter-weaving-related-source.json",
+          "bytes": 13466,
+          "blob": "765e3ca07bfd150f18eb361232d425f5b3ff00a1",
+          "sha256": "e43fd1c23eb5979203435ccc10b6c21d7f83cd7ff57454795040677634d1b0c1",
+          "records_count": 0,
+          "rechecks_count": 5
+        },
+        {
+          "path": "research/culture/2026-12-24/2305-unified-r400-fixed-inventory-batch6-official-source-loom-video.json",
+          "bytes": 15522,
+          "blob": "74239b4b64811d2df9599b8eacecb1c7b690f71a",
+          "sha256": "5242286fdb855f9f0fa52b0c39512b4c5469746a90bf887d1062ca2b697461c8",
+          "records_count": 0,
+          "rechecks_count": 5
+        },
+        {
+          "path": "research/culture/2026-12-25/0002-unified-r401-fixed-inventory-batch7-weaving-rights-source-chain.json",
+          "bytes": 17704,
+          "blob": "efaa4ec908ad565b9a1e01359eef10e2ec04511e",
+          "sha256": "b2b4470c11eb5fb6fa1babd5c6eca1dd4d87dfa0f1f8d0fd1bc1421a83e3dc97",
+          "records_count": 1,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-25/0102-unified-r402-fixed-inventory-batch8-weaving-announcement-dates.json",
+          "bytes": 15753,
+          "blob": "f8ebe21cd3f1490edee29994a9be8ea280180c3a",
+          "sha256": "2c78afad1b77335d5a32e53fb87d6b653989472d4632aedf48bf1b62f09c0361",
+          "records_count": 1,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-26/0708-unified-r403-fixed-inventory-batch9-song-version-rights.json",
+          "bytes": 17860,
+          "blob": "19174d8896618711b7d87fef63055e077083dba4",
+          "sha256": "7e0363e2d1ca74a685a24b6aa8a898cf93e5ead7c81aa757e2b62dfaa2af797e",
+          "records_count": 0,
+          "rechecks_count": 2
+        },
+        {
+          "path": "research/culture/2026-12-26/0801-unified-r404-fixed-inventory-batch10-mudingan-rights.json",
+          "bytes": 12569,
+          "blob": "904e89de185c93f0747d9bd741c810b5719c16f4",
+          "sha256": "568e76695977a6915afe46f7f026e717793f8fd1f28eedd142713e81d6d7fa50",
+          "records_count": 0,
+          "rechecks_count": 2
+        },
+        {
+          "path": "research/culture/2026-12-26/0905-unified-r405-fixed-inventory-batch11-jianhe-course-rights.json",
+          "bytes": 17606,
+          "blob": "97cefccb92b7f1a6a1b435e5013f1cd5328f0483",
+          "sha256": "c5acbc37cc16968043d20b118199c968ab36051739b024202adc00729a8eb4c5",
+          "records_count": 0,
+          "rechecks_count": 5
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r406-fixed-inventory-batch12-oral-history-performance-rights.json",
+          "bytes": 21945,
+          "blob": "ee7987b3034426e0fab46caf61ac9ca5446f99b9",
+          "sha256": "dd3fbff18f5d5924b9eb3e72040a253b5163296dc0c46bba0da2b47bb84b8a98",
+          "records_count": 0,
+          "rechecks_count": 5
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r407-fixed-inventory-partial-batch13-year-festival-song-provenance.json",
+          "bytes": 13416,
+          "blob": "16eb86ab7cf12540208d143355bdb7fbf279f686",
+          "sha256": "aac34a1599adddb00aea705b8a16cb891783898fa6d8949e48136fc50f7189d7",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r408-fixed-inventory-batch13-continuation-tenun-song-rights.json",
+          "bytes": 12559,
+          "blob": "ecb0b81906ab1b5471f3207a5d1e4791f7db5144",
+          "sha256": "96acf3c7e74bb8531932101a7da684eecd1987d49b9c08047048a8b04ea6f93b",
+          "records_count": 0,
+          "rechecks_count": 6
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r409-fixed-inventory-batch13-completion-western-course-basket-rights.json",
+          "bytes": 13368,
+          "blob": "73c1ee0cd6fe8fc0f26fc08ed24b3901eb838f5b",
+          "sha256": "a9bba89bb392164baaa7830544a0dd93c7113134d31304dd0246261b9439a972",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r410-fixed-inventory-batch14-receipt-correction-song-rights.json",
+          "bytes": 17298,
+          "blob": "be59c2b9d28087a07e2af1e2d6db3c687f792d79",
+          "sha256": "b2ab0c7ca1e590ed176cacd528e3e53140b3ccf0d3414f4c94d45b845979a930",
+          "records_count": 0,
+          "rechecks_count": 5
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r411-fixed-inventory-partial-batch15-orthography-provenance.json",
+          "bytes": 14789,
+          "blob": "a791b613a2a232c39f14f691723774e4eb207ba7",
+          "sha256": "755dedc89c6e167dc0a6fdee25def82c077fe5db671cb96a19c10c8c6818b346",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r412-fixed-inventory-batch15-completion-bell-provenance.json",
+          "bytes": 13858,
+          "blob": "a47dcff14670338b57461cb784b8f64d786ba1af",
+          "sha256": "0b4e68b351e0f7075a1ce436240d110eda113f5430643a0b22d64d8eecf9570f",
+          "records_count": 0,
+          "rechecks_count": 6
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r413-fixed-inventory-batch16-waistwear-salon-rights.json",
+          "bytes": 16644,
+          "blob": "ed2a718a5a61e0f3eec07a7a0290904c89235e99",
+          "sha256": "668f6602e2ca6b176c12792dc04ceb2fbb19c0861ec6a6e6c286eebf48f14100",
+          "records_count": 0,
+          "rechecks_count": 5
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r414-fixed-inventory-batch17-identity-danadanaw-rights.json",
+          "bytes": 16853,
+          "blob": "e83ce0060684855bf52a511920c99fb6d100f8e2",
+          "sha256": "4ceac63cf1ae7dd5bca5fa42df20fdb097e054689e90015e29ba48b9858b8ad9",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r415-fixed-inventory-batch18-performance-comparative-rights.json",
+          "bytes": 14818,
+          "blob": "b311327ba00324666d0589d979318ce434d0e62d",
+          "sha256": "4d26fb62370ad1361f74d5fbed16b2dd332742fac1862a0142b93c74c320ce0e",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r416-fixed-inventory-batch19-role-dialect-oral-rights.json",
+          "bytes": 16759,
+          "blob": "705b34520740acde324428a3d2f072b55ba12fb1",
+          "sha256": "d5474dc66e0453979298265ce1b908f1cf6c212f379e5944548c6417c95b7949",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r417-fixed-inventory-batch20-receipt-alias-curriculum-rights.json",
+          "bytes": 20072,
+          "blob": "646592369b3ae0b43864c0e38d93e3de8cfbd887",
+          "sha256": "41a74246b171dbcb7a446d44661440056dd8583d9584f75eebccb37e632dccdb",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r418-fixed-inventory-batch21-cross-language-animation-archive-rights.json",
+          "bytes": 13622,
+          "blob": "2e1e6cc3b806ebdcbf1cafe051ecbf1079d70498",
+          "sha256": "b63e0792c5edd254306b8387c4e874ac68035dcd50acdde8d1312de57bdc8e31",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-26/unified-r419-fixed-inventory-batch22-certification-catalog-news-provenance.json",
+          "bytes": 13413,
+          "blob": "91240f153c50c571cfae29464460e35cfec2595a",
+          "sha256": "8bedacd91b7bcf001cb99611d307b6ce016b5833ef29dd9afecb03ab80aa9596",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r420-fixed-inventory-batch23-component-image-rights-craft.json",
+          "bytes": 16630,
+          "blob": "00c419937f4723d6e40d63350f24ce8d59b71ec3",
+          "sha256": "5a8c19cfaab36b9af5998db5cfb9a38cc1efe7c383d9c6a9bdd02d15326445ea",
+          "records_count": 0,
+          "rechecks_count": 6
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r421-fixed-inventory-batch24-basket-grammar-rights.json",
+          "bytes": 13347,
+          "blob": "1aac7d0fdcf1159f8f6f7c448ec976c0f285c2a6",
+          "sha256": "13409cecf1ac5215561ee20a380cad992783b0456ab74cbeab12fd2235034ee2",
+          "records_count": 0,
+          "rechecks_count": 6
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r422-fixed-inventory-batch25-predication-pestle-rights.json",
+          "bytes": 14453,
+          "blob": "9e2c1260267a7d34b785a384535efc47cbc4de9c",
+          "sha256": "9201c3e9766984c8bb0b00470e44c8cf03150a8e4a0df8af9bcb79593600fd9e",
+          "records_count": 0,
+          "rechecks_count": 7
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r423-fixed-inventory-batch26-kasavakan-dataset-ceramic-song-rights.json",
+          "bytes": 15450,
+          "blob": "387d3831dc895196400bef9fd450aadb49880e76",
+          "sha256": "0cd3902352fed76f8a9fb719ef3f351555335b204e6b326574c4cb1e02c55eea",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r424-fixed-inventory-batch27-wooden-spoon-phonetics-song-rights.json",
+          "bytes": 13886,
+          "blob": "6af82b3069cf6a8df819282455e122b599cab988",
+          "sha256": "367e31ca4cce16040cf9caf1edfb54bb16d8f841100fcfe60c3c6c58c2f3d13f",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r425-fixed-inventory-batch28-possession-basket-song-versions.json",
+          "bytes": 12562,
+          "blob": "4aa5cb00861347290f6aac6473dac06cdc4466f0",
+          "sha256": "c9878af39958bcefcd97a8fb55a87942bb5a01d08cf22c119bc38865a4eb5ea7",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r426-fixed-inventory-batch29-reduplication-performance-rights.json",
+          "bytes": 12400,
+          "blob": "59e3357f1d32cbc58c7ba011bd075c1ea9e60555",
+          "sha256": "0c0bca15fcf19715ad1e1e0366883bae8ae81bc8eea7ea6835afa395111b8f27",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r427-resource-guard-shared-video-reference.json",
+          "bytes": 9500,
+          "blob": "ec2cf1d93c5311b02257fa01cd7df333903d9652",
+          "sha256": "ad746bd86a9942bea3ba2df2c4a094d1a6fa2538f9aea47fcc22184459b0cf42",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r428-fixed-inventory-batch30-lexicon-woodcraft-rights.json",
+          "bytes": 16036,
+          "blob": "d0787d04d08e3f750dd6e5ba6a8b42760a9505dc",
+          "sha256": "f1f428e6036fabc8fd07be442e200805574c7b9a644249ea7d9a740646965376",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r429-fixed-inventory-batch31-weaving-vest-chronology.json",
+          "bytes": 17346,
+          "blob": "889b0a98b03b07c61e634836b0d2f8dd3ce8cc90",
+          "sha256": "145f43c2213dcf7766f07752bf64f074c6f2f18bb54a22557fd965484afdace4",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r430-fixed-inventory-batch32-basket-components-voice-rights.json",
+          "bytes": 21864,
+          "blob": "a9880d8356f560011a49a6f839da50e237edde77",
+          "sha256": "4b2efabdd8e3de48998529a8cfaffb63bba3d2a4c3b7b8f4ad2e990676f6a6f2",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r431-fixed-inventory-batch33-language-dress-evidence.json",
+          "bytes": 18963,
+          "blob": "c3faad336077ad3428b95e7d2ce828ba1e3986db",
+          "sha256": "3b0e11fb4032043abbad27b2737078aaf9ced9c5290780e447a605230114ad4c",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r432-fixed-inventory-batch34-garment-layering-event-provenance.json",
+          "bytes": 18318,
+          "blob": "90502e06ee0501e484aaa72802e2442aaf14c598",
+          "sha256": "14a45aa00d3b7a969914c19d6fb61ac0f4a849deaed0c0f32346f39aa17ac3b4",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r433-fixed-inventory-batch35-language-textile-rights.json",
+          "bytes": 18965,
+          "blob": "83ca2b577ed9cbe200c1d5912b5c4325e536a0cd",
+          "sha256": "a15a6943d57c64daf050f3fcba7483d4765db2a4688a6d287c24975f5baf3eac",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r434-resource-guard-archaeology-rights-boundary.json",
+          "bytes": 11352,
+          "blob": "89850974aec8835c872124d3fb0900dc2cfbbbd4",
+          "sha256": "697ed46ab21c8cc589a76f38a2f26594c44e6e17d25bb4195a018a7099303fa9",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r435-root-rights-coverage-anklewear-festival-source.json",
+          "bytes": 12977,
+          "blob": "58fb759e77a7ff93e00d21817dd6088488b095fe",
+          "sha256": "ef5daa41e8652d8be5c8827fe127fd9594c5e621327df919da9f351d66de5bb8",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r436-fixed-inventory-batch36-song-rights-table-provenance.json",
+          "bytes": 13759,
+          "blob": "8ff7ef0ed1eb34de7f37b8eb2c5995ad798ec217",
+          "sha256": "4561f97260b3e4351e66f243018d0a455c75d849dedb7ff49b546e622b5e1c35",
+          "records_count": 0,
+          "rechecks_count": 5
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r437-fixed-inventory-batch37-orthography-draft-final-song-rights.json",
+          "bytes": 11086,
+          "blob": "1468239af54705e6225578fe65a27bf64e14e7ff",
+          "sha256": "eec2e8a0bcf65c5d259c5e4f1c50cd1ab6d7985e3fa9df47e215dd018300029a",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r438-fixed-inventory-batch38-receipt-union-lullaby-api-rights.json",
+          "bytes": 11456,
+          "blob": "6325d21ea8657a63df48d8bf9a154d79135b08f8",
+          "sha256": "850474ed3ab5fd0589a72c043bbb459817067040adb4acf0ae3e41850fc88c05",
+          "records_count": 0,
+          "rechecks_count": 4
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r439-fixed-inventory-batch39-song-file-rights.json",
+          "bytes": 15990,
+          "blob": "bef66c6c3f31d3d4ffb52814674aa5d0489db78b",
+          "sha256": "cd7218ed055935ba88b7ea2ff0a1e88d78df282bb25416d524f60a598ba69f15",
+          "records_count": 0,
+          "rechecks_count": 5
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r440-fixed-inventory-batch40-receipt-correction-bell-education-rights.json",
+          "bytes": 16092,
+          "blob": "aaa3c006e8791db7264cbe1673e2df9a7bbcc57f",
+          "sha256": "c28795fc194d9b0dead8b534c4cb766dc98c2d8bd2348e6a452a18272d2d5683",
+          "records_count": 0,
+          "rechecks_count": 6
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r441-fixed-inventory-batch41-kinship-song-rights.json",
+          "bytes": 12073,
+          "blob": "218224e5341420e7b337bc97275e7ca0920c16c7",
+          "sha256": "83abc8ddc75be25cad196e33aa879bc4ec57e3989b74c94b05d7a8f01ca793e4",
+          "records_count": 0,
+          "rechecks_count": 3
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r442-fixed-inventory-batch42-classifier-source-kinship-rights.json",
+          "bytes": 13749,
+          "blob": "0d5da6184bbb9adcbfcf490eed3562a1ca9ebd75",
+          "sha256": "3a777a2c886384312d39a45b12321b5a15327b091d80491b0c2f230faf3b2d78",
+          "records_count": 0,
+          "rechecks_count": 5
+        },
+        {
+          "path": "research/culture/2026-12-27/unified-r443-fixed-inventory-batch43-44-complete-calendar-language-video.json",
+          "bytes": 15342,
+          "blob": "e76b36e2ce6b36ece41b8dd84a5a4cd4eb447fcc",
+          "sha256": "a0c03189ed2654596f54b362a293ed0e2787b565fda4fd4c98a45f2d5bb18af8",
+          "records_count": 0,
+          "rechecks_count": 2
+        }
+      ],
+      "coverage_scope": "R443固定快照，不含本收據或之後新增的檔案；不等於語義、文化或授權完成"
+    },
+    "semantic_root": {
+      "count": 278,
+      "unique_id_collision_groups": 0,
+      "normalized_url_collision_groups": 0,
+      "normalized_source_identifier_collision_groups": 0,
+      "normalized_title_collision_groups": 23,
+      "normalized_indigenous_term_collision_groups": 16,
+      "normalization": "trim NFC lowercase；非空值分組；不合併",
+      "examples": [
+        {
+          "title": "後敞褲",
+          "ids": [
+            "C001",
+            "C-NMP-19930200031",
+            "C-NMP-19920100246",
+            "C-TACP-1995.090207.003"
+          ],
+          "decision": "不同典藏ID，非重複實體證明"
+        },
+        {
+          "term": "katring",
+          "count": 8,
+          "decision": "同詞形跨構件及館藏，未知部落不推定"
+        }
+      ],
+      "review_required": 278,
+      "not_cleared": 278
+    },
+    "governance": {
+      "issue11": "open; zero comments; no new E05; prior E04 verdict read; migration NO-GO",
+      "issue18": "open; R443 comment confirmed; delta is partial semantic evidence",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    "rights": {
+      "klokah": "https://web.klokah.tw/creativeCommons/",
+      "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "scope": "一般網站條款，四類例外另確認；本輪無新增清權。"
+    }
+  }
+}
