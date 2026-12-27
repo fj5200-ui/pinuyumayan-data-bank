@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-27",
+  "batch_id": "R437",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "category": "language",
+      "source_identifier": "1130012264 / 11300502531",
+      "title": "卑南語書寫系統草案及核定版來源層級",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/964B9BFAAA44B32A/B2B42DBDE795CEE4F1902311059684DE-info.html",
+      "draft_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030055/ch02/type3/gov13/num3/Eg.htm",
+      "final_gazette_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030196/ch02/type1/gov13/num1/Eg.htm",
+      "record_type": "orthography_version_recheck",
+      "evidence_status": "final_pdf_text_read_screenshot_failed_draft_search_excerpt",
+      "summary": "2024-03-25為草案預告，2024-10-21正式生效且有三年緩衝。核定附件印刷頁46–47確認南王ll=[l]，其他三語別lr=[ɮ]，各語別l=[ɭ]；建和tr及c保留，借詞另有例外。草案搜尋節錄註6有不同音標描述，不應覆蓋核定版。R22既有核定版紀錄已回讀；本輪未重新完成頁面影像截圖。"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [],
+      "category": "songs",
+      "related_id": "S004",
+      "source_identifier": "M0000470",
+      "title": "凱旋之歌",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/0adc9d895e91b9c693201c7a143f1ed5",
+      "record_type": "existing_catalog_rights_recheck",
+      "evidence_status": "official_search_excerpt_direct_page_failed",
+      "summary": "館方搜尋節錄分類為臨時祭儀音樂，列有錄製者與出版者；不能推定特定部落、固定歲時祭儀或錄音使用權。原頁開啟失敗。"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [
+        "知本"
+      ],
+      "category": "songs",
+      "related_id": "S005",
+      "source_identifier": "M0904322",
+      "title": "知本卑南族「馬蘭情歌」旋律歌謠",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/6ddcd256e3532ff01c49abe25f2c11a4",
+      "record_type": "existing_catalog_rights_recheck",
+      "evidence_status": "official_search_excerpt_direct_page_failed",
+      "summary": "館方搜尋節錄說明知本族人以卑南語改唱阿美族創作曲調；跨族改編不列為原生傳統曲調。詞曲、改編、演唱與錄音分別待查。原頁開啟失敗。"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [
+        "初鹿"
+      ],
+      "category": "songs",
+      "related_id": "S-TMI-M0000063",
+      "source_identifier": "M0000063",
+      "title": "年祭之歌",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/173de96c47d051cbcf2c42f9bf28b7a8",
+      "record_type": "existing_catalog_rights_recheck",
+      "evidence_status": "official_search_excerpt_direct_page_failed",
+      "summary": "館方搜尋節錄列1993出版及初鹿採集資料，為已存館藏；出版年份不等於錄音年份。原始錄音未取得，原頁開啟失敗。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [
+        "初鹿"
+      ],
+      "video_id": "jmBj-rXWS5Y",
+      "title": "我們的部落",
+      "canonical_url": "https://www.youtube.com/watch?v=jmBj-rXWS5Y",
+      "published_at": "2019-03-24",
+      "prior": "R92",
+      "summary": "發布者列具名詞曲作者；創作歌曲與傳統古調分開。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [
+        "初鹿"
+      ],
+      "video_id": "uImc-u_8MYs",
+      "title": "聽見1967音樂會：初鹿部落開場影片",
+      "canonical_url": "https://www.youtube.com/watch?v=uImc-u_8MYs",
+      "published_at": "2024-08-06",
+      "prior": "R92",
+      "summary": "描述列2024-04-13展演，不是1967原錄音，也不是2024-08-06現場事件。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "dialect": null,
+      "tribes": [
+        "南王"
+      ],
+      "video_id": "Lwv56bZwtX4",
+      "title": "普悠瑪部落少年祭",
+      "canonical_url": "https://www.youtube.com/watch?v=Lwv56bZwtX4",
+      "published_at": "2026-12-21",
+      "prior": "R357",
+      "summary": "發布者標示第三方影音授權來源，不代表研究方取得重製或改作權。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null
+    }
+  ],
+  "corrections": [
+    "不可將2024-03-25預告日期當作正式生效日期；書寫及音標以核定附件為準，保留歷史原文及語別。",
+    "1967歷史錄音、2024音樂會及其後製影片分列事件與媒體版本。"
+  ],
+  "open_questions": [
+    "完整歷史收據路徑聯集重算尚受單次工具呼叫上限限制。",
+    "館藏個別錄音權利、文化審核及真人音文對照未完成。"
+  ],
+  "evidence": {
+    "fixed_inventory": {
+      "fixed_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+      "tree_truncated": false,
+      "fixed_count": 519,
+      "history_receipts_path_checked": 40,
+      "history_selected_path_overlap": 0,
+      "history_recent_seven_receipts_unique": 123,
+      "history_recent_seven_hash_conflicts": 0,
+      "history_union_recomputed": false,
+      "history_count_basis": "R436歷史接續470；本輪40份R395–R433及R436連結原檔精確路徑前綴比對無命中，仍未重新建立全部聯集",
+      "direct_count": 6,
+      "direct_bytes": 67720,
+      "direct_records": 24,
+      "covered": 476,
+      "remaining": 43,
+      "coverage_basis": "conditional previous 470 plus six direct checks; not full-union proof",
+      "hash_selftest": "abc SHA-1 and SHA-256 passed",
+      "batch": [
+        {
+          "path": "research/language/2026-12-04/080444-pyl05-06-07-12-15-20-clothing-care-modification-487a1bba.json",
+          "expected_blob": "ce831efdefbd6a62ffc1e2836a58ae5013533fa5",
+          "git_blob_sha": "ce831efdefbd6a62ffc1e2836a58ae5013533fa5",
+          "sha256": "2ba38e480597274dc26ba41abb52a59e7743ba943b5319d4828c7f70566416ea",
+          "bytes": 12144,
+          "records": 4,
+          "json_parse": true,
+          "ok": true
+        },
+        {
+          "path": "research/language/2026-12-04/085549-pyl01-06-07-08-12-14-20-phone-health-seasons-487a1bba.json",
+          "expected_blob": "30ba48aef965c41bcd6c06459ac577ef8e0629c0",
+          "git_blob_sha": "30ba48aef965c41bcd6c06459ac577ef8e0629c0",
+          "sha256": "66a17044bb4543307dbf47c846f78aaefe72cdae8a8d851295662bd76986818d",
+          "bytes": 14381,
+          "records": 4,
+          "json_parse": true,
+          "ok": true
+        },
+        {
+          "path": "research/language/2026-12-04/095607-pyl06-07-12-19-20-photography-487a1bba.json",
+          "expected_blob": "ba50310e0ec333ede117a4ba5b2382e5d903ebcf",
+          "git_blob_sha": "ba50310e0ec333ede117a4ba5b2382e5d903ebcf",
+          "sha256": "69ca3ea76cfd623ca6ee0f4ae0142541c03b673f5095bad43448d9e3299534d5",
+          "bytes": 9155,
+          "records": 4,
+          "json_parse": true,
+          "ok": true
+        },
+        {
+          "path": "research/language/2026-12-04/105627-pyl05-06-08-12-14-20-season-state-487a1bba.json",
+          "expected_blob": "ab73118c54110909e49051839a150c352bc86eae",
+          "git_blob_sha": "ab73118c54110909e49051839a150c352bc86eae",
+          "sha256": "4c7ecb72226edc98410a129e8489c2cfd8c07b89497af0ee46c56cdea60f851c",
+          "bytes": 9619,
+          "records": 4,
+          "json_parse": true,
+          "ok": true
+        },
+        {
+          "path": "research/language/2026-12-04/120435-pyl05-06-12-20-speech-report-487a1bba.json",
+          "expected_blob": "3588f219c71557a0081ea643665269491c4b3f9f",
+          "git_blob_sha": "3588f219c71557a0081ea643665269491c4b3f9f",
+          "sha256": "0c5fc34cde9c906432fbaaddddb9370402b3f7afe095688d1cc9d2a6ec900c2f",
+          "bytes": 10079,
+          "records": 4,
+          "json_parse": true,
+          "ok": true
+        },
+        {
+          "path": "research/language/2026-12-04/130404-pyl05-06-09-12-19-20-meeting-gift-standard-487a1bba.json",
+          "expected_blob": "1e5508de3df855e72b7d69d88d49cd7a50439096",
+          "git_blob_sha": "1e5508de3df855e72b7d69d88d49cd7a50439096",
+          "sha256": "91a9fb6749df1739ca7709c9b91c12a72515f402e86855fd2b9338ba15386918",
+          "bytes": 12342,
+          "records": 4,
+          "json_parse": true,
+          "ok": true
+        }
+      ]
+    },
+    "root_count": 278,
+    "root_song_count": 54,
+    "license_policy_url": "https://web.klokah.tw/creativeCommons/",
+    "source_recheck_date": "2026-12-27"
+  }
+}
