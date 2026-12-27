@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R447",
+  "base_commit": "68a96674e8f7dbb977f2617d7022c205d350959a",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "id": "C-NMTH-2003.012.0078",
+      "source_identifier": "2003.012.0078",
+      "institution": "國立臺灣歷史博物館",
+      "title": "卑南族男子腰帶",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMy4wMTIuMDA3OA&SYSUID=11",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "source_checked_on": "2026-12-28",
+      "summary": "館方目錄記載腰帶為palert，平紋夾織與兩端流蘇；採集地南王，不據此指定全族詞形或圖紋。原館503，文化部典藏網HTTP200；頁含瀏覽限制及CC BY字面標記，尚不能單憑頁面命中對個別圖授權。R65原檔七個資產項目：兩個來源的限制項目共3、1個CC BY版本未明、3個待查。保留限制，不提升權利。",
+      "evidence_status": "official_catalog_search_snapshot_plus_union_http_200_and_prior_R65_read",
+      "http_bytes": 40792,
+      "sha256": "4a72701defb1a2cc35fe1f23436eeffc343f64ed7eed3566574ab848bbeda10c",
+      "media_license": "mixed; per_asset; preserve_restricted",
+      "text_license": null,
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "KLOKAH:video:1189",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=1189",
+      "institution": "族語E樂園",
+      "title": "建和卑南語 送別歌 原教材",
+      "declared_dialect": "建和",
+      "dialect": null,
+      "tribes": [],
+      "source_checked_on": "2026-12-28",
+      "evidence_status": "individual_page_http_200_marker_and_prior_inventory_read",
+      "http_bytes": 15804,
+      "sha256": "273a33835b3b4ae0b93262b72f93b3416dd219bf6b54831b0bc896ad553f2f09",
+      "video_id": null,
+      "license_status": "pending_general_cc_excluded",
+      "rights_evidence_url": "https://web.klokah.tw/creativeCommons/",
+      "dedup": "R265 playlist_inventory.items[121]; R286 playlist_checkpoint[0]",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "KLOKAH:video:4759",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4759",
+      "institution": "族語E樂園",
+      "title": "建和卑南語 再相聚 傳唱篇",
+      "declared_dialect": "建和",
+      "dialect": null,
+      "tribes": [],
+      "source_checked_on": "2026-12-28",
+      "evidence_status": "individual_page_http_200_marker_and_prior_inventory_read",
+      "http_bytes": 16220,
+      "sha256": "d5cc04f0e1b9ff2bba4803d2393067e3be6958515aecdd64a6ce68cd125a557b",
+      "video_id": null,
+      "license_status": "pending_general_cc_excluded",
+      "rights_evidence_url": "https://web.klokah.tw/creativeCommons/",
+      "dedup": "R265 playlist_inventory.items[109]",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "video_id": "FWo-Ji_kGJc",
+      "canonical_url": "https://www.youtube.com/watch?v=FWo-Ji_kGJc",
+      "title": "112年族語短片：流行篇",
+      "published_date": "2023-08-17",
+      "channel_name": "美哉Pinuyumayan",
+      "dialect": "西群",
+      "tribes": [
+        "利嘉"
+      ],
+      "source_checked_on": "2026-12-28",
+      "metadata_access": true,
+      "oembed_http": 401,
+      "oembed_sha256": null,
+      "prior_path_hits": 17,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "kEYCIZqPke0",
+      "canonical_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "title": "原視：卑南族織布工藝傳承精華",
+      "published_date": "2026-01-08",
+      "channel_name": "原住民族文化事業基金會",
+      "dialect": null,
+      "tribes": [
+        "下賓朗"
+      ],
+      "source_checked_on": "2026-12-28",
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_sha256": "f39764bccbbad9d2128e7fe2b0e55f912eb54acfb4cbab3ba8a0c75e20c795a2",
+      "prior_path_hits": 31,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "LhDBdx76SV0",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "title": "臺東縣文化資產：卑南族傳統織布技藝",
+      "published_date": "2025-12-17",
+      "channel_name": "東縣文化處文資科",
+      "dialect": null,
+      "tribes": [
+        "下賓朗"
+      ],
+      "source_checked_on": "2026-12-28",
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_sha256": "1b6e6fce7e5129febc3c3bc887dfd05550883e1550e41cfe3c4c9f62063304c3",
+      "prior_path_hits": 30,
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [
+    {
+      "target_batch": "R446",
+      "source_identifiers": [
+        "KLOKAH:video:1189",
+        "KLOKAH:video:4759"
+      ],
+      "reason": "前輪指定六陣列漏掉playlist_inventory與playlist_checkpoint；兩件不是新來源，保留舊候選歷程，來源覆蓋增量0",
+      "prior_paths": [
+        "research/culture/2026-12-16/1157-unified-r265-four-dialect-playlist-inventory.json",
+        "research/culture/2026-12-17/0901-unified-r286-garment-rights-negative-matches-jianhe-checkpoint.json"
+      ],
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "open_questions": [
+    "所有授權精確版本與文化許可仍須逐資產核對",
+    "固定571檔僅解析及欄位比較，非全量雜湊重驗",
+    "P0 E05未送審；正式遷移NO-GO"
+  ],
+  "evidence": {
+    "archive_sha256": "74c57ac6723f2c234d069aaf2d987234352ecf36f228e4accb071ec14d05101c",
+    "files_parsed": 571,
+    "duplicate_groups": 42,
+    "rights_nonempty_literal_difference_ids": [
+      "C-NMH-88-00143",
+      "C-NMH-88-00189",
+      "C-NMH-88-00191",
+      "C-NMH-88-00192",
+      "C-NMP-19920300078",
+      "C-NMP-19930200031",
+      "C-NMP-19930200032",
+      "C-NMP-19930300021",
+      "C-NMP-19940200189",
+      "C-NMP-19950400001",
+      "C-NMP-20010200029",
+      "C-NMP-20010200032",
+      "C-NMP-20043000054",
+      "C-NMP-20043100002",
+      "C-NMTH-2003.012.0078",
+      "C-TACP-2008.090207.001",
+      "C005",
+      "C009",
+      "H-TCMB-272055",
+      "H-TCMB-272163",
+      "H-TCMB-272238",
+      "H-TCMB-288648",
+      "H-TCMB-288657"
+    ],
+    "rights_nonempty_literal_difference_count": 23,
+    "method": "fixed archive in memory; exact nonempty record id; compare distinct nonempty JSON values of text_license or media_license; recursive source URL scan and exact id tokens; current 571-file snapshot not same as R446 569 snapshot; verify previous reported count separately",
+    "triage": [
+      {
+        "id": "C-NMH-88-00143",
+        "prior_review": true,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMH-88-00189",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMH-88-00191",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMH-88-00192",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-19920300078",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-19930200031",
+        "prior_review": true,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-19930200032",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-19930300021",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-19940200189",
+        "prior_review": false,
+        "classification": "cross_source_or_per_asset_scope_requires_separate_rights",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-19950400001",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-20010200029",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-20010200032",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-20043000054",
+        "prior_review": false,
+        "classification": "cross_source_or_per_asset_scope_requires_separate_rights",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-20043100002",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-NMTH-2003.012.0078",
+        "prior_review": false,
+        "classification": "cross_source_or_per_asset_scope_requires_separate_rights",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C-TACP-2008.090207.001",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C005",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "C009",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "H-TCMB-272055",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "H-TCMB-272163",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "H-TCMB-272238",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "H-TCMB-288648",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      },
+      {
+        "id": "H-TCMB-288657",
+        "prior_review": false,
+        "classification": "label_scope_or_evidence_detail_candidate_no_automatic_clearance",
+        "decision": "preserve_versions_no_rights_upgrade"
+      }
+    ],
+    "source_policy": [
+      "https://web.klokah.tw/creativeCommons/",
+      "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0130021",
+      "https://www.titic.cip.gov.tw/app/QA",
+      "https://wiki.creativecommons.org/wiki/CC_markers"
+    ],
+    "root_records_count": 278,
+    "source_index_count": 8
+  }
+}
