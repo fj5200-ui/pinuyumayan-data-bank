@@ -1,0 +1,657 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R446",
+  "base_commit": "5219282af69f19d711fdce465b64d0b21af63072",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_identifier": "20010200033",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMzM%3D&SYSUID=16",
+      "institution": "國立臺灣史前文化博物館",
+      "title": "花環",
+      "summary": "館方資料將此件記為人工花葉及繩材構成；不同場合的文化用途及材質不能由館藏推廣至所有部落。",
+      "source_checked_on": "2026-12-28",
+      "evidence_status": "official_search_snapshot_and_http_200_id_marker",
+      "http_bytes": 33936,
+      "sha256": "62e8656005d87a6bd2c0e35af560bcf3a47654594a5dc3e95cd33ad2fe8bbfdc",
+      "media_license": "CC BY-NC 標示（版本、逐圖範圍待核）",
+      "text_license": null,
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "20010200035",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMzU&SYSUID=16",
+      "institution": "國立臺灣史前文化博物館",
+      "title": "花環",
+      "summary": "館方目錄描述人工花與長繩構件；不同花環實物不應以相同題名合併。",
+      "source_checked_on": "2026-12-28",
+      "evidence_status": "official_search_snapshot_and_http_200_id_marker",
+      "http_bytes": 33738,
+      "sha256": "80a811dc5d337b2e2ba93980d9262daff2efe7e0a8fe0df77d0bb159ed2ce182",
+      "media_license": "CC BY-NC 標示（版本待核）",
+      "text_license": "CC BY 標示（館方搜尋快照、版本待核）",
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "7095",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=7095",
+      "title": "建和卑南語認證輔導初級1導論",
+      "institution": "族語E樂園",
+      "dialect": "建和",
+      "summary": "官方教材系列頁可讀；搜尋快照另有歷史書寫方式提醒，直接擷取正文未顯示該提醒。",
+      "source_checked_on": "2026-12-28",
+      "evidence_status": "official_page_read",
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "88-00143",
+      "source_url": "https://collections.culture.tw/nmh_collectionsweb/Collection?GID=MNMSMBM8MA",
+      "institution": "國立歷史博物館",
+      "title": "卑南族女子長裙",
+      "summary": "館藏目錄記述外裙及多種刺繡技法；不推定部落。CC BY 文字與圖像標示版本未核，舊兩筆記錄為權利補證差異候選。",
+      "source_checked_on": "2026-12-28",
+      "evidence_status": "official_search_snapshot_only",
+      "media_license": "CC BY（版本未核）",
+      "text_license": "CC BY（版本未核）",
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "video_id": "MrHhHJluRRw",
+      "canonical_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "title": "卑南族語(建和)發音示範 ft.臺北原教中心",
+      "published_date": "2022-12-06",
+      "channel_name": "不賴唷族語",
+      "channel_url": "https://www.youtube.com/@bulayu",
+      "channel_id": null,
+      "duration": null,
+      "dialect": "建和",
+      "tribes": [],
+      "source_checked_on": "2026-12-28",
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_sha256": "f5113359c088b7341af0ebceb9b857246cd49d1c3ec38fe2846c220d0b9777ea",
+      "dedup": "R57 原檔命中",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "OCdenIE3ssU",
+      "canonical_url": "https://www.youtube.com/watch?v=OCdenIE3ssU",
+      "title": "建和卑南語 Palakuwan巴拉冠文化 EP26",
+      "published_date": "2023-09-29",
+      "channel_name": "原視 TITV+",
+      "channel_url": null,
+      "channel_id": null,
+      "duration": null,
+      "dialect": "建和",
+      "tribes": [],
+      "source_checked_on": "2026-12-28",
+      "metadata_access": true,
+      "oembed_http": 401,
+      "oembed_sha256": null,
+      "dedup": "R217 原檔命中",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "video_id": "Ewz0n2UUdbE",
+      "canonical_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "title": "族語微影片-【Likavung利嘉部落】數數篇",
+      "published_date": "2022-10-17",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "duration": null,
+      "dialect": "西群",
+      "tribes": [
+        "利嘉"
+      ],
+      "source_checked_on": "2026-12-28",
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_sha256": "65cd8610dac7e81172e332e840a10cb5b3a2c07a5f6cb8d7e21130e7fe89a7ef",
+      "dedup": "R83 原檔 records 精確 ID",
+      "embeddable": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "source_candidates": [
+    {
+      "source_identifier": "1189",
+      "title": "建和卑南語 10uwa lra 送別歌",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=1189",
+      "institution": "族語E樂園",
+      "dialect": "建和",
+      "tribes": [],
+      "source_checked_on": "2026-12-28",
+      "evidence_status": "http_200_id_and_dialect_marker_plus_search_snapshot",
+      "http_bytes": 15804,
+      "sha256": "273a33835b3b4ae0b93262b72f93b3416dd219bf6b54831b0bc896ad553f2f09",
+      "prior_six_arrays_token_hits": 0,
+      "record_type": "source_candidate_pending_full_dedup",
+      "media_license": null,
+      "playback_verified": false,
+      "audio_observed": false,
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    },
+    {
+      "source_identifier": "4759",
+      "title": "建和卑南語 09marecevung ta diya 再相聚 傳唱篇",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4759",
+      "institution": "族語E樂園",
+      "dialect": "建和",
+      "tribes": [],
+      "source_checked_on": "2026-12-28",
+      "evidence_status": "http_200_id_and_dialect_marker_plus_search_snapshot",
+      "http_bytes": 16220,
+      "sha256": "d5cc04f0e1b9ff2bba4803d2393067e3be6958515aecdd64a6ce68cd125a557b",
+      "prior_six_arrays_token_hits": 0,
+      "record_type": "source_candidate_pending_full_dedup",
+      "media_license": null,
+      "playback_verified": false,
+      "audio_observed": false,
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "42組均保留，不以非空字面差異直接判定實質衝突",
+    "其餘39組待逐件語義確認；七組指定欄位相同仍可能在摘要等欄位不同",
+    "逐圖權利版本、部落文化同意及新來源候選全庫去重待補",
+    "未核定正式遷移、公開或訓練"
+  ],
+  "evidence": {
+    "fixed_archive_sha256": "5b575fb54f4b08be1aa3e2e1e8593ca0ebb556273d71417b9f844284264bfec7",
+    "archive_bytes": 2512750,
+    "files_parsed": 569,
+    "method": "readonly fixed codeload in memory; group top-level records by exact nonempty string id; canonical JSON SHA256 equality; compare 12 selected fields, excluding null/empty for nonempty differences; no per-file blob rehash this round; group table transcribed from machine output and count checked",
+    "groups": [
+      {
+        "id": "C-CAND-NMTH-2003.012.0052",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMH-88-00143",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "text_license",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMH-88-00189",
+        "n": 3,
+        "nonempty_differing_fields": [
+          "record_type",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMH-88-00191",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMH-88-00192",
+        "n": 3,
+        "nonempty_differing_fields": [
+          "source_url",
+          "record_type",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-19920300078",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-19930200031",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-19930200032",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "text_license",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-19930300021",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "text_license",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-19940200189",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "source_url",
+          "record_type",
+          "text_license",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-19950400001",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-19950400004",
+        "n": 2,
+        "nonempty_differing_fields": [],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-20010200018",
+        "n": 2,
+        "nonempty_differing_fields": [],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-20010200029",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "text_license",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-20010200032",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "title",
+          "record_type",
+          "text_license",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-20043000054",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "source_url",
+          "record_type",
+          "text_license",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMP-20043100002",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "source_url",
+          "record_type",
+          "text_license",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMTH-2003.012.0078",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "source_url",
+          "record_type",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-NMTH-2003.012.0079",
+        "n": 2,
+        "nonempty_differing_fields": [],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-TACP-2008.090207.001",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "text_license",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C-TN-2004.080299.010",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "institution",
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C005",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "C009",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "H-TCMB-272053",
+        "n": 2,
+        "nonempty_differing_fields": [],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "H-TCMB-272055",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "H-TCMB-272057",
+        "n": 2,
+        "nonempty_differing_fields": [],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "H-TCMB-272058",
+        "n": 2,
+        "nonempty_differing_fields": [],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "H-TCMB-272163",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "H-TCMB-272238",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "H-TCMB-285107",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "institution",
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "H-TCMB-288648",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "institution",
+          "record_type",
+          "text_license",
+          "media_license"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "H-TCMB-288657",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "institution",
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "H-TCMB-288796",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "institution",
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "S-TMI-M0000081",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "S-TMI-M0000082",
+        "n": 2,
+        "nonempty_differing_fields": [],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "S-TMI-M0000398",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "source_url",
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "YT-7-Cb9gERNWQ",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "YT-CYQ2QAbBVmY",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "institution",
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "YT-CuJbS92psQc",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "institution",
+          "source_identifier",
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "YT-NjViP1WRIDM",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "title",
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "YT-ROBkZbfuZsY",
+        "n": 2,
+        "nonempty_differing_fields": [
+          "record_type",
+          "dialect"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      },
+      {
+        "id": "YT-VL36pnk6oA4",
+        "n": 3,
+        "nonempty_differing_fields": [
+          "category",
+          "record_type"
+        ],
+        "same_payload": false,
+        "decision": "preserve_versions_pending_semantic_review"
+      }
+    ],
+    "group_count": 42,
+    "version_rows": 87,
+    "identical_groups": 0,
+    "nonempty_difference_groups": 35,
+    "selected_field_no_difference_groups": 7,
+    "license_literal_difference_groups": 22,
+    "examples": [
+      {
+        "id": "C-NMP-19930200031",
+        "blobs": [
+          "ae71f599af68c23238c2a13c241190c0cf6855aa",
+          "07010e0f591c1592ddeebd6359488bebde634a33"
+        ],
+        "decision": "same institution/source ID/URL; CC BY-NC versus CC BY-NC（四圖，版本未確認） is rights scope supplement, retain both; no clearance"
+      },
+      {
+        "id": "C-NMH-88-00143",
+        "blobs": [
+          "3f2b2d3804caceb9cba18c2f01a17c36c846182d",
+          "710d57217139c2cf16cf12473817e466c06066c1"
+        ],
+        "decision": "same object; CC BY vs version-not-stated is supplement, not proven license conflict; retain both"
+      },
+      {
+        "id": "YT-ROBkZbfuZsY",
+        "blobs": [
+          "03367f84e943348bf09397e3c6e62c74e6f82457",
+          "8e1c0761a5fb18e63e244a0b4f55b8d8e491316a"
+        ],
+        "decision": "same video, dialect label 西群 vs 西群卑南語, reference recheck not new video; retain both"
+      }
+    ],
+    "p0": "Issue 11 open zero comments; E04 verdict retained; migration NO-GO",
+    "root_count": 278,
+    "root_review_required": 278,
+    "root_not_cleared": 278
+  }
+}
