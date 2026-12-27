@@ -1,0 +1,433 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R450",
+  "base_commit": "7a960168e89c02ff182a687af3076c6b4bfbdd77",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "20043100002",
+      "institution": "國立臺灣史前文化博物館",
+      "title": "男子無袖長衣",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MBMQMA",
+      "tribes": [],
+      "dialect": null,
+      "evidence_status": "official_search_snapshot_and_http_bytes",
+      "summary": "館方說明方衣與後期背心剪裁屬不同歷史形制；長老資格及衣長須依部落、情境核對，不將年齡當唯一資格。R14/R56同機構同物件編號，後者補證圖檔數及版本未知。",
+      "text_license": "CC BY source label; version unknown",
+      "media_license": "CC BY-NC source label; version unknown",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "88-00192",
+      "institution": "國立歷史博物館",
+      "title": "卑南族男子腰帶",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTI%3D&SYSUID=14",
+      "tribes": [],
+      "dialect": null,
+      "evidence_status": "official_search_snapshot_and_http_bytes",
+      "summary": "1950–1960年館藏，平紋夾織腰帶及兩端流蘇；R26/R49/R65為同一館藏的版本與來源網址異形。館載一張圖片CC BY，精確版本未確認。",
+      "text_license": null,
+      "media_license": "CC BY source label; version unknown",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "20040100114",
+      "institution": "國立臺灣史前文化博物館",
+      "title": "銅鈴",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4M1M7MW",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "evidence_status": "official_search_snapshot_and_http_bytes",
+      "summary": "館方標為卑南族、南王採集的單顆服飾銅鈴，不能據此確定完整臀鈴構造或鈴數。",
+      "text_license": "CC BY label detected; version unknown",
+      "media_license": "CC BY-NC source label; version unknown",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "19930200116",
+      "institution": "國立臺灣史前文化博物館",
+      "title": "臀鈴（跨族排除反例）",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MEM1MPM2",
+      "tribes": [],
+      "dialect": null,
+      "source_ethnicity": "阿美族",
+      "evidence_status": "official_search_snapshot_and_http_bytes",
+      "summary": "館方族群明列阿美族，描述內提及鄰近卑南族類似用品不改變本件族群。排除卑南族物件分類；僅作搜尋反例。",
+      "text_license": "CC BY label; version unknown",
+      "media_license": "CC BY-NC label; version unknown",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "AT000251",
+      "institution": "國立臺灣博物館",
+      "title": "女子銅鈴腰飾（跨族排除反例）",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDAyNTE&SYSUID=13",
+      "tribes": [],
+      "dialect": null,
+      "source_ethnicity": "阿美族",
+      "evidence_status": "official_search_snapshot_and_http_bytes",
+      "summary": "館方登錄為阿美族；不得因敘述提及卑南族而當作卑南族館藏。本件固定研究清冊精確字串未命中，僅列排除測例，不建立文化實體。",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "klokah-new-cc",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "title": "新版族語E樂園授權說明",
+      "source_url": "https://klokah.iformosa.com.tw/cc",
+      "tribes": [],
+      "dialect": null,
+      "evidence_status": "direct_http_visible_text",
+      "summary": "新版實際正文保留一般CC BY-NC-SA 4.0及四項例外：語推組織、自編教材與影音中心、十二年國教教材、共學教材。新版不自動清權，保留舊版與新版來源。",
+      "text_license": "site general statement CC BY-NC-SA 4.0; exceptions",
+      "media_license": null,
+      "license_uri": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "313",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "title": "新版自編教材手冊公告",
+      "source_url": "https://klokah.iformosa.com.tw/news/313",
+      "tribes": [],
+      "dialect": null,
+      "evidence_status": "direct_official_text",
+      "summary": "2026-12-18公告，已有R340引用。站內自編功能不構成外部重製許可。",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "20090220000013",
+      "institution": "文化部文化資產局",
+      "title": "卑南族mangayaw大獵祭登錄",
+      "source_url": "https://nchdb.boch.gov.tw/assets/advanceSearch/folklore/20090220000013",
+      "tribes": [
+        "下賓朗",
+        "南王",
+        "知本",
+        "初鹿",
+        "龍過脈",
+        "利嘉"
+      ],
+      "dialect": null,
+      "evidence_status": "official_search_snapshot_and_http_bytes",
+      "summary": "2009-02-20地方民俗登錄；現行目錄顯示六個保存團體。2024工作坊文件的擬增列不能視為正式核定；登錄名單不代表實際舉行祭儀的所有部落。",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "tacp-dance-36",
+      "institution": "原住民族委員會原住民族文化發展中心",
+      "title": "懷念年祭舞作",
+      "source_url": "https://www.tacp.gov.tw/performance/dance-detail/36?date=2026-12-27&time=14%3A30",
+      "tribes": [],
+      "dialect": null,
+      "evidence_status": "official_search_snapshot_direct_page_partial",
+      "summary": "園區舞作以年祭為主題，非部落現地祭儀；12/27網址日期不證明演出實際完成。既有R224、R436引用。",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "source_candidates": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "314",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "title": "會員註冊及會員功能教學手冊公告",
+      "source_url": "https://klokah.iformosa.com.tw/news/314",
+      "tribes": [],
+      "dialect": null,
+      "record_type": "source_migration_notice_candidate",
+      "evidence_status": "direct_official_text_exact_url_not_found_in_fixed_research",
+      "summary": "2026-12-24公告確認新版教材多數可免登入，另有會員創作及影音分享功能。站內權限不等於第三方授權；未取得手冊原檔，不能當卑南語詞彙或新文化實體。",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "1131004-workshop",
+      "institution": "文化部文化資產局／國立政治大學原住民族研究中心",
+      "title": "原住民族無形文化資產的傳承策略工作坊（臺東場）",
+      "source_url": "https://culture.taitung.gov.tw/wp-content/uploads/2024/08/1131004%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E7%84%A1%E5%BD%A2%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2%E5%82%B3%E6%89%BF%E7%AD%96%E7%95%A5%E5%B7%A5%E4%BD%9C%E5%9D%8A%E8%87%BA%E6%9D%B1%E5%A0%B4.pdf",
+      "tribes": [],
+      "dialect": null,
+      "record_type": "administrative_document_candidate",
+      "evidence_status": "pdf_text_page5_screenshot_failed_exact_filename_token_not_found",
+      "summary": "2024-10-04工作坊文件第5頁區分已登錄保存團體與擬提報增加者，不能當作最新正式登錄。表格視覺複核未完成，不轉錄逐欄部落配置。",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "5R6EPhgK58Q",
+      "canonical_url": "https://www.youtube.com/watch?v=5R6EPhgK58Q",
+      "title": "110原村-歌謠採集：【Kasavakan 建和】nangku dekalr 我的故鄉",
+      "public_date": "2021-09-02",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "duration": null,
+      "discovery_query": "卑南族 建和 歌謠；懷念年祭",
+      "playlist": null,
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "dialect_evidence": "publisher description; no audio verification",
+      "culture_category": "當代創作歌謠與展演",
+      "summary": "發布者說明為1997年文化成長班創作，詞曲有具名作者；當代創作，不當無主古調。",
+      "prior_reference_files": 8,
+      "oembed": 200,
+      "oembed_sha256": "94e4575ece02acc2625b0a42ee7c39f52364f2ac7800b1864e07f0f9a7e8680d",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "embeddable": null,
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "allowed_use": "公開來源最小索引研究；未核准重製、發布、訓練",
+      "third_party_rights": "詞曲、演出、錄音錄影及文化權利分項待核"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "pHCOXm70fCw",
+      "canonical_url": "https://www.youtube.com/watch?v=pHCOXm70fCw",
+      "title": "kemay calun 獵人歸來 return from the wild",
+      "public_date": "2021-09-26",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "duration": null,
+      "discovery_query": "卑南族 建和 歌謠；懷念年祭",
+      "playlist": null,
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "dialect_evidence": "publisher description; no audio verification",
+      "culture_category": "當代創作歌謠與展演",
+      "summary": "發布者注明MV拍攝日期2021-08-21，部分祭儀畫面為舊資料；原曲創作者授權給製作方之說明不構成第三方再利用授權。",
+      "prior_reference_files": 9,
+      "oembed": 200,
+      "oembed_sha256": "edbb06f1f9bf0f492cda021ba197e916a3d3141bd931881d1e8e355a76bf9196",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "embeddable": null,
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "allowed_use": "公開來源最小索引研究；未核准重製、發布、訓練",
+      "third_party_rights": "詞曲、演出、錄音錄影及文化權利分項待核"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "n0cd8uehhvI",
+      "canonical_url": "https://www.youtube.com/watch?v=n0cd8uehhvI",
+      "title": "2020-11-8 陸森寶110週年紀念音樂會：懷念年祭",
+      "public_date": "2021-12-24",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "duration": null,
+      "discovery_query": "卑南族 建和 歌謠；懷念年祭",
+      "playlist": null,
+      "tribes": [
+        "南王"
+      ],
+      "dialect": "南王",
+      "dialect_evidence": "publisher description; no audio verification",
+      "culture_category": "當代創作歌謠與展演",
+      "summary": "發布者明列陸森寶詞曲與2020-11-08音樂會；上傳日與演出日、歌曲作品與演出錄影分開。",
+      "prior_reference_files": 3,
+      "oembed": 200,
+      "oembed_sha256": "62022ef9ff2c8b00115b64e763854a30e59d5336bfc7be40f7f8cad667000d73",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "embeddable": null,
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "allowed_use": "公開來源最小索引研究；未核准重製、發布、訓練",
+      "third_party_rights": "詞曲、演出、錄音錄影及文化權利分項待核"
+    }
+  ],
+  "corrections": [
+    {
+      "scope": "CULTURE-ID-001",
+      "summary": "同URL主機不代表同資產或同授權。23組字面差異中5組有不同source_url；其中20043100002及88-00192原檔版本對照顯示為同館藏補證，保留全部版本，不升級授權。"
+    }
+  ],
+  "open_questions": [
+    "其餘授權差異需逐資產裁決，尚未完成全庫語義裁決",
+    "來源候選精確字串未命中不能排除別名及其他引用",
+    "PDF第5頁截圖失敗；待合法圖版複核",
+    "S3工作鎖占用，未進行真人音文分析",
+    "E05未有新送審證據，正式遷移NO-GO"
+  ],
+  "evidence": {
+    "fixed_inventory": {
+      "commit": "7a960168e89c02ff182a687af3076c6b4bfbdd77",
+      "tree_truncated": false,
+      "expected": 574,
+      "verified_git_blob_sha1_size_json": 574,
+      "errors": [],
+      "missing": [],
+      "archive_sha256": "7a950b1f9dde372594746a242ed5fcce1db96b2f6d52d8a22dcb3bef7ec97dcb",
+      "unique_nonempty_record_ids": 1910,
+      "duplicate_groups": 42,
+      "rights_literal_differences": 23,
+      "rights_groups_with_different_source_url": [
+        "C-NMP-19940200189",
+        "C-NMP-20043100002",
+        "C-NMP-20043000054",
+        "C-NMTH-2003.012.0078",
+        "C-NMH-88-00192"
+      ],
+      "comparison": "固定Git Tree與封存內原始位元組 Git blob SHA1、大小及 JSON 解析逐檔比對；封存整體SHA256，不宣稱逐檔SHA256"
+    },
+    "version_review": [
+      {
+        "id": "C-NMP-20043100002",
+        "blobs": [
+          "0505fe065b4b19b5d99983c4805e303715f267e1",
+          "6633aca22d5aa565d43630091bb2851ef714d4c5"
+        ],
+        "decision": "同館藏之權利細化，兩版保留，部落未知"
+      },
+      {
+        "id": "C-NMH-88-00192",
+        "blobs": [
+          "545c1838f26f24c9688d506c1451e00614b712c7",
+          "710d57217139c2cf16cf12473817e466c06066c1",
+          "ae5ac7c2a3700672230915501c8fe77e0573e132"
+        ],
+        "decision": "同館藏之權利細化，三版保留；部落、文字權利及CC版本不因同物件自動確認"
+      }
+    ],
+    "public_http_receipts": [
+      {
+        "key": "new_cc",
+        "http": 200,
+        "bytes": 295694,
+        "sha256": "7e4e801cbf522462a9f15c53a9fafa3fbfa9af7aa996abf8a1245fff2ff927d3"
+      },
+      {
+        "key": "old_news",
+        "http": 200,
+        "bytes": 353534,
+        "sha256": "d09e09031e1e7121b1fbc72fcb78f546cfe6ad8db293ac83cf6da8848c319c74"
+      },
+      {
+        "key": "new_news_314",
+        "http": 200,
+        "bytes": 307389,
+        "sha256": "e377a1ff05b44d00fdb1a996bdd2f00ae1a27f7bdb0b56275f66c30b4a476e96"
+      },
+      {
+        "key": "new_news_313",
+        "http": 200,
+        "bytes": 307072,
+        "sha256": "651fc433393e53739b6c2d2cb5968cd8dcd926376238f6e98b42bb536dcba028"
+      },
+      {
+        "key": "copper_bell",
+        "http": 200,
+        "bytes": 22951,
+        "sha256": "af0229c059a49a04ddbb97b26611d410b8cc4dec8072b60dbe88a45ae28a4d5e"
+      },
+      {
+        "key": "amis_bell",
+        "http": 200,
+        "bytes": 23479,
+        "sha256": "a19c674aec552e5ff739a94f2e63fac484d2d51767eab0796b5c3f35a76796ce"
+      },
+      {
+        "key": "amis_waist",
+        "http": 200,
+        "bytes": 46145,
+        "sha256": "6a0188b2abac31e551198d6e891852710952e6d47226afca0b708a76ec185e64"
+      },
+      {
+        "key": "elder_vest",
+        "http": 200,
+        "bytes": 29670,
+        "sha256": "e285769bf7743482c4dd5568134b47925c71d63635a420e8d6738fd368d0d749"
+      },
+      {
+        "key": "waistband",
+        "http": 200,
+        "bytes": 34658,
+        "sha256": "b0737701d04e1c220a4cc85e0a048d55052c5492635abb9883b7c7a5c4e0bd9d"
+      },
+      {
+        "key": "ritual_registry",
+        "http": 200,
+        "bytes": 129784,
+        "sha256": "3db9f1f44230ca233385a98cc77f6b4652f9b8c98368614db2f1036327c05c7d"
+      }
+    ],
+    "limitations": [
+      "新版CC正文第一次直接擷取HTTP403，先前正常公開HTTP200及後續正常公開瀏覽器UA請求正文成功；不推論可下載全部資產",
+      "不公開主機私有收據、原始影音或受限資料",
+      "固定版本研究清冊不是正式研究庫"
+    ]
+  }
+}
