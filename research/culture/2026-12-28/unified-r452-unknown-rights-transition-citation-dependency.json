@@ -1,0 +1,435 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R452",
+  "base_commit": "3bf0313c3b0173ee90cd3476f23992a4acf0ac30",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "2003.012.0052",
+      "title": "卑南族女子胸兜",
+      "institution": "國立臺灣歷史博物館",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0052",
+      "summary": "固定版本兩筆：媒體未知至歷史搜尋索引CC0標示，直接原頁本輪失敗；不得清權。",
+      "evidence_status": "fixed_original_records; direct_source_failed",
+      "text_license": null,
+      "media_license": "historical CC0 search label only",
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "2004.080207.006",
+      "title": "卑南族女子胸兜",
+      "institution": "臺南市原住民文物館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/c268f70fbe39b5643c9b3c137eddf394",
+      "summary": "館方正文描述頸後與腰後分別繫結，引用臺史博2003.012.0052，兩者為不同館藏而非獨立文字互證；與先前穿法核定一致方向，非實穿驗收。",
+      "evidence_status": "official_page_text; citation_dependency",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "19920300078",
+      "title": "臀飾",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwNzg&SYSUID=16",
+      "summary": "館方尺寸欄175.5×8.2cm，正文173×8.3cm，保留矛盾；四鈴僅本件，兩圖標示CC BY-NC。",
+      "evidence_status": "official_search_snapshot",
+      "text_license": null,
+      "media_license": "CC BY-NC label; version unknown",
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "19930200032",
+      "title": "男子後敞褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MDM1MKM2",
+      "summary": "藍底褲片、膝與踝各有繫帶；採集地不詳，不推定部落或階級。五圖及文字授權標示分離。",
+      "evidence_status": "official_search_snapshot",
+      "text_license": "CC BY label; version unknown",
+      "media_license": "CC BY-NC label; version unknown",
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "2004.080299.010",
+      "title": "附鈴腰飾",
+      "institution": "臺南市原住民文物館",
+      "source_url": "https://openmuseum.tw/muse/digi_object/e306d4706908078a88b7c678c1ab1390",
+      "summary": "原頁典藏、數位典藏、授權聯絡角色分列，機構名稱差異是補證，非新物件；未取得再利用條款。",
+      "evidence_status": "official_page_text",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "20010200015",
+      "title": "兔毛足飾",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+      "summary": "南王委製一組兩件，白兔毛與彩色絨球，踝部繫帶；階級適用依館載，不擴為全族。",
+      "evidence_status": "official_search_snapshot; direct_open_failed",
+      "text_license": "CC BY label; version unknown",
+      "media_license": "CC BY-NC label; version unknown",
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "PYL-SINICA-1652-POSSESSION",
+      "title": "卑南語兩種領屬結構",
+      "institution": "中央研究院",
+      "source_url": "https://newsletter.sinica.edu.tw/reviews/file/file/144/14445.pdf",
+      "summary": "南王單數尊親屬後置、知本同晚輩另可前後置；泰安地方用語另有句法條件。R03已收錄。PDF文字可讀、截圖失敗。",
+      "evidence_status": "author_pdf_text; screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "PYL-JIANG-2023-P23",
+      "title": "卑南語的人稱標記",
+      "institution": "語言學論叢",
+      "source_url": "https://ccj.pku.edu.cn/Article/DownLoad?id=520145026719813&type=ArticleFile",
+      "summary": "2023年第4期，印刷頁20研究範圍與提要；利嘉田野資料為主，研究方言分類不取代四語別。R28已收錄。",
+      "evidence_status": "author_pdf_text; screenshot_failed",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "M0907617",
+      "title": "Senay(2)",
+      "institution": "臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/41a14add272d9b045ae9b7b66ee1a5c6",
+      "summary": "與M0907619為不同館藏；同一採集計畫及演唱群，不等同同一曲目。既有根索引。",
+      "evidence_status": "official_search_snapshot; direct_open_failed",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "M0907619",
+      "title": "Senay(4)",
+      "institution": "臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/74ced6a719f0a3662c49b61c4d26b258",
+      "summary": "館載可依情境填詞，與前幾件形式有別；語別及錄音權利未核，既有根索引。",
+      "evidence_status": "official_search_snapshot; direct_open_failed",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "GXEDmUPZPDg",
+      "published_date": "2014-04-17",
+      "title": "建和卑南語少年歌之二",
+      "canonical_url": "https://www.youtube.com/watch?v=GXEDmUPZPDg",
+      "channel_name": "族語數位中心",
+      "channel_id": null,
+      "channel_url": null,
+      "duration": null,
+      "source_declared_dialect": "建和",
+      "dialect": null,
+      "tribes": [],
+      "discovery_keywords": "建和卑南語 歌謠 senay",
+      "metadata_access": "public_search_snapshot",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "prior_record": "R190",
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "6o6AOBuZt8Y",
+      "published_date": "2016-01-26",
+      "title": "建和卑南語少年歌之二傳唱篇",
+      "canonical_url": "https://www.youtube.com/watch?v=6o6AOBuZt8Y",
+      "channel_name": "族語數位中心",
+      "channel_id": null,
+      "channel_url": null,
+      "duration": null,
+      "source_declared_dialect": "建和",
+      "dialect": null,
+      "tribes": [],
+      "discovery_keywords": "建和卑南語 歌謠 senay",
+      "metadata_access": "public_search_snapshot",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "prior_record": "R190",
+      "allowed_use": "public_source_index_only"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "R452-RIGHTS-UNKNOWN-TRANSITION",
+      "summary": "既有23組是非空欄位不同值的統計，不能作所有權利歷史變化總數；實際C-CAND-NMTH-2003.012.0052由null到未核CC0搜尋標示被排除。新增獨立unknown-transition稽核，不改原統計，不清權。"
+    }
+  ],
+  "open_questions": [
+    "全部42組未知值轉移尚未重新計算；不得把23直接改為24。",
+    "胸兜原館未讀，引用鏈非獨立互證，實穿及個別權利待核。",
+    "未取得真人音文或影音播放；維持限制。",
+    "E05未見新送審，正式遷移NO-GO。"
+  ],
+  "evidence": {
+    "scope": "4 groups 8 original rows, targeted checks only; no full inventory scan",
+    "groups": [
+      {
+        "id": "C-CAND-NMTH-2003.012.0052",
+        "prior_rights_difference": false,
+        "versions": [
+          {
+            "path": "research/culture/2026-12-03/083353-nanwang-garment-structure-tribal-index.json",
+            "index": 9,
+            "blob_sha": "77408c81cd1f154586a24db94e83d5b5ff787262",
+            "id": "C-CAND-NMTH-2003.012.0052",
+            "institution": "國立臺灣歷史博物館",
+            "source_identifier": "2003.012.0052",
+            "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0052",
+            "tribes": [],
+            "record_type": "museum_object_candidate",
+            "text_license": null,
+            "media_license": null,
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared"
+          },
+          {
+            "path": "research/culture/2026-12-04/081349-garment-construction-evidence.json",
+            "index": 15,
+            "blob_sha": "9f6ab2b9e977978a6e6e3c7536554a4e0ac48840",
+            "id": "C-CAND-NMTH-2003.012.0052",
+            "institution": "國立臺灣歷史博物館",
+            "source_identifier": "2003.012.0052",
+            "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0052",
+            "tribes": [
+              "南王"
+            ],
+            "record_type": "museum_object",
+            "text_license": null,
+            "media_license": "CC0（搜尋索引標示；原頁尚未核）",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared"
+          }
+        ],
+        "nonempty_rights_difference_fields": [],
+        "including_unknown_difference_fields": [
+          "media_license"
+        ],
+        "disposition": "same catalog object; retain version and rights history"
+      },
+      {
+        "id": "C-NMP-19920300078",
+        "prior_rights_difference": true,
+        "versions": [
+          {
+            "path": "research/clothing/2026-12-05/1504-unified-r01-clothing-kasavakan.json",
+            "index": 0,
+            "blob_sha": "7ea959258b9accf1535310c64f685efc6faf2c77",
+            "id": "C-NMP-19920300078",
+            "institution": "國立臺灣史前文化博物館",
+            "source_identifier": "19920300078",
+            "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwNzg&SYSUID=16",
+            "tribes": [],
+            "record_type": "object_catalog_record",
+            "text_license": null,
+            "media_license": "CC BY-NC（圖檔標示）",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared"
+          },
+          {
+            "path": "research/culture/2026-12-07/1858-unified-r54-hip-bell-song-rights.json",
+            "index": 0,
+            "blob_sha": "609309f6b0eafe2b2a9d4b55799940fb795acf01",
+            "id": "C-NMP-19920300078",
+            "institution": "國立臺灣史前文化博物館",
+            "source_identifier": "19920300078",
+            "source_url": "https://collections.culture.tw/Object?RNO=MTk5MjAzMDAwNzg&SYSUID=16",
+            "tribes": [],
+            "record_type": "museum_object_rights_supplement",
+            "text_license": null,
+            "media_license": "CC BY-NC，2圖，版本未確認",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared"
+          }
+        ],
+        "nonempty_rights_difference_fields": [
+          "media_license"
+        ],
+        "including_unknown_difference_fields": [
+          "media_license"
+        ],
+        "disposition": "same catalog object; retain version and rights history"
+      },
+      {
+        "id": "C-NMP-19930200032",
+        "prior_rights_difference": true,
+        "versions": [
+          {
+            "path": "research/culture/2026-12-06/125635-unified-r24-trousers-waistband-artwork.json",
+            "index": 0,
+            "blob_sha": "c8b4dbc1c7444ab9906f52a321fe77b31b52c580",
+            "id": "C-NMP-19930200032",
+            "institution": "國立臺灣史前文化博物館",
+            "source_identifier": "19930200032",
+            "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MDM1MKM2",
+            "tribes": [],
+            "record_type": "museum_object",
+            "text_license": "CC BY",
+            "media_license": "CC BY-NC",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared"
+          },
+          {
+            "path": "research/culture/2026-12-07/2004-unified-r55-trousers-embroidery-rights.json",
+            "index": 1,
+            "blob_sha": "07010e0f591c1592ddeebd6359488bebde634a33",
+            "id": "C-NMP-19930200032",
+            "institution": "國立臺灣史前文化博物館",
+            "source_identifier": "19930200032",
+            "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MDM1MKM2",
+            "tribes": [],
+            "record_type": "museum_object_rights_supplement",
+            "text_license": "CC BY（版本未確認）",
+            "media_license": "CC BY-NC（五圖，版本未確認）",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared"
+          }
+        ],
+        "nonempty_rights_difference_fields": [
+          "text_license",
+          "media_license"
+        ],
+        "including_unknown_difference_fields": [
+          "text_license",
+          "media_license"
+        ],
+        "disposition": "same catalog object; retain version and rights history"
+      },
+      {
+        "id": "C-TN-2004.080299.010",
+        "prior_rights_difference": false,
+        "versions": [
+          {
+            "path": "research/culture/2026-12-05/080448-garment-identity-and-tribal-variants.json",
+            "index": 5,
+            "blob_sha": "bdf59139d944ebf397a3336b8bae1c88149ff5eb",
+            "id": "C-TN-2004.080299.010",
+            "institution": "臺南市原住民文物館",
+            "source_identifier": "2004.080299.010",
+            "source_url": "https://openmuseum.tw/muse/digi_object/e306d4706908078a88b7c678c1ab1390",
+            "tribes": [
+              "南王"
+            ],
+            "record_type": "object",
+            "text_license": null,
+            "media_license": null,
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared"
+          },
+          {
+            "path": "research/culture/2026-12-07/1858-unified-r54-hip-bell-song-rights.json",
+            "index": 3,
+            "blob_sha": "609309f6b0eafe2b2a9d4b55799940fb795acf01",
+            "id": "C-TN-2004.080299.010",
+            "institution": "臺南市原住民文物館／臺南市政府原住民族事務委員會",
+            "source_identifier": "2004.080299.010",
+            "source_url": "https://openmuseum.tw/muse/digi_object/e306d4706908078a88b7c678c1ab1390",
+            "tribes": [
+              "南王"
+            ],
+            "record_type": "museum_object_attribution_supplement",
+            "text_license": null,
+            "media_license": null,
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared"
+          }
+        ],
+        "nonempty_rights_difference_fields": [],
+        "including_unknown_difference_fields": [],
+        "disposition": "same catalog object; distinguish institution/rights roles"
+      }
+    ],
+    "tests": {
+      "all_manifest_indexes_match": true,
+      "all_gates_preserved": true,
+      "unknown_to_label_detected": true,
+      "nonempty_comparator_misses_transition": true,
+      "null_to_null_not_difference": true,
+      "different_accession_stays_distinct": true,
+      "attribution_institution_string_changed": true,
+      "attribution_same_url_and_accession": true
+    },
+    "reproduction_code": "(vs,includeUnknown)=>fields.filter(k=>new Set(vs.map(v=>v[k]??null).filter(v=>includeUnknown||nonempty(v)).map(v=>JSON.stringify(v))).size>1)",
+    "nonempty_predicate": "x=>x!==null&&x!==undefined&&x!==\"\"",
+    "rights_fields": [
+      "text_license",
+      "media_license"
+    ],
+    "root_count": 278,
+    "source_count": 8,
+    "prior_reference": {
+      "R190": "cc954139aae6ffec00ee7ff3f428bd6af95fdea1",
+      "R03": "0156d369611cb3244fd1972b69eeff7d9da6c46b",
+      "R28_language": "7eff9978bb6283945f78e3de17285b8ce2099a43",
+      "R28_songs": "d14b4425dd43cedccb59e3a0412d8905fee07675"
+    },
+    "license_policy": "https://web.klokah.tw/creativeCommons/",
+    "rollback": "append-only research receipt; no migration, deletion, merger, product or training writes"
+  }
+}
