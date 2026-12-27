@@ -1,0 +1,1381 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R449",
+  "base_commit": "cbbfb447e93aed28f1d9048bcb955ea02acd393b",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_identifier": "20043000054",
+      "institution": "國立臺灣史前文化博物館",
+      "title": "女子胸兜",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMZMHMA",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "evidence_status": "official_search_snapshot_direct_open_failed",
+      "summary": "館方記載背後交叉後往前繫，與使用者核定方式不同，需實穿與年代核驗；不以館方敘述覆蓋文化核定。",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28"
+    },
+    {
+      "source_identifier": "19930200058",
+      "institution": "國立臺灣史前文化博物館",
+      "title": "女子胸兜",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M6MGMKM2",
+      "tribes": [],
+      "dialect": null,
+      "evidence_status": "official_search_snapshot",
+      "summary": "另一件胸兜館載亦述背後交叉、腰前固定，但採集地不明；不能當南王獨立實穿證據。文字CC BY與兩圖CC BY-NC標示，版本未核。",
+      "text_license": "CC BY (source label; version unknown)",
+      "media_license": "CC BY-NC (source label; version unknown)",
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28"
+    },
+    {
+      "source_identifier": "19930600004",
+      "institution": "國立臺灣史前文化博物館",
+      "title": "卑南族少女",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzA2MDAwMDQ&SYSUID=16",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "evidence_status": "official_catalog_direct_text",
+      "summary": "1993年陳冠年畫作的館方描述區分知本外穿與南王傳統內穿，並述南王亦有外穿情況；屬畫作與館方說明，不是實穿照片或背面繫帶證據。",
+      "text_license": null,
+      "media_license": "CC BY-NC (source label; version unknown)",
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28"
+    },
+    {
+      "source_identifier": "20010200029",
+      "institution": "國立臺灣史前文化博物館",
+      "title": "長袖短上衣",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MIMLMW",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "evidence_status": "official_search_snapshot_direct_open_failed",
+      "summary": "2001年南王委製上衣的館載說明支持胸兜內穿與知本較少此型短衣的差異；不證明背面綁法。",
+      "text_license": "CC BY (source label; version unknown)",
+      "media_license": null,
+      "visual_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28"
+    },
+    {
+      "source_identifier": "M0000079",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "title": "上山工作歌",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/e9d54a154cae991bef61b0e7dee8918f",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "evidence_status": "official_search_snapshot_direct_open_failed",
+      "summary": "館載曲名 malsasaol、1993年出版、非祭儀工作歌；與M0000078除草時工作歌為不同典藏。未聽辨，不推定同曲或同錄音授權。",
+      "text_license": null,
+      "media_license": null,
+      "audio_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28"
+    },
+    {
+      "source_identifier": "11300502531",
+      "institution": "原住民族委員會",
+      "title": "113年核定原住民族語言書寫系統",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/964B9BFAAA44B32A/B2B42DBDE795CEE4F1902311059684DE-info.html",
+      "tribes": [],
+      "dialect": null,
+      "evidence_status": "approved_pdf_text_pages_46_47_screenshot_failed",
+      "summary": "2024-10-21生效、三年緩衝。核定PDF第46–47頁：南王ll對應[l]，知本、西群、建和lr對應[ɮ]，四語別l對應[ɭ]；建和保留tr。3月草案的音標表述與核定版不同，不能採草案覆蓋核定版。保留舊拼寫與版本，不自動全庫轉換。",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28"
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "video_id": "xbb36AlkRZI",
+      "structured_reference_files": 3,
+      "examples": [
+        "research/culture/2026-12-21/0859-unified-r313-volume4-index-garland-license.json",
+        "research/culture/2026-12-23/0803-unified-r361-love-song-catalogue-garment-group-cultural-boundary.json",
+        "research/culture/2026-12-27/unified-r432-fixed-inventory-batch34-garment-layering-event-provenance.json"
+      ],
+      "oembed": 200,
+      "title": "20170905 白色花語現\"吉祥\" 卑南族花環有故事",
+      "channel_name": "佛光山人間衛視",
+      "channel_url": "https://www.youtube.com/@FGSBLTV",
+      "oembed_sha256": "9ba2fa3c060d84ef8c07f29c4aab65fd33d39e6c13b0f254cf6a9a69c7d736d5",
+      "canonical_url": "https://www.youtube.com/watch?v=xbb36AlkRZI",
+      "public_date": "2017-09-04",
+      "discovery_query": "卑南族 知本 胸兜 服飾",
+      "channel_id": null,
+      "duration": null,
+      "tribes": [],
+      "dialect": null,
+      "culture_category": "服飾",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "公開索引研究候選，不准重製、發布或訓練",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28"
+    },
+    {
+      "video_id": "MrHhHJluRRw",
+      "structured_reference_files": 31,
+      "examples": [
+        "research/culture/2026-12-07/2158-unified-r57-youtube-index.json",
+        "research/culture/2026-12-08/1104-unified-r70-animation-tamalrakaw-food-rights.json",
+        "research/culture/2026-12-08/1304-unified-r72-basket-craft-language-rights.json"
+      ],
+      "oembed": 200,
+      "title": "卑南族語(建和)發音示範 ft.臺北原教中心",
+      "channel_name": "不賴唷族語",
+      "channel_url": "https://www.youtube.com/@bulayu",
+      "oembed_sha256": "f5113359c088b7341af0ebceb9b857246cd49d1c3ec38fe2846c220d0b9777ea",
+      "canonical_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "public_date": "2022-12-06",
+      "discovery_query": "卑南族 建和 族語 工藝",
+      "channel_id": null,
+      "duration": null,
+      "tribes": [],
+      "dialect": "建和",
+      "culture_category": "語音教材",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license_label": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "公開索引研究候選，不准重製、發布或訓練",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28"
+    },
+    {
+      "video_id": "sHmKVkdxDeo",
+      "structured_reference_files": 31,
+      "examples": [
+        "research/culture/2026-12-08/1405-unified-r73-western-language-woodcraft-award.json",
+        "research/culture/2026-12-08/1457-unified-r74-jianhe-language-wooden-spoon-rights.json",
+        "research/culture/2026-12-08/1700-unified-r76-likavung-waistbells-mixed-rights.json"
+      ],
+      "oembed": 200,
+      "title": "卑南族語教學 自我介紹篇",
+      "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+      "channel_url": "https://www.youtube.com/@%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%94%BF%E5%BA%9C%E6%95%99%E8%82%B2%E8%99%95%E5%8E%9F%E4%BD%8F",
+      "oembed_sha256": "5a98c5867fd42d408c39af523dcd5e71735628794fa27d4a7d2e1b03ead723e2",
+      "canonical_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "public_date": "2021-09-07",
+      "discovery_query": "卑南族 知本 族語 教學 數詞",
+      "channel_id": null,
+      "duration": null,
+      "tribes": [],
+      "dialect": "西群",
+      "culture_category": "語言教材",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "original_license_label": "發布者版權所有聲明",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "公開索引研究候選，不准重製、發布或訓練",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "dedup normalization",
+      "reason": "YouTube video_id 大小寫有意義，不對其 casefold；本輪以完整字串與正式URL提取比對，測試異大小寫反例。館藏/影音同識別碼屬版本候選而非自動合併。",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28"
+    }
+  ],
+  "open_questions": [
+    "42組身份候選仍需逐件語義及權利核驗，不能以字面一致解除權利限制。",
+    "南王胸兜背面繫帶差異未取得實穿證據。",
+    "核定書寫系統PDF截圖失敗；未做真人音文。",
+    "S3工作鎖仍持有，未取樣。",
+    "E05未有新送審，正式遷移NO-GO。"
+  ],
+  "evidence": {
+    "machine_scan": {
+      "base_commit": "cbbfb447e93aed28f1d9048bcb955ea02acd393b",
+      "archive_sha256": "f3102c7922cfaf0bb70a691ca8ab4ad30a225c05fb42a14735d5eb33e686dd67",
+      "research_json_parsed": 573,
+      "parse_errors": [],
+      "unique_record_ids": 1910,
+      "repeated_groups": 42,
+      "version_rows": 87,
+      "rights_difference_groups": 23,
+      "identity_classes": {
+        "same_source_identifier_version_candidate": 25,
+        "same_source_identifier_cross_source_candidate": 11,
+        "same_video_id_versions": 6
+      },
+      "tests": {
+        "case_sensitive_video_id": true,
+        "video_url_alias": true,
+        "nested_inventory": true,
+        "not_youtube_domain": true,
+        "prefix_alias": true,
+        "unknown_not_identity": true,
+        "malformed_json_rejected": true
+      },
+      "group_manifest": [
+        {
+          "id": "C-CAND-NMTH-2003.012.0052",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "2003.012.0052"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "tribes"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-03/083353-nanwang-garment-structure-tribal-index.json",
+              "record_index_zero_based": 9
+            },
+            {
+              "path": "research/culture/2026-12-04/081349-garment-construction-evidence.json",
+              "record_index_zero_based": 15
+            }
+          ]
+        },
+        {
+          "id": "C-NMH-88-00143",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "88-00143"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "text_license",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/clothing/2026-12-05/1802-unified-r04-garment-construction.json",
+              "record_index_zero_based": 1
+            },
+            {
+              "path": "research/culture/2026-12-07/1357-unified-r49-nmh-rights-possession.json",
+              "record_index_zero_based": 0
+            }
+          ]
+        },
+        {
+          "id": "C-NMH-88-00189",
+          "version_rows": 3,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "88-00189"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-06/145649-unified-r26-woven-waistbands.json",
+              "record_index_zero_based": 0
+            },
+            {
+              "path": "research/culture/2026-12-07/1101-unified-r46-rights-flower.json",
+              "record_index_zero_based": 3
+            },
+            {
+              "path": "research/culture/2026-12-07/1357-unified-r49-nmh-rights-possession.json",
+              "record_index_zero_based": 1
+            }
+          ]
+        },
+        {
+          "id": "C-NMH-88-00191",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "88-00191"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-06/145649-unified-r26-woven-waistbands.json",
+              "record_index_zero_based": 1
+            },
+            {
+              "path": "research/culture/2026-12-07/1357-unified-r49-nmh-rights-possession.json",
+              "record_index_zero_based": 2
+            }
+          ]
+        },
+        {
+          "id": "C-NMH-88-00192",
+          "version_rows": 3,
+          "identity_class": "same_source_identifier_cross_source_candidate",
+          "source_identifiers": [
+            "88-00192"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "source_url",
+            "record_type",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-06/145649-unified-r26-woven-waistbands.json",
+              "record_index_zero_based": 2
+            },
+            {
+              "path": "research/culture/2026-12-07/1357-unified-r49-nmh-rights-possession.json",
+              "record_index_zero_based": 3
+            },
+            {
+              "path": "research/culture/2026-12-08/0600-unified-r65-oral-history-waistband-rights.json",
+              "record_index_zero_based": 6
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-19920300078",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "19920300078"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/clothing/2026-12-05/1504-unified-r01-clothing-kasavakan.json",
+              "record_index_zero_based": 0
+            },
+            {
+              "path": "research/culture/2026-12-07/1858-unified-r54-hip-bell-song-rights.json",
+              "record_index_zero_based": 0
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-19930200031",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "19930200031"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-06/135514-unified-r25-historical-trousers.json",
+              "record_index_zero_based": 0
+            },
+            {
+              "path": "research/culture/2026-12-07/2004-unified-r55-trousers-embroidery-rights.json",
+              "record_index_zero_based": 2
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-19930200032",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "19930200032"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "text_license",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-06/125635-unified-r24-trousers-waistband-artwork.json",
+              "record_index_zero_based": 0
+            },
+            {
+              "path": "research/culture/2026-12-07/2004-unified-r55-trousers-embroidery-rights.json",
+              "record_index_zero_based": 1
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-19930300021",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "19930300021"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "text_license",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-05/080448-garment-identity-and-tribal-variants.json",
+              "record_index_zero_based": 6
+            },
+            {
+              "path": "research/culture/2026-12-07/1655-unified-r52-apron-shawl-song-rights.json",
+              "record_index_zero_based": 1
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-19940200189",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_cross_source_candidate",
+          "source_identifiers": [
+            "19940200189"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "source_url",
+            "record_type",
+            "text_license",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/clothing/2026-12-05/2300-unified-r10-headwear-evidence.json",
+              "record_index_zero_based": 0
+            },
+            {
+              "path": "research/culture/2026-12-07/1802-unified-r53-headwear-bib-rights.json",
+              "record_index_zero_based": 0
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-19950400001",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "19950400001"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/clothing/2026-12-05/2300-unified-r10-headwear-evidence.json",
+              "record_index_zero_based": 1
+            },
+            {
+              "path": "research/culture/2026-12-07/1802-unified-r53-headwear-bib-rights.json",
+              "record_index_zero_based": 1
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-19950400004",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "19950400004"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/clothing/2026-12-05/1802-unified-r04-garment-construction.json",
+              "record_index_zero_based": 0
+            },
+            {
+              "path": "research/clothing/2026-12-06/060430-unified-r17-short-shirt-visual-recheck.json",
+              "record_index_zero_based": 0
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-20010200018",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "20010200018"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/clothing/2026-12-06/060430-unified-r17-short-shirt-visual-recheck.json",
+              "record_index_zero_based": 1
+            },
+            {
+              "path": "research/culture/2026-12-05/080448-garment-identity-and-tribal-variants.json",
+              "record_index_zero_based": 8
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-20010200029",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "20010200029"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "text_license",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-04/081349-garment-construction-evidence.json",
+              "record_index_zero_based": 0
+            },
+            {
+              "path": "research/culture/2026-12-07/1556-unified-r51-clothing-rights-belt.json",
+              "record_index_zero_based": 1
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-20010200032",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "20010200032"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "title",
+            "record_type",
+            "text_license",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-04/081349-garment-construction-evidence.json",
+              "record_index_zero_based": 1
+            },
+            {
+              "path": "research/culture/2026-12-07/1556-unified-r51-clothing-rights-belt.json",
+              "record_index_zero_based": 0
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-20043000054",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_cross_source_candidate",
+          "source_identifiers": [
+            "20043000054"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "source_url",
+            "record_type",
+            "text_license",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/clothing/2026-12-06/085814-unified-r20-apron-front-back.json",
+              "record_index_zero_based": 0
+            },
+            {
+              "path": "research/culture/2026-12-07/1802-unified-r53-headwear-bib-rights.json",
+              "record_index_zero_based": 2
+            }
+          ]
+        },
+        {
+          "id": "C-NMP-20043100002",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_cross_source_candidate",
+          "source_identifiers": [
+            "20043100002"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "source_url",
+            "record_type",
+            "text_license",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/clothing/2026-12-06/030454-unified-r14-elder-vest-structure.json",
+              "record_index_zero_based": 0
+            },
+            {
+              "path": "research/culture/2026-12-07/2104-unified-r56-elder-vest-rights.json",
+              "record_index_zero_based": 1
+            }
+          ]
+        },
+        {
+          "id": "C-NMTH-2003.012.0078",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_cross_source_candidate",
+          "source_identifiers": [
+            "2003.012.0078"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "source_url",
+            "record_type",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-05/080448-garment-identity-and-tribal-variants.json",
+              "record_index_zero_based": 4
+            },
+            {
+              "path": "research/culture/2026-12-08/0600-unified-r65-oral-history-waistband-rights.json",
+              "record_index_zero_based": 5
+            }
+          ]
+        },
+        {
+          "id": "C-NMTH-2003.012.0079",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "2003.012.0079"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/clothing/2026-12-06/085814-unified-r20-apron-front-back.json",
+              "record_index_zero_based": 1
+            },
+            {
+              "path": "research/culture/2026-12-07/1203-unified-r47-cc0-western-flower.json",
+              "record_index_zero_based": 3
+            }
+          ]
+        },
+        {
+          "id": "C-TACP-2008.090207.001",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "2008.090207.001"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "text_license",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/clothing/2026-12-06/030454-unified-r14-elder-vest-structure.json",
+              "record_index_zero_based": 1
+            },
+            {
+              "path": "research/culture/2026-12-07/2104-unified-r56-elder-vest-rights.json",
+              "record_index_zero_based": 2
+            }
+          ]
+        },
+        {
+          "id": "C-TN-2004.080299.010",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_cross_source_candidate",
+          "source_identifiers": [
+            "2004.080299.010"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "institution",
+            "record_type"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-05/080448-garment-identity-and-tribal-variants.json",
+              "record_index_zero_based": 5
+            },
+            {
+              "path": "research/culture/2026-12-07/1858-unified-r54-hip-bell-song-rights.json",
+              "record_index_zero_based": 3
+            }
+          ]
+        },
+        {
+          "id": "C005",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "2003.012.0048.0002"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-03/083353-nanwang-garment-structure-tribal-index.json",
+              "record_index_zero_based": 4
+            },
+            {
+              "path": "research/culture/2026-12-07/1556-unified-r51-clothing-rights-belt.json",
+              "record_index_zero_based": 2
+            }
+          ]
+        },
+        {
+          "id": "C009",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "20010200011"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-03/083353-nanwang-garment-structure-tribal-index.json",
+              "record_index_zero_based": 8
+            },
+            {
+              "path": "research/culture/2026-12-07/2104-unified-r56-elder-vest-rights.json",
+              "record_index_zero_based": 0
+            }
+          ]
+        },
+        {
+          "id": "H-TCMB-272053",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "272053"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-06/0358-unified-r15-ulivelivek-history.json",
+              "record_index_zero_based": 2
+            },
+            {
+              "path": "research/culture/2026-12-07/1203-unified-r47-cc0-western-flower.json",
+              "record_index_zero_based": 2
+            }
+          ]
+        },
+        {
+          "id": "H-TCMB-272055",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "272055"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-05/0816-pinaski-danadanaw-crosscheck.json",
+              "record_index_zero_based": 4
+            },
+            {
+              "path": "research/culture/2026-12-07/1101-unified-r46-rights-flower.json",
+              "record_index_zero_based": 1
+            }
+          ]
+        },
+        {
+          "id": "H-TCMB-272057",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "272057"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-05/2300-unified-r10-tamalakaw-history.json",
+              "record_index_zero_based": 1
+            },
+            {
+              "path": "research/culture/2026-12-07/1203-unified-r47-cc0-western-flower.json",
+              "record_index_zero_based": 1
+            }
+          ]
+        },
+        {
+          "id": "H-TCMB-272058",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "272058"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-05/2203-unified-r09-likavung-history.json",
+              "record_index_zero_based": 1
+            },
+            {
+              "path": "research/culture/2026-12-07/1203-unified-r47-cc0-western-flower.json",
+              "record_index_zero_based": 0
+            }
+          ]
+        },
+        {
+          "id": "H-TCMB-272163",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "272163"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-05/1504-unified-r01-culture-kasavakan.json",
+              "record_index_zero_based": 1
+            },
+            {
+              "path": "research/culture/2026-12-07/1101-unified-r46-rights-flower.json",
+              "record_index_zero_based": 2
+            }
+          ]
+        },
+        {
+          "id": "H-TCMB-272238",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "272238"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-05/0816-pinaski-danadanaw-crosscheck.json",
+              "record_index_zero_based": 2
+            },
+            {
+              "path": "research/culture/2026-12-07/1101-unified-r46-rights-flower.json",
+              "record_index_zero_based": 0
+            }
+          ]
+        },
+        {
+          "id": "H-TCMB-285107",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_cross_source_candidate",
+          "source_identifiers": [
+            "285107"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "institution",
+            "record_type"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-07/0957-unified-r45-house-shrine-lexicon.json",
+              "record_index_zero_based": 0
+            },
+            {
+              "path": "research/culture/2026-12-07/1258-unified-r48-architecture-rights-predication.json",
+              "record_index_zero_based": 2
+            }
+          ]
+        },
+        {
+          "id": "H-TCMB-288648",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_cross_source_candidate",
+          "source_identifiers": [
+            "288648"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "institution",
+            "record_type",
+            "text_license",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-07/0800-unified-r43-assembly-house-flower-lexeme.json",
+              "record_index_zero_based": 0
+            },
+            {
+              "path": "research/culture/2026-12-07/1258-unified-r48-architecture-rights-predication.json",
+              "record_index_zero_based": 0
+            }
+          ]
+        },
+        {
+          "id": "H-TCMB-288657",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_cross_source_candidate",
+          "source_identifiers": [
+            "288657"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "institution",
+            "record_type",
+            "text_license",
+            "media_license"
+          ],
+          "rights_difference": true,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-07/0800-unified-r43-assembly-house-flower-lexeme.json",
+              "record_index_zero_based": 1
+            },
+            {
+              "path": "research/culture/2026-12-07/1258-unified-r48-architecture-rights-predication.json",
+              "record_index_zero_based": 1
+            }
+          ]
+        },
+        {
+          "id": "H-TCMB-288796",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_cross_source_candidate",
+          "source_identifiers": [
+            "288796"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "institution",
+            "record_type"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-07/0957-unified-r45-house-shrine-lexicon.json",
+              "record_index_zero_based": 2
+            },
+            {
+              "path": "research/culture/2026-12-07/1258-unified-r48-architecture-rights-predication.json",
+              "record_index_zero_based": 3
+            }
+          ]
+        },
+        {
+          "id": "S-TMI-M0000081",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "M0000081"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-07/1655-unified-r52-apron-shawl-song-rights.json",
+              "record_index_zero_based": 3
+            },
+            {
+              "path": "research/songs/2026-12-07/0503-unified-r40-lullaby-birth-song.json",
+              "record_index_zero_based": 0
+            }
+          ]
+        },
+        {
+          "id": "S-TMI-M0000082",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_version_candidate",
+          "source_identifiers": [
+            "M0000082"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-07/1101-unified-r46-rights-flower.json",
+              "record_index_zero_based": 4
+            },
+            {
+              "path": "research/songs/2026-12-07/0358-unified-r39-lullaby-variants.json",
+              "record_index_zero_based": 0
+            }
+          ]
+        },
+        {
+          "id": "S-TMI-M0000398",
+          "version_rows": 2,
+          "identity_class": "same_source_identifier_cross_source_candidate",
+          "source_identifiers": [
+            "M0000398"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "source_url",
+            "record_type"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-07/1655-unified-r52-apron-shawl-song-rights.json",
+              "record_index_zero_based": 4
+            },
+            {
+              "path": "research/songs/2026-12-07/0503-unified-r40-lullaby-birth-song.json",
+              "record_index_zero_based": 1
+            }
+          ]
+        },
+        {
+          "id": "YT-7-Cb9gERNWQ",
+          "version_rows": 2,
+          "identity_class": "same_video_id_versions",
+          "source_identifiers": [
+            "7-Cb9gERNWQ"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-08/0406-unified-r63-woodcraft-oral-history-rights.json",
+              "record_index_zero_based": 2
+            },
+            {
+              "path": "research/culture/2026-12-09/1302-unified-r96-bag-jianhe-course-rights.json",
+              "record_index_zero_based": 2
+            }
+          ]
+        },
+        {
+          "id": "YT-CYQ2QAbBVmY",
+          "version_rows": 2,
+          "identity_class": "same_video_id_versions",
+          "source_identifiers": [
+            "CYQ2QAbBVmY"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "institution",
+            "record_type",
+            "tribes"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-08/1104-unified-r70-animation-tamalrakaw-food-rights.json",
+              "record_index_zero_based": 16
+            },
+            {
+              "path": "research/culture/2026-12-09/1302-unified-r96-bag-jianhe-course-rights.json",
+              "record_index_zero_based": 4
+            }
+          ]
+        },
+        {
+          "id": "YT-CuJbS92psQc",
+          "version_rows": 2,
+          "identity_class": "same_video_id_versions",
+          "source_identifiers": [
+            "CuJbS92psQc"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "institution",
+            "source_identifier",
+            "record_type"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-07/2158-unified-r57-youtube-index.json",
+              "record_index_zero_based": 4
+            },
+            {
+              "path": "research/songs/2026-12-07/2159-culture-yt-source-index.json",
+              "record_index_zero_based": 1
+            }
+          ]
+        },
+        {
+          "id": "YT-NjViP1WRIDM",
+          "version_rows": 2,
+          "identity_class": "same_video_id_versions",
+          "source_identifiers": [
+            "NjViP1WRIDM"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "title",
+            "record_type"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-13/2106-unified-r201-news-playback-triumphant-song-flower-garland.json",
+              "record_index_zero_based": 4
+            },
+            {
+              "path": "research/culture/2026-12-13/2206-unified-r202-triumphant-score-garland-image-rights-playback.json",
+              "record_index_zero_based": 2
+            }
+          ]
+        },
+        {
+          "id": "YT-ROBkZbfuZsY",
+          "version_rows": 2,
+          "identity_class": "same_video_id_versions",
+          "source_identifiers": [
+            "ROBkZbfuZsY"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "record_type",
+            "dialect"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-07/2158-unified-r57-youtube-index.json",
+              "record_index_zero_based": 5
+            },
+            {
+              "path": "research/culture/2026-12-09/1302-unified-r96-bag-jianhe-course-rights.json",
+              "record_index_zero_based": 3
+            }
+          ]
+        },
+        {
+          "id": "YT-VL36pnk6oA4",
+          "version_rows": 3,
+          "identity_class": "same_video_id_versions",
+          "source_identifiers": [
+            "VL36pnk6oA4"
+          ],
+          "missing_identity": 0,
+          "difference_fields": [
+            "category",
+            "record_type"
+          ],
+          "rights_difference": false,
+          "rights_action": "retain_all_evidence_no_clearance",
+          "versions": [
+            {
+              "path": "research/culture/2026-12-13/1501-unified-r195-chulu-primary-catalog-jianhe-resource-news.json",
+              "record_index_zero_based": 2
+            },
+            {
+              "path": "research/culture/2026-12-13/2000-unified-r200-song-occasion-age-accessory-news-recheck.json",
+              "record_index_zero_based": 2
+            },
+            {
+              "path": "research/culture/2026-12-13/2106-unified-r201-news-playback-triumphant-song-flower-garland.json",
+              "record_index_zero_based": 3
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "video_id": "xbb36AlkRZI",
+          "structured_reference_files": 3,
+          "examples": [
+            "research/culture/2026-12-21/0859-unified-r313-volume4-index-garland-license.json",
+            "research/culture/2026-12-23/0803-unified-r361-love-song-catalogue-garment-group-cultural-boundary.json",
+            "research/culture/2026-12-27/unified-r432-fixed-inventory-batch34-garment-layering-event-provenance.json"
+          ],
+          "oembed": 200,
+          "title": "20170905 白色花語現\"吉祥\" 卑南族花環有故事",
+          "channel_name": "佛光山人間衛視",
+          "channel_url": "https://www.youtube.com/@FGSBLTV",
+          "oembed_sha256": "9ba2fa3c060d84ef8c07f29c4aab65fd33d39e6c13b0f254cf6a9a69c7d736d5"
+        },
+        {
+          "video_id": "MrHhHJluRRw",
+          "structured_reference_files": 31,
+          "examples": [
+            "research/culture/2026-12-07/2158-unified-r57-youtube-index.json",
+            "research/culture/2026-12-08/1104-unified-r70-animation-tamalrakaw-food-rights.json",
+            "research/culture/2026-12-08/1304-unified-r72-basket-craft-language-rights.json"
+          ],
+          "oembed": 200,
+          "title": "卑南族語(建和)發音示範 ft.臺北原教中心",
+          "channel_name": "不賴唷族語",
+          "channel_url": "https://www.youtube.com/@bulayu",
+          "oembed_sha256": "f5113359c088b7341af0ebceb9b857246cd49d1c3ec38fe2846c220d0b9777ea"
+        },
+        {
+          "video_id": "sHmKVkdxDeo",
+          "structured_reference_files": 31,
+          "examples": [
+            "research/culture/2026-12-08/1405-unified-r73-western-language-woodcraft-award.json",
+            "research/culture/2026-12-08/1457-unified-r74-jianhe-language-wooden-spoon-rights.json",
+            "research/culture/2026-12-08/1700-unified-r76-likavung-waistbells-mixed-rights.json"
+          ],
+          "oembed": 200,
+          "title": "卑南族語教學 自我介紹篇",
+          "channel_name": "臺東縣政府教育處原住民族教育資源中心",
+          "channel_url": "https://www.youtube.com/@%E8%87%BA%E6%9D%B1%E7%B8%A3%E6%94%BF%E5%BA%9C%E6%95%99%E8%82%B2%E8%99%95%E5%8E%9F%E4%BD%8F",
+          "oembed_sha256": "5a98c5867fd42d408c39af523dcd5e71735628794fa27d4a7d2e1b03ead723e2"
+        }
+      ],
+      "final_io_some_avg10": 0
+    },
+    "reproduction_code": "import collections, hashlib, io, json, re, tarfile, unicodedata, urllib.request, urllib.parse\nBASE=\"cbbfb447e93aed28f1d9048bcb955ea02acd393b\"\ndef psi():\n return float(re.search(r\"some avg10=([0-9.]+)\",open(\"/proc/pressure/io\").read()).group(1))\ndef guard(limit):\n if psi()>=limit: raise RuntimeError(\"io guard\")\ndef read(url,maxbytes=10000000):\n with urllib.request.urlopen(urllib.request.Request(url,headers={\"User-Agent\":\"CULTURE-research-readonly\"}),timeout=12) as r:\n  b=r.read(maxbytes+1)\n  if len(b)>maxbytes: raise ValueError(\"size limit\")\n  return b\ndef norm(x):\n return unicodedata.normalize(\"NFC\",x).strip() if isinstance(x,str) else json.dumps(x,ensure_ascii=False,sort_keys=True) if x is not None else \"\"\ndef source_key(s):\n s=norm(s)\n return s[8:] if s.startswith(\"youtube:\") else s\ndef identity(r):\n return source_key(r.get(\"source_identifier\"))\ndef values(rs,k):\n return sorted({norm(r.get(k)) for _,_,r in rs if norm(r.get(k))})\ndef walk(x):\n if isinstance(x,dict):\n  for v in x.values(): yield from walk(v)\n elif isinstance(x,list):\n  for v in x: yield from walk(v)\n elif isinstance(x,str): yield x\ndef youtube_ids(s):\n if re.fullmatch(r\"[A-Za-z0-9_-]{11}\",s): return {s}\n if s.startswith(\"youtube:\") or s.startswith(\"YT-\"):\n  x=s.split(\":\",1)[1] if s.startswith(\"youtube:\") else s[3:]\n  return {x} if re.fullmatch(r\"[A-Za-z0-9_-]{11}\",x) else set()\n try:\n  u=urllib.parse.urlparse(s)\n  if u.hostname in (\"youtube.com\",\"www.youtube.com\",\"m.youtube.com\"):\n   x=urllib.parse.parse_qs(u.query).get(\"v\",[\"\"])[0] if u.path==\"/watch\" else u.path.split(\"/\")[-1] if u.path.startswith((\"/embed/\",\"/shorts/\",\"/live/\")) else \"\"\n  elif u.hostname==\"youtu.be\": x=u.path.strip(\"/\")\n  else: return set()\n  return {x} if re.fullmatch(r\"[A-Za-z0-9_-]{11}\",x) else set()\n except ValueError:return set()\nchecks={\n\"case_sensitive_video_id\":youtube_ids(\"https://www.youtube.com/watch?v=MrHhHJluRRw\")!=youtube_ids(\"https://www.youtube.com/watch?v=mrhhhjlurrw\"),\n\"video_url_alias\":youtube_ids(\"https://youtu.be/MrHhHJluRRw\")==youtube_ids(\"https://www.youtube.com/watch?v=MrHhHJluRRw&t=12\"),\n\"nested_inventory\":list(walk({\"playlist_inventory\":{\"items\":[{\"url\":\"https://youtu.be/MrHhHJluRRw\"}]}}))==[\"https://youtu.be/MrHhHJluRRw\"],\n\"not_youtube_domain\":youtube_ids(\"https://example.com/watch?v=MrHhHJluRRw\")==set(),\n\"prefix_alias\":source_key(\"youtube:CuJbS92psQc\")==\"CuJbS92psQc\",\n\"unknown_not_identity\":identity({})==\"\",\n\"malformed_json_rejected\":False}\ntry:json.loads(\"{bad\")\nexcept json.JSONDecodeError:checks[\"malformed_json_rejected\"]=True\nassert all(checks.values())\nguard(1)\nraw=read(\"https://codeload.github.com/fj5200-ui/pinuyumayan-data-bank/tar.gz/\"+BASE)\ndocs={}; groups=collections.defaultdict(list); bad=[]\nwith tarfile.open(fileobj=io.BytesIO(raw),mode=\"r:gz\") as t:\n for m in t:\n  p=m.name.split(\"/\",1)[-1]\n  if not(m.isfile() and p.startswith(\"research/\") and p.endswith(\".json\")):continue\n  try:j=json.loads(t.extractfile(m).read())\n  except Exception:bad.append(p);continue\n  docs[p]=j\n  if isinstance(j,dict):\n   for i,r in enumerate(j.get(\"records\",[])):\n    if isinstance(r,dict) and isinstance(r.get(\"id\"),str) and r[\"id\"].strip():groups[r[\"id\"]].append((p,i,r))\nassert not bad\nguard(2)\nrows=[]\nfor k,rs in sorted(groups.items()):\n if len(rs)<2:continue\n identities=sorted({identity(r) for _,_,r in rs if identity(r)})\n fields=[\"institution\",\"source_identifier\",\"source_url\",\"category\",\"title\",\"record_type\",\"tribes\",\"dialect\",\"text_license\",\"media_license\",\"publication_status\",\"ai_training_status\"]\n diff=[f for f in fields if len(values(rs,f))>1]\n missing=sum(not identity(r) for _,_,r in rs)\n if len(identities)!=1 or missing: verdict=\"identity_unresolved\"\n elif k.startswith(\"YT-\") and identities[0]==k[3:]:verdict=\"same_video_id_versions\"\n elif k.startswith(\"YT-\"):verdict=\"identity_unresolved\"\n elif \"institution\" in diff or \"source_url\" in diff:verdict=\"same_source_identifier_cross_source_candidate\"\n else:verdict=\"same_source_identifier_version_candidate\"\n rows.append({\"id\":k,\"version_rows\":len(rs),\"identity_class\":verdict,\"source_identifiers\":identities,\"missing_identity\":missing,\"difference_fields\":diff,\"rights_difference\":any(f in diff for f in (\"text_license\",\"media_license\")),\"rights_action\":\"retain_all_evidence_no_clearance\",\"versions\":[{\"path\":p,\"record_index_zero_based\":i} for p,i,r in rs]})\nids=[\"xbb36AlkRZI\",\"MrHhHJluRRw\",\"sHmKVkdxDeo\"]\nhits={i:[] for i in ids}\nfor p,j in docs.items():\n found=set()\n for s in walk(j):found.update(youtube_ids(s))\n for i in ids:\n  if i in found:hits[i].append(p)\nvideos=[]\nfor i in ids:\n if psi()>=2:\n  videos.append({\"video_id\":i,\"oembed\":\"skipped_io_guard\",\"structured_reference_files\":len(hits[i]),\"examples\":hits[i][:3]});continue\n url=\"https://www.youtube.com/oembed?\"+urllib.parse.urlencode({\"url\":\"https://www.youtube.com/watch?v=\"+i,\"format\":\"json\"})\n v={\"video_id\":i,\"structured_reference_files\":len(hits[i]),\"examples\":hits[i][:3]}\n try:\n  d=read(url,100000); j=json.loads(d);v.update(oembed=200,title=j.get(\"title\"),channel_name=j.get(\"author_name\"),channel_url=j.get(\"author_url\"),oembed_sha256=hashlib.sha256(d).hexdigest())\n except Exception as e:v.update(oembed=getattr(e,\"code\",\"unavailable\"))\n videos.append(v)\nprint(json.dumps({\"base_commit\":BASE,\"archive_sha256\":hashlib.sha256(raw).hexdigest(),\"research_json_parsed\":len(docs),\"parse_errors\":bad,\"unique_record_ids\":len(groups),\"repeated_groups\":len(rows),\"version_rows\":sum(r[\"version_rows\"] for r in rows),\"rights_difference_groups\":sum(r[\"rights_difference\"] for r in rows),\"identity_classes\":dict(collections.Counter(r[\"identity_class\"] for r in rows)),\"tests\":checks,\"group_manifest\":rows,\"videos\":videos,\"final_io_some_avg10\":psi()},ensure_ascii=False))",
+    "scope": "固定公開封存資料JSON解析，非全量Git Tree/Blob獨立驗證；合成7項測試不是完整治理回歸；未改正式庫。",
+    "source_scan_previous_read": {
+      "research_json": 573,
+      "unique_ids": 1910,
+      "duplicate_ids": 42,
+      "rights_diff": 23
+    },
+    "official_orthography_draft": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030055/ch02/type3/gov13/num3/images/Eg01.pdf",
+    "official_orthography_final_pdf": "https://www.cip.gov.tw/data/news/202411/T-36649214.pdf?c=FCD4341A7CC43A673D5F8E6F28231EEA&fn=4272D0A982036A8580F1CB476E8B340158D32385194F404DA0633E15BBB2D4146441B8F98F8C97625743A260AA9125EE7DB933EDEBE7F7C928A93C9AD52C9BE5&s=AD0EEFC02FFAB9F9",
+    "official_license": "https://web.klokah.tw/creativeCommons/"
+  }
+}
