@@ -1,0 +1,599 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R445",
+  "base_commit": "5219282af69f19d711fdce465b64d0b21af63072",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "20010200014",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTQ%3D&SYSUID=16",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "館方索引說明為南王委製成年男子後敞褲，兩片長布腰、膝下與踝固定。與女子護腳布同詞形非同一物件。",
+      "text_license": null,
+      "media_license": null,
+      "source_claim_media_license": "CC BY-NC, exact version unverified",
+      "http": 200,
+      "bytes": 36433,
+      "html_sha256": "05fd94ae8d61a9e6df0f0258e0df8cc9cdabf323a5a69779a5b4b30b7189c8f9",
+      "evidence_status": "institution search description plus direct HTTP 200 and markers; no image observation"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "20010200022",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjI%3D&SYSUID=16",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "館方索引為女子左右護腳布組，與男性後敞褲共用館載詞形katring，須保持物件層級及性別差異。",
+      "text_license": null,
+      "media_license": null,
+      "source_claim_media_license": "CC BY-NC, exact version unverified",
+      "http": 200,
+      "bytes": 38873,
+      "html_sha256": "22aa4a1013272a408754e1705517b2ff7f30bd56344acc753690f4e3105614c7",
+      "evidence_status": "institution search description plus direct HTTP 200 and markers; no image observation"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "19930200031",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAwMzE&SYSUID=16",
+      "tribes": null,
+      "dialect": null,
+      "summary": "館方說明為早期貼縫布條及銅鈴形制；不同於2001年南王委製件。不得由相同題名推定同一物件、同部落或同時期。",
+      "text_license": null,
+      "media_license": null,
+      "http": 200,
+      "bytes": 36427,
+      "html_sha256": "72db29225f3dc90ebc56553e2c00a483064f39e3a884d6e4e61ff9b5225a8aa0",
+      "evidence_status": "institution search description plus direct HTTP 200 and markers"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "20240229000001",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20240229000001&indexCode=BOCH_CountryCulture_42",
+      "tribes": null,
+      "dialect": null,
+      "summary": "地方傳統工藝公告日期2024-02-23、文號府文資字第1130037126號；數位物件僅限瀏覽、描述文字OGDL 1.0。與中央2025登錄是不同登錄事件，可建立同工藝關聯而保留各權利。",
+      "text_license": null,
+      "media_license": null,
+      "source_claim_text_license": "OGDL 1.0",
+      "source_claim_media_license": "limited public viewing only",
+      "evidence_status": "institution mirror page read; original source link available"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "20250912000001",
+      "source_url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/",
+      "tribes": null,
+      "dialect": null,
+      "summary": "中央重要傳統工藝公告日期2025-09-10、文號文授資局傳字第11430093342號；保留與地方登錄關聯，不把網站索引日期當公告日。",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "official index search excerpt; direct open failed"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "7787",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=7787",
+      "tribes": null,
+      "dialect": "西群",
+      "summary": "官方索引標記第二季學校生活教材為111年製作，保留舊書寫方式並提示113年修訂。Z1 HTML僅命中語別，未命中年份標記；年份說明限搜尋快照，不改正字或與2021年影音合併。",
+      "text_license": null,
+      "media_license": null,
+      "http": 200,
+      "html_sha256": "74a0547ab963c7007ec4c4fe0832e7283526252cbe1897d97f2e1e8e4ca3583a",
+      "evidence_status": "institution search excerpt and direct HTTP 200; year markers absent in retrieved HTML"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "151302",
+      "source_url": "https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=151302",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "原頁仍逾時；兩支新聞影音同頻道同日發布且主題可能重疊，僅候選關聯，不判定同一實際事件。",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "direct timeout; no event date confirmation"
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "video_id": "F669jXCiu9A",
+      "canonical_url": "https://www.youtube.com/watch?v=F669jXCiu9A",
+      "channel_name": "亞洲全球新聞",
+      "published_on": "2026-12-26",
+      "oembed_http": 200,
+      "oembed_sha256": "605b546622bdf938f9c0b1e5a8661fc2b8dfa3debdcbb3bbc98bbd96031ec985",
+      "dedup": "R444 youtube_candidates[0] only in six scanned arrays",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "available": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public index only; no asset reuse",
+      "tribes": null,
+      "dialect": null
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "video_id": "vz5ep7zTwJ0",
+      "canonical_url": "https://www.youtube.com/watch?v=vz5ep7zTwJ0",
+      "channel_name": "亞洲全球新聞",
+      "published_on": "2026-12-26",
+      "oembed_http": 200,
+      "oembed_sha256": "cd877a1851ee756aff2637808cbfb4c23c96976156d23921af585f05d1393ad9",
+      "dedup": "R444 youtube_candidates[1] only in six scanned arrays",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "available": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public index only; no asset reuse",
+      "tribes": null,
+      "dialect": null
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "video_id": "L1ohz2UMXP0",
+      "canonical_url": "https://www.youtube.com/watch?v=L1ohz2UMXP0",
+      "channel_name": "klokah2020族語e樂園",
+      "published_on": "2021-01-06",
+      "oembed_http": 200,
+      "oembed_sha256": "6057882c9bf6156a55d3e07719cb8c1d853926214aff0859bbfea41ba40f85e5",
+      "dedup": "R60 records, R120 corrections, R396 rechecks",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "available": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public index only; no asset reuse",
+      "tribes": null,
+      "dialect": "西群"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "42 repeated IDs need field-level version and provenance classification; no automated merges",
+    "six arrays do not establish all nested reference fields, URL aliases or content equivalence",
+    "two R444 videos remain candidate-only; source event date, embedding and rights unverified",
+    "individual media and culture rights remain pending"
+  ],
+  "evidence": {
+    "fixed_commit": "5219282af69f19d711fdce465b64d0b21af63072",
+    "tree_not_truncated": true,
+    "files_parsed": 569,
+    "blob_size_and_sha1_matched": 569,
+    "json_failures": 0,
+    "array_counts": {
+      "records": 1955,
+      "rechecks": 384,
+      "corrections": 964,
+      "references": 4,
+      "youtube_candidates": 2,
+      "youtube_rechecks": 147
+    },
+    "nonempty_distinct_records_id": 1910,
+    "repeated_records_id_groups": 42,
+    "method": "Z1 readonly public codeload archive in memory, Git tree path/size/blob comparison, JSON object parse, top-level six arrays only; substring hit counts are not exact-field semantic identity. No corpus bytes retained.",
+    "r444_sha256": "db229d3d4bb6528f5e35acf61adbba6345b1dcea171743c01bb4a89d4e4c08a0",
+    "target_hit_counts": {
+      "F669jXCiu9A": 1,
+      "vz5ep7zTwJ0": 1,
+      "L1ohz2UMXP0": 3,
+      "ppXXKZgj9pM": 3,
+      "20240229000001": 6,
+      "20250912000001": 16,
+      "20010200014": 4,
+      "20010200022": 7
+    },
+    "root_count": 278,
+    "root_title_groups": [
+      {
+        "key": "後敞褲",
+        "ids": [
+          "C001",
+          "C-NMP-19930200031",
+          "C-NMP-19920100246",
+          "C-TACP-1995.090207.003"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "女子長裙（館藏題名）／工作圍裙",
+        "ids": [
+          "C004",
+          "C-NMP-20010200024"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "男子短褲",
+        "ids": [
+          "C006",
+          "C-NMP-20010200013"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "長袖短上衣",
+        "ids": [
+          "C-NMP-20010200029",
+          "C-NMP-19950400004",
+          "C-IOE-8480"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "女子長裙",
+        "ids": [
+          "C-NMP-19950400006",
+          "C-NMP-19930200236"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "卑南族女子胸兜",
+        "ids": [
+          "C-TN-2004.080207.006",
+          "C-NMTH-2003.012.0079"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "男子後敞褲",
+        "ids": [
+          "C-NTM-AT004226",
+          "C-NMP-19930200032"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "男子腰帶",
+        "ids": [
+          "C-NMP-19920500286",
+          "C-NTM-AT003700"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "卑南族男子腰帶",
+        "ids": [
+          "C-NMTH-2003.012.0078",
+          "C-NMH-88-00189",
+          "C-NMH-88-00191",
+          "C-NMH-88-00192"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "女子胸兜",
+        "ids": [
+          "C-NTM-AT3996",
+          "C-SHUNGYE-M104100",
+          "C-NMP-20043000054"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "龍過脈部落（danadanaw）",
+        "ids": [
+          "H-TCMB-272361",
+          "H-TCMB-272238"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "射馬干部落（kasavakan）",
+        "ids": [
+          "H-TCMB-272163",
+          "H-TCMB-272462"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "護腳布",
+        "ids": [
+          "C-NMP-20010200022",
+          "C-NMP-19920500103001",
+          "C-NMP-19930200063",
+          "C-NMP-19940200099"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "頭巾",
+        "ids": [
+          "C-NMP-19940200189",
+          "C-NMP-19950400001"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "花環",
+        "ids": [
+          "C-NMP-20010200035",
+          "C-NMP-20010200033",
+          "C-NMP-20010200034",
+          "C-SHUNYI-M131900"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "大巴六九部落（tamalakaw）",
+        "ids": [
+          "H-TCMB-272057",
+          "H-TCMB-272364"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "男子無袖長衣",
+        "ids": [
+          "C-NMP-20043100002",
+          "C-NMP-20043100005"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "攜物袋",
+        "ids": [
+          "C-NMP-19950400003",
+          "C-NMP-19930200066"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "初鹿部落（ulivelivek）",
+        "ids": [
+          "H-TCMB-272360",
+          "H-TCMB-272053"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "巴布麓部落（papulu）",
+        "ids": [
+          "H-TCMB-272460",
+          "H-TCMB-272159"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "綁腿",
+        "ids": [
+          "C-SY-M104001",
+          "C-SY-M104002",
+          "C-SY-M103501",
+          "C-SY-M103502"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "腰帶",
+        "ids": [
+          "C-TCF-20170010632",
+          "C-SY-M103700",
+          "C-TCF-20170010633",
+          "C-IOE-2821"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "卑南族少年會所",
+        "ids": [
+          "H-TCMB-288648",
+          "H-NTM-AT003245-028"
+        ],
+        "disposition": "candidate_only_no_merge"
+      }
+    ],
+    "root_indigenous_term_groups": [
+      {
+        "key": "katring",
+        "ids": [
+          "C001",
+          "C-NTM-AT004226",
+          "C-NMP-20010200022",
+          "C-SY-M104001",
+          "C-SY-M104002",
+          "C-SY-M103501",
+          "C-SY-M103502",
+          "C-SHUNYE-M103300"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "sukun",
+        "ids": [
+          "C004",
+          "C-NMP-20010200024"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "paketu",
+        "ids": [
+          "C006",
+          "C-NMP-20010200013"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "tubilr",
+        "ids": [
+          "C-NMP-19930200024",
+          "C-NMP-19950400006",
+          "C-SY-M104500",
+          "C-TCFM-20170010423"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "pakelrep",
+        "ids": [
+          "C-TN-2004.080207.006",
+          "C-SHUNGYE-M103400",
+          "C-SHUNGYE-M104100"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "paretr",
+        "ids": [
+          "C-TN-2004.080207.003",
+          "C-TCF-20170010632",
+          "C-SY-M103700",
+          "C-TCF-20170010633"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "danadanaw",
+        "ids": [
+          "H-ALCD-11354",
+          "H-TCMB-272361",
+          "H-TCMB-272238",
+          "H-IPCF-24072220235992560"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "pinaski",
+        "ids": [
+          "H-ALCD-11348",
+          "H-TCMB-272055",
+          "R-NTUGITL-PINASKI-20260416"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "takuvakuvan na senay",
+        "ids": [
+          "S-TMI-M0907634",
+          "S-TMI-M0907638",
+          "S-TMI-M0907639",
+          "S-TMI-M0907636"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "tenun",
+        "ids": [
+          "H-BOCH-20240229000001",
+          "H-BOCH-20250912000001",
+          "H-TTCULT-LOOM-LhDBdx76SV0"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "senay",
+        "ids": [
+          "S-TMI-M0907623",
+          "S-TMI-M0907624",
+          "S-TMI-M0907628",
+          "S-TMI-M0907617",
+          "S-TMI-M0907618"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "tamalakaw",
+        "ids": [
+          "H-ALCD-11353",
+          "H-TCMB-272057",
+          "H-TCMB-272364"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "papulu",
+        "ids": [
+          "H-ALCD-11337",
+          "H-TCMB-272460"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "bailan",
+        "ids": [
+          "S-TMI-M0000082",
+          "S-TMI-M0000083",
+          "S-TMI-M0000084",
+          "S-TMI-M0000081"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "ciniyuciyur",
+        "ids": [
+          "H-TCMB-630050",
+          "H-TCMB-568157"
+        ],
+        "disposition": "candidate_only_no_merge"
+      },
+      {
+        "key": "naruniruni na tawlriyulr",
+        "ids": [
+          "H-TITV-146728",
+          "H-TITV-147064"
+        ],
+        "disposition": "candidate_only_no_merge"
+      }
+    ],
+    "p0": "Issue 11 open, zero comments, E04 verdict unchanged; no migration"
+  }
+}
