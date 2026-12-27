@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-27",
+  "batch_id": "R435",
+  "base_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "category": "clothing",
+      "source_identifier": "20010200015",
+      "title": "兔毛足飾與配對構件比較",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "record_type": "existing_catalog_recheck",
+      "evidence_status": "institution_search_excerpt_and_root_id_verified_direct_open_failed",
+      "summary": "2001年南王委製的一組兩件，白兔毛、三顆紅黃黑絨球、白色繫帶。館方列不同男子階段使用；其拼寫保留為來源主張。與順益館配對款的五絨球、四銅鈴及紅繩區分，不統一款式或推及苦行階段。",
+      "source_claims": {
+        "text_license_label": "CC BY",
+        "media_license_label": "CC BY-NC",
+        "license_version": null,
+        "age_grade_spellings": [
+          "malatawan",
+          "bansalan"
+        ]
+      },
+      "dedup_root_id": "C002",
+      "related_source_urls": [
+        "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTU%3D&SYSUID=16",
+        "https://www.museum.org.tw/collection_detail.php?id=1614"
+      ],
+      "related_catalog_id": "M103601-02",
+      "dedup_path": "research/culture/2026-12-12/0906-unified-r165-anklewear-and-dawu-kinship.json",
+      "dedup_blob": "b86ca9703d4f4ba174c250d52ade0cdf89a4827f",
+      "visual_observed": false,
+      "notes": "本輪僅館方搜尋節錄及歷史研究原檔；R165的影像辨讀是歷史證據，不列本輪實測。賓朗村採集紀錄不確定具體部落。"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "category": "rituals",
+      "source_identifier": "156736",
+      "title": "Amiyan迎新送舊 卑南族年祭",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://news.ipcf.org.tw/program/mahalinga%E5%A5%BD%E5%A5%BD%E8%AC%9B/156736",
+      "tribes": [
+        "南王",
+        "利嘉",
+        "知本"
+      ],
+      "dialect": null,
+      "record_type": "existing_program_recheck",
+      "evidence_status": "institution_page_read",
+      "summary": "三部落族人受邀討論祭儀的傳統及當代變化；網頁日期2025-02-15與節目預告1月2日分開。頁面版權所有，不等於節目再利用權。未觀看。",
+      "dedup_path": "research/culture/2026-12-08/0600-unified-r65-oral-history-waistband-rights.json",
+      "dedup_blob": "ae5ac7c2a3700672230915501c8fe77e0573e132"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "category": "rituals",
+      "source_identifier": "festival.taitung.gov.tw",
+      "title": "織・時臺東｜歲時祭儀公開資訊入口",
+      "institution": "臺東縣政府原住民族行政處",
+      "source_url": "https://festival.taitung.gov.tw/",
+      "tribes": [],
+      "dialect": null,
+      "record_type": "source_discovery_candidate_not_new_entity",
+      "evidence_status": "homepage_calendar_news_parsed_pages_read",
+      "summary": "首頁標示資料來自各鄉鎮市公所，提醒依開放類型及部落規範參與、拍攝先取得同意。行事曆及最新消息的可讀頁面未呈現可核驗的個別活動列；不得據此判定沒有活動。頁尾明列版權所有。",
+      "related_source_urls": [
+        "https://festival.taitung.gov.tw/calendar",
+        "https://festival.taitung.gov.tw/news",
+        "https://festival.taitung.gov.tw/guide"
+      ],
+      "dedup_status": "root domain absent; guide exact code search zero; full-tree novelty not verified",
+      "source_license_claim": "2026 臺東縣政府原住民族行政處版權所有"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "category": "history",
+      "source_identifier": "5229",
+      "title": "聯合年祭制度形成時間的來源差異",
+      "institution": "臺東縣政府／聯合年祭籌備委員會",
+      "source_url": "https://tour.taitung.gov.tw/zh-tw/news/details/5229",
+      "tribes": [],
+      "dialect": null,
+      "record_type": "existing_source_recheck",
+      "evidence_status": "government_search_excerpt_and_existing_file_direct_open_failed",
+      "summary": "原民會族群介紹列1982年逐漸形成聯合年祭，縣府2022-11-24刊載籌備委員會說明列1989年起輪辦及1998年後改隔年舉辦。可能是不同制度里程碑，不自行裁定或合併。2022系列名稱與2023主場日期分列。",
+      "related_source_urls": [
+        "https://www.cip.gov.tw/zh-tw/tribe/grid-list/913F9B9D35D49AC3D0636733C6861689/info.html?cumid=D0636733C6861689"
+      ],
+      "dedup_path": "research/culture/2026-12-21/1859-unified-r323-tamalakaw-possession-joint-festival-source-rights.json",
+      "dedup_blob": "3e45a76588aaba03b2f3e312f6494b54f77042c3"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "GYEvv22Qcyc",
+      "title": "【112年族語短片】刺繡篇",
+      "channel_name": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "published_at": "2023-03-17",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": "南王",
+      "summary": "發布者列服飾詞彙與刺繡教學情境；未實際聽辨，不保存完整對白。",
+      "dedup_path": "research/culture/2026-12-09/0504-unified-r88-katatripul-rituals-embroidery-rights.json",
+      "dedup_blob": "968c8f0f1ee7d20d6131227a1a2f38090a917730",
+      "canonical_url": "https://www.youtube.com/watch?v=GYEvv22Qcyc",
+      "channel_id": null,
+      "channel_url": null,
+      "duration_seconds": null,
+      "playlist": null,
+      "metadata_access": true,
+      "metadata_method": "publisher description via public search; not API",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timecodes": [],
+      "source_license_claim": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": null,
+      "rights_scope": "bibliographic reference only; no reproduction or training clearance"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "MrHhHJluRRw",
+      "title": "卑南族語(建和)發音示範 ft.臺北原教中心",
+      "channel_name": "不賴唷族語",
+      "published_at": "2022-12-06",
+      "tribes": [],
+      "dialect": "建和",
+      "summary": "發布者標示建和語別及教育教材背景；未核個別音訊或教材權。",
+      "dedup_path": "research/culture/2026-12-07/2158-unified-r57-youtube-index.json",
+      "dedup_blob": "03367f84e943348bf09397e3c6e62c74e6f82457",
+      "canonical_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "channel_id": null,
+      "channel_url": null,
+      "duration_seconds": null,
+      "playlist": null,
+      "metadata_access": true,
+      "metadata_method": "publisher description via public search; not API",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timecodes": [],
+      "source_license_claim": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": null,
+      "rights_scope": "bibliographic reference only; no reproduction or training clearance"
+    },
+    {
+      "source_checked_on": "2026-12-27",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "Ewz0n2UUdbE",
+      "title": "族語微影片-【Likavung利嘉部落】數數篇",
+      "channel_name": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "published_at": "2022-10-17",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": "西群",
+      "summary": "發布者指明利嘉用語，區分算數、物品及人數計數。非全西群語法證據；未聽辨具體詞形。",
+      "dedup_path": "research/culture/2026-12-08/2358-unified-r83-skirt-layering-likavung-numerals.json",
+      "dedup_blob": "aab501886cce62f6caf16b7db2e5b6e036267ab0",
+      "canonical_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "channel_id": null,
+      "channel_url": null,
+      "duration_seconds": null,
+      "playlist": null,
+      "metadata_access": true,
+      "metadata_method": "publisher description via public search; not API",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timecodes": [],
+      "source_license_claim": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": null,
+      "rights_scope": "bibliographic reference only; no reproduction or training clearance"
+    }
+  ],
+  "corrections": [
+    "根索引的授權欄位非空或含CC字樣僅是清冊標記，不是個別資產清權。相同來源ID及網址零碰撞不證明語義去重完成。",
+    "固定清冊519檔本輪獨立確認；464個已驗證路徑與剩55只引用R433歷史收據，未完成本輪聯集重算。"
+  ],
+  "open_questions": [
+    "E05新送審及隔離ACL與撤權實測。",
+    "剩餘固定清冊逐檔驗證及語義去重；4筆根索引無原始來源ID。",
+    "兔毛踝飾階段拼寫與實穿證據、個別權利。",
+    "縣府祭儀平台動態事件列及各部落實際開放範圍。"
+  ],
+  "evidence": {
+    "root_audit": {
+      "blob": "76262562074e60ea84c44e67e1c21939334bb9e5",
+      "count": 278,
+      "unique_ids": 278,
+      "review_required": 278,
+      "not_cleared": 278,
+      "source_count": 8,
+      "exact_url_collision_groups": 0,
+      "exact_institution_identifier_collision_groups": 0,
+      "missing_source_identifier": 4,
+      "empty_tribes": 82,
+      "category_counts": {
+        "history": 82,
+        "rituals": 42,
+        "clothing": 100,
+        "songs": 54
+      },
+      "missing_text_license": 203,
+      "missing_media_license": 175,
+      "both_missing": 173,
+      "cc_label_method": "case-insensitive CC BY or CC0 substring; mixed labels included",
+      "cc_text": 62,
+      "cc_media": 89,
+      "cc_either": 92,
+      "cc_both": 59,
+      "ogdl_text_label": 11,
+      "pdm_media_label": 2,
+      "by_category": {
+        "history": {
+          "n": 82,
+          "text_missing": 47,
+          "media_missing": 47
+        },
+        "rituals": {
+          "n": 42,
+          "text_missing": 35,
+          "media_missing": 35
+        },
+        "clothing": {
+          "n": 100,
+          "text_missing": 68,
+          "media_missing": 41
+        },
+        "songs": {
+          "n": 54,
+          "text_missing": 53,
+          "media_missing": 52
+        }
+      }
+    },
+    "fixed_inventory": {
+      "fixed_commit": "6185b9e162897fa29e715b2b493fc4672affc4a8",
+      "tree_truncated": false,
+      "fixed_count": 519,
+      "historical_receipt": "31db2931fced1826491c28061b3ce2cf0f028f0b",
+      "historical_covered": 464,
+      "historical_remaining": 55,
+      "direct_count": 0,
+      "union_recomputed": false,
+      "reason": "resource guard delayed fixed tree read; tree later read successfully; batch receipt union and direct verification not completed"
+    },
+    "license_policy_url": "https://web.klokah.tw/creativeCommons/",
+    "rights_guard": {
+      "new_clearance": 0,
+      "root_write": false,
+      "production_write": false,
+      "public_release": false,
+      "training_granted": false
+    },
+    "p0": "Issue #11 open, no new submission or comments; prior NO-GO remains"
+  }
+}
