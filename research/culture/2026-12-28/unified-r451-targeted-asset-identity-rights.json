@@ -1,0 +1,441 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R451",
+  "base_commit": "319c5583ebeb3d2d65e602f4218d033f4535af28",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "88-00189",
+      "title": "卑南族男子腰帶",
+      "institution": "國立歷史博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxODk%3D&SYSUID=14",
+      "summary": "同一館藏三版；R46、R49圖檔識別一個加館藏前綴、一個未加，限同來源的名稱關聯候選。館載324×18cm，兩種端穗。",
+      "tribes": [],
+      "dialect": null,
+      "evidence_status": "fixed_original_records_and_official_search_snapshot",
+      "text_license": null,
+      "media_license": "CC BY label; version unknown",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "88-00191",
+      "title": "卑南族男子腰帶",
+      "institution": "國立歷史博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTE%3D&SYSUID=14",
+      "summary": "同一館藏兩版；307×16cm，端穗來自本體織線。館載材質欄棉、正文麻線，保持矛盾。與88-00189為不同物件。",
+      "tribes": [],
+      "dialect": null,
+      "evidence_status": "fixed_original_records_and_official_search_snapshot",
+      "text_license": null,
+      "media_license": "CC BY label; version unknown",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "14000060840",
+      "title": "卑南族男子腰帶（轉載）",
+      "institution": "國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=14000060840&indexCode=MOCCOLLECTIONS",
+      "summary": "與88-00191來源關聯；搜尋快照數位物件引用為CC BY 3.0 TW及其後版本，R99/R296/R314已有補證，不轉移到原館圖檔。",
+      "tribes": [],
+      "dialect": null,
+      "evidence_status": "official_search_snapshot_direct_open_failed; historical_R314_correction_read",
+      "text_license": null,
+      "media_license": "CC BY 3.0 TW + (TCMB digital object citation; snapshot)",
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "20010200032",
+      "title": "男子短裙",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MYMIMLMW",
+      "summary": "同一館藏兩版，補證題名增註黑色過渡圍布；館載南王及寶桑為適用情境，非採集地。與藍色20010200031為不同物件和階段。",
+      "tribes": [
+        "南王",
+        "寶桑"
+      ],
+      "tribe_field_meaning": "documented_use_context_not_collection_origin",
+      "dialect": null,
+      "evidence_status": "fixed_original_records_and_official_search_snapshot",
+      "text_license": "CC BY label; version unknown",
+      "media_license": "CC BY-NC label; version unknown",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "19930300021",
+      "title": "披肩",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MRMSMLMD",
+      "summary": "同一館藏兩版；不同織片接縫可能不對紋，不能當少年畢業專用披肩直接正例。當輪正文可讀，三個圖檔授權欄在文字擷取中缺值。",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "evidence_status": "official_page_text_and_fixed_original_records",
+      "text_license": "CC BY label in official search snapshot; version unknown",
+      "media_license": "historical R52 three CC BY-NC labels; current individual version unverified",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "M119500",
+      "title": "布片",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1039",
+      "summary": "館方採用知本語名與知本系織紋解釋，原始採集社名不詳；不將殘片推定為完整披肩或知本採集物。R06已收錄。",
+      "tribes": [],
+      "dialect": null,
+      "source_declared_term_dialect": "知本",
+      "evidence_status": "official_search_snapshot_direct_open_failed; fixed_R06_read",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "M0907618",
+      "title": "Senay(3)",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/d09afdd5cfabc14339847dedd3a042b3",
+      "summary": "館載跨兩個採集地、建和演唱群，不能以採集地單獨確定語別。R28及根索引已收錄。",
+      "tribes": [
+        "知本",
+        "建和"
+      ],
+      "dialect": null,
+      "evidence_status": "official_search_snapshot_direct_open_failed; fixed_R28_read",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "KLOKAH:video:1165",
+      "title": "知本卑南語花香",
+      "institution": "族語E樂園",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=1165",
+      "summary": "R265/R273已索引；與4638傳唱篇是不同教材資產，不能以相同曲名合併影音。影音中心不直接適用網站一般CC。",
+      "tribes": [],
+      "dialect": null,
+      "source_declared_dialect": "知本",
+      "evidence_status": "official_search_snapshot_direct_open_failed; prior_search_positive",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "KLOKAH:video:4638",
+      "title": "知本卑南語花香傳唱篇",
+      "institution": "族語E樂園",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=4638",
+      "summary": "R265/R273已索引；與1165保留教材關聯，不推定實際音訊相同。",
+      "tribes": [],
+      "dialect": null,
+      "source_declared_dialect": "知本",
+      "evidence_status": "official_search_snapshot; prior_search_positive",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "kQJSnGwTCpc",
+      "canonical_url": "https://www.youtube.com/watch?v=kQJSnGwTCpc",
+      "title": "歌謠篇 知本卑南語 10patunun 送別歌",
+      "channel_name": "族語數位中心",
+      "channel_id": null,
+      "channel_url": null,
+      "published_date": "2014-04-17",
+      "duration": null,
+      "source_checked_on": "2026-12-28",
+      "tribes": [],
+      "dialect": null,
+      "source_declared_dialect": "知本",
+      "prior_record": "R58",
+      "metadata_access": "public_search_snapshot",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "video_id": "Dbx-_QP6swQ",
+      "canonical_url": "https://www.youtube.com/watch?v=Dbx-_QP6swQ",
+      "title": "知本卑南族傳說【菸草傳說】動畫",
+      "channel_name": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "channel_id": null,
+      "channel_url": null,
+      "published_date": "2023-06-08",
+      "duration": null,
+      "source_checked_on": "2026-12-28",
+      "tribes": [],
+      "dialect": null,
+      "source_declared_dialect": null,
+      "prior_record": "R237",
+      "metadata_access": "public_search_snapshot",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "原館圖檔授權精確版本、權利人及位元組仍未確認；TCMB授權不可跨來源套用。",
+    "原始採集地與館載適用部落須分欄；未知不得填入。",
+    "全庫新快照掃描本輪未執行成功；不宣稱最新完整性或所有候選已排除。",
+    "S3工作鎖持有，未取得真人音訊。",
+    "E05未見新送審，維持遷移NO-GO。"
+  ],
+  "evidence": {
+    "scope": "fixed file reads; targeted version comparison; public web source checks; no full scan, no image/audio playback",
+    "root_count": 278,
+    "source_count": 8,
+    "exchange_read_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+    "platform_rule_state": "closed",
+    "groups": [
+      {
+        "id": "C-NMH-88-00189",
+        "versions": [
+          {
+            "path": "research/culture/2026-12-06/145649-unified-r26-woven-waistbands.json",
+            "blob_sha": "545c1838f26f24c9688d506c1451e00614b712c7",
+            "record_index_zero_based": 0,
+            "source_identifier": "88-00189",
+            "institution": "國立歷史博物館",
+            "title": "卑南族男子腰帶",
+            "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxODk%3D&SYSUID=14",
+            "tribes": [],
+            "text_license": null,
+            "media_license": "CC BY（頁面圖檔）",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared",
+            "asset_ids": []
+          },
+          {
+            "path": "research/culture/2026-12-07/1101-unified-r46-rights-flower.json",
+            "blob_sha": "72f845352f51a5bd6ea43ca730d1265a74537a27",
+            "record_index_zero_based": 3,
+            "source_identifier": "88-00189",
+            "institution": "國立歷史博物館",
+            "title": "卑南族男子腰帶",
+            "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxODk%3D&SYSUID=14",
+            "tribes": [],
+            "text_license": null,
+            "media_license": "CC BY（頁面圖檔）",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared",
+            "asset_ids": [
+              "te88-00189na0001s.jpg"
+            ]
+          },
+          {
+            "path": "research/culture/2026-12-07/1357-unified-r49-nmh-rights-possession.json",
+            "blob_sha": "710d57217139c2cf16cf12473817e466c06066c1",
+            "record_index_zero_based": 1,
+            "source_identifier": "88-00189",
+            "institution": "國立歷史博物館",
+            "title": "卑南族男子腰帶",
+            "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxODk%3D&SYSUID=14",
+            "tribes": [],
+            "text_license": null,
+            "media_license": "CC BY（版本未標）",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared",
+            "asset_ids": [
+              "88-00189:te88-00189na0001s.jpg"
+            ]
+          }
+        ],
+        "identity_disposition": "same_catalog_object_research_versions; retain_all; no_rights_upgrade"
+      },
+      {
+        "id": "C-NMH-88-00191",
+        "versions": [
+          {
+            "path": "research/culture/2026-12-06/145649-unified-r26-woven-waistbands.json",
+            "blob_sha": "545c1838f26f24c9688d506c1451e00614b712c7",
+            "record_index_zero_based": 1,
+            "source_identifier": "88-00191",
+            "institution": "國立歷史博物館",
+            "title": "卑南族男子腰帶",
+            "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTE%3D&SYSUID=14",
+            "tribes": [],
+            "text_license": null,
+            "media_license": "CC BY（頁面圖檔）",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared",
+            "asset_ids": []
+          },
+          {
+            "path": "research/culture/2026-12-07/1357-unified-r49-nmh-rights-possession.json",
+            "blob_sha": "710d57217139c2cf16cf12473817e466c06066c1",
+            "record_index_zero_based": 2,
+            "source_identifier": "88-00191",
+            "institution": "國立歷史博物館",
+            "title": "卑南族男子腰帶",
+            "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTE%3D&SYSUID=14",
+            "tribes": [],
+            "text_license": null,
+            "media_license": "CC BY（版本未標）",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared",
+            "asset_ids": [
+              "88-00191:te88-00191na0001s.jpg"
+            ]
+          }
+        ],
+        "identity_disposition": "same_catalog_object_research_versions; retain_all; no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-20010200032",
+        "versions": [
+          {
+            "path": "research/culture/2026-12-04/081349-garment-construction-evidence.json",
+            "blob_sha": "9f6ab2b9e977978a6e6e3c7536554a4e0ac48840",
+            "record_index_zero_based": 1,
+            "source_identifier": "20010200032",
+            "institution": "國立臺灣史前文化博物館",
+            "title": "男子短裙",
+            "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MYMIMLMW",
+            "tribes": [
+              "南王",
+              "寶桑"
+            ],
+            "text_license": "CC BY（館方標示）",
+            "media_license": "CC BY-NC（館方標示）",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared",
+            "asset_ids": []
+          },
+          {
+            "path": "research/culture/2026-12-07/1556-unified-r51-clothing-rights-belt.json",
+            "blob_sha": "eff7cae6d2b2d478371fb090066e18a2958f04ad",
+            "record_index_zero_based": 0,
+            "source_identifier": "20010200032",
+            "institution": "國立臺灣史前文化博物館",
+            "title": "男子短裙（黑色過渡圍布）",
+            "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MYMIMLMW",
+            "tribes": [
+              "南王",
+              "寶桑"
+            ],
+            "text_license": "CC BY（版本未明）",
+            "media_license": "CC BY-NC（版本未明）",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared",
+            "asset_ids": [
+              "20010200032_0001.JPG",
+              "20010200032-description"
+            ]
+          }
+        ],
+        "identity_disposition": "same_catalog_object_research_versions; retain_all; no_rights_upgrade"
+      },
+      {
+        "id": "C-NMP-19930300021",
+        "versions": [
+          {
+            "path": "research/culture/2026-12-05/080448-garment-identity-and-tribal-variants.json",
+            "blob_sha": "bdf59139d944ebf397a3336b8bae1c88149ff5eb",
+            "record_index_zero_based": 6,
+            "source_identifier": "19930300021",
+            "institution": "國立臺灣史前文化博物館",
+            "title": "披肩",
+            "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MRMSMLMD",
+            "tribes": [
+              "南王"
+            ],
+            "text_license": "CC BY",
+            "media_license": "CC BY-NC",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared",
+            "asset_ids": []
+          },
+          {
+            "path": "research/culture/2026-12-07/1655-unified-r52-apron-shawl-song-rights.json",
+            "blob_sha": "0bc99ca8d4767f043a01113ac68737d8f67c7ec2",
+            "record_index_zero_based": 1,
+            "source_identifier": "19930300021",
+            "institution": "國立臺灣史前文化博物館",
+            "title": "披肩",
+            "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MRMSMLMD",
+            "tribes": [
+              "南王"
+            ],
+            "text_license": "CC BY（版本未明）",
+            "media_license": "3張CC BY-NC（版本未明）",
+            "publication_status": "review_required",
+            "ai_training_status": "not_cleared",
+            "asset_ids": [
+              "19930300021_0001.JPG",
+              "19930300021_0002.jpg",
+              "19930300021_0003.jpg",
+              "19930300021-description"
+            ]
+          }
+        ],
+        "identity_disposition": "same_catalog_object_research_versions; retain_all; no_rights_upgrade"
+      }
+    ],
+    "tests": {
+      "three_versions_same_object": true,
+      "one_image_alias_same_source": true,
+      "same_title_different_accession": true,
+      "title_annotation_same_object": true,
+      "unknown_id_not_identity": true,
+      "cross_page_asset_not_equated": true,
+      "all_rows_retain_gates": true,
+      "unknown_text_not_upgraded": true,
+      "shawl_same_identity": true
+    },
+    "test_scope": "targeted checks on historical rows; asset name alias only, not byte identity or license equivalence; no real database test",
+    "reproduction_code": {
+      "object_key": "function objectKey(v){return v.institution&&v.source_identifier?JSON.stringify([v.institution,v.source_identifier]):null}",
+      "asset_key": "function assetKey(v,asset){const k=objectKey(v);if(!k||!asset||!v.source_url)return null;const pre=v.source_identifier+\":\";const name=asset.startsWith(pre)?asset.slice(pre.length):asset;return JSON.stringify([k,v.source_url,name]);}"
+    },
+    "rollback": "append-only research receipt; no merge, deletion, migration, or product writes"
+  }
+}
