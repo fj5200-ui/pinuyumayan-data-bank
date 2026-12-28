@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-29",
+  "batch_id": "R472",
+  "base_commit": "ccd9678678149f2aa154f405b49b86433137de27",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "identity_audit": {
+    "archive_sha256": "4f71ecf997fa7ba98ceb26b97886e2f534696cc8b4a3d0826fbcbab9b97c30a5",
+    "archive_bytes": 2660935,
+    "research_json_files": 596,
+    "records_rows": 1957,
+    "parse_errors": 0,
+    "root_records": 278,
+    "sources": 8,
+    "reference_file_counts": {
+      "19930300021": 11,
+      "AT001670": 4,
+      "gaHbHezZTyc": 9,
+      "GXEDmUPZPDg": 11,
+      "kasemangalan": 0,
+      "2022年4月1日": 4,
+      "115年度末原住民族部落歲時祭儀": 19
+    },
+    "scope": "固定commit ZIP解析及指定字串掃描，非逐Git blob驗證。零命中不證明來源未收錄；不新增根索引或獨立實體。"
+  },
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "visual_observed": false,
+      "audio_observed": false,
+      "tribes": null,
+      "dialect": null,
+      "source_identifier": "AT001670",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDE2NzA&SYSUID=13",
+      "institution": "國立臺灣博物館",
+      "title": "男子後敞褲（族屬欄位衝突）",
+      "related_id": "PVC-NTM-AT001670-CONFLICT",
+      "evidence_status": "direct_html_200_and_institution_catalogue_index",
+      "html_bytes": 70124,
+      "html_sha256": "d168c927823c8ef2f33595f1a040a82f4a9eb6dfa557fb0977fb5e73e65a9066",
+      "summary": "R36已辨識衝突、R459原頁逾時，本輪直接原頁成功。結構化族群及備註排灣族，描述主張知本群與呂家社；不指定確定族屬、不作知本服飾或語別驗收。根索引無此館號匹配。"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": "CC BY（版本未核，來源索引及R52）",
+      "media_license": "R52逐圖CC BY-NC（版本未核）；本輪不重核圖檔",
+      "license_status": "pending",
+      "visual_observed": false,
+      "audio_observed": false,
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "source_identifier": "19930300021",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRMSMLMD",
+      "institution": "國立臺灣史前文化博物館",
+      "title": "披肩",
+      "related_id": "C-NMP-19930300021",
+      "evidence_status": "direct_html_200_catalogue_text; historical_R52_asset_receipt",
+      "html_bytes": 24079,
+      "html_sha256": "bb230973ae64146146981c1ea2e3e7d7c33a90b73c7d2330cbad9287babbb3e4",
+      "summary": "兩塊獨立夾織布再縫接，接縫圖案不完全連續。館載菱形紋具有不同解釋，不能固定為全族單一象徵或將披肩當少年畢業服正例。不以無縫生成覆寫歷史構造；本輪未目視。"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "visual_observed": false,
+      "audio_observed": false,
+      "tribes": null,
+      "dialect": "南王",
+      "source_identifier": "24529",
+      "source_url": "https://web.klokah.tw/text/read.php?tid=24529",
+      "institution": "族語E樂園",
+      "title": "回應他人的評價",
+      "evidence_status": "direct_html_200_and_institution_index",
+      "html_bytes": 14620,
+      "html_sha256": "60d9738eb251fcbf9ce3284f42a4c5a8206d4b28994222acf877db94cb5c4aa5",
+      "summary": "教材將semangalan置於回應讚賞的感謝情境。自編教材適用網站第九條例外，需作者同意，不以網站一般CC授權推定。僅補證索引、原創摘要，未保存對話原文。"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "visual_observed": false,
+      "audio_observed": false,
+      "tribes": null,
+      "dialect": "南王",
+      "source_identifier": "24537",
+      "source_url": "https://web.klokah.tw/text/read.php?tid=24537",
+      "institution": "族語E樂園",
+      "title": "表達感謝",
+      "evidence_status": "direct_html_200_and_institution_index",
+      "html_bytes": 13887,
+      "html_sha256": "168b294aea4d08e78032065516a1a56515a513c769bd11891aa7d8abf86969a8",
+      "summary": "另一自編教材將semangalan置於探訪與再次致謝情境；與24529同作者，不當成獨立族人互證。個別授權需向作者確認，不保存原對話。"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "visual_observed": false,
+      "audio_observed": false,
+      "tribes": null,
+      "dialect": "建和（官方索引標示）",
+      "source_identifier": "node=1291",
+      "source_url": "https://www.ilrdf.org.tw/basic/?mode=detail&node=1291",
+      "institution": "原住民族語言研究發展基金會",
+      "title": "原語會祝大家聖誕節快樂",
+      "evidence_status": "institution_search_index_read; direct_fetch_timeout",
+      "summary": "2024年節慶貼文索引可見kasemangalan用於聖誕祝賀。固定清冊精確詞形零命中僅作候選，不證明來源未收錄；不將其與南王semangalan等同，未確認構詞、當代正字或發音。"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "visual_observed": false,
+      "audio_observed": false,
+      "tribes": null,
+      "dialect": null,
+      "source_identifier": "2026-12-21公告附表",
+      "source_url": "https://www.beinan.gov.tw/臺東縣卑南鄉「115年度末原住民族部落歲時祭儀」/",
+      "institution": "卑南鄉公所",
+      "title": "歲末祭儀表",
+      "evidence_status": "direct_html_and_png_http_200; PNG_signature_IHDR; visual_not_observed",
+      "html_bytes": 103380,
+      "html_sha256": "39c768c888a1893e409970a68aa9dd12638c889df2f6b2739b23bda7c7315b72",
+      "attachment_bytes": 278161,
+      "attachment_sha256": "35886963c6064835d56c1cae322ef6426246a11847a728777e21034fdaa474be",
+      "dimensions": [
+        980,
+        648
+      ],
+      "summary": "本輪PNG檔頭及尺寸已核，頁面及附件雜湊與R471收據完全一致。R346舊JPEG雜湊不同，但不同格式不可作欄位變更證據。未目視，不保存圖、地點或活動細節。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "visual_observed": false,
+      "audio_observed": false,
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "video_id": "gaHbHezZTyc",
+      "title": "建和部落歌謠班2026年祭展演",
+      "channel_name": "Irina Chao",
+      "channel_url": "https://www.youtube.com/@irinachao88",
+      "published_date": "2026-01-02",
+      "metadata_sha256": "6a274b74b51769255246487077284ab18e3057837d35cae07e59668641c887e7",
+      "summary": "發布者說明為歌謠復振成果再詮釋，章節標示不等於實際聽辨，也不是2026年末年祭完成證據。",
+      "canonical_url": "https://www.youtube.com/watch?v=gaHbHezZTyc",
+      "channel_id": null,
+      "duration": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "embeddable": null,
+      "license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "timestamps_verified": false
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "visual_observed": false,
+      "audio_observed": false,
+      "tribes": null,
+      "dialect": "建和（發布題名）",
+      "video_id": "GXEDmUPZPDg",
+      "title": "建和卑南語少年歌之二・童謠",
+      "channel_name": "族語數位中心",
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "published_date": "2014-04-17",
+      "metadata_sha256": "fbbaf6b72432a090f84263076b065a8dcc43446f4eefc99aae4ed7dcf955d66f",
+      "summary": "既有R190來源；不將名稱近似當相同歌曲、演唱或錄音的證據。",
+      "canonical_url": "https://www.youtube.com/watch?v=GXEDmUPZPDg",
+      "channel_id": null,
+      "duration": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "embeddable": null,
+      "license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "timestamps_verified": false
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "AT001670族屬需原館釐清。",
+    "南王感謝與建和祝賀的詞義、構詞及真人發音分開核實。",
+    "現行PNG與R346 JPEG尚未目視比較，不認定日程變更。",
+    "個別授權及文化限制尚待審核；E05未見新送審件，正式遷移NO-GO。"
+  ],
+  "rights_policy_reference": "https://web.klokah.tw/creativeCommons/",
+  "checks": [
+    {
+      "name": "parse",
+      "pass": true
+    },
+    {
+      "name": "no_new_entities",
+      "pass": true
+    },
+    {
+      "name": "publication_guard",
+      "pass": true
+    },
+    {
+      "name": "training_guard",
+      "pass": true
+    },
+    {
+      "name": "unique_video_ids",
+      "pass": true
+    },
+    {
+      "name": "media_limit",
+      "pass": true
+    },
+    {
+      "name": "calendar_same_hash",
+      "pass": true
+    },
+    {
+      "name": "ethnicity_conflict",
+      "pass": true
+    }
+  ]
+}
