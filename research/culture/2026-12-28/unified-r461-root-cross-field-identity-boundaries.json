@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R461",
+  "base_commit": "7444c21cb37d9c4981864db734a6fe1770358fec",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "identity_audit": {
+    "method": "Fixed root JSON, compare each nonempty exact source_identifier to each other record's string leaves, case-sensitive substring and ASCII-alphanumeric boundary heuristic. Directed owner-to-other edges counted once; multiple fields per edge. Boundary matches are not proof of same entity or meaningful reference.",
+    "root_count": 278,
+    "root_id_unique": 278,
+    "nonempty_source_id_count": 274,
+    "unknown_source_id_count": 4,
+    "owners_with_cross_matches": 50,
+    "cross_match_edges": 63,
+    "ascii_boundary_edges": 51,
+    "embedded_only_edges": 12,
+    "field_hits": {
+      "notes": 44,
+      "summary": 11,
+      "id": 4,
+      "source_identifier": 4,
+      "source_url": 8
+    },
+    "examples": [
+      {
+        "owner": "H008",
+        "source_identifier": "619",
+        "other": "S-TMI-M0907619",
+        "fields": [
+          "id",
+          "source_identifier"
+        ],
+        "ascii_boundary": false
+      },
+      {
+        "owner": "H008",
+        "source_identifier": "619",
+        "other": "H-TCMB-268619",
+        "fields": [
+          "id",
+          "source_url",
+          "source_identifier"
+        ],
+        "ascii_boundary": false
+      },
+      {
+        "owner": "H008",
+        "source_identifier": "619",
+        "other": "H-NTTU-LIN-2014-A16004683",
+        "fields": [
+          "source_url"
+        ],
+        "ascii_boundary": false
+      },
+      {
+        "owner": "R-TITV-159478",
+        "source_identifier": "159478",
+        "other": "R-BOCH-20121226000005",
+        "fields": [
+          "notes"
+        ],
+        "ascii_boundary": true
+      },
+      {
+        "owner": "R-TITV-159478",
+        "source_identifier": "159478",
+        "other": "R-ILRDF-8XRPdtynyHY",
+        "fields": [
+          "notes"
+        ],
+        "ascii_boundary": true
+      },
+      {
+        "owner": "R-TITV-159478",
+        "source_identifier": "159478",
+        "other": "R-IHC-203",
+        "fields": [
+          "notes"
+        ],
+        "ascii_boundary": true
+      },
+      {
+        "owner": "C-NMTH-2003.012.0105",
+        "source_identifier": "2003.012.0105",
+        "other": "C-NMP-20010200022",
+        "fields": [
+          "notes"
+        ],
+        "ascii_boundary": true
+      }
+    ],
+    "tests": [
+      {
+        "name": "root_count",
+        "pass": true
+      },
+      {
+        "name": "unique_stable_id",
+        "pass": true
+      },
+      {
+        "name": "unknown_preserved",
+        "pass": true
+      },
+      {
+        "name": "source_id_no_collision",
+        "pass": true
+      },
+      {
+        "name": "root_url_unique",
+        "pass": true
+      },
+      {
+        "name": "reference_not_identity",
+        "pass": true
+      },
+      {
+        "name": "short_id_boundary_false_positive",
+        "pass": true
+      },
+      {
+        "name": "review_status",
+        "pass": true
+      },
+      {
+        "name": "training_status",
+        "pass": true
+      }
+    ]
+  },
+  "inventory": {
+    "research_json_parsed": 585,
+    "parse_errors": 0,
+    "archive_sha256": "4f7ddbfc12e34f5bd03c41d1e033077aedbe059627aa46eca9660be2f52a1d42",
+    "scope": "Fixed archive research JSON, selected nine literal string searches; no fresh per-blob verification. All nine have historical references.",
+    "reference_counts": {
+      "266050": 3,
+      "20170010463": 1,
+      "AT000155-002": 8,
+      "vid=2137": 3,
+      "u9Fzk67bpRI": 19,
+      "VL36pnk6oA4": 23,
+      "20240112000001": 5,
+      "20260522000001": 9,
+      "11530048321": 5
+    }
+  },
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "tribes": [],
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": "R55 historical restricted browsing; current not independently verified",
+      "source_identifier": "20170010463",
+      "source_url": "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=M2MBMQMD",
+      "summary": "既有R55獨立繡片紀錄，未收邊且館方列多種可能附著衣物，不應定為某種服飾或部落。歷史媒體限制維持，原頁本輪讀取失敗，僅館方搜尋摘要。",
+      "evidence_status": "search_excerpt_and_prior_record"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": "建和",
+      "tribes": [],
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "KLOKAH:video:2137",
+      "source_url": "https://web.klokah.tw/video/watch.php?vid=2137",
+      "summary": "影音中心國中句型教材，原頁取得語別及分類，未聽辨。R366已有同一資料；授權正文第九條第二款明示影音中心例外。",
+      "evidence_status": "source_page_and_policy_read",
+      "related_sources": [
+        "https://web.klokah.tw/creativeCommons/"
+      ]
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "tribes": [
+        "建和"
+      ],
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "20240112000001",
+      "source_url": "https://nchdb.boch.gov.tw/city/TAITUNG/assets/overview/traditionalCraft/20240112000001/",
+      "summary": "地方登錄2023-01-11、修正2023-11-29；與國家級20260522000001分開。R428已補證。",
+      "evidence_status": "official_search_excerpt"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "tribes": [
+        "建和"
+      ],
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "20260522000001",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=20260522000001&indexCode=BOCH_CountryCulture_42",
+      "summary": "國家級公告2026-05-08，文授資局傳字第11530048321號；政府公報期日2026-05-11另列，非公告日。R111已保存其他歷程；公告PDF直接開啟及截圖失敗，不宣稱已核原件圖版。",
+      "evidence_status": "official_index_and_gazette_search_excerpt",
+      "related_sources": [
+        "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032083/ch05/type3/gov46/num12/Eg.pdf"
+      ]
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "tribes": [],
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "u9Fzk67bpRI",
+      "canonical_url": "https://www.youtube.com/watch?v=u9Fzk67bpRI",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2025-12-28",
+      "duration": null,
+      "playlist": null,
+      "metadata_access": true,
+      "metadata_sha256": "e5ed4f5e4b4e8e814f9643beeb77ceb1b7e00250778937611b554ee3506cc9c0",
+      "existing_reference_files": 19,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "notes": "第88集預告；非完整節目或精華版本。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "tribes": [],
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "VL36pnk6oA4",
+      "canonical_url": "https://www.youtube.com/watch?v=VL36pnk6oA4",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_at": "2026-12-13",
+      "duration": null,
+      "playlist": null,
+      "metadata_access": true,
+      "metadata_sha256": "afe4e2d7781ae9bea90fac845cd953bc37bc782cb2c3172237a9d799102fa386",
+      "existing_reference_files": 23,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null
+    }
+  ],
+  "corrections": [
+    {
+      "scope": "dedup",
+      "note": "Cross-field substring and ASCII boundary checks both produce candidates only; require exact source identity with institution and asset scope. Unknown IDs never match as a shared identity."
+    }
+  ],
+  "open_questions": [
+    "E05 fresh submission not found; prior migration NO-GO remains.",
+    "No actual image/audio observation, no individual asset clearance.",
+    "Full research-layer identity grouping and content-version links not resolved."
+  ],
+  "root_update": false
+}
