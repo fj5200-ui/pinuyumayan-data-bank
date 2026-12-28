@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R454",
+  "base_commit": "4e2044730ab3262cfebcff551376aaf6d138ae89",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "19950400001",
+      "title": "頭巾",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5NTA0MDAwMDE&SYSUID=16",
+      "tribes": [],
+      "dialect": null,
+      "summary": "帶狀頭巾與方布折巾分開；原館兩張圖檔標示CC BY-NC，版本未定，無原圖位元組或穿戴證據。",
+      "evidence_status": "official_search_snapshot_and_direct_http_200_identifier",
+      "text_license": null,
+      "media_license": "CC BY-NC label, version pending",
+      "sha256": "e98bcdee2707201ed9cfe0cbd6c078f1070344a8c7ab29d3efec27fe69766ad8",
+      "bytes": 33726,
+      "reference_files": 8
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "19930200108",
+      "title": "頭飾",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMSMPM2",
+      "tribes": [],
+      "dialect": null,
+      "summary": "金屬頭飾非花環，館載採集地不詳；保留獨立形制，不推及特定部落或階級。",
+      "evidence_status": "official_search_snapshot_and_direct_http_200_identifier",
+      "text_license": "CC BY label, version pending",
+      "media_license": "CC BY-NC label, version pending",
+      "sha256": "25344e66120c8ce53fcf4742d70487155be7da24554e842cc3912d8302d7e586",
+      "bytes": 26175,
+      "reference_files": 1
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "2003.012.0079",
+      "title": "卑南族女子胸兜",
+      "institution": "國立臺灣歷史博物館",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0079",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "白棉底與雙層口袋為歷史館藏形制；圖片CC0搜尋標示，原頁503，個別圖檔及文字權利未核；館方背後交叉說明不得覆寫當代核定。",
+      "evidence_status": "official_search_snapshot; direct_http_503; two_fixed_historical_rows",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "M0000082",
+      "title": "搖籃歌（二）",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_url": "https://tmi.openmuseum.tw/muse/digi_object/cbfb137760be73ee6f3b2158af4074c3",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "summary": "1993出版年、非儀式童謠。兩歷史版本權利文字相同卻包含錄音與歌詞圖件不同權利；原頁401，不提升歷史證據。",
+      "evidence_status": "official_search_snapshot; direct_http_401; two_fixed_historical_rows",
+      "text_license": null,
+      "media_license": null,
+      "assets": [
+        {
+          "asset_id": "m0000082_sr01.mp3",
+          "asset_type": "audio",
+          "historical_label": "CC BY-NC-SA 3.0 TW",
+          "rights_status": "historical_label_not_reconfirmed",
+          "license_uri": "https://creativecommons.org/licenses/by-nc-sa/3.0/tw/",
+          "culture_permission": "not_cleared"
+        },
+        {
+          "asset_id": "M0000082:lyrics-image",
+          "asset_type": "lyrics_image",
+          "historical_label": "著作權利所有",
+          "rights_status": "blocked_pending_permission"
+        }
+      ]
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "d=40&l=9&view=article",
+      "title": "西群卑南語閱讀書寫篇09：卑南族版圖歌",
+      "institution": "族語E樂園",
+      "source_url": "https://web.klokah.tw/extension/rd_practice/index.php?d=40&l=9&view=article",
+      "tribes": [],
+      "dialect": "西群",
+      "summary": "中高級歌謠閱讀教材索引；保留教材語別與歌謠來源、個別權利分開；未核錄音、詞曲或全庫既有狀態。",
+      "evidence_status": "official_search_snapshot_and_direct_http_200_dialect_marker",
+      "text_license": null,
+      "media_license": null,
+      "sha256": "3387d9ae2514b2d285978eb522a440bb1243ad605266e82e3fee0697b9f807d6",
+      "bytes": 9874
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "visual_observed": false,
+      "audio_observed": false,
+      "video_id": "Lwv56bZwtX4",
+      "canonical_url": "https://www.youtube.com/watch?v=Lwv56bZwtX4",
+      "title": "普悠瑪部落少年祭登場",
+      "channel_name": "udn video",
+      "channel_url": "https://www.youtube.com/@udn-video",
+      "channel_id": null,
+      "published_date": "2026-12-21",
+      "duration": null,
+      "dialect": null,
+      "tribes": [],
+      "source_declared_tribe": "普悠瑪",
+      "reference_files": 9,
+      "metadata_access": true,
+      "playback_verified": false,
+      "embeddable": null,
+      "oembed_status": 200,
+      "oembed_sha256": "425e19d4ee1073c9f82b600fe98c8d1308c2c39d0f284ad391827c7efbe2f362",
+      "original_license_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "notes": "發布說明列第三方影片供應授權，不代表本研究取得重製或訓練權。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "visual_observed": false,
+      "audio_observed": false,
+      "video_id": "7yP-6xVOB04",
+      "canonical_url": "https://www.youtube.com/watch?v=7yP-6xVOB04",
+      "title": "114年卑南族下賓朗部落大獵祭",
+      "channel_name": "孫和平",
+      "channel_url": "https://www.youtube.com/@%E5%AD%AB%E5%92%8C%E5%B9%B3-y7m",
+      "channel_id": null,
+      "published_date": "2026-07-04",
+      "duration": null,
+      "dialect": null,
+      "tribes": [],
+      "source_declared_tribe": "下賓朗",
+      "reference_files": 6,
+      "metadata_access": true,
+      "playback_verified": false,
+      "embeddable": null,
+      "oembed_status": 200,
+      "oembed_sha256": "aad10dfa3734da916810ed0a237ba1ce27185cb9c245e48bd93774516a303eef",
+      "original_license_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only",
+      "notes": "標題民國114年與上傳2026年分開，不推定實際活動日期。"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "R454-RIGHTS-UNCHANGED-RESTRICTION",
+      "summary": "固定42組87列的兩欄位字面差異仍24組；相同欄位不等同權利安全，M0000082兩歷史版本同時記載錄音CC與歌詞圖件權利保留。分類必須獨立於差異檢查，保留全部證據。"
+    }
+  ],
+  "open_questions": [
+    "兩欄位關鍵詞僅作風險分流，尚需逐資產驗證和自然語言人工覆核。",
+    "西群閱讀教材尚未確認全庫去重與個別權利。",
+    "E05無新送審；正式遷移NO-GO。",
+    "S3媒體鎖仍在使用，未取樣。",
+    "Z1最終I/O壓力超過2%，停止追加主機研究。"
+  ],
+  "evidence": {
+    "fixed_audit": {
+      "commit": "cbbfb447e93aed28f1d9048bcb955ea02acd393b",
+      "files": 573,
+      "groups": 42,
+      "rows": 87,
+      "raw_difference": 24,
+      "flags": {
+        "uncertainty_words": 17,
+        "unknown": 23,
+        "republication_scope_words": 2,
+        "explicit_restriction_words": 2,
+        "mixed_asset_words": 2,
+        "culture_caveat": 4,
+        "pdm_marker": 1
+      },
+      "flags_nonexclusive": true,
+      "same_raw_but_restricted": [
+        "S-TMI-M0000082"
+      ],
+      "explicit_restriction_groups": [
+        "C-NMTH-2003.012.0078",
+        "S-TMI-M0000082"
+      ],
+      "tests": {
+        "null_unknown": true,
+        "index_unconfirmed": true,
+        "view_only": true,
+        "mixed_asset": true,
+        "lyrics_copyright": true,
+        "republication_scope": true,
+        "pdm_marker": true,
+        "culture_caveat_not_explicit_asset_restriction": true
+      },
+      "method": "Group exact nonempty string id in top-level records arrays. Flags union across text_license and media_license for every version; missing/null/empty treated as unknown. Raw difference independent. Regex case-insensitive: uncertainty 未核|尚未核|未重新確認|待查|未授權|未確認|未明|未標|未定|historical|pending; restriction 僅限|著作權利所有|版權所有|撤權|revoked|restricted; mixed mixed|per_asset|歌詞圖件|錄音.*圖件; republication 轉載; PDM marker; culture caveat exact phrases 不等於解除文化限制 or 文化權利另審. Not an authorization engine."
+    },
+    "reference_scan": {
+      "commit": "4e2044730ab3262cfebcff551376aaf6d138ae89",
+      "files": 578,
+      "method": "exact UTF-8 substring file count; not unique entity counts",
+      "hits": {
+        "19950400001": 8,
+        "19930200108": 1,
+        "1995.090207.002": 2,
+        "Lwv56bZwtX4": 9,
+        "7yP-6xVOB04": 6
+      }
+    },
+    "root_count": 278,
+    "source_count": 8,
+    "source_sha": "935041905aa559b77aed3126bb410d20bef14c79",
+    "scope": "public metadata and original research summaries only; no production write, release or training"
+  }
+}
