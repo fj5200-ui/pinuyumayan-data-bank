@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R459",
+  "base_commit": "5e1c84dc94cdbb13ed30cd2ef3683dac8675850e",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "20010200014",
+      "title": "南王男子後敞褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTQ%3D&SYSUID=16",
+      "tribes": [
+        "南王"
+      ],
+      "evidence_status": "institution_search_excerpt_direct_timeout_historical_R55_read",
+      "summary": "C001為一件連接式服飾，包含兩褲片、腰帶與兩組固定位置；不把裁片數當獨立館藏數。歷史R55四張圖CC BY-NC標示，版本未確認。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "20010200015",
+      "title": "南王兔毛足飾",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+      "tribes": [
+        "南王"
+      ],
+      "evidence_status": "direct_html_structural_markers_and_institution_search_excerpt",
+      "summary": "C002為一組兩件足飾，館方2001年南王委製；與單件雙裁片後敞褲的部件關係不同。館方索引文字CC BY、圖片CC BY-NC，版本未定；本輪HTML純文字未核到授權標章。",
+      "direct_http": {
+        "status": 200,
+        "bytes": 26671,
+        "sha256": "c4fcccd7bea369ec39cc71fc58fdaad0240ba371ae5234de02552ad25227dff4"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "M103601-02",
+      "title": "兔毛踝飾配對",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=1614",
+      "tribes": [],
+      "evidence_status": "institution_search_excerpt_direct_failed_historical_R165_read",
+      "summary": "一個組合館號、兩個館載部件號M103601及M103602。歷史R165目視平置正面記錄每件五絨球、四鈴；本輪未目視。與南王三絨球款不可合併；尺寸單位及左右件分配未核。館載alas不自動指派四語別。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "AT004226",
+      "title": "南王男子後敞褲",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDQyMjY&SYSUID=13",
+      "tribes": [
+        "南王"
+      ],
+      "evidence_status": "institution_search_excerpt_direct_timeout_historical_R198_read",
+      "summary": "館藏數量1，包含兩織片；不同於C001委製館藏。歷史R198十二圖中6標CC BY-NC、1限制瀏覽、5未知；不外推。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "AT001670",
+      "title": "族屬矛盾後敞褲",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDE2NzA&SYSUID=13",
+      "tribes": [],
+      "evidence_status": "institution_search_excerpt_direct_timeout_historical_R36_read",
+      "summary": "備註排灣族與描述呂家社及知本群矛盾；腰繫帶佚失為館方描述，穿法為推論。固定根索引未收錄；不能作知本驗收依據。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "AT003241",
+      "title": "男子後敞褲",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDMyNDE&SYSUID=13",
+      "tribes": [],
+      "evidence_status": "institution_search_excerpt_direct_timeout_historical_R129_read",
+      "summary": "研究層已收錄，根索引未見。R129館載兩織片與腰帶；名稱欄katin、描述katring異寫保留。歷史73圖中26圖CC BY-NC、47未見標示；本輪未重驗。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "1050511000021",
+      "title": "初鹿鞦韆專用權歷史登記",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.titic.cip.gov.tw/resources/e872bf1b/document/variousTable/%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E5%82%B3%E7%B5%B1%E6%99%BA%E6%85%A7%E5%89%B5%E4%BD%9C%E5%B0%88%E7%94%A8%E6%AC%8A%E7%99%BB%E8%A8%98%E7%B8%BD%E8%A1%A8-1111231.pdf#page=5",
+      "tribes": [
+        "初鹿"
+      ],
+      "evidence_status": "official_historical_registry_pdf_text_screenshot_failed",
+      "summary": "歷史登記卑IJ000020，2018-11-22；現行個案及權利異動仍未核，與建和權利不合併。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "IPCF-20261228-361",
+      "title": "卑南族語新聞節目表",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://index.ipcf.org.tw/zh-TW/Home/ProgramList?programType=Program",
+      "tribes": [],
+      "evidence_status": "official_schedule_search_excerpt_direct_failed",
+      "summary": "2026-12-28節目表索引列卑南族語新聞第361集02:00及04:00；同集排播不等於兩個影音實體，尚未證實與12月27日YouTube影片一對一關聯。"
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "LR3NJspHqaI",
+      "video_id": "LR3NJspHqaI",
+      "canonical_url": "https://www.youtube.com/watch?v=LR3NJspHqaI",
+      "source_url": "https://www.youtube.com/watch?v=LR3NJspHqaI",
+      "title": "卑南族語新聞 2026-12-20",
+      "institution": "原視新聞網 TITV News",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_on": "2026-12-20",
+      "duration_seconds": null,
+      "tribes": [],
+      "playlist_url": null,
+      "source_institution_page": "https://news.ipcf.org.tw/broadcast",
+      "discovery_keywords": [
+        "卑南族語新聞",
+        "20261228"
+      ],
+      "metadata_checked_at": "2026-12-28T14:05:38.774327+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "metadata_endpoint_200_playback_unverified",
+      "embeddable": null,
+      "playback_verified": false,
+      "timecodes": [],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News（發布者）",
+      "rights_evidence": "中繼資料可讀；個別授權及Data API狀態未取得。",
+      "third_party_rights": "pending",
+      "portrait_rights": "pending",
+      "traditional_cultural_rights": "pending",
+      "community_permission": "pending",
+      "license_status": "pending",
+      "summary": "R301正式研究紀錄，固定快照18檔引用，不重複新增。",
+      "permitted_scope": {
+        "link": "public_source_reference_candidate",
+        "embed": "pending",
+        "reproduction": "not_cleared",
+        "adaptation": "not_cleared",
+        "commercial": "not_cleared",
+        "publish": "review_required",
+        "training": "not_cleared"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "JWBBYlcYdgg",
+      "video_id": "JWBBYlcYdgg",
+      "canonical_url": "https://www.youtube.com/watch?v=JWBBYlcYdgg",
+      "source_url": "https://www.youtube.com/watch?v=JWBBYlcYdgg",
+      "title": "卑南族語新聞 2026-12-27",
+      "institution": "原視新聞網 TITV News",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_on": "2026-12-27",
+      "duration_seconds": null,
+      "tribes": [],
+      "playlist_url": null,
+      "source_institution_page": "https://news.ipcf.org.tw/broadcast",
+      "discovery_keywords": [
+        "卑南族語新聞",
+        "20261228"
+      ],
+      "metadata_checked_at": "2026-12-28T14:05:39.011227+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "metadata_endpoint_200_playback_unverified",
+      "embeddable": null,
+      "playback_verified": false,
+      "timecodes": [],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News（發布者）",
+      "rights_evidence": "中繼資料可讀；個別授權及Data API狀態未取得。",
+      "third_party_rights": "pending",
+      "portrait_rights": "pending",
+      "traditional_cultural_rights": "pending",
+      "community_permission": "pending",
+      "license_status": "pending",
+      "summary": "R458候選，固定快照1檔引用且非正式records；保留候選。",
+      "permitted_scope": {
+        "link": "public_source_reference_candidate",
+        "embed": "pending",
+        "reproduction": "not_cleared",
+        "adaptation": "not_cleared",
+        "commercial": "not_cleared",
+        "publish": "review_required",
+        "training": "not_cleared"
+      }
+    }
+  ],
+  "inventory": {
+    "research_json_parsed": 583,
+    "parse_failures": 0,
+    "archive_sha256": "1640620afa03f2410fffd1ecfec43a703da56c899e11a127e7c5029429e9bd5e",
+    "method": "固定ZIP內JSON解析與指定識別字串、頂層欄位命中；非逐檔Git Blob驗收",
+    "hits": {
+      "20010200014": 7,
+      "20010200015": 11,
+      "AT004226": 4,
+      "AT001670": 3,
+      "AT003241": 1,
+      "19930200032": 11,
+      "LR3NJspHqaI": 18,
+      "JWBBYlcYdgg": 1,
+      "1050511000021": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "root count unique",
+      "pass": true
+    },
+    {
+      "name": "root rights",
+      "pass": true
+    },
+    {
+      "name": "C001/C002 independent",
+      "pass": true
+    },
+    {
+      "name": "AT004226 independent",
+      "pass": true
+    },
+    {
+      "name": "AT001670 excluded",
+      "pass": true
+    },
+    {
+      "name": "AT003241 research only",
+      "pass": true
+    },
+    {
+      "name": "pair source record",
+      "pass": true
+    },
+    {
+      "name": "news prior record vs candidate",
+      "pass": true
+    }
+  ],
+  "corrections": [
+    "分離服飾件數、連接裁片數、配對可分離部件數、館藏登錄號及研究實體數；未知左右側不補猜。",
+    "同一節目集數的多個排播時段不是多個影片；未驗證節目與YouTube ID對應。"
+  ],
+  "open_questions": [
+    "AT001670族屬原館釐清；本輪原頁逾時。",
+    "四件館藏原頁逾時，歷史個別圖權利不升級。",
+    "初鹿個案現行權利與PDF圖版未核。",
+    "S3工作鎖使用中，無真人音訊取樣或分析。",
+    "P0 E05無新送審，正式遷移NO-GO。"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
