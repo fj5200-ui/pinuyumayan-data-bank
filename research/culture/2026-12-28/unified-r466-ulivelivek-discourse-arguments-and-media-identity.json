@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R466",
+  "base_commit": "3b8e88efc6a4ad05688901f9eccac6941ab9c6bb",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "id": "PYL-THJCS-2016-46-3-05-ULIVELIVEK",
+      "category": "language",
+      "title": "臺灣南島語論元省略：人稱代名詞詞彙結構與言談主題",
+      "institution": "國立清華大學《清華學報》",
+      "source_url": "https://thjcs.site.nthu.edu.tw/p/406-1452-107055%2Cr5791.php?Lang=zh-tw",
+      "source_identifier": "10.6503/THJCS.2016.46(3).05",
+      "record_type": "academic_source_index",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "local_variety": "Ulivelivek",
+      "period": "2016",
+      "context": "初鹿地方材料；不得視為全部西群",
+      "summary": "魏廷冀的論文以初鹿地方語法資料及測試說明：名詞格位依人稱名詞及普通名詞、單複數或特指性區分；論元省略須考察明確的言談主題，不能僅因人稱代名詞可分解而判定可任意省略。第597頁註20轉述林進星所述單數領屬附著式與親屬長幼條件，須再核原文獻，不作全語別普遍規則。",
+      "evidence_status": "publisher_index_and_indexed_pdf_text_pages_597_599_602; direct_pdf_bytes_verified; page_visual_unverified",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "pdf_url": "https://thjcs.site.nthu.edu.tw/var/file/452/1452/img/2746/488177459.pdf",
+      "pdf_sha256": "c2e37fd7a832642fa7949ed4054a34598ff1a8d19da1c34e95c7a38c2f6cfea5",
+      "pdf_bytes": 1425062,
+      "pdf_http": 200,
+      "pages": "597,599,602; whole article 561–625",
+      "notes": "PDF web open及截圖失敗；Z1直接取得合法公開PDF位元組，無既有文字解析工具，正文證據來自搜尋索引分頁文本。未核2024正字、真人音訊或全文，未保存全文。"
+    }
+  ],
+  "identity_audit": {
+    "archive_sha256": "99d900633f44286f3d1638ce44639dcbf8bd1d873c9f48cf4f7a42ce122f2d8e",
+    "research_json_files": 590,
+    "records_rows": 1955,
+    "parse_errors": 0,
+    "root_records": 278,
+    "root_review_required": 278,
+    "root_not_cleared": 278,
+    "reference_file_counts": {
+      "696663": 4,
+      "G021071975140": 11,
+      "5R6EPhgK58Q": 9,
+      "pHCOXm70fCw": 11,
+      "19930600004": 10,
+      "M103400": 13,
+      "19930200058": 6,
+      "16000006629": 4,
+      "10.6503/THJCS.2016.46(3).05": 0,
+      "臺灣南島語論元省略": 0,
+      "魏廷冀": 0
+    },
+    "scope": "固定封存檔逐檔JSON解析及指定字串掃描，非逐Git blob比對。DOI、題名、作者及PDF檔名無命中；根索引同樣無命中，不能排除其他未掃描層級或異名。pHCOXm70fCw精確source_identifier無命中但根索引及研究層皆有複合ID 320593; MV pHCOXm70fCw，另有候選索引及rechecks，故不新增影音實體。"
+  },
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "G021071975140",
+      "source_url": "https://etd.lib.nycu.edu.tw/cgi-bin/gs32/hugsweb.cgi?o=dnthucdr&s=id%3D%22G021071975140%22.&searchmode=basic",
+      "dialect": "建和",
+      "tribes": [
+        "建和"
+      ],
+      "evidence_status": "institutional_abstract_and_toc; direct_html_http_200",
+      "html_sha256": "baf1202a9b00b931adedfd2da8fa8e6b6aad050dd90a196b1c8935d7f655d4d7",
+      "summary": "2024洪艷玉論文摘要及目次，既有R01。比較句應區分物件、事件、劣等、等同與最高級構式，不僅記比較標記；英文摘要另外列斜格事件比較，第三章全文未取得，保留中英文摘要範圍差異，待正文確認。",
+      "license_status": "pending"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "19930600004",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MYMGMLMD",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "evidence_status": "catalogue_text_and_direct_html_http_200; artwork_not_visually_observed",
+      "html_sha256": "c4fc5719e4079b8a69c65f8bdba7783d035499c60b5ccc52104a9cc63d4512f4",
+      "text_license": "CC BY（版本未明）",
+      "media_license": "CC BY-NC（版本未明）",
+      "summary": "1993年畫作作者歸屬與描繪人物穿法不可等同，館方稱胸兜外穿亦見南王當代變化，作品不是實穿照片，不能證明人物婚姻身分、背面繫帶或其他部落規格。R187既有研究複驗。",
+      "license_status": "pending"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "696663",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=696663&indexCode=Culture_Media",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "evidence_status": "direct_html_http_200_and_catalogue_rights_index",
+      "html_sha256": "073e51d8b6b2b973cff240236b2ce29de711ef0110d126b458b50ef90212441e",
+      "text_license": "CC BY-NC-ND 3.0 TW +",
+      "media_license": "CC BY-NC-ND 3.0 TW +",
+      "license_uri": "https://creativecommons.org/licenses/by-nc-nd/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "explicit_catalogue_label_cultural_review_required",
+      "summary": "R67與R90已收錄。館載1997創作、2021-08-02採錄；文字及數位物件均明列NC及ND。原頁另查得精確授權字串，與YouTube同作品題名及詞曲署名關聯不等於同檔案、同授權。未核公開、訓練或改作權。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "568146",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=568146&indexCode=Culture_Invisible",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "evidence_status": "direct_html_http_200_and_catalogue_rights_index",
+      "html_sha256": "3a34b114d841f3ed90046aa113e38197f342504528c7793627b117dd2c3fd84a",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW +",
+      "license_status": "explicit_catalogue_label_cultural_review_required",
+      "summary": "來源建檔者記載2013年復振；這是建和地方歷史主張，與2021年製作之MV、舊活動畫面及2026年祭儀完成日期分開。兩筆研究ID分屬文化記錄與族語語境索引，不合併。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "5R6EPhgK58Q",
+      "canonical_url": "https://www.youtube.com/watch?v=5R6EPhgK58Q",
+      "title": "nangku dekalr 我的故鄉",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_on": "2021-09-02",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "建和",
+        "卑南族歌謠"
+      ],
+      "playlist_id": null,
+      "source_institution_page": "https://tcmb.culture.tw/zh-tw/detail?id=696663&indexCode=Culture_Media",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "dialect_evidence": "發布說明或關聯典藏標籤，未聽辨",
+      "category": "songs",
+      "summary": "既有R90候選；詞曲署名與TCMB 696663相符，該典藏的ND限制不自動轉移至YouTube。",
+      "reference_file_count": 9,
+      "metadata_access": true,
+      "metadata_http": 200,
+      "metadata_sha256": "94e4575ece02acc2625b0a42ee7c39f52364f2ac7800b1864e07f0f9a7e8680d",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "availability": "oembed_http_200_playback_unverified",
+      "embeddable": null,
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "license_status": "pending",
+      "permitted_scope": "公開索引研究；連結候選，嵌入待核，重製、改作、公開及訓練未清權",
+      "third_party_rights": "詞曲、錄音、演出、影像及文化權利另核"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "pHCOXm70fCw",
+      "canonical_url": "https://www.youtube.com/watch?v=pHCOXm70fCw",
+      "title": "kemay calun 獵人歸來 return from the wild",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_on": "2021-09-26",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "建和",
+        "卑南族歌謠"
+      ],
+      "playlist_id": null,
+      "source_institution_page": "https://www.cna.com.tw/postwrite/chi/320593",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "dialect_evidence": "發布說明或關聯典藏標籤，未聽辨",
+      "category": "songs",
+      "summary": "既有R450同雜湊oEmbed複驗。發布者說明2021-08-21拍攝MV並使用更早活動資料；創作者音樂授權給製作方非本研究再利用許可。",
+      "reference_file_count": 11,
+      "metadata_access": true,
+      "metadata_http": 200,
+      "metadata_sha256": "edbb06f1f9bf0f492cda021ba197e916a3d3141bd931881d1e8e355a76bf9196",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "availability": "oembed_http_200_playback_unverified",
+      "embeddable": null,
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "license_status": "pending",
+      "permitted_scope": "公開索引研究；連結候選，嵌入待核，重製、改作、公開及訓練未清權",
+      "third_party_rights": "詞曲、錄音、演出、影像及文化權利另核"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "初鹿地方語法的頁面圖版、林進星2013/2015原文及2024正字尚未核實；不可直接推廣至西群。",
+    "建和比較句中英文摘要差異待第三章合法正文確認。",
+    "兩支影音授權、嵌入、逐段時間碼與實際音文待核；不新增重複實體。",
+    "E05無新送件，正式遷移維持NO-GO。"
+  ]
+}
