@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R453",
+  "base_commit": "aab1b97694d1341892e157427572f7a648ea4719",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "272163",
+      "title": "射馬干部落（Kasavakan）",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=272163&indexCode=Culture_Object",
+      "summary": "官方頁面分列描述文字與代表數位物件的CC0標示；歷史未知文字授權屬補證，不能推及其他資料或文化同意。",
+      "evidence_status": "official_page_text_read",
+      "text_license": "CC0 source label",
+      "media_license": "CC0 source label",
+      "visual_observed": false,
+      "audio_observed": false,
+      "institution": "國立臺東生活美學館",
+      "tribes": [
+        "建和"
+      ],
+      "license_uri": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "M103400",
+      "title": "腹兜",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=883",
+      "summary": "館方索引記載賓朗來源的扇形胸兜、口袋及頸腰繫帶，另有腰帶交叉前繫的穿法文字；保留與既有實穿核定差異，不推及南王或知本所有場合。",
+      "evidence_status": "official_search_snapshot; direct_http_200_identifier_confirmed",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "institution": "順益台灣原住民博物館",
+      "sha256": "3a19b670c0c7011f9312380559f7962ae0e0384c9ac366f8afdd131f81559df0",
+      "bytes": 8581
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "M104700",
+      "title": "織布",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=889",
+      "summary": "館方索引記載1980年未完成織片、1995年入藏，尺寸120×28公分。未完成品與完整長衣分開；圖紋解釋不通用。",
+      "evidence_status": "official_search_snapshot; direct_http_200_identifier_confirmed",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "institution": "順益台灣原住民博物館",
+      "sha256": "49a1bcaf30c468b3e882ede939313fa96ba7e281952524668855608b6cb76e01",
+      "bytes": 8617
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "128328.php",
+      "title": "知本卑南語問候詞彙",
+      "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128328.php",
+      "summary": "官方教材25項編號；同一問候詞可對應一般問候及午安的教學情境，應保留語境，不合併其他語別。音訊未聽辨；頁尾版權聲明不等同逐檔授權。",
+      "evidence_status": "official_page_text_read",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "institution": "國立臺東大學原住民族學生資源中心",
+      "dialect": "知本"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "2003.012.0052",
+      "title": "女子胸兜",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0052",
+      "summary": "原始來源本輪HTTP503，歷史CC0搜尋標示仍未核定。",
+      "evidence_status": "direct_http_503; historical_record_only",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "88-00192",
+      "title": "男子腰帶",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTI%3D&SYSUID=14",
+      "summary": "本輪直接頁面讀取失敗，固定版本文字授權未知至未定版本CC BY標示；媒體非空值亦有差異。",
+      "evidence_status": "fixed_snapshot_comparison; direct_open_failed",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false,
+      "audio_observed": false
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "LhDBdx76SV0",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "title": "臺東縣文化資產─卑南族傳統織布技藝(tenun)",
+      "channel_name": "東縣文化處文資科",
+      "channel_url": "https://www.youtube.com/@%E6%9D%B1%E7%B8%A3%E6%96%87%E5%8C%96%E8%99%95%E6%96%87%E8%B3%87%E7%A7%91",
+      "channel_id": null,
+      "published_date": "2025-12-17",
+      "duration": null,
+      "source_declared_dialect": null,
+      "dialect": null,
+      "tribes": [],
+      "reference_files": 32,
+      "oembed_status": 200,
+      "oembed_sha256": "1b6e6fce7e5129febc3c3bc887dfd05550883e1550e41cfe3c4c9f62063304c3",
+      "discovery_keywords": "卑南族 織布 族語教學 歌謠",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "original_license_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "MrHhHJluRRw",
+      "canonical_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "title": "卑南族語(建和)發音示範 ft.臺北原教中心",
+      "channel_name": "不賴唷族語",
+      "channel_url": "https://www.youtube.com/@bulayu",
+      "channel_id": null,
+      "published_date": "2022-12-06",
+      "duration": null,
+      "source_declared_dialect": "建和",
+      "dialect": null,
+      "tribes": [],
+      "reference_files": 33,
+      "oembed_status": 200,
+      "oembed_sha256": "f5113359c088b7341af0ebceb9b857246cd49d1c3ec38fe2846c220d0b9777ea",
+      "discovery_keywords": "卑南族 織布 族語教學 歌謠",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "original_license_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "kQJSnGwTCpc",
+      "canonical_url": "https://www.youtube.com/watch?v=kQJSnGwTCpc",
+      "title": "歌謠篇 知本卑南語 10patunun 送別歌",
+      "channel_name": "族語數位中心",
+      "channel_url": "https://www.youtube.com/@pqwasan",
+      "channel_id": null,
+      "published_date": "2014-04-17",
+      "duration": null,
+      "source_declared_dialect": "知本",
+      "dialect": null,
+      "tribes": [],
+      "reference_files": 28,
+      "oembed_status": 200,
+      "oembed_sha256": "e718545d3d8122f7fea2b40849440b190e4c836cc25210a1a13266b1c1542876",
+      "discovery_keywords": "卑南族 織布 族語教學 歌謠",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "original_license_label": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_use": "public_source_index_only"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "R453-RIGHTS-STATE-UNION",
+      "summary": "固定R449基準573檔42組87列：非空值差異23，未知/非空共存3，交集2，聯集24；這是欄位歷史差異，不是實質衝突或新清權。未知值定義為null/缺欄/空字串，不含自然語言待查文字。無權利升級。"
+    }
+  ],
+  "open_questions": [
+    "新口徑仍須擴充自然語言待查/未授權/撤權及資產粒度；本輪只計兩欄位。",
+    "胸兜穿法仍缺實穿與圖像驗收。",
+    "S3工作鎖使用中，未取樣。",
+    "P0 E05未有新送審，正式遷移NO-GO。"
+  ],
+  "evidence": {
+    "fixed_audit": {
+      "commit": "cbbfb447e93aed28f1d9048bcb955ea02acd393b",
+      "zip_sha256": "6f24fb84e9ece0ac54524b35edc1e952308442cbca009f32bc589b5ab3be3f83",
+      "files": 573,
+      "groups": 42,
+      "version_rows": 87,
+      "nonempty_diff": 23,
+      "unknown_transition": 3,
+      "both": 2,
+      "union": 24,
+      "unknown_only": 1,
+      "nonempty_only": 21,
+      "neither": 18,
+      "unknown_groups": [
+        {
+          "id": "C-CAND-NMTH-2003.012.0052",
+          "rows": 2,
+          "field": "media_license",
+          "nonempty_diff": false,
+          "versions": [
+            [
+              "research/culture/2026-12-03/083353-nanwang-garment-structure-tribal-index.json",
+              9,
+              null
+            ],
+            [
+              "research/culture/2026-12-04/081349-garment-construction-evidence.json",
+              15,
+              "CC0（搜尋索引標示；原頁尚未核）"
+            ]
+          ]
+        },
+        {
+          "id": "C-NMH-88-00192",
+          "rows": 3,
+          "field": "text_license",
+          "nonempty_diff": true,
+          "versions": [
+            [
+              "research/culture/2026-12-06/145649-unified-r26-woven-waistbands.json",
+              2,
+              null
+            ],
+            [
+              "research/culture/2026-12-07/1357-unified-r49-nmh-rights-possession.json",
+              3,
+              null
+            ],
+            [
+              "research/culture/2026-12-08/0600-unified-r65-oral-history-waistband-rights.json",
+              6,
+              "CC BY（原館版本未標）"
+            ]
+          ]
+        },
+        {
+          "id": "H-TCMB-272163",
+          "rows": 2,
+          "field": "text_license",
+          "nonempty_diff": true,
+          "versions": [
+            [
+              "research/culture/2026-12-05/1504-unified-r01-culture-kasavakan.json",
+              1,
+              null
+            ],
+            [
+              "research/culture/2026-12-07/1101-unified-r46-rights-flower.json",
+              2,
+              "CC0（描述文字）"
+            ]
+          ]
+        }
+      ],
+      "method": "Read fixed public GitHub ZIP in memory; group records by exact nonempty string ID; per text_license/media_license use JSON value distinct count excluding null/empty; unknown transition means both empty and nonempty present; no chronological inference, no per-blob comparison."
+    },
+    "latest_reference_scan": {
+      "commit": "aab1b97694d1341892e157427572f7a648ea4719",
+      "files": 577,
+      "method": "exact UTF-8 substring reference scan across research JSON bytes; counts files not entities",
+      "hits": {
+        "272163": 10,
+        "M103400": 11,
+        "M104700": 6,
+        "M103700": 6,
+        "M104200": 2,
+        "128328.php": 9,
+        "LhDBdx76SV0": 32,
+        "MrHhHJluRRw": 33,
+        "kQJSnGwTCpc": 28
+      }
+    },
+    "root_count": 278,
+    "source_count": 8,
+    "source_sha": "935041905aa559b77aed3126bb410d20bef14c79",
+    "license_policy": "https://web.klokah.tw/creativeCommons/",
+    "tcmb_policy": "https://tcmb.culture.tw/zh-tw/ccqa/211",
+    "scope": "public source index and original summaries only; no formal database, no asset download, no publication or training"
+  }
+}
