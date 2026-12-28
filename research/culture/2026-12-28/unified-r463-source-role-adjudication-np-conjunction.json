@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R463",
+  "base_commit": "f3fcc9d8525e0e74141fa1a4b8a6dbf89939a609",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "identity_audit": {
+    "archive_sha256": "e16309d5501b7dda47c0a9822a6c229f5e2942d4912193846918523affcdc78a",
+    "files": 587,
+    "parse_errors": 0,
+    "records_rows": 1955,
+    "unique_stable_ids": 1910,
+    "groups": [
+      {
+        "source_identifier": "121000000993",
+        "rows": 2,
+        "relationship": "artifact_and_rights",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "19930200063",
+        "rows": 2,
+        "relationship": "artifact_and_rights",
+        "link_evidence": "cross_catalog_link_verified",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "20010200033",
+        "rows": 2,
+        "relationship": "artifact_and_rights",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "2004.080299.010",
+        "rows": 2,
+        "relationship": "same_stable_id_attribution_revision",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "20130010549",
+        "rows": 2,
+        "relationship": "artifact_and_rights",
+        "link_evidence": "cross_catalog_link_verified",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "285107",
+        "rows": 2,
+        "relationship": "same_stable_id_rights_revision",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "288648",
+        "rows": 2,
+        "relationship": "same_stable_id_rights_revision",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "288657",
+        "rows": 2,
+        "relationship": "same_stable_id_rights_revision",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "288796",
+        "rows": 2,
+        "relationship": "same_stable_id_rights_revision",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "568145",
+        "rows": 2,
+        "relationship": "culture_and_lexical_context",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "568146",
+        "rows": 2,
+        "relationship": "culture_and_lexical_context",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "CYQ2QAbBVmY",
+        "rows": 2,
+        "relationship": "same_stable_id_video_recheck",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "FgYKlF1N7i8",
+        "rows": 2,
+        "relationship": "same_video_multiple_stable_ids",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "LhDBdx76SV0",
+        "rows": 2,
+        "relationship": "same_video_multiple_stable_ids",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      },
+      {
+        "source_identifier": "VL36pnk6oA4",
+        "rows": 5,
+        "relationship": "same_video_multiple_stable_ids",
+        "link_evidence": "same_url",
+        "identity_disposition": "retain_all_history_no_auto_merge",
+        "rights_holder_equivalence": "not_adjudicated"
+      }
+    ],
+    "method": "固定封存研究JSON解析，逐組檢查穩定ID、record_type、機構標籤、原始URL及語別。關係分類是研究側元資料判定，不是文化或權利主體核定。",
+    "same_url_groups": 13,
+    "cross_catalog_groups": 2,
+    "summary_assertions": {
+      "passed": 6,
+      "total": 6,
+      "scope": "Authored summary consistency, not SQL or source holder verification"
+    }
+  },
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": "CC BY 3.0 TW + (source citation)",
+      "media_license": "CC BY-NC 3.0 TW + (source citation)",
+      "source_identifier": "19930200063 / 16000001866",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000001866&indexCode=MOCCOLLECTIONS",
+      "sha256": "c9d875c6a107067c82569132282716cc047464d7f4faa84f9c94a036972c77f6",
+      "evidence_status": "direct_html_200_original_id_encoded_marker_and_license_markers",
+      "summary": "轉載頁原館識別碼編碼標記與分項授權字串命中；公開索引支持護腳布館藏描述。非個別圖片清權。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "CC BY-NC 3.0 TW + marker",
+      "source_identifier": "20130010549 / 107000024835",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000024835&indexCode=MOCCOLLECTIONS",
+      "sha256": "77f7c20ace2d97f6604814ef1ce2a9f4e11a0d78b73d7229a4ecf5f71b39dae8",
+      "evidence_status": "direct_html_200_original_id_encoded_marker_and_license_markers",
+      "summary": "轉載頁原始資料連結可對應國史館館藏編號；描述與圖像分權，文化部典藏網、典藏機關角色不同。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "20043000054",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MSMZMHMA",
+      "sha256": "82a959eff04cb84379654d196fb6036195a69e49c8309911b13fab31346e696e",
+      "evidence_status": "direct_html_200_id_and_technique_markers_plus_catalog_excerpt",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "扇形胸兜底布、口袋刺繡及遮蓋線頭的背襯分層；館方穿戴敘述與使用者既有規格差異待族人確認。包梗繡與十字繡分流，未目視。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "AT000155-002",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MAMI04MG",
+      "sha256": "4538f4cd250b33383f947061e5b99efd4ff60db4888163ca5cd76c5feaf0d993",
+      "evidence_status": "direct_html_200_id_and_motif_markers_plus_catalog_excerpt",
+      "tribes": [],
+      "dialect": null,
+      "summary": "館載知本群女子護腿布，雙箭頭貼布與南王刺繡構件分流；館方提及知本及建和服飾語境，非全族象徵，未目視。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_identifier": "Teng2011:LL12(1):171-204",
+      "source_url": "https://www.researchgate.net/publication/290761522_Noun_Phrase_Conjunction_in_Three_Puyuma_Dialects",
+      "institution": "中央研究院語言學研究所；作者公開全文網頁",
+      "evidence_status": "author_uploaded_public_html_text_selected_sections_read_pdf_not_obtained",
+      "pages": "173–178, §2.1–2.2, examples 1–17, tables 1–2",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": "南王",
+      "summary": "原文第2節支持 aw 可連接普通名詞、地名及人名，kay 使用較窄；領屬並列可區分各自領屬與共同領屬。保留2011歷史正字與來源語境，未驗其他三官方語別或真人音訊，無全文再利用授權。"
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "video_id": "CuJbS92psQc",
+      "title": "卑南族凱旋歌 (公播版) Pinuyumayan Song of Triumphant Return",
+      "published_date": "2025-09-28",
+      "prior_reference_files": 29,
+      "sha256": "6e4df43ba0b877d7b815b6f6e49411e699f99f645f7eefb9125b926a82ea7fc0",
+      "summary": "發布者明列跨部落製作及當代編曲；公播版題名不是任意再利用授權，歷史主張另核。",
+      "canonical_url": "https://www.youtube.com/watch?v=CuJbS92psQc",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "dialect": null,
+      "tribes": [],
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠",
+        "知本"
+      ],
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_scope": "public source link for research; other uses pending"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "video_id": "-65BbCprQzQ",
+      "title": "114原村-訪談布卡．蔴旮旮菉灣(嘉蘭部落)",
+      "published_date": "2025-10-17",
+      "prior_reference_files": 6,
+      "sha256": "542c39b629458eff858a065ab225d741730c00c10e56c014120a1183e489d961",
+      "summary": "跨族歌謠比較訪談，發布說明表達語意未定；不當作卑南語已確認詞義，不保存歌詞。",
+      "canonical_url": "https://www.youtube.com/watch?v=-65BbCprQzQ",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "dialect": null,
+      "tribes": [],
+      "duration": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠",
+        "知本"
+      ],
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "allowed_scope": "public source link for research; other uses pending"
+    }
+  ],
+  "reference_counts": {
+    "290761522": 3,
+    "CuJbS92psQc": 29,
+    "-65BbCprQzQ": 6,
+    "JWBBYlcYdgg": 3,
+    "20043000054": 15,
+    "AT000155-002": 9,
+    "Noun Phrase Conjunction in Three Puyuma Dialects": 3
+  },
+  "corrections": [],
+  "open_questions": [
+    "15組角色分層不等於法律權利主體確認；保留各版本與限制",
+    "南王胸兜穿戴差異及知本群貼布實物/實穿待核",
+    "作者公開網頁選讀，期刊PDF未取得，音文未驗",
+    "E05未見新送審，正式遷移NO-GO"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
