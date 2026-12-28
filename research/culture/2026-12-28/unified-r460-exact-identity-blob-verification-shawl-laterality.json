@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R460",
+  "base_commit": "ce9b4006755c5129b06bbe2b902edf2f5c14c536",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "inventory": {
+    "research_json": 584,
+    "git_blob_verified": 584,
+    "json_parsed": 584,
+    "errors": [],
+    "archive_sha256": "515e8a53c58da683a59d30d412637096c7d9e577db029b6cba8b1dc329ef2953",
+    "scope": "Fixed GitHub recursive tree research/*.json; each archived file recomputed as Git blob SHA-1; not production DB validation.",
+    "root_count": 278,
+    "root_unique": 278
+  },
+  "identity_audit": {
+    "method": "Exact source_identifier equality vs raw JSON substring references; separate source records from notes and research-only versions",
+    "results": [
+      {
+        "source_identifier": "19930300021",
+        "exact_root_ids": [
+          "C-NMP-19930300021"
+        ],
+        "substring_root_ids": [
+          "C-NMP-19930300021"
+        ]
+      },
+      {
+        "source_identifier": "M104700",
+        "exact_root_ids": [],
+        "substring_root_ids": []
+      },
+      {
+        "source_identifier": "2003.012.0105",
+        "exact_root_ids": [
+          "C-NMTH-2003.012.0105"
+        ],
+        "substring_root_ids": [
+          "C-NMP-20010200022",
+          "C-NMTH-2003.012.0105"
+        ]
+      },
+      {
+        "source_identifier": "19930200063",
+        "exact_root_ids": [
+          "C-NMP-19930200063"
+        ],
+        "substring_root_ids": [
+          "C-NMP-19930200063",
+          "C-NMP-19940200099"
+        ]
+      },
+      {
+        "source_identifier": "19920500103001",
+        "exact_root_ids": [
+          "C-NMP-19920500103001"
+        ],
+        "substring_root_ids": [
+          "C-NMP-19920500103001"
+        ]
+      },
+      {
+        "source_identifier": "19920500103002",
+        "exact_root_ids": [],
+        "substring_root_ids": [
+          "C-NMP-19920500103001"
+        ]
+      },
+      {
+        "source_identifier": "LhDBdx76SV0",
+        "exact_root_ids": [
+          "H-TTCULT-LOOM-LhDBdx76SV0"
+        ],
+        "substring_root_ids": [
+          "H-TTCULT-LOOM-LhDBdx76SV0"
+        ]
+      },
+      {
+        "source_identifier": "kEYCIZqPke0",
+        "exact_root_ids": [],
+        "substring_root_ids": []
+      },
+      {
+        "source_identifier": "JWBBYlcYdgg",
+        "exact_root_ids": [],
+        "substring_root_ids": []
+      }
+    ],
+    "tests": [
+      {
+        "name": "root_unique",
+        "pass": true
+      },
+      {
+        "name": "publication",
+        "pass": true
+      },
+      {
+        "name": "training",
+        "pass": true
+      },
+      {
+        "name": "leggings_exact_vs_reference",
+        "pass": true
+      },
+      {
+        "name": "bell_leggings_exact_vs_reference",
+        "pass": true
+      },
+      {
+        "name": "chulu_child_reference_only",
+        "pass": true
+      },
+      {
+        "name": "shawl_exact",
+        "pass": true
+      },
+      {
+        "name": "unfinished_weaving_research_only",
+        "pass": true
+      },
+      {
+        "name": "video_root_vs_research",
+        "pass": true
+      }
+    ]
+  },
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "19930300021",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRMSMLMD",
+      "summary": "南王披肩由兩塊獨立織片縫合，接縫圖案未完全對接；模型不應自動修成完全連續紋理。不同館頁名稱與穿用情境保留。R52已有圖像權利歷史收據，本輪未看圖。",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "evidence_status": "direct_html_text",
+      "sha256": "7b432fadd7f1c1a01f27af43dda901af94fb43d56564f5663c3ff2f7dc6ae31a",
+      "text_license": "CC BY (館方索引，版本未明)",
+      "media_license": "R52歷史3張CC BY-NC，現行個別版本未核"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "2003.012.0105",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMy4wMTIuMDEwNQ&SYSUID=11",
+      "summary": "南王護腳布母件描述明示無固定左右側，與未知側別不同；不強制指派左右。R167已補證兩件尺寸，母件及部件資料分開。",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "evidence_status": "direct_html_text",
+      "sha256": "7fad375eae0cd5a44c2767ab822954a69e00fba6dca203f7d9669d9b97287792",
+      "text_license": null,
+      "media_license": "R167歷史PDM標示，非授權；現行單圖待核"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "M104700",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=889",
+      "summary": "1980年製作、120×28公分未完成織片；館方推測為長衣材料，非已完成長衣或固定穿用階級證據。R276已有研究層實體。",
+      "tribes": [],
+      "dialect": "南王（館載名稱）",
+      "evidence_status": "direct_html_text",
+      "sha256": "49a1bcaf30c468b3e882ede939313fa96ba7e281952524668855608b6cb76e01",
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "source_identifier": "klokah-lifesentences",
+      "source_url": "https://web.klokah.tw/lifesentences/",
+      "summary": "官方招呼語頁明列南王與知本、建和、西群的詞形差異；其餘三語別拼寫一致仍須各保留身分與真人語音。無聽辨。",
+      "tribes": [],
+      "dialect": null,
+      "evidence_status": "direct_html_text",
+      "sha256": "f5d4ecf3fd21ab8368282a4838b1dfa54ef54f7b015d1c8af8d82d908720eaf5",
+      "text_license": "一般網站CC BY-NC-SA 4.0，須核個別例外",
+      "media_license": null
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "LhDBdx76SV0",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "channel_name": "東縣文化處文資科",
+      "published_on": "2025-12-17",
+      "metadata_access": true,
+      "metadata_sha256": "1b6e6fce7e5129febc3c3bc887dfd05550883e1550e41cfe3c4c9f62063304c3",
+      "existing_reference_files": 33,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "dialect": null,
+      "tribes": []
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-28",
+      "video_id": "kEYCIZqPke0",
+      "canonical_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "channel_name": "原住民族文化事業基金會",
+      "published_on": "2026-01-08",
+      "metadata_access": true,
+      "metadata_sha256": "f39764bccbbad9d2128e7fe2b0e55f912eb54acfb4cbab3ba8a0c75e20c795a2",
+      "existing_reference_files": 33,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "dialect": null,
+      "tribes": []
+    }
+  ],
+  "corrections": [
+    {
+      "scope": "side_assignment",
+      "note": "Distinguish unknown, explicitly interchangeable, and specifically left/right; source claims remain versioned."
+    },
+    {
+      "scope": "component_identity",
+      "note": "Notes references are not exact source identity; no automatic root promotion or duplicate merging."
+    }
+  ],
+  "open_questions": [
+    "Exact current individual asset license version and image observation remain pending.",
+    "E05 new submission absent; formal migration remains NO-GO.",
+    "No live audio acquisition or ASR; no training or publication authorization."
+  ],
+  "root_update": false
+}
