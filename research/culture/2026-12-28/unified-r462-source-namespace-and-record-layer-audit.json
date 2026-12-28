@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R462",
+  "base_commit": "7478938bea022a08d06d8ee600765370b99f4d41",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "identity_audit": {
+    "method": "Fixed archive research/ JSON top-level records array object rows only; nonempty exact source_identifier strings grouped by distinct nonempty trimmed institution labels. Label variation is not proof of different institutions or independent sources. No merge.",
+    "archive_sha256": "b382aa333ec31d1d7c14c59faac336d7b8074f53293f9c364d26bce0fba35329",
+    "files": 586,
+    "parse_errors": 0,
+    "records_rows": 1955,
+    "unique_stable_ids": 1910,
+    "multi_version_ids": 42,
+    "source_id_groups": 1865,
+    "rows_without_source_id": 4,
+    "multi_institution_label_groups": 15,
+    "affected_rows": 33,
+    "multi_stable_id_groups": 9,
+    "single_stable_id_groups": 6,
+    "groups": [
+      {
+        "source_identifier": "121000000993",
+        "rows": 2,
+        "distinct_stable_ids": 2,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "19930200063",
+        "rows": 2,
+        "distinct_stable_ids": 2,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "20010200033",
+        "rows": 2,
+        "distinct_stable_ids": 2,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "2004.080299.010",
+        "rows": 2,
+        "distinct_stable_ids": 1,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "20130010549",
+        "rows": 2,
+        "distinct_stable_ids": 2,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "285107",
+        "rows": 2,
+        "distinct_stable_ids": 1,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "288648",
+        "rows": 2,
+        "distinct_stable_ids": 1,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "288657",
+        "rows": 2,
+        "distinct_stable_ids": 1,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "288796",
+        "rows": 2,
+        "distinct_stable_ids": 1,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "568145",
+        "rows": 2,
+        "distinct_stable_ids": 2,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "568146",
+        "rows": 2,
+        "distinct_stable_ids": 2,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "CYQ2QAbBVmY",
+        "rows": 2,
+        "distinct_stable_ids": 1,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "FgYKlF1N7i8",
+        "rows": 2,
+        "distinct_stable_ids": 2,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "LhDBdx76SV0",
+        "rows": 2,
+        "distinct_stable_ids": 2,
+        "disposition": "candidate_relation_only"
+      },
+      {
+        "source_identifier": "VL36pnk6oA4",
+        "rows": 5,
+        "distinct_stable_ids": 3,
+        "disposition": "candidate_relation_only"
+      }
+    ],
+    "examples": [
+      {
+        "source_identifier": "20010200033",
+        "record_types": [
+          "asset_rights_recheck",
+          "museum_object"
+        ],
+        "conclusion": "權利補證不算新館藏"
+      },
+      {
+        "source_identifier": "568145",
+        "record_types": [
+          "cultural_record",
+          "lexical_context_source_index"
+        ],
+        "conclusion": "文化紀錄與詞彙語境索引分層；建和/Jianhe標籤保留原值"
+      },
+      {
+        "source_identifier": "VL36pnk6oA4",
+        "rows": 5,
+        "distinct_stable_ids": 3,
+        "conclusion": "同video_id不同候選與複驗版本不計五支影音"
+      }
+    ],
+    "tests": [
+      {
+        "name": "15_groups",
+        "pass": true
+      },
+      {
+        "name": "33_rows",
+        "pass": true
+      },
+      {
+        "name": "9_multiple_stable_ids",
+        "pass": true
+      },
+      {
+        "name": "6_single_stable_id",
+        "pass": true
+      },
+      {
+        "name": "unique_group_keys",
+        "pass": true
+      }
+    ],
+    "additional_direct_assertions": 5,
+    "additional_direct_assertions_passed": 5,
+    "assertions_scope": "Local archive checks and summary arithmetic, not PostgreSQL or cultural validation."
+  },
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "NMP:epaper:1200",
+      "source_url": "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=319&nid=1200",
+      "evidence_status": "source_page_read_and_direct_marker_verification",
+      "sha256": "92cdc01d0e9cc6f9ed5ddf917bfe3205858c5cc0c614645af3cf5037561e1378",
+      "summary": "館方文章記述南王約1950年代末曾修花以十字繡替代部分織製禮服的工藝變遷。原頁HTTP200、四指定文字標記命中；不推廣至所有部落、年代或全部服飾，不代表新獨立田野證據。",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "20010200011",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTE%3D&SYSUID=16",
+      "evidence_status": "institution_search_excerpt_direct_timeout",
+      "summary": "館方索引記載2001南王委製男子長上衣，材質及剪裁與早期方衣有差異；5張圖CC BY-NC標示版本待核。原頁逾時，未目視。",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": "CC BY-NC label in search excerpt; version unknown"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "Teng2011:LL12(1):171-204",
+      "source_url": "https://www.ling.sinica.edu.tw/item/zh-tw?act=journal&code=directory&period=1&volume=12",
+      "evidence_status": "publisher_catalog_read_abstract_secondary",
+      "summary": "2011名詞組連接研究，期刊目錄實讀，171–204頁；摘要顯示南王、知本、泰安有不同連接策略。原文下載未成功，泰安研究分類不替換四語別官方分類。",
+      "tribes": [],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_identifier": "520145026719813",
+      "source_url": "https://ccj.pku.edu.cn/article/info?aid=520145026719813",
+      "evidence_status": "publisher_search_abstract_direct_failed",
+      "summary": "江豪文2023利嘉人稱標記研究，摘要分一般附著與獨立形式及格位功能；未重讀全文，不套用至其他部落或四語別。",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "video_id": "MrHhHJluRRw",
+      "canonical_url": "https://www.youtube.com/watch?v=MrHhHJluRRw",
+      "title": "卑南族語(建和)發音示範 ft.臺北原教中心",
+      "channel_name": "不賴唷族語",
+      "channel_url": "https://www.youtube.com/@bulayu",
+      "published_date": "2022-12-06",
+      "dialect": "建和",
+      "dialect_evidence": "title only",
+      "tribes": [],
+      "discovery_keywords": [
+        "建和卑南語",
+        "族語教學"
+      ],
+      "prior_reference_files": 34,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "sha256": "f5113359c088b7341af0ebceb9b857246cd49d1c3ec38fe2846c220d0b9777ea",
+      "summary": "發音教材公開中繼資料取得；未聽辨及確認個別授權。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "video_id": "ZXQVNzHrb74",
+      "canonical_url": "https://www.youtube.com/watch?v=ZXQVNzHrb74",
+      "title": "107原村-歌謠採集：【Likavung利嘉部落】歡樂年祭",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_date": "2019-03-24",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠",
+        "利嘉"
+      ],
+      "prior_reference_files": 13,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "sha256": "33f2894d835b0d801c6c6dbe30d80e87b66914cf4d703f5e1e0c810da8a2789d",
+      "summary": "發布說明具名詞曲作者，歌謠採集計畫不等於公眾領域；未聽辨或核准再利用。"
+    }
+  ],
+  "reference_counts": {
+    "MrHhHJluRRw": 34,
+    "lBgYMKk6KdY": 9,
+    "jmBj-rXWS5Y": 13,
+    "ZXQVNzHrb74": 13,
+    "20010200011": 6,
+    "20043100002": 11,
+    "520145026719813": 16,
+    "Noun phrase conjunction in three Puyuma dialects": 2,
+    "nid=1200": 2
+  },
+  "corrections": [],
+  "open_questions": [
+    "15組機構名稱變體是否為同一權利主體需逐筆核定；不以名稱正規化自動合併",
+    "南王工藝時間線的獨立田野與實物圖像仍待核",
+    "名詞組連接全文與現行正字對照待核",
+    "E05未見新送審，正式遷移NO-GO"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared"
+}
