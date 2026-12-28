@@ -1,0 +1,447 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R458",
+  "base_commit": "8f4db95ff3da0ea32cb59a074cd45320f3328f91",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "M104001",
+      "title": "女子護腿布",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=1616&lang=zh-tw",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "direct_page_text",
+      "summary": "館載賓朗村來源，1990製作，30×29公分，與M104002成對；部落與語別未確定。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "M104002",
+      "title": "女子護腿布",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=1617",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "direct_page_text",
+      "summary": "館載31×30公分；雖描述同尺寸，數值不同，保留單件測量；不得推定左右側。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "M103501/M103502",
+      "title": "貼布式女子護腿布配對",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=884",
+      "related_sources": [
+        "https://museum.org.tw/collection_detail.php?id=885"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "institution_search_excerpt_direct_failed_historical_records_read",
+      "summary": "兩件為一組，館載31.5×32與31×31公分，素綠中央貼布構造有別於M104001/2。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "AT000029-001/002",
+      "title": "族屬欄矛盾之配對護腿布",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MPM2M1MPM2",
+      "related_sources": [
+        "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MNMAMGMXME"
+      ],
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "institution_search_excerpt_direct_failed_historical_records_read",
+      "summary": "R166既有矛盾持續出現在原館索引：結構欄鄒族，描述稱卑南族；保持族屬未定。210×330與332×310毫米不可自動對齊。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "20010200021001",
+      "title": "女子護腳布用語",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://icloud.nmp.gov.tw/Collection/CollectionContent?Type=3&a=182&id=20010200021001&p=1863",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "institution_search_excerpt_direct_failed_historical_record_R168",
+      "summary": "館方南王karting dra babayan及知本tatavu為歷史館載用語；不自行改正字或當成真人發音。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "108000001149",
+      "title": "護腿布轉載資產權利",
+      "institution": "國家文化記憶庫／順益博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=108000001149&indexCode=MOCCOLLECTIONS",
+      "text_license": "僅限平台有限度公開瀏覽",
+      "media_license": "僅限平台有限度公開瀏覽",
+      "evidence_status": "institution_search_excerpt_direct_failed_historical_R166",
+      "summary": "轉載的文字與數位物件皆限制瀏覽，不能推及配對件及原館其他資產。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "107000024838",
+      "title": "女子護腿布分項權利",
+      "institution": "國史館臺灣文獻館／國家文化記憶庫",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=107000024838&indexCode=MOCCOLLECTIONS",
+      "text_license": "CC BY 3.0 TW +（引用欄索引）",
+      "media_license": "CC BY-NC 3.0 TW +（引用欄索引）",
+      "license_uri": {
+        "text": "https://creativecommons.org/licenses/by/3.0/tw/",
+        "media": "https://creativecommons.org/licenses/by-nc/3.0/tw/"
+      },
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "evidence_status": "institution_search_excerpt_direct_failed",
+      "summary": "文字與圖像權利不同；原頁未核，仍待逐資產及文化權利查證。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "1090805000007",
+      "title": "建和鞦韆文化專用權",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.titic.cip.gov.tw/public/order/1090805000007/text/%E8%AD%89%E6%9B%B8.pdf",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "official_certificate_pdf_text_screenshot_failed",
+      "summary": "公告文字核對證書卑IJ000083，2022-05-23，類別I/J。登記內容公開不等於授權。"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "source_identifier": "1050511000021",
+      "title": "初鹿鞦韆文化歷史登記",
+      "institution": "原住民族委員會",
+      "source_url": "https://www.titic.cip.gov.tw/resources/e872bf1b/document/variousTable/%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E5%82%B3%E7%B5%B1%E6%99%BA%E6%85%A7%E5%89%B5%E4%BD%9C%E5%B0%88%E7%94%A8%E6%AC%8A%E7%99%BB%E8%A8%98%E7%B8%BD%E8%A1%A8-1111231.pdf#page=5",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "historical_registry_pdf_search_text_screenshot_failed",
+      "summary": "歷史總表證書卑IJ000020，2018-11-22；現行個案權利範圍及權利人待查；不與建和登記合併。"
+    }
+  ],
+  "youtube_candidates": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "id": "YT-JWBBYlcYdgg",
+      "category": "language",
+      "record_type": "youtube_source_candidate",
+      "video_id": "JWBBYlcYdgg",
+      "canonical_url": "https://www.youtube.com/watch?v=JWBBYlcYdgg",
+      "source_url": "https://www.youtube.com/watch?v=JWBBYlcYdgg",
+      "source_identifier": "JWBBYlcYdgg",
+      "title": "【族語新聞－卑南族語】20261227｜原住民族電視台",
+      "institution": "原視新聞網 TITV News",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_on": "2026-12-27",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族語 20261227",
+        "原視 族語新聞"
+      ],
+      "playlist_url": null,
+      "source_institution_page": "https://news.ipcf.org.tw/broadcast",
+      "summary": "原視發布卑南語新聞來源；四語別及實際內容未聽辨，不推定為祭儀報導。",
+      "metadata_checked_at": "2026-12-28T12:58:57.578692+08:00",
+      "metadata_access": true,
+      "http_status": 200,
+      "availability": "metadata_endpoint_200_playback_unverified",
+      "embeddable": null,
+      "playback_verified": false,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "text_license": null,
+      "media_license": null,
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News（發布者）",
+      "rights_evidence": "發布者中繼資料可讀；未取得個別授權或Data API狀態",
+      "third_party_rights": "pending",
+      "portrait_rights": "pending",
+      "traditional_cultural_rights": "pending",
+      "community_permission": "pending",
+      "license_status": "pending",
+      "permitted_scope": {
+        "link": "public_source_reference_candidate",
+        "embed": "pending",
+        "reproduction": "not_cleared",
+        "adaptation": "not_cleared",
+        "commercial": "not_cleared",
+        "publish": "review_required",
+        "training": "not_cleared"
+      },
+      "evidence_status": "direct_research_media_metadata_and_public_search",
+      "dedup": "固定582 research JSON 字串掃描0；未確認同內容異ID"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "video_id": "TF5eWgkpMdk",
+      "source_identifier": "TF5eWgkpMdk",
+      "canonical_url": "https://www.youtube.com/watch?v=TF5eWgkpMdk",
+      "source_url": "https://www.youtube.com/watch?v=TF5eWgkpMdk",
+      "published_on": "2015-01-01",
+      "institution": "原住民族文化事業基金會",
+      "metadata_access": false,
+      "search_metadata_access": true,
+      "playback_verified": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "reference_files": 2,
+      "scope": "public_source_reference_candidate"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "visual_observed": false,
+      "audio_observed": false,
+      "video_id": "jvxS-t394BU",
+      "source_identifier": "jvxS-t394BU",
+      "canonical_url": "https://www.youtube.com/watch?v=jvxS-t394BU",
+      "source_url": "https://www.youtube.com/watch?v=jvxS-t394BU",
+      "published_on": "2024-08-20",
+      "institution": "國立清華大學原住民族科學發展中心",
+      "metadata_access": false,
+      "search_metadata_access": true,
+      "playback_verified": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "reference_files": 8,
+      "scope": "public_source_reference_candidate"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "tribes": [],
+      "dialect": "西群（發布者標示）",
+      "visual_observed": false,
+      "audio_observed": false,
+      "video_id": "sHmKVkdxDeo",
+      "source_identifier": "sHmKVkdxDeo",
+      "canonical_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "source_url": "https://www.youtube.com/watch?v=sHmKVkdxDeo",
+      "published_on": "2021-09-07",
+      "institution": "臺東縣政府教育處原住民族教育資源中心",
+      "metadata_access": false,
+      "search_metadata_access": true,
+      "playback_verified": false,
+      "embeddable": null,
+      "license_status": "pending",
+      "license_raw": "發布說明版權所有",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "reference_files": 33,
+      "scope": "public_source_reference_candidate"
+    }
+  ],
+  "inventory": {
+    "method": "fixed public codeload archive targeted byte-string scan, not tree/blob integrity",
+    "files": 582,
+    "archive_sha256": "442e525831942243d3e4a0f2e54844767f127ca51107a2dfa07be36b92b3418c",
+    "hits": {
+      "JWBBYlcYdgg": 0,
+      "TF5eWgkpMdk": 2,
+      "jvxS-t394BU": 8,
+      "sHmKVkdxDeo": 33
+    }
+  },
+  "component_audit": {
+    "base": "714bb7cf5306b2ef868ddf75edd3f39c49c78099",
+    "history_blobs": [
+      "95fc0afccd7f9c4d87932e12fd5d6aea549192d7",
+      "ef9bbb4eee5c41b1cd7248d2e6d541524811859d",
+      "6fd028740e97064212c6bb4fddb5fb7d599edb50"
+    ],
+    "pairs": [
+      {
+        "ids": [
+          "M104001",
+          "M104002"
+        ],
+        "dimensions_cm": [
+          [
+            30,
+            29
+          ],
+          [
+            31,
+            30
+          ]
+        ],
+        "delta_cm": [
+          1,
+          1
+        ],
+        "root_ids": [
+          "C-SY-M104001",
+          "C-SY-M104002"
+        ],
+        "classification": "pair; unverified exact sides"
+      },
+      {
+        "ids": [
+          "M103501",
+          "M103502"
+        ],
+        "dimensions_cm": [
+          [
+            31.5,
+            32
+          ],
+          [
+            31,
+            31
+          ]
+        ],
+        "delta_cm": [
+          0.5,
+          1
+        ],
+        "root_ids": [
+          "C-SY-M103501",
+          "C-SY-M103502"
+        ],
+        "classification": "pair; unverified exact sides"
+      },
+      {
+        "ids": [
+          "AT000029-001",
+          "AT000029-002"
+        ],
+        "dimensions_cm": [
+          [
+            21,
+            33
+          ],
+          [
+            33.2,
+            31
+          ]
+        ],
+        "delta_cm": [
+          12.2,
+          2
+        ],
+        "root_ids": [],
+        "classification": "conflicting ethnicity; candidate pair only"
+      }
+    ],
+    "checks": {
+      "four_confirmed_components": true,
+      "two_pairs_not_four_sets": true,
+      "all_six_component_ids_unique": true,
+      "all_six_historical_components_present": true,
+      "all_pairs_dimensions_differ": true,
+      "classification_conflict_not_root": true,
+      "unknown_side_preserved": true,
+      "root_review_gate": true,
+      "root_training_gate": true,
+      "root_unique_ids": true
+    },
+    "passed": 10,
+    "total": 10,
+    "limitations": "定向原檔與根索引斷言，不是實物尺寸重測或正式PostgreSQL驗收。"
+  },
+  "corrections": [
+    "既有R22/R23/R166已辨識配對與族屬矛盾；本輪新增定向根索引治理實測，不當作首次發現。四個部件為兩組；族屬矛盾的另一組兩個部件不在根索引。",
+    "原館與轉載、尺寸欄與敘述、文化專用權與資產著作權分離。",
+    "12月27日族語新聞是影音發布事件；不是已證實的祭儀事件。"
+  ],
+  "open_questions": [
+    "E05新證據及實際角色驗收",
+    "配對件實物量測、左右分配、族屬及個別權利",
+    "新影音四語別、實際內容、時長、平台授權及文化權利",
+    "初鹿專用權現行個案及公告圖版複驗"
+  ],
+  "publication_status": "review_required",
+  "ai_training_status": "not_cleared",
+  "rollback": "不採本增量；保留根索引與歷史，不刪或覆蓋先前資料。"
+}
