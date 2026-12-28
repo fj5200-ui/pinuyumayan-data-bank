@@ -1,0 +1,325 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-28",
+  "batch_id": "R456",
+  "base_commit": "7ea7bcbbfca1ab2876174f1b61c075856a665b79",
+  "prewrite_main": "fafb5b9fdb068775363a5078c281683d025f2ba7",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "visual_observed": false,
+      "audio_observed": false,
+      "dialect": null,
+      "source_identifier": "TCMB:11000010931",
+      "title": "卑南族男子腰帶",
+      "institution": "國家文化記憶庫／國立臺灣歷史博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=11000010931&indexCode=MOCCOLLECTIONS",
+      "tribes": [
+        "南王"
+      ],
+      "summary": "現行直接HTML兩次取件補證：權利連結title及引用資訊textarea分別指向文字與數位物件；舊搜尋快照仍將文字標為限制。差異不證明授權實際變更時間，亦可能屬快取或來源更新差異，歷史限制不得解除。",
+      "text_license": "CC BY 3.0 TW +",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "evidence_status": "direct_html_scope_and_citation_fields",
+      "labels": {
+        "id": "11000010931",
+        "media_title": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+        "media_citation": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+        "text_title": "CC BY 3.0 TW +",
+        "text_citation": "CC BY 3.0 TW +",
+        "search_snapshot_text": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+        "previous_research_text": "受著作權法保護-僅限於本平台有限度公開瀏覽"
+      },
+      "license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "pending_historical_conflict"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "visual_observed": false,
+      "audio_observed": false,
+      "dialect": null,
+      "source_identifier": "TCMB:101000002973",
+      "title": "腰帶",
+      "institution": "國家文化記憶庫／臺中市纖維工藝博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=101000002973&indexCode=MOCCOLLECTIONS",
+      "tribes": [],
+      "summary": "原頁文字與數位物件均限制瀏覽，與R178及R262歷史一致；作為雙限制對照樣本。",
+      "text_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "evidence_status": "direct_html_scope_and_citation_fields",
+      "labels": {
+        "id": "101000002973",
+        "media_title": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+        "text_title": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+        "media_citation": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+        "text_citation": "受著作權法保護-僅限於本平台有限度公開瀏覽"
+      }
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "visual_observed": false,
+      "audio_observed": false,
+      "dialect": null,
+      "source_identifier": "20170010632",
+      "title": "腰帶",
+      "institution": "臺中市纖維工藝博物館",
+      "source_url": "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=MWMBMKMD",
+      "tribes": [],
+      "summary": "館藏文字記載paretr平織腰帶及端部流蘇，兩件尺寸不同；同館近似敘述非獨立田野互證。部落語別不詳。",
+      "dimensions_cm": [
+        229,
+        9.5
+      ],
+      "text_license": null,
+      "media_license": "兩圖僅限公開瀏覽",
+      "evidence_status": "direct_html_image_title_and_catalogue_search"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "visual_observed": false,
+      "audio_observed": false,
+      "dialect": null,
+      "source_identifier": "20170010633",
+      "title": "腰帶",
+      "institution": "臺中市纖維工藝博物館",
+      "source_url": "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=M4MBMKMD",
+      "tribes": [],
+      "summary": "館藏文字記載paretr平織腰帶及端部流蘇，兩件尺寸不同；同館近似敘述非獨立田野互證。部落語別不詳。",
+      "dimensions_cm": [
+        368,
+        15.3
+      ],
+      "text_license": null,
+      "media_license": "兩圖僅限公開瀏覽",
+      "evidence_status": "direct_html_image_title_and_catalogue_search"
+    },
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "visual_observed": false,
+      "audio_observed": false,
+      "dialect": null,
+      "source_identifier": "klokah:pbc:custom",
+      "title": "改編繪本目錄",
+      "institution": "族語E樂園",
+      "source_url": "https://web.klokah.tw/pbc/custom/index.php",
+      "tribes": [],
+      "source_dialect_labels": [
+        "建和",
+        "西群"
+      ],
+      "summary": "公開改編目錄具有不同語別及多作者版本；相同中文題名不代表同一作品、翻譯或錄音。未確認各個作品ID及個別作者同意，不收錄完整詞句或音訊。",
+      "text_license": null,
+      "media_license": null,
+      "evidence_status": "direct_catalogue_text",
+      "license_policy": "https://web.klokah.tw/creativeCommons/",
+      "license_status": "pending_individual_author_permission"
+    }
+  ],
+  "youtube_candidates": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "visual_observed": false,
+      "audio_observed": false,
+      "dialect": null,
+      "video_id": "2kYm1PxsiMI",
+      "canonical_url": "https://www.youtube.com/watch?v=2kYm1PxsiMI",
+      "title": "【勇闖美麗島】卑南族刀王伊命 專精各族刀器雕刻製作（石板雕刻）│2000.09.06│ 11集精華版",
+      "channel_id": null,
+      "channel_name": "台灣第一等 八大電視",
+      "channel_url": "https://www.youtube.com/@twn01",
+      "published_on": "2023-10-25",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "知本",
+        "工藝"
+      ],
+      "playlist": null,
+      "institution_page": null,
+      "tribes": [
+        "知本（發布說明標示，待文化複核）"
+      ],
+      "category": "craft",
+      "summary": "公開電視節目索引，介紹知本工藝創作者與雕刻，節目題名含2000-09-06；非當代拍攝日期的獨立證明，未觀影。固定580檔未見精確video_id。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "embeddable": null,
+      "video_available": null,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "pending",
+      "culture_permission": "not_cleared",
+      "license_status": "pending",
+      "allowed_use": "public link and original summary as research candidate only",
+      "oembed_http": 200,
+      "oembed_sha256": "0bdd34498b12b8e985d182a25557e49981b41bb0cf84bf78c9a618968b9e4434"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-28",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "visual_observed": false,
+      "audio_observed": false,
+      "dialect": null,
+      "video_id": "BpPtQ7bJJeo",
+      "canonical_url": "https://www.youtube.com/watch?v=BpPtQ7bJJeo",
+      "title": "746山海誌 卑南族 / Kawayan刺竹篇《從泥土裡長出來的故事》",
+      "channel_id": null,
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_on": "2020-09-13",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族",
+        "知本",
+        "工藝"
+      ],
+      "playlist": null,
+      "institution_page": null,
+      "tribes": [
+        "知本（發布說明標示，待文化複核）"
+      ],
+      "category": "craft",
+      "summary": "公開節目介紹知本植物材料與文化傳承，固定580檔9個引用；不保存限制性祭儀內容。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "embeddable": null,
+      "video_available": null,
+      "timestamp_verified": false,
+      "timecodes": [],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "pending",
+      "culture_permission": "not_cleared",
+      "license_status": "pending",
+      "allowed_use": "public link and original summary as research candidate only",
+      "oembed_http": 200,
+      "oembed_sha256": "c40bb56e15271cacb858b92dd90d8bf6d454e8d479b281603bdc3ceba09379e7"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "R455 rights chronology",
+      "summary": "本輪獨立核實現行HTML的權利連結及引用文字一致；搜尋快照與直接HTML不同，不能據此認定實際授權變更日期、撤權解除或權利人決定。保留雙方版本。"
+    }
+  ],
+  "open_questions": [
+    "個別資產權利變更原因及原始書面證據",
+    "文化審核及原始媒體雜湊",
+    "改編繪本個別作者許可、作品ID及語別正確性",
+    "新影片完整metadata、播放、嵌入與權利查核",
+    "P0 E05未見新送審，正式遷移NO-GO"
+  ],
+  "evidence": {
+    "archive": {
+      "files": 580,
+      "sha256": "90837b0242d56c4a542b1287e1d4e59e03b6b776aa23302da571e0d6ea8bfcfc",
+      "method": "fixed archive exact UTF-8 substring reference scan, not per-blob integrity or semantic identity",
+      "hits": {
+        "20170010632": 3,
+        "20170010633": 3,
+        "101000002973": 2,
+        "BpPtQ7bJJeo": 9,
+        "2kYm1PxsiMI": 0,
+        "web.klokah.tw/pbc/custom/": 1
+      }
+    },
+    "html": [
+      {
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=11000010931&indexCode=MOCCOLLECTIONS",
+        "sha256": "9a0c17e4f17b7e4e4eb1f9361b07d9cc87e9217fc12e03fbc3b195dc45f6e7ea",
+        "bytes": 381230,
+        "http": 200
+      },
+      {
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=11000010931&indexCode=MOCCOLLECTIONS",
+        "sha256": "f3665dbb062a245f32ab942c06b4d71a5a099246a8249270b8d10b38be3103ea",
+        "http": 200,
+        "scope": "citation textarea reread"
+      },
+      {
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=101000002973&indexCode=MOCCOLLECTIONS",
+        "sha256": "5475d953fd4dcea5d9cda04df23801653b9c9f07beb58ccd1517d321552a2693",
+        "bytes": 369428,
+        "http": 200
+      },
+      {
+        "url": "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=MWMBMKMD",
+        "sha256": "9c3db5ffff29075e14bf166062cdb0bfa02ba43a7266f608f6c986250e8ac5b9",
+        "bytes": 20055,
+        "http": 200
+      },
+      {
+        "url": "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=M4MBMKMD",
+        "sha256": "af0067538da0ca797310b42a81ad602841be0aa74db418437f226b89111461b7",
+        "bytes": 20107,
+        "http": 200
+      }
+    ],
+    "checks": [
+      {
+        "name": "current media title/citation agreement",
+        "pass": true
+      },
+      {
+        "name": "current text title/citation agreement",
+        "pass": true
+      },
+      {
+        "name": "scopes remain distinct",
+        "pass": true
+      },
+      {
+        "name": "cached search disagreement retained",
+        "pass": true
+      },
+      {
+        "name": "historical restricted label retained",
+        "pass": true
+      },
+      {
+        "name": "control media title/citation agreement",
+        "pass": true
+      },
+      {
+        "name": "control text title/citation agreement",
+        "pass": true
+      },
+      {
+        "name": "two video identifiers distinct and candidate only absent exact reference",
+        "pass": true
+      },
+      {
+        "name": "root review/training gates unchanged",
+        "pass": true
+      }
+    ],
+    "scope": "direct public HTML/metadata, fixed history and targeted assertions, not PostgreSQL tests; no media obtained or training permission"
+  }
+}
