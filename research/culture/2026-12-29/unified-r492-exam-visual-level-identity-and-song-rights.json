@@ -1,0 +1,343 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-29",
+  "batch_id": "R492",
+  "base_commit": "6c8ca1cc899d87ae78370908031742c2f3d5c75f",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "exam_source_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "code": 38,
+      "dialect": "南王",
+      "bytes": 288112,
+      "sha256": "0a5a77aedf20d8c15f9905dcbc0e552f109c902ba8066a2d4edf9c0157c3cb9b",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/ReleasedExam/midhigh/exam_midhigh_38.pdf",
+      "http": 200,
+      "pdf_magic_verified": true,
+      "web_render_page": 1,
+      "visual_page_verified": true,
+      "observed_page_count": 8,
+      "prior_r491_sha_match": true,
+      "declared_level": null,
+      "page_header_note": "108年度，首頁未明示級別",
+      "first_listening_section": {
+        "questions": 5,
+        "points_per_question": 5,
+        "stated_total": 10,
+        "computed_total": 25,
+        "visual_confirmed": true
+      }
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "code": 39,
+      "dialect": "知本",
+      "bytes": 342293,
+      "sha256": "2eab01b0e17a654a4866367fdf1e6061e798c3f6eeb581195d89e4fd5b5d91c2",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/ReleasedExam/midhigh/exam_midhigh_39.pdf",
+      "http": 200,
+      "pdf_magic_verified": true,
+      "web_render_page": 1,
+      "visual_page_verified": true,
+      "observed_page_count": 8,
+      "prior_r491_sha_match": true,
+      "declared_level": "中高級",
+      "page_header_note": null,
+      "first_listening_section": {
+        "questions": 5,
+        "points_per_question": 5,
+        "stated_total": 10,
+        "computed_total": 25,
+        "visual_confirmed": true
+      }
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "code": 40,
+      "dialect": "西群",
+      "bytes": 353003,
+      "sha256": "26b49162f93870ea13653ed9c4b6d1e1088dbdb3fa49e4b288955840053fa018",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/ReleasedExam/midhigh/exam_midhigh_40.pdf",
+      "http": 200,
+      "pdf_magic_verified": true,
+      "web_render_page": 1,
+      "visual_page_verified": true,
+      "observed_page_count": 8,
+      "prior_r491_sha_match": true,
+      "declared_level": "中高級",
+      "page_header_note": null,
+      "first_listening_section": {
+        "questions": 5,
+        "points_per_question": 5,
+        "stated_total": 10,
+        "computed_total": 25,
+        "visual_confirmed": true
+      }
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "code": 41,
+      "dialect": "建和",
+      "bytes": 109010,
+      "sha256": "7efeb79eeaef2a8b2aae3e59c3583a962aca3dbcd30c70bf43c80761c6e67254",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/ReleasedExam/midhigh/exam_midhigh_41.pdf",
+      "http": 200,
+      "pdf_magic_verified": true,
+      "web_render_page": 1,
+      "visual_page_verified": true,
+      "observed_page_count": 1,
+      "prior_r491_sha_match": null,
+      "declared_level": "高級",
+      "page_header_note": "路徑midhigh與頁內高級不符；僅口說，朗讀與口語表達各25分",
+      "first_listening_section": null
+    }
+  ],
+  "corrections": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "source_identifier": "exam_midhigh_41.pdf",
+      "summary": "建和官方中高級目錄路徑返回一頁高級口說試卷，不可納入中高級聽力配分統計；需核對正確官方連結及版本。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "source_identifier": "exam_midhigh_39.pdf#page=2",
+      "summary": "知本第二頁對話理解第2-1題選項1與2目視及文字層相同，需正式答案／勘誤；不保存題文或推定答案。",
+      "visual_page_verified": true
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "source_identifier": "exam_midhigh_40.pdf#page=1",
+      "summary": "西群圖版第一、二聽力部分題號呈月份日期樣式；不得將題號解析為活動日期，形成原因未核。",
+      "visual_page_verified": true
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "video_id": "pHCOXm70fCw",
+      "source_identifier": "pHCOXm70fCw",
+      "title": "kemay calun 獵人歸來 return from the wild",
+      "published_at": "2021-09-26",
+      "oembed_bytes": 857,
+      "oembed_sha256": "edbb06f1f9bf0f492cda021ba197e916a3d3141bd931881d1e8e355a76bf9196",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "existing_reference": "R466；根索引複合識別碼亦有引用",
+      "summary": "發布說明區分2021-08-21 MV拍攝與疫情前舊年祭影像，列原曲音樂授權給製作方，不等於本研究獲權。",
+      "canonical_url": "https://www.youtube.com/watch?v=pHCOXm70fCw",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "duration_seconds": null,
+      "playlist": null,
+      "metadata_access": true,
+      "oembed_http": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "embeddable": null,
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "年祭",
+        "歌謠"
+      ],
+      "institution_source_url": null
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "video_id": "ZXQVNzHrb74",
+      "source_identifier": "ZXQVNzHrb74",
+      "title": "107原村-歌謠採集：【Likavung利嘉部落】歡樂年祭",
+      "published_at": "2019-03-24",
+      "oembed_bytes": 971,
+      "oembed_sha256": "33f2894d835b0d801c6c6dbe30d80e87b66914cf4d703f5e1e0c810da8a2789d",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "existing_reference": "R67 YT-ZXQVNzHrb74",
+      "summary": "發布說明具詞曲作者及演唱者署名；不得由年祭題名推定匿名古謠或公共領域。",
+      "canonical_url": "https://www.youtube.com/watch?v=ZXQVNzHrb74",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "duration_seconds": null,
+      "playlist": null,
+      "metadata_access": true,
+      "oembed_http": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "embeddable": null,
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "discovery_keywords": [
+        "卑南族",
+        "建和",
+        "年祭",
+        "歌謠"
+      ],
+      "institution_source_url": null
+    }
+  ],
+  "culture_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "source_identifier": "ipcf:210895",
+      "source_url": "https://news.ipcf.org.tw/210895",
+      "existing_reference": "R192、R124",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "summary": "2026-09-14機構報導複查：建和分享活動在9月13日，報導將12位長者、10種植物、17篇故事歸於部落層；不混同四族全書50種植物，不宣稱療效。",
+      "evidence_status": "direct_public_html_text"
+    }
+  ],
+  "open_questions": [
+    "官方建和中高級聽力完整試卷及三語別正式配分勘誤",
+    "知本重複選項與西群日期樣式題號之正式勘誤",
+    "西群2026單語詞表尚未取得",
+    "影音個別授權、嵌入、文化審核、實際播放均未核",
+    "E05 P0無新送審通知；不遷移"
+  ],
+  "verification_scope": "四個官方PDF網址由Z1直接取回並計算SHA；頁數及圖版由公開PDF渲染獨立目視（未建立渲染服務與原始下載位元組相同的證明）。歷史三份SHA與R491一致；兩影音ID由固定版本研究檔去重。無全庫掃描、無正式庫異動。",
+  "source_policy_urls": [
+    "https://support.google.com/youtube/answer/2797468",
+    "https://wiki.creativecommons.org/wiki/CC_markers"
+  ],
+  "safety": {
+    "production_writes": 0,
+    "publication": false,
+    "training": false,
+    "original_media_saved": false
+  },
+  "tests": [
+    {
+      "name": "four_distinct_exam_codes",
+      "pass": true
+    },
+    {
+      "name": "sha256_format",
+      "pass": true
+    },
+    {
+      "name": "three_r491_matches",
+      "pass": true
+    },
+    {
+      "name": "three_score_conflicts",
+      "pass": true
+    },
+    {
+      "name": "jianhe_excluded",
+      "pass": true
+    },
+    {
+      "name": "four_visual_checks",
+      "pass": true
+    },
+    {
+      "name": "two_unique_video_ids",
+      "pass": true
+    },
+    {
+      "name": "video_unverified_rights",
+      "pass": true
+    },
+    {
+      "name": "no_new_entities",
+      "pass": true
+    },
+    {
+      "name": "rights_guards",
+      "pass": true
+    },
+    {
+      "name": "json_round_trip",
+      "pass": true
+    }
+  ]
+}
