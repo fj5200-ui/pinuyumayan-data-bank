@@ -1,0 +1,338 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-29",
+  "batch_id": "R485",
+  "base_commit": "d67abf13c77d40013317fac4ee35257d57f9db5e",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "source_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "license_status": "pending",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "category": "language",
+      "institution": "原住民族委員會",
+      "source_identifier": "178659",
+      "source_url": "https://data.gov.tw/dataset/178659",
+      "related_batch": "R483",
+      "metadata_license": "OGDL 1.0 (R482/R483 historical evidence)",
+      "metadata_license_uri": "https://data.gov.tw/license",
+      "summary": "中高級既有書目，三個原頁列出的下載資源各有一列；本輪三格式重取、解析及SHA-256重複一致。教材附件權利未核，不新增書目實體。",
+      "evidence_status": "direct_resource_urls_and_repeated_crossformat_parse",
+      "formats": [
+        {
+          "format": "JSON",
+          "url": "https://data.cip.gov.tw/API/v1/dump/datastore/A53000000A-115020-001",
+          "http": 200,
+          "bytes": 1685,
+          "sha256": "25028e1869f1b49a3de3ba05332d88baef36ec45e1af90dde2a5dbbb9a1a0848",
+          "rows": 1,
+          "fields": 11
+        },
+        {
+          "format": "XML",
+          "url": "https://data.cip.gov.tw/API/v1/dump/datastore/A53000000A-115020-002",
+          "http": 200,
+          "bytes": 1023,
+          "sha256": "6ee67f6b678ffb5949467a95497931a72de11613ff919aa06abae363e39d45c6",
+          "rows": 1,
+          "fields": 11
+        },
+        {
+          "format": "CSV",
+          "url": "https://data.cip.gov.tw/API/v1/dump/datastore/A53000000A-115020-003",
+          "http": 200,
+          "bytes": 690,
+          "sha256": "0c9bde0948ec89bdcfef403e355d4d39bc08acbb9c249959819631e0fd136cde",
+          "rows": 1,
+          "fields": 11
+        }
+      ],
+      "decoded_text_equal": {
+        "xml_json": 11,
+        "csv_json": 11
+      },
+      "line_ending_normalized_equal": {
+        "xml_json": 11,
+        "csv_json": 11
+      }
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "license_status": "pending",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "category": "language",
+      "institution": "原住民族委員會",
+      "source_identifier": "178688",
+      "source_url": "https://data.gov.tw/dataset/178688",
+      "related_batch": "R482/R483",
+      "metadata_license": "OGDL 1.0 (R482/R483 historical evidence)",
+      "metadata_license_uri": "https://data.gov.tw/license",
+      "summary": "高級既有書目，三個原頁列出的下載資源各有一列；本輪三格式重取、解析及SHA-256重複一致。教材附件權利未核，不新增書目實體。",
+      "evidence_status": "direct_resource_urls_and_repeated_crossformat_parse",
+      "formats": [
+        {
+          "format": "JSON",
+          "url": "https://data.cip.gov.tw/API/v1/dump/datastore/A53000000A-115069-001",
+          "http": 200,
+          "bytes": 1869,
+          "sha256": "b81be1646887440645edf42a6fd0dd4793c378e78c12c05260ae89ab4adaaeea",
+          "rows": 1,
+          "fields": 12
+        },
+        {
+          "format": "XML",
+          "url": "https://data.cip.gov.tw/API/v1/dump/datastore/A53000000A-115069-002",
+          "http": 200,
+          "bytes": 1157,
+          "sha256": "c8d18f4a572d3ea370bb635495d04bd53569c6d5e3d8ff8379c69c20cf753326",
+          "rows": 1,
+          "fields": 12
+        },
+        {
+          "format": "CSV",
+          "url": "https://data.cip.gov.tw/API/v1/dump/datastore/A53000000A-115069-003",
+          "http": 200,
+          "bytes": 813,
+          "sha256": "756d3de361b5d68fad1bc65ee217f099a2ba422e81bef094a06b9651a3bc1676",
+          "rows": 1,
+          "fields": 12
+        }
+      ],
+      "decoded_text_equal": {
+        "xml_json": 11,
+        "csv_json": 12
+      },
+      "line_ending_normalized_equal": {
+        "xml_json": 12,
+        "csv_json": 12
+      }
+    }
+  ],
+  "crossformat_audit": {
+    "scope": "僅兩份既有書目；解碼後欄位轉文字（null轉空字串）比較，不是原始檔位元組相等。每格式各一列，鍵集合相符。",
+    "before": 45,
+    "after": 46,
+    "total": 46,
+    "exception": {
+      "dataset": "178688",
+      "field": "名稱",
+      "json_csv_suffix": "CRLF",
+      "parsed_xml_suffix": "LF",
+      "json_length": 24,
+      "xml_length": 23,
+      "only_removed_codepoint": "U+000D",
+      "nfc_equal": false,
+      "nfkc_equal": false
+    },
+    "normalization": "比較副本 CRLF→LF、CR→LF；不改原檔、空白、部落、語別、詞形或權利欄位。未驗證任意缺值語義，非一般匯入規則。",
+    "synthetic_tests": {
+      "passed": 8,
+      "total": 8,
+      "checks": [
+        "CRLF/LF相等",
+        "CR/LF相等",
+        "保留內部空格",
+        "保留換行",
+        "保留末尾換行",
+        "不同語別不相等",
+        "保留詞形撇號",
+        "權利狀態不相等"
+      ]
+    }
+  },
+  "catalog_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "license_status": "pending",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "category": "history",
+      "institution": "國立臺灣博物館",
+      "source_identifier": "AT001490",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=MNMSMSMPM2",
+      "related_batch": "R124/R185",
+      "http": 200,
+      "bytes": 34380,
+      "sha256": "f2eecf8dea52c483b19a1603d4c1317bdda65927f7ff7939f950355750f2250c",
+      "summary": "直接HTML五項指定標記存在；館方欄位tauliutsul、描述tauliu、族群卑南族及備註阿美族。部落語別未知，異形不合併；警鈴非臀鈴。歷史混合圖像權利不解除。",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "license_status": "pending",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "category": "history",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "19970400022",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MEMIM7ME",
+      "related_batch": "R35/R124/R412/R428",
+      "http": 200,
+      "bytes": 22780,
+      "sha256": "7bd052e35173792f43e1311c3f8f934c352461f33de704afcca6384d9c06f90a",
+      "summary": "四項指定標記存在：館藏號、下建和、13公分、21公分。保留尺寸欄與描述差異，量測範圍待核。索引文字CC BY、圖像CC BY-NC，精確版本未核。未目視。",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "license_status": "pending",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "category": "clothing",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "19930200116",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MEM1MPM2",
+      "related_batch": "R24/R396/R450",
+      "http": 200,
+      "bytes": 23479,
+      "sha256": "c7a395ab46d9afa0550db700923b736721c97079690bd234d0bf0be6604ddba6",
+      "summary": "三項指定標記存在；原館藏索引族群阿美族，描述提及卑南族，不因關鍵詞命中納入卑南族服飾原件；保留排除案例。",
+      "visual_observed": false,
+      "excluded_from_puyuma_asset_candidates": true
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "license_status": "pending",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "video_id": "Lwv56bZwtX4",
+      "canonical_url": "https://www.youtube.com/watch?v=Lwv56bZwtX4",
+      "title": "普悠瑪部落少年祭（新聞短片）",
+      "channel_name": "udn video",
+      "channel_url": "https://www.youtube.com/@udn-video",
+      "published_on": "2026-12-21",
+      "related_batch": "R357/R464",
+      "metadata_http": 200,
+      "metadata_bytes": 1149,
+      "oembed_sha256": "425e19d4ee1073c9f82b600fe98c8d1308c2c39d0f284ad391827c7efbe2f362",
+      "historical_hash_match": true,
+      "summary": "既有影音，發布說明第三方授權署名並非授權本研究再利用。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "channel_id": null,
+      "duration_seconds": null,
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "timecodes": [],
+      "allowed_use": "public_source_index_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-29",
+      "license_status": "pending",
+      "dialect": null,
+      "tribes": [],
+      "text_license": null,
+      "media_license": null,
+      "video_id": "Q918WnAJt6U",
+      "canonical_url": "https://www.youtube.com/watch?v=Q918WnAJt6U",
+      "title": "南王婦女除草完工慶（新聞影音）",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_on": "2025-03-11",
+      "related_batch": "R382",
+      "metadata_http": 200,
+      "metadata_bytes": 1131,
+      "oembed_sha256": "4f3e8ae00590109d7a6a1a4797aa49aee3a7edb4c4175a1885af857f964e08aa",
+      "summary": "既有新聞影音，不計新實體；題名涉及南王，未聽辨。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "channel_id": null,
+      "duration_seconds": null,
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "timecodes": [],
+      "allowed_use": "public_source_index_only"
+    }
+  ],
+  "ritual_recheck": {
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "cultural_review_status": "待族人審核",
+    "source_checked_on": "2026-12-29",
+    "license_status": "pending",
+    "dialect": null,
+    "tribes": [],
+    "text_license": null,
+    "media_license": null,
+    "source_url": "https://www.beinan.gov.tw/臺東縣卑南鄉「115年度末原住民族部落歲時祭儀」/",
+    "published_on": "2026-12-21",
+    "updated_on": "2026-12-28 16:25:40",
+    "summary": "與R484等先前公告一致，未取得新完成證據；另核原民會2026-07-09公告及公所2026-07-29轉知，祭儀放假與實際舉行分流。未重新讀取附件圖版。",
+    "administrative_source": "https://law.cip.gov.tw/LawContent.aspx?id=GL000494&media=print"
+  },
+  "corrections": [
+    {
+      "summary": "R484通用版14/14並不能泛化至其他書目。R485實際發現高級XML解析後名稱僅CR/LF差異；比較層有限換行正規化，不改原始證據，不作全域去重或清權依據。"
+    }
+  ],
+  "open_questions": [
+    "西群2026詞表Excel/PDF尚未取得，本輪未新增詞形實證",
+    "教材附件個別授權",
+    "警鈴語別異形、尺寸欄量測範圍、個別媒體授權",
+    "E05隔離複驗與固定全庫身分清冊"
+  ],
+  "verification": {
+    "root_count": 278,
+    "source_count": 8,
+    "root_review_required": 278,
+    "root_not_cleared": 278,
+    "new_formal_entities": 0,
+    "new_cleared_assets": 0,
+    "source_search_scope": "limited exact search; no full inventory claim",
+    "publication_status": "review_required",
+    "ai_training_status": "not_cleared",
+    "data_checks": {
+      "passed": 8,
+      "total": 8
+    }
+  }
+}
