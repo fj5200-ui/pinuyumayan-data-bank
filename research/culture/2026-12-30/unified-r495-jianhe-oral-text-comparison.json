@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-30",
+  "batch_id": "R495",
+  "base_commit": "60267cb5df00da03f700253cc94bfda5e592e209",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "exam_text_comparison": [
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "institution": "原住民族語言研究發展基金會／族語認證",
+      "source_identifier": "exam_midhigh_41.pdf",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/ReleasedExam/midhigh/exam_midhigh_41.pdf",
+      "dialect": "建和",
+      "tribes": [],
+      "archive_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/ReleasedExam/high/exam_high_41.zip",
+      "archive_sha256": "b1fd1cebb47a635312a7e4560ef244dfe1dda0c1d9a5074c560feed9dc6cdf69",
+      "pdf_sha256": "7efeb79eeaef2a8b2aae3e59c3583a962aca3dbcd30c70bf43c80761c6e67254",
+      "oral_member_sha256": "cf20b79df6728693ca6bf8f0493974c2db7b239fb3ad41a384e1f1fdaac35f32",
+      "member": "高壓縮/5d-建和卑南語-口說-高A-上架版-V2.pdf",
+      "method": "Ghostscript txtwrite；UTF-8 decode replace；移除 Python 正規式 \\\\s+ 所有空白，SequenceMatcher(autojunk=False).ratio()，僅輸出統計及雜湊",
+      "normalized_char_counts": [
+        775,
+        775
+      ],
+      "normalized_text_sha256": [
+        "ca05019fc9601fa38503906f2e7516190f1743723de566eb9060cfb338b74349",
+        "35ed07d56619998206019037e4f1689f86d0d5898c07bd67baa1f65125b40cd2"
+      ],
+      "normalized_text_equal": false,
+      "sequence_ratio": 0.9987,
+      "headers_both_present": [
+        "建和",
+        "高級",
+        "口說",
+        "口語表達"
+      ],
+      "comparison_pdf_public_renderer_page": 1,
+      "comparison_pdf_public_renderer_visual_observed": true,
+      "archive_member_visual_observed": false,
+      "renderer_byte_link_verified": false,
+      "raw_text_persisted": false,
+      "raw_pdf_persisted": false,
+      "evidence_status": "direct_download_and_independent_text_extraction",
+      "summary": "兩份不同位元組的口說試卷文字層高度相似（非完全一致），支持內容近似的候選關係；未定位差異、未核圖版或修訂時間，不判斷同一試卷版本或錯置根因。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "id": "YT-3nOALFutc54",
+      "video_id": "3nOALFutc54",
+      "canonical_url": "https://www.youtube.com/watch?v=3nOALFutc54",
+      "title": "【從泥土裡長出來的故事】EP.05卑南族｜Kawayan刺竹篇｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_at": "2024-06-29",
+      "duration_seconds": null,
+      "playlist_url": null,
+      "discovery_keywords": [
+        "卑南族",
+        "Kawayan",
+        "刺竹",
+        "工藝"
+      ],
+      "institution_source_url": "https://news.ipcf.org.tw/program/special/129830",
+      "institution_page_recheck": "web open failed; Z1 pressure guard prevented request",
+      "tribes": [
+        "知本（卡大地布）"
+      ],
+      "tribe_evidence": "R101 historical source association, not new independent identification",
+      "dialect": null,
+      "category": "rituals",
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_bytes": 1107,
+      "oembed_sha256": "14c74c8f7ca280b29585335ef4bb5f30e3f13a77cf55ef796b12b2d0867418f7",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timecodes": [],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原視新聞網 TITV News",
+      "third_party_rights": "發布說明列第三方音樂；個別權利待核",
+      "community_permission": "pending",
+      "existing_reference": "R101",
+      "related_video_candidates": [
+        "BpPtQ7bJJeo"
+      ],
+      "summary": "兩個發布版本分存，題材及製作署名相近，未播放或比較影音內容。"
+    },
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "id": "YT-BpPtQ7bJJeo",
+      "video_id": "BpPtQ7bJJeo",
+      "canonical_url": "https://www.youtube.com/watch?v=BpPtQ7bJJeo",
+      "title": "746山海誌  卑南族 / Kawayan刺竹篇《從泥土裡長出來的故事》",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "channel_id": null,
+      "published_at": "2020-09-13",
+      "duration_seconds": null,
+      "playlist_url": null,
+      "discovery_keywords": [
+        "卑南族",
+        "Kawayan",
+        "刺竹",
+        "工藝"
+      ],
+      "institution_source_url": "https://news.ipcf.org.tw/program/special/129830",
+      "institution_page_recheck": "web open failed; Z1 pressure guard prevented request",
+      "tribes": [
+        "知本（卡大地布）"
+      ],
+      "dialect": null,
+      "category": "rituals",
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_bytes": 1068,
+      "oembed_sha256": "c40bb56e15271cacb858b92dd90d8bf6d454e8d479b281603bdc3ceba09379e7",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timecodes": [],
+      "license_raw": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "attribution": "原住民族文化事業基金會",
+      "third_party_rights": "發布說明列第三方音樂；個別權利待核",
+      "community_permission": "pending",
+      "existing_reference": "R100",
+      "related_video_candidates": [
+        "3nOALFutc54"
+      ],
+      "summary": "發布說明明列知本，僅核中繼資料，不視為文化核定。"
+    }
+  ],
+  "culture_rechecks": [
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "source_identifier": "11530048321",
+      "source_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032083/ch05/type3/gov46/num12/Eg.pdf",
+      "institution": "文化部／行政院公報",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和（公告表譯文）",
+      "category": "history",
+      "announcement_date": "2026-05-08",
+      "gazette_date": "2026-05-11",
+      "related_sources": [
+        "https://news.ipcf.org.tw/202638",
+        "https://www.moc.gov.tw/News_Content.aspx?n=105&s=266050"
+      ],
+      "existing_reference": "R111、R73",
+      "evidence_status": "web_pdf_text_read_screenshots_failed; award_search_index_only",
+      "summary": "公告日期與公報刊登日分存；2026-12-01工藝獎為另一事件。未重複新增工藝實體；公報圖版及文化部頒獎原頁此次未取得。"
+    }
+  ],
+  "corrections": [
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "source_identifier": "exam_midhigh_41.pdf",
+      "summary": "R494 位元組不相同仍成立；R495 文字層比對新增高度近似證據，不可將位元組不同直接推定為題目不同。"
+    }
+  ],
+  "open_questions": [
+    "正確建和中高級卷、官方勘誤與口說檔文字差異位置未核",
+    "西群2026詞表實檔未取得",
+    "兩支刺竹影片是否同內容、個別授權及文化同意未核",
+    "公報圖版未取得；原視節目及文化部頒獎原頁本輪未重取",
+    "E05無新送件，遷移NO-GO"
+  ],
+  "resource_evidence": {
+    "s3": {
+      "readable_files": 4,
+      "historical_linked_candidates": 49535,
+      "historical_rows_scanned": 49535,
+      "historical_scan_complete": true,
+      "historical_exceptions": 0,
+      "historical_production_writes": 0,
+      "io_some_avg10_start": 0,
+      "io_some_avg10_last": 0.01,
+      "worker_lock_held": true,
+      "audio_samples": 0
+    },
+    "z1": {
+      "io_some_avg10_initial": 4.68,
+      "recheck": 0.42,
+      "comparison_last": 0.05,
+      "oembed_last": 0,
+      "last": 1.63,
+      "source_fetch_blocked": true
+    }
+  },
+  "exchange": {
+    "issue11_comments": 0,
+    "issue18_comments_before": 106,
+    "verdict": "no new submission; historical migration NO-GO maintained",
+    "main_handoff": "not executed"
+  },
+  "tests": {
+    "no root records": true,
+    "R494 binary hashes": true,
+    "hash lengths": true,
+    "normalized hashes differ": true,
+    "lengths and ratio": true,
+    "no member visual claim": true,
+    "unique videos": true,
+    "metadata only": true,
+    "rights guard": true,
+    "no raw": true,
+    "json roundtrip": true
+  }
+}
