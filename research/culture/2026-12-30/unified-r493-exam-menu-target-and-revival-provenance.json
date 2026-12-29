@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-30",
+  "batch_id": "R493",
+  "base_commit": "26a1130b262d618a07fb36f69c747bf54ec729a2",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "exam_source_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "source_identifier": "exam_midhigh_41.pdf",
+      "institution": "原住民族語言研究發展基金會／族語認證",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/zhtw/example",
+      "menu_http": 200,
+      "menu_retrievals": [
+        {
+          "bytes": 286806,
+          "sha256": "82046ff8f323d6e51d2ae68628bc35d25f8417f9c5fab74eaf5725cf825c3833"
+        },
+        {
+          "bytes": 286836,
+          "sha256": "2ffbd8ea2d079efe73064ddf7494f96b4112f9784c33fcc9fea6b38ea5fd8f73"
+        }
+      ],
+      "html_base": "https://lokahsu.ilrdf.org.tw/web_lokahsu/",
+      "dialect": "建和",
+      "menu_links": [
+        {
+          "class": null,
+          "aria_label": "下載 建和卑南語 中高級 公開試卷檔案",
+          "href": "Files/ReleasedExam/midhigh/exam_midhigh_41.pdf"
+        },
+        {
+          "class": "answer-link",
+          "aria_label": "下載 建和卑南語 中高級 公開試卷檔案",
+          "href": "Files/ReleasedExam/midhigh/exam_midhigh_41.pdf"
+        }
+      ],
+      "all_four_dialects_two_levels_anchor_count": 16,
+      "unique_targets": 8,
+      "high_alternative_href": "Files/ReleasedExam/high/exam_high_41.zip",
+      "high_archive_read": false,
+      "resolved_pdf": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/ReleasedExam/midhigh/exam_midhigh_41.pdf",
+      "pdf_http": 200,
+      "pdf_magic_verified": true,
+      "bytes": 109010,
+      "sha256": "7efeb79eeaef2a8b2aae3e59c3583a962aca3dbcd30c70bf43c80761c6e67254",
+      "prior_r492_sha_match": true,
+      "visual_page_verified": true,
+      "observed_page_count": 1,
+      "menu_declared_level": "中高級",
+      "document_declared_level": "高級",
+      "document_sections": [
+        {
+          "kind": "朗讀",
+          "points": 25
+        },
+        {
+          "kind": "口語表達",
+          "points": 25
+        }
+      ],
+      "summary": "直接解析公開試卷入口兩個建和中高級錨點，均指向同一PDF。實際取得的檔案與R492雜湊一致；本輪網頁PDF首頁亦目視為高級口說。排除僅由研究端猜測網址造成的不一致；尚未證明根因或取得官方勘誤。高級ZIP僅核連結，不讀取內容。"
+    }
+  ],
+  "youtube_candidates": [],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "video_id": "6iQiKtBKx9g",
+      "canonical_url": "https://www.youtube.com/watch?v=6iQiKtBKx9g",
+      "title": "卑南族五部落復振歌謠 12周課程傳承文化｜每日熱點新聞｜原住民族電視台",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "published_at": "2026-02-16",
+      "duration_seconds": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠復振",
+        "傳習"
+      ],
+      "tribes": [
+        "南王",
+        "利嘉",
+        "建和",
+        "知本",
+        "下賓朗"
+      ],
+      "dialect": null,
+      "category": "songs",
+      "summary": "原視2026-02-17文章直接含該影片ID；330首為館藏來源範圍，非已取得或清權數。",
+      "existing_reference": "R78、R263、R388等",
+      "institution_source_url": "https://news.ipcf.org.tw/195746",
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_bytes": 1149,
+      "oembed_sha256": "6d110dc06d2be3b5a9107e14d18f3103fb0212ca8b9eff3abe9a954b777dd0d4",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timecodes": [],
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": "pending"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "video_id": "gaHbHezZTyc",
+      "canonical_url": "https://www.youtube.com/watch?v=gaHbHezZTyc",
+      "title": "建和部落歌謠班2026年祭展演（2026.01.02）：臺灣音樂館歌謠復振傳習計畫成果之再詮釋",
+      "channel_name": "Irina Chao",
+      "channel_url": "https://www.youtube.com/@irinachao88",
+      "channel_id": null,
+      "published_at": "2026-01-02",
+      "duration_seconds": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "卑南族",
+        "歌謠復振",
+        "傳習"
+      ],
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "category": "songs",
+      "summary": "發布者標明為傳習成果再詮釋，章節索引非實際聽辨；與原始館藏或其他場次不可自動等同。",
+      "existing_reference": "R234、research/songs/2026-12-05/104913-saraipan-takuvakuvan-kemay-batch03.json",
+      "institution_source_url": null,
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_bytes": 1154,
+      "oembed_sha256": "6a274b74b51769255246487077284ab18e3057837d35cae07e59668641c887e7",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timecodes": [],
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": "pending"
+    }
+  ],
+  "culture_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "source_identifier": "TITV:195746",
+      "source_url": "https://news.ipcf.org.tw/195746",
+      "institution": "原視新聞網",
+      "http": 200,
+      "bytes": 220831,
+      "sha256": "626901b67cf94b513f2ae3298d96885792d9f719281ca8fd10e9504066ea9659",
+      "embedded_video_id_verified": "6iQiKtBKx9g",
+      "article_date": "2026-02-17",
+      "event_date": "2025-10-26",
+      "tribes": [
+        "南王",
+        "利嘉",
+        "建和",
+        "知本",
+        "下賓朗"
+      ],
+      "dialect": null,
+      "summary": "報導含計畫參與者及主持人訪談，說明歷史錄音、部落再詮釋、填詞和記譜的不同層次。另核主辦方公開活動頁50136：2025-10-26多族群成果展。不能把活動錄影公告視為第三方再利用權。",
+      "related_sources": [
+        "https://event.culture.tw/mocweb/reg/XCT/Detail.init.ctr?actId=50136",
+        "https://news.ipcf.org.tw/173109",
+        "https://news.ipcf.org.tw/184259"
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "allowed_use": "public_source_index_only",
+      "source_identifier": "exam_midhigh_41.pdf",
+      "summary": "R492文件級別不一致現已由官方入口錨點、實際解析URL、相同PDF雜湊與本輪獨立圖版補強；中高級語別比較仍排除此件。"
+    }
+  ],
+  "open_questions": [
+    "官方正確建和中高級試卷與勘誤未取得",
+    "公開PDF圖版與SSH下載檔案的逐位元組連結未證明",
+    "西群2026單語Excel/PDF未取得",
+    "影音精確授權、嵌入與部落文化權利待查",
+    "E05正式遷移NO-GO，無新送審"
+  ],
+  "checks_scope": "隔離研究JSON結構斷言；非正式匯入器、PostgreSQL、權利或文化核定測試",
+  "root_counts": {
+    "records": 278,
+    "review_required": 278,
+    "not_cleared": 278
+  },
+  "dedup_scope": "固定根索引與指定歷史研究；非全庫掃描",
+  "tests": {
+    "root_count": true,
+    "root_guard": true,
+    "prior_pdf_sha": true,
+    "menu_two_same_target": true,
+    "menu_document_mismatch": true,
+    "resolved_target": true,
+    "hash_format": true,
+    "video_identity": true,
+    "unverified_media": true,
+    "rights_guard": true,
+    "no_new_entities": true,
+    "roundtrip": true
+  }
+}
