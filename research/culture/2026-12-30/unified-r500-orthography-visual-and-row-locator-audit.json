@@ -1,0 +1,472 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / PVC / CULTURE-YT",
+  "research_date": "2026-12-30",
+  "batch_id": "R500",
+  "base_commit": "e01c4c6659d05bd342a7e4bad80d717a843df2c7",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "ILRDF-GLOSSARY-2026-ORTHOGRAPHY-ROW-LOCATORS",
+      "category": "language",
+      "title": "四語別2026詞表字元及南王lr列定位",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "source_identifier": "2026:38-41:row-locator-aggregate",
+      "record_type": "aggregate_source_recheck",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026",
+      "evidence_status": "direct_xlsx_inline_string_aggregate",
+      "summary": "四語別同序號比較；不保存詞表原文。建和大小寫敏感與casefold計數相差1列，R499的157是casefold口徑。南王12列仍須個別語義、借詞、歷史拼寫及族人核定，不能自動改字。",
+      "stats": [
+        {
+          "id": 38,
+          "dialect": "南王",
+          "rows": 1094,
+          "unique_ids": 1094,
+          "duplicate_ids": 0,
+          "lr_case_sensitive": 12,
+          "lr_casefold": 12,
+          "ll_casefold": 147,
+          "apostrophe_rows": 2,
+          "apostrophe_occurrences": {
+            "U+2019": 0,
+            "U+02BC": 3,
+            "U+0027": 0
+          },
+          "xlsx_sha256": "099d60de63aa4d09086d12a01f6019f8c6b8266699d08f3be468181e5965f96c"
+        },
+        {
+          "id": 39,
+          "dialect": "知本",
+          "rows": 1094,
+          "unique_ids": 1094,
+          "duplicate_ids": 0,
+          "lr_case_sensitive": 168,
+          "lr_casefold": 168,
+          "ll_casefold": 0,
+          "apostrophe_rows": 277,
+          "apostrophe_occurrences": {
+            "U+2019": 48,
+            "U+02BC": 256,
+            "U+0027": 4
+          },
+          "xlsx_sha256": "a6aaa602426756920d82c6cb3a2e66ba96549d5bba3208e2de60ccfabeb11f78"
+        },
+        {
+          "id": 40,
+          "dialect": "西群",
+          "rows": 1094,
+          "unique_ids": 1094,
+          "duplicate_ids": 0,
+          "lr_case_sensitive": 165,
+          "lr_casefold": 165,
+          "ll_casefold": 0,
+          "apostrophe_rows": 294,
+          "apostrophe_occurrences": {
+            "U+2019": 13,
+            "U+02BC": 330,
+            "U+0027": 1
+          },
+          "xlsx_sha256": "150b14d630135834f34c130ba10b1e5b66562aa8f63de124d11f6952d1bb5afa"
+        },
+        {
+          "id": 41,
+          "dialect": "建和",
+          "rows": 1094,
+          "unique_ids": 1094,
+          "duplicate_ids": 0,
+          "lr_case_sensitive": 156,
+          "lr_casefold": 157,
+          "ll_casefold": 0,
+          "apostrophe_rows": 272,
+          "apostrophe_occurrences": {
+            "U+2019": 79,
+            "U+02BC": 220,
+            "U+0027": 1
+          },
+          "xlsx_sha256": "1901e01adcdb0d029ab9f52182d06555962e6e8285b9186b40ad7a5913244780"
+        }
+      ],
+      "southern_lr_candidate_locators": [
+        {
+          "item": 107,
+          "row": 115,
+          "category": "05-02",
+          "level": "初級",
+          "ll_also": false,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [],
+          "exact_same_form_other_dialects": []
+        },
+        {
+          "item": 108,
+          "row": 116,
+          "category": "05-03",
+          "level": "初級",
+          "ll_also": false,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [],
+          "exact_same_form_other_dialects": []
+        },
+        {
+          "item": 465,
+          "row": 481,
+          "category": "13-12",
+          "level": "中級",
+          "ll_also": true,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [
+            "知本",
+            "建和"
+          ],
+          "exact_same_form_other_dialects": []
+        },
+        {
+          "item": 484,
+          "row": 500,
+          "category": "13-31",
+          "level": "初級",
+          "ll_also": false,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [
+            "知本"
+          ],
+          "exact_same_form_other_dialects": []
+        },
+        {
+          "item": 486,
+          "row": 503,
+          "category": "14-02",
+          "level": "中級",
+          "ll_also": false,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [
+            "知本"
+          ],
+          "exact_same_form_other_dialects": []
+        },
+        {
+          "item": 494,
+          "row": 511,
+          "category": "14-10",
+          "level": "中級",
+          "ll_also": false,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [
+            "知本",
+            "西群",
+            "建和"
+          ],
+          "exact_same_form_other_dialects": [
+            "知本",
+            "西群",
+            "建和"
+          ]
+        },
+        {
+          "item": 538,
+          "row": 559,
+          "category": "18-04",
+          "level": "高級",
+          "ll_also": false,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [
+            "知本",
+            "西群",
+            "建和"
+          ],
+          "exact_same_form_other_dialects": [
+            "西群",
+            "建和"
+          ]
+        },
+        {
+          "item": 547,
+          "row": 568,
+          "category": "18-13",
+          "level": "中級",
+          "ll_also": false,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [
+            "知本",
+            "西群",
+            "建和"
+          ],
+          "exact_same_form_other_dialects": []
+        },
+        {
+          "item": 556,
+          "row": 577,
+          "category": "18-22",
+          "level": "中高級",
+          "ll_also": false,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [
+            "知本",
+            "西群",
+            "建和"
+          ],
+          "exact_same_form_other_dialects": []
+        },
+        {
+          "item": 721,
+          "row": 750,
+          "category": "26-41",
+          "level": "中高級",
+          "ll_also": false,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [
+            "知本",
+            "西群"
+          ],
+          "exact_same_form_other_dialects": []
+        },
+        {
+          "item": 911,
+          "row": 945,
+          "category": "31-05",
+          "level": "高級",
+          "ll_also": false,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [
+            "知本"
+          ],
+          "exact_same_form_other_dialects": []
+        },
+        {
+          "item": 1063,
+          "row": 1102,
+          "category": "36-06",
+          "level": "高級",
+          "ll_also": false,
+          "lr_occurrences": 1,
+          "other_dialects_lr": [
+            "知本",
+            "西群",
+            "建和"
+          ],
+          "exact_same_form_other_dialects": []
+        }
+      ],
+      "all_four_id_sets_equal": true,
+      "chinese_labels_same_for_12_hits": 12,
+      "jianhe_casefold_only_item": 121,
+      "apostrophe_rows_total": 845,
+      "apostrophe_occurrences_total": 955,
+      "all_eight_zip_and_xlsx_hashes_match_R499": true,
+      "wordlist_pdf_visual_observed": false,
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "CIP-11300502531-ORTHOGRAPHY",
+      "category": "language",
+      "title": "2024核定書寫系統第46、47頁圖版複驗",
+      "institution": "原住民族委員會",
+      "source_identifier": "11300502531",
+      "source_url": "https://www.cip.gov.tw/zh-tw/news/data-list/964B9BFAAA44B32A/B2B42DBDE795CEE4F1902311059684DE-info.html",
+      "record_type": "official_standard_visual_recheck",
+      "tribes": [],
+      "dialect": null,
+      "period": "2024-10-21",
+      "pdf_url": "https://www.cip.gov.tw/data/news/202411/T-36649214.pdf?c=FCD4341A7CC43A673D5F8E6F28231EEA&fn=4272D0A982036A8580F1CB476E8B340158D32385194F404DA0633E15BBB2D4146441B8F98F8C97625743A260AA9125EE7DB933EDEBE7F7C928A93C9AD52C9BE5&s=AD0EEFC02FFAB9F9",
+      "pdf_sha256": "79885ab64a5bd1d34307bfe4fc5bd5dba79d7536901af258236e7eef17248e85",
+      "pdf_bytes": 2009989,
+      "pdf_pages": [
+        46,
+        47
+      ],
+      "pdf_visual_observed": true,
+      "summary": "以Z1既有Ghostscript渲染並直接目視兩頁，確認南王ll、知本西群建和lr，四語別各18輔音字母及4元音字母（按表小計）；注意事項保留借詞及擬聲詞例外。公開網頁文字擷取的IPA字形不應優先於原始圖版。三年緩衝依2024-10-21公告。未查得強制Unicode碼位。",
+      "evidence_status": "direct_public_pdf_render_and_visual_observation"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": "首張CC BY-NC、第二張未核；版本未知",
+      "source_checked_on": "2026-12-30",
+      "id": "NMP-20010200033",
+      "category": "clothing",
+      "title": "花環",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMzM%3D&SYSUID=16",
+      "source_identifier": "20010200033",
+      "record_type": "catalogue_recheck",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "summary": "保留原根索引兩張圖的分開權利，未取得精確版本，不以HTML標章出現次數算資產。",
+      "html_sha256": "29f30552122459391781a7f23760a9ea8b1badab3beba3c99a80c0bb9e3b1eda",
+      "html_bytes": 33936,
+      "evidence_status": "direct_html_and_catalogue_search",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": "CC BY標示，版本待核",
+      "media_license": "CC BY-NC標示，版本待核",
+      "source_checked_on": "2026-12-30",
+      "id": "NMP-20010200035",
+      "category": "clothing",
+      "title": "花環",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MSMIMLMW",
+      "source_identifier": "20010200035",
+      "record_type": "catalogue_recheck",
+      "tribes": [],
+      "dialect": null,
+      "period": null,
+      "summary": "人工花材與繫帶為館載構造，不代表所有部落或年代；既有R471，不新增實體。",
+      "html_sha256": "357c2334e85a4c503c78c254e1bb0713befa1e9e2538e92c2a65b1b0dab70de0",
+      "html_bytes": 23455,
+      "evidence_status": "direct_html_and_catalogue_search",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "YT-jvxS-t394BU",
+      "category": "history",
+      "title": "美麗花環－卑南族傳統文化智慧講座",
+      "institution": "國立清華大學原住民族科學發展中心",
+      "source_url": "https://www.youtube.com/watch?v=jvxS-t394BU",
+      "canonical_url": "https://www.youtube.com/watch?v=jvxS-t394BU",
+      "source_identifier": "jvxS-t394BU",
+      "video_id": "jvxS-t394BU",
+      "record_type": "youtube_metadata_recheck",
+      "tribes": [],
+      "dialect": null,
+      "period": "2024-08-20",
+      "summary": "講座題名與發布描述題材不完全一致，不能推定實際內容比例。",
+      "oembed_bytes": 1327,
+      "oembed_sha256": "d1170f9ddc67613c41505e941c238bc6742234fd8fab9922db0a29397229c8c2",
+      "prior": "R62",
+      "evidence_status": "direct_oembed_and_publisher_description",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": "待查",
+      "channel_id": null,
+      "duration_seconds": null,
+      "timecodes": [],
+      "license_version": null,
+      "license_original": null,
+      "allowed_use_scope": "公開來源索引，其他待查"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "YT-wOQSdqNkeUo",
+      "category": "history",
+      "title": "卑南編織工藝家繩結作品展",
+      "institution": "原住民族文化事業基金會",
+      "source_url": "https://www.youtube.com/watch?v=wOQSdqNkeUo",
+      "canonical_url": "https://www.youtube.com/watch?v=wOQSdqNkeUo",
+      "source_identifier": "wOQSdqNkeUo",
+      "video_id": "wOQSdqNkeUo",
+      "record_type": "youtube_metadata_recheck",
+      "tribes": [],
+      "dialect": null,
+      "period": "2017-09-01",
+      "summary": "當代繩結創作與傳統工藝區分；發布題名標Paiwan，未實聽，不推定卑南語。",
+      "oembed_bytes": 1124,
+      "oembed_sha256": "c7ad065f13e175be6b3298b452f39ce0b5251a376320b9f999749919c9661c68",
+      "prior": "R243",
+      "evidence_status": "direct_oembed_and_publisher_description",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": "待查",
+      "channel_id": null,
+      "duration_seconds": null,
+      "timecodes": [],
+      "license_version": null,
+      "license_original": null,
+      "allowed_use_scope": "公開來源索引，其他待查"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "R499-LR-CASE-SCOPE",
+      "summary": "建和lr大小寫敏感156、casefold157，差異為序號121。R499未明確區分口徑；原始檔案不變。南王12列仍非錯字計數。"
+    }
+  ],
+  "open_questions": [
+    "12列詞義、歷史版本及借詞/詞素須查證，僅提供序號，不公開完整詞表。",
+    "兩個館藏未目視實物或逐圖精確授權；開放博物館原頁403。",
+    "兩支既有影音授權、嵌入及實際播放未核；主辦方清單未找到指定影音ID。",
+    "E05仍無新送審、遷移NO-GO。"
+  ],
+  "source_refs": [
+    "https://glossary.ilrdf.org.tw/resources",
+    "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030196/ch02/type1/gov13/num1/Eg.htm",
+    "https://wiki.creativecommons.org/wiki/CC_markers",
+    "https://creativecommons.org/policies/",
+    "https://support.google.com/youtube/answer/2797468"
+  ],
+  "new_root_records": 0,
+  "checks": {
+    "passed": 17,
+    "total": 17,
+    "scope": "JS assertions on recorded data; not database integration",
+    "assertions": {
+      "four_dialects": true,
+      "rows": true,
+      "unique": true,
+      "apostrophe_rows": true,
+      "apostrophe_occurrences": true,
+      "casefold": true,
+      "locators": true,
+      "lr_total": true,
+      "both": true,
+      "comparison": true,
+      "exact": true,
+      "hash_format": true,
+      "visual": true,
+      "rights": true,
+      "video": true,
+      "root": true,
+      "roundtrip": true
+    }
+  }
+}
