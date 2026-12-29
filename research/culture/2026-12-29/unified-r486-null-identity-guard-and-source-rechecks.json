@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2026-12-29",
+  "batch_id": "R486",
+  "base_commit": "3c904452aed3a935bf96d9c2eb1f5acef6cd7e67",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "source_rechecks": [
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": "CC BY-NC（版本未核）",
+      "category": "clothing",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "20040100114",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4M1M7MW",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "單顆銅鈴，館方明列卑南族及南王採集地；不是完整臀鈴或已核定語別。與R440 HTML同長度但不同SHA；無舊完整回應逐字對照，不推定藏品或權利已變。",
+      "http": 200,
+      "bytes": 22953,
+      "sha256": "dc7b3f48db472512eb10bc7b5d4037eb0c918b2710f739d4ec1c18d2410acda2",
+      "prior_sha256": "0a65638ec4ec45c474e796cba3978db7041675c14bc04258c22860332de86d4a",
+      "evidence_status": "direct_html_markers_and_museum_index; no visual observation"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "category": "clothing",
+      "institution": "國立臺灣史前文化博物館",
+      "source_identifier": "20010200002",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MAMSMLMW",
+      "tribes": [],
+      "dialect": null,
+      "summary": "館載賽夏族；同名臀鈴的跨族排除反例，非卑南族素材。R440既有；本輪原頁識別碼、族群及器名標記成功。",
+      "http": 200,
+      "bytes": 23962,
+      "sha256": "3ef5f1955149320185f0a76c7009786071ce1b00ea4c98e79bc42ed3cca6b1d5",
+      "evidence_status": "direct_html_and_museum_text; exclusion only"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "category": "language",
+      "institution": "國立臺東大學原住民族學生資源中心",
+      "source_identifier": "NTTU:128336",
+      "source_url": "https://isrc.nttu.edu.tw/p/404-1067-128336.php",
+      "tribes": [],
+      "dialect": "西群",
+      "summary": "R475既有問候教材；三項語別與詞形標記成功，HTML SHA與R475一致；未聽辨，非2026詞表實檔。",
+      "http": 200,
+      "bytes": 60774,
+      "sha256": "2e367640e048134328e4b850d0bbb8c67a05f42fdd2834aa5f3722b4e2e570b1",
+      "evidence_status": "direct_html_recheck"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "category": "language",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "dialect": null,
+      "tribes": [],
+      "summary": "公開呈現單語ZIP選項；Z1原始HTML沒有Excel/PDF字串，與動態呈現證據分離。2026西群實檔未取得；2022西群PDF第27頁截圖失敗；南王指南第87 PDF頁（印刷85頁）直接目視重核。",
+      "http": 200,
+      "bytes": 22687,
+      "sha256": "37c4eb15615509f753f1d4e1a6a98be28e2dc9075e9653c29849818bf08247a2",
+      "evidence_status": "rendered_page_text_and_raw_html; western archive not obtained"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "category": "rituals",
+      "institution": "臺東縣政府／中央社訊息平台",
+      "source_identifier": "454053",
+      "source_url": "https://www.cna.com.tw/postwrite/chi/454053",
+      "tribes": [],
+      "dialect": null,
+      "summary": "R400/R416既有縣府公開安全宣導。發稿2026-12-24 18:28:04；12月25日報導為同一宣導來源鏈候選，不作逐部落祭儀完成或新事件證據。",
+      "evidence_status": "publisher notice and index read"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "category": "rituals",
+      "institution": "臺東縣政府（轉載所列來源）",
+      "source_identifier": "151302",
+      "source_url": "https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=151302",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "R401/R444/R445既有；本輪官方原頁仍逾時，R390所引12月24日新聞的前一晚為12月23日報導候選，12月26日影片描述的25日不核定為另一事件日期。",
+      "evidence_status": "direct_timeout; secondary publication chain only"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "F669jXCiu9A",
+      "canonical_url": "https://www.youtube.com/watch?v=F669jXCiu9A",
+      "channel_name": "亞洲全球新聞",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E4%BA%9E%E6%B4%B2%E5%85%A8%E7%90%83%E6%96%B0%E8%81%9E-c1m",
+      "published_on": "2026-12-26",
+      "duration": null,
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "category": "ritual_news",
+      "source_institution_url": "https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=151302",
+      "summary": "R444/R445既有影音；同一事件／報導來源鏈候選，不證明影音本體相同。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": null,
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "allowed_use": "public source index only; no reuse",
+      "oembed_http": 200,
+      "bytes": 1189,
+      "oembed_sha256": "605b546622bdf938f9c0b1e5a8661fc2b8dfa3debdcbb3bbc98bbd96031ec985",
+      "prior_sha256_match": true
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "video_id": "vz5ep7zTwJ0",
+      "canonical_url": "https://www.youtube.com/watch?v=vz5ep7zTwJ0",
+      "channel_name": "亞洲全球新聞",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@%E4%BA%9E%E6%B4%B2%E5%85%A8%E7%90%83%E6%96%B0%E8%81%9E-c1m",
+      "published_on": "2026-12-26",
+      "duration": null,
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "category": "ritual_news",
+      "source_institution_url": "https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=151302",
+      "summary": "R444/R445既有影音；同一事件／報導來源鏈候選，不證明影音本體相同。",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": null,
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "licensor": null,
+      "allowed_use": "public source index only; no reuse",
+      "oembed_http": 200,
+      "bytes": 1225,
+      "oembed_sha256": "cd877a1851ee756aff2637808cbfb4c23c96976156d23921af585f05d1393ad9",
+      "prior_sha256_match": true
+    }
+  ],
+  "identity_audit": {
+    "scope": "root records.json only, fixed blob; no full research inventory scan",
+    "records": 278,
+    "unique_record_ids": 278,
+    "source_identifier_non_null": 274,
+    "unique_non_null_identifiers": 274,
+    "null_source_identifier_rows": 4,
+    "distinct_record_ids_with_null_source_identifier": 4,
+    "naive_null_to_empty_bucket": 4,
+    "unsupported_pair_candidates": 6,
+    "unknown_not_equivalent": true,
+    "field_types": {
+      "source_identifier": {
+        "null": 4,
+        "string": 274
+      },
+      "year": {
+        "null": 105,
+        "string": 173
+      },
+      "indigenous_term": {
+        "null": 136,
+        "string": 142
+      },
+      "text_license": {
+        "null": 203,
+        "string": 75
+      },
+      "media_license": {
+        "null": 175,
+        "string": 103
+      },
+      "tribes": {
+        "empty_array": 82,
+        "nonempty_array": 196
+      },
+      "notes": {
+        "null": 9,
+        "string": 269
+      }
+    },
+    "interpretation": "4 choose 2 = 6 unsupported pair candidates, not six proven false matches or six different cultural entities. Null, missing, empty string, empty array are different states; no identity inferred from unknown. Preserve original values, limit newline normalization to explicit comparison scope.",
+    "tests": {
+      "scope": "in-memory JS synthetic comparator, not production code",
+      "cases": [
+        "CRLF/LF",
+        "null vs empty",
+        "null vs null",
+        "missing vs null",
+        "number vs string",
+        "array vs string",
+        "empty vs empty",
+        "leading zero",
+        "trailing space",
+        "apostrophe",
+        "newline preservation",
+        "dialect difference"
+      ],
+      "pass": 12,
+      "total": 12
+    }
+  },
+  "corrections": [],
+  "open_questions": [
+    "E05新送審及正式遷移仍待證據",
+    "西群2026單語Excel/PDF實檔及圖版",
+    "館藏圖片授權版本及原始HTML差異原因",
+    "151302原頁與事件日期",
+    "影音實際內容、個別權利與文化限制",
+    "全庫清冊未完成"
+  ],
+  "validation": {
+    "pass": 8,
+    "total": 8
+  }
+}
