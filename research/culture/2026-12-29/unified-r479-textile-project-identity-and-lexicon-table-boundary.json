@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-29",
+  "batch_id": "R479",
+  "base_commit": "13d6a9845ba2353cac870a8b79d80050990843a9",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "project_candidates": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "permitted_use": "minimum_source_index_only",
+      "source_identifier": null,
+      "title": "2026年全國古蹟日文化資產行動博覽會補助計畫－織布之道",
+      "institution": "文化部文化資產局／臺東縣政府",
+      "source_url": "https://nchdb.boch.gov.tw/beta/aboriginal/report",
+      "related_source_urls": [
+        "https://nchdb.boch.gov.tw/city/TAITUNG/resource/report/",
+        "https://nchdb.boch.gov.tw/city/TAITUNG/assets/overview/traditionalCraft/20250912000001/",
+        "https://ppg.ly.gov.tw/ppg/download/agenda1/02/agendaAnnex/11/06/06/110606841.pdf#page=119"
+      ],
+      "record_type": "project_index_candidate",
+      "category": "history",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026-03-20/2026-11-25",
+      "catalog_created_on": "2026-11-04",
+      "subsidy_report": {
+        "as_of": "2026-Q2",
+        "row": 1658,
+        "printed_page": 119,
+        "approved_on": "2026-04-20",
+        "amount_twd": 100000,
+        "recipient": "臺東縣政府",
+        "evidence_status": "pdf_index_text_read_screenshot_failed"
+      },
+      "related_registrations": [
+        "20240229000001",
+        "20250912000001"
+      ],
+      "summary": "中央及地方計畫索引顯示同一計畫關聯兩件地方／中央文化資產登錄；補助清冊題名及受補助機關相符。列同一計畫候選，不重複計數，未取得成果報告、核銷或驗收證明。",
+      "evidence_status": "official_index_text_and_public_subsidy_table_text; report_pages_direct_access_failed",
+      "identity_status": "candidate_not_promoted; exact-title GitHub search returned zero, full inventory not scanned",
+      "completion_status": "unknown"
+    }
+  ],
+  "language_candidates": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "permitted_use": "minimum_source_index_only",
+      "dialect": "南王",
+      "version": "2026",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-38%E5%8D%97%E7%8E%8B%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=39",
+      "entry": "18-14",
+      "term_candidate": "meleutr",
+      "gloss": "刺繡",
+      "printed_page": 39,
+      "anchor_artifact": "18-10 repeated in extraction",
+      "tribes": [],
+      "evidence_status": "pdf_text_extraction_only_screenshot_failed",
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "permitted_use": "minimum_source_index_only",
+      "dialect": "知本",
+      "version": "2026",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E%281%29.pdf#page=39",
+      "entry": "18-14",
+      "term_candidate": "emalang",
+      "gloss": "刺繡",
+      "printed_page": 39,
+      "anchor_artifact": "18-11 repeated; alternate extraction of filename without (1) repeats 18-13",
+      "alternate_source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-39%E7%9F%A5%E6%9C%AC%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=39",
+      "tribes": [],
+      "evidence_status": "pdf_text_extraction_only_screenshot_failed",
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "permitted_use": "minimum_source_index_only",
+      "dialect": "建和",
+      "version": "2026",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/2026%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-41%E5%BB%BA%E5%92%8C%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=38",
+      "entry": "18-14",
+      "term_candidate": "le’uc",
+      "gloss": "刺繡",
+      "printed_page": 38,
+      "anchor_artifact": "18-01 repeated",
+      "tribes": [],
+      "evidence_status": "pdf_text_extraction_only_screenshot_failed",
+      "audio_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "permitted_use": "minimum_source_index_only",
+      "dialect": "西群",
+      "version": "2022-04-01",
+      "source_url": "https://www.ilrdf.org.tw/archive/file/%E8%A9%9E%E8%A1%A82022/2022%E5%AD%B8%E7%BF%92%E8%A9%9E%E8%A1%A8-40%E8%A5%BF%E7%BE%A4%E5%8D%91%E5%8D%97%E8%AA%9E.pdf#page=27",
+      "entry": "18-14",
+      "term_candidate": "le’utr",
+      "gloss": "織繡",
+      "printed_page": 27,
+      "anchor_artifact": "18-11 repeated",
+      "tribes": [],
+      "evidence_status": "pdf_text_extraction_only_screenshot_failed",
+      "audio_observed": false
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "permitted_use": "minimum_source_index_only",
+      "video_id": "LhDBdx76SV0",
+      "title": "臺東縣文化資產－卑南族傳統織布技藝",
+      "channel_name": "東縣文化處文資科",
+      "published_at": "2025-12-17",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "metadata_access": "oembed_http_200",
+      "metadata_bytes": 1321,
+      "metadata_sha256": "1b6e6fce7e5129febc3c3bc887dfd05550883e1550e41cfe3c4c9f62063304c3",
+      "root_id": "H-TTCULT-LOOM-LhDBdx76SV0",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "duration": null,
+      "channel_id": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "tribes": [],
+      "dialect": null,
+      "timestamps": [],
+      "historical_match": "R429 and R460",
+      "rights_holder": null,
+      "third_party_rights": "unverified"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "source_checked_on": "2026-12-29",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "permitted_use": "minimum_source_index_only",
+      "video_id": "kEYCIZqPke0",
+      "title": "原視孫菊花織布工藝短影音",
+      "channel_name": "原住民族文化事業基金會",
+      "published_at": "2026-01-08",
+      "canonical_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "metadata_access": "oembed_http_200",
+      "metadata_bytes": 1320,
+      "metadata_sha256": "f39764bccbbad9d2128e7fe2b0e55f912eb54acfb4cbab3ba8a0c75e20c795a2",
+      "root_id": null,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "duration": null,
+      "channel_id": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "tribes": [],
+      "dialect": null,
+      "timestamps": [],
+      "historical_match": "R429 and R460",
+      "rights_holder": null,
+      "third_party_rights": "unverified"
+    }
+  ],
+  "corrections": [
+    {
+      "scope": "table_extraction",
+      "summary": "跨列重複首欄為擷取疑似錯位，不可將前列詞形與18-14拼成複合詞。知本兩PDF網址變體的18-14詞形相同但重複前置欄不同；尚未驗證原PDF位元是否相同。人工複核前不可自動匯入。"
+    }
+  ],
+  "open_questions": [
+    "計畫正式ID、成果報告及權利待查；補助金額不等於實支或驗收。",
+    "西群2026版尚未取得，四語別不可宣稱同版對照。",
+    "PDF截圖失敗；Z1未找到pdftotext，未進行獨立PDF抽取。",
+    "E05無新送審，正式遷移NO-GO。",
+    "全量語義去重未執行。"
+  ],
+  "root_update": false,
+  "validation": [
+    {
+      "name": "json_roundtrip",
+      "pass": true
+    },
+    {
+      "name": "no_root_promotion",
+      "pass": true
+    },
+    {
+      "name": "project_one_two_registrations",
+      "pass": true
+    },
+    {
+      "name": "dialect_separation",
+      "pass": true
+    },
+    {
+      "name": "version_boundary",
+      "pass": true
+    },
+    {
+      "name": "video_identity",
+      "pass": true
+    },
+    {
+      "name": "rights_guard",
+      "pass": true
+    },
+    {
+      "name": "observation_guard",
+      "pass": true
+    }
+  ]
+}
