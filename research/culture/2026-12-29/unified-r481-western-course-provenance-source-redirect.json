@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-29",
+  "batch_id": "R481",
+  "base_commit": "fa373f5c543f8e060e7c009ab6ae3dffcd6c53b9",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "research_candidates": [
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "culture_review": "待族人審核",
+      "permitted_use": "minimum_source_index_only",
+      "id": "CANDIDATE-HRD-10044756",
+      "category": "language",
+      "title": "族語基礎學習與認證輔導中級2-西群卑南語",
+      "institution": "行政院人事行政總處；原住民族委員會（教材提供）",
+      "source_url": "https://elearn.hrd.gov.tw/info/10044756",
+      "source_identifier": "10044756 / PAPC115100197",
+      "record_type": "course_reference_candidate",
+      "tribes": [],
+      "dialect": "西群卑南語（課程標示）",
+      "period": "2020",
+      "delivery_period": [
+        "2026-01-01",
+        "2026-12-31"
+      ],
+      "duration_minutes": 50,
+      "summary": "官方課程來源標示為2020年製作，2026年開課；不能以開課年度當作教材修訂年度。公開課程索引可供研究，未觀看課程或確認個別再利用權。",
+      "evidence_status": "public_index_and_direct_html_marker_verification",
+      "direct_http": 200,
+      "html_bytes": 136493,
+      "html_sha256": "093e47eb6acaeac09ad115de7c891a2c8bea7982142fb4212509d3790735ca7a",
+      "dedup_status": "exact_search_10044756_zero_hits_not_full_inventory",
+      "audio_observed": false,
+      "visual_observed": false
+    }
+  ],
+  "language_rechecks": [
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "culture_review": "待族人審核",
+      "permitted_use": "minimum_source_index_only",
+      "category": "language",
+      "source_url": "https://web.klokah.tw/news/?nid=284",
+      "source_identifier": "Klokah news 284",
+      "dialect": null,
+      "tribes": [],
+      "summary": "搜尋索引記載族語E樂園2026-05-22恢復學習詞表查詢；與原語會2026-05-20維運公告分屬不同服務。直接請求轉址至新版路徑，HTTP200但未命中公告標題及日期，不視為已讀原公告。",
+      "evidence_status": "official_search_index; direct_redirect_body_no_target_markers",
+      "redirect_url": "https://klokah.iformosa.com.tw/news/284",
+      "direct_http": 200,
+      "html_bytes": 306861,
+      "html_sha256": "a0930fe34b004252ea77ddc5f01c7d1e772c9fa1c7bba8828435afbce2b61ffd"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "culture_review": "待族人審核",
+      "permitted_use": "minimum_source_index_only",
+      "category": "language",
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "source_identifier": "2026 official resource page",
+      "dialect": null,
+      "tribes": [],
+      "summary": "單語下載入口已讀，語別選擇為動態載入；另官方basic詞表頁直接請求逾時，未取得西群2026實檔。不下載42語整包，不推測網址或詞形。",
+      "evidence_status": "resource_page_read; single_language_file_unretrieved",
+      "file_obtained": false
+    }
+  ],
+  "craft_rechecks": [
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "culture_review": "待族人審核",
+      "permitted_use": "minimum_source_index_only",
+      "category": "clothing",
+      "source_identifier": "19930300021",
+      "related_id": "C-NMP-19930300021",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=MRMSMLMD",
+      "institution": "國立臺灣史前文化博物館",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "館方描述織片分開製作後接合，接縫圖案不必連續；此次原頁文字可讀但授權欄無可讀文字，根索引既有描述CC BY、圖CC BY-NC保留為歷史主張，不視為本輪清權。",
+      "evidence_status": "catalog_text_read; image_not_observed; license_label_not_readable_in_direct_snapshot",
+      "visual_observed": false,
+      "historical_text_license": "CC BY",
+      "historical_media_license": "CC BY-NC"
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "culture_review": "待族人審核",
+      "permitted_use": "minimum_source_index_only",
+      "category": "clothing",
+      "source_identifier": "M104700",
+      "related_id": "C-SY-M104700",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=889",
+      "institution": "順益台灣原住民博物館",
+      "tribes": [],
+      "dialect": null,
+      "summary": "館方索引將未完成織片記為1980年製作、1995年收藏，成衣用途屬館方推論。與已完成接縫披肩分離，不由形狀直接推出身分。直接原頁未取得。",
+      "evidence_status": "catalog_search_index_only",
+      "visual_observed": false
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "culture_review": "待族人審核",
+      "permitted_use": "minimum_source_index_only",
+      "video_id": "99mrttYyv6Y",
+      "canonical_url": "https://www.youtube.com/watch?v=99mrttYyv6Y",
+      "title": "卑南族 孫菊花女士 卑南織布",
+      "channel_name": "daga868",
+      "channel_url": "https://www.youtube.com/@daga868",
+      "channel_id": null,
+      "published_at": "2009-02-19",
+      "metadata_bytes": 873,
+      "metadata_sha256": "7c0df60ab1b00b9fbcafd26517d1faac60278198d931eded5b73962dfd71a88a",
+      "existing_batch": "R402",
+      "summary": "織布影音發布日期不等於拍攝日期，僅補中繼資料。",
+      "dialect": null,
+      "tribes": [],
+      "duration_seconds": null,
+      "playlist_id": null,
+      "discovery_keywords": [
+        "卑南族",
+        "織布",
+        "歌謠"
+      ],
+      "metadata_access": "oembed_http_200",
+      "historical_metadata_match": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "pending",
+      "timestamps": []
+    },
+    {
+      "source_checked_on": "2026-12-29",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "culture_review": "待族人審核",
+      "permitted_use": "minimum_source_index_only",
+      "video_id": "PTcgTJF97Og",
+      "canonical_url": "https://www.youtube.com/watch?v=PTcgTJF97Og",
+      "title": "紀曉君 Samingad【野火】Official Music Video",
+      "channel_name": "滾石唱片 ROCK RECORDS",
+      "channel_url": "https://www.youtube.com/@RockRecordsTaipei",
+      "channel_id": null,
+      "published_at": "2012-06-10",
+      "metadata_bytes": 905,
+      "metadata_sha256": "cce5f845d740bce844078f023b3eca2ff0564373043d67b836c609d2d90ce4cf",
+      "existing_batch": "R403",
+      "summary": "唱片公司描述指向南王傳統歌謠，現代MV及錄音權分離；未聽辨，不收歌詞。",
+      "dialect": null,
+      "tribes": [],
+      "duration_seconds": null,
+      "playlist_id": null,
+      "discovery_keywords": [
+        "卑南族",
+        "織布",
+        "歌謠"
+      ],
+      "metadata_access": "oembed_http_200",
+      "historical_metadata_match": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_raw": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "pending",
+      "timestamps": []
+    }
+  ],
+  "identity_regression": {
+    "video_id": "99mrttYyv6Y",
+    "history": [
+      {
+        "batch": "R402",
+        "array": "records",
+        "id": "YT-99mrttYyv6Y",
+        "blob": "f8ebe21cd3f1490edee29994a9be8ea280180c3a"
+      },
+      {
+        "batch": "R411",
+        "array": "youtube_rechecks",
+        "id": "R411-YT-99mrttYyv6Y",
+        "blob": "a791b613a2a232c39f14f691723774e4eb207ba7"
+      }
+    ],
+    "summary": "兩個不同record.id，含一筆複驗；同一video_id不計兩個獨立影音。候選與複驗分開。"
+  },
+  "corrections": [
+    {
+      "scope": "R480",
+      "summary": "2026兩個詞表服務的維運狀態不可混同；開課年度不代表教材修訂日期。"
+    }
+  ],
+  "open_questions": [
+    "西群2026單語Excel/PDF未取得",
+    "個別權利與文化核定待查",
+    "E05未見新送件，正式遷移NO-GO",
+    "全庫去重及真人聽辨未驗收"
+  ],
+  "root_update": false,
+  "validation": [
+    {
+      "name": "roundtrip",
+      "pass": true
+    },
+    {
+      "name": "no_root_promotion",
+      "pass": true
+    },
+    {
+      "name": "course_version_boundary",
+      "pass": true
+    },
+    {
+      "name": "redirect_not_verified",
+      "pass": true
+    },
+    {
+      "name": "video_unique",
+      "pass": true
+    },
+    {
+      "name": "rights",
+      "pass": true
+    },
+    {
+      "name": "observations",
+      "pass": true
+    },
+    {
+      "name": "identity",
+      "pass": true
+    }
+  ]
+}
