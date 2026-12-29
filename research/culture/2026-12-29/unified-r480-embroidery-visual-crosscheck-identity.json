@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE",
+  "research_date": "2026-12-29",
+  "batch_id": "R480",
+  "base_commit": "27a2d9f7fa531a449acbccd560bc6f66d1999f38",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "language_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_checked_on": "2026-12-29",
+      "permitted_use": "minimum_source_index_only",
+      "culture_review": "待族人審核",
+      "category": "language",
+      "dialect": "南王",
+      "tribes": [],
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://lokahsu.ilrdf.org.tw/web_lokahsu/Files/Guide/12_20251118_165129.pdf#page=87",
+      "source_identifier": "Guide:12_20251118_165129.pdf:printed85:134",
+      "record_type": "visual_lexical_crosscheck",
+      "printed_page": 85,
+      "pdf_page": 87,
+      "entry": 134,
+      "term_candidate": "meleutr",
+      "gloss": "刺繡",
+      "appendix_version": "2022-04 (PDF text, printed79)",
+      "evidence_status": "pdf_page_87_visually_observed; appendix_date_text_read; page79 screenshot failed",
+      "text_license": null,
+      "media_license": null,
+      "audio_observed": false,
+      "summary": "高級指南附錄134號目視確認與R479南王2026詞表18-14擷取詞形一致；屬不同出版載體及版本，非2026原詞表圖版複驗，不能推定為獨立母語者互證。原版2022西群詞表頁27截圖仍不可取得。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_checked_on": "2026-12-29",
+      "permitted_use": "minimum_source_index_only",
+      "culture_review": "待族人審核",
+      "category": "language",
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "related_source_url": "https://glossary.ilrdf.org.tw/",
+      "source_identifier": "2026-05-20維運公告",
+      "dialect": null,
+      "tribes": [],
+      "evidence_status": "official_resource_page_read",
+      "text_license": null,
+      "media_license": null,
+      "summary": "官方2026-05-20公告稱42語2026版詞表已提供下載，查詢與互動部分停用。下載頁明列單語ZIP內含Excel及PDF。可改走官方單語Excel核對跨列問題；本輪未取得西群ZIP，不能聲稱2026西群詞形已核。"
+    }
+  ],
+  "craft_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_checked_on": "2026-12-29",
+      "permitted_use": "minimum_source_index_only",
+      "culture_review": "待族人審核",
+      "source_identifier": "20040100104",
+      "related_id": "CRAFT-NMP-20040100104",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4MZM7MW",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "record_type": "artifact_metadata_recheck",
+      "summary": "原頁確認竹隔棒46.3公分、館載詞名aladangern、分隔經紗功能；描述及圖檔分別顯示CC BY及CC BY-NC，版本未知。圖片取得失敗；不把描述權利用於圖片。",
+      "evidence_status": "direct_catalog_text; image_open_failed",
+      "text_license": "CC BY (version unknown)",
+      "media_license": "CC BY-NC (version unknown)",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_checked_on": "2026-12-29",
+      "permitted_use": "minimum_source_index_only",
+      "culture_review": "待族人審核",
+      "source_identifier": "AT003114-001",
+      "related_id": "CRAFT-NTM-AT003114-001",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/ntm_collectionsweb/Collection?GID=M4M6MXM2",
+      "tribes": [],
+      "dialect": null,
+      "record_type": "artifact_metadata_recheck",
+      "summary": "館方搜尋索引及R27歷史檔確認木製打緯板671×92×17毫米，功能為收緊緯線；與隔棒分離。館載南王詞名不證明此件採集自南王。",
+      "evidence_status": "catalog_search_index; direct_page_failed; historical_R27_read",
+      "text_license": null,
+      "media_license": null,
+      "visual_observed": false
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_checked_on": "2026-12-29",
+      "permitted_use": "minimum_source_index_only",
+      "culture_review": "待族人審核",
+      "video_id": "GYEvv22Qcyc",
+      "canonical_url": "https://www.youtube.com/watch?v=GYEvv22Qcyc",
+      "title": "【112年族語短片】刺繡篇",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "channel_id_evidence": "R57 historical, not current API",
+      "published_at": "2023-03-17",
+      "duration_seconds": null,
+      "dialect": "南王（發布者標示）",
+      "tribes": [],
+      "discovery_keywords": [
+        "卑南族",
+        "刺繡"
+      ],
+      "metadata_access": "oembed_http_200",
+      "metadata_bytes": 869,
+      "metadata_sha256": "1d7c661a3b13ba95aa743e9729d1a3114aa0b0cf3f8d8e45f45009a3460022d4",
+      "summary": "刺繡教育情境，發布說明可讀但watch原頁失敗。保留詞形及頻道名稱來源差異，未聽辨。",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_raw": null,
+      "text_license": null,
+      "media_license": null,
+      "third_party_rights": "pending",
+      "timestamps": []
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "source_checked_on": "2026-12-29",
+      "permitted_use": "minimum_source_index_only",
+      "culture_review": "待族人審核",
+      "video_id": "5bdBMMocf_o",
+      "canonical_url": "https://www.youtube.com/watch?v=5bdBMMocf_o",
+      "title": "語推小組決議 初鹿語系正名西群卑南語",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "channel_id": null,
+      "published_at": "2020-03-06",
+      "duration_seconds": null,
+      "dialect": null,
+      "tribes": [],
+      "discovery_keywords": [
+        "西群卑南語",
+        "正名"
+      ],
+      "metadata_access": "oembed_http_200",
+      "metadata_bytes": 1122,
+      "metadata_sha256": "7a08e7a8862498e420a092948aeda72cc47e5ddaaa791533a943b74840df1fa1",
+      "summary": "報導西群語別命名決議；語別議題不等於新聞播報語言。已有R91索引，不能當六部落用語完全相同的證據。",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_raw": null,
+      "text_license": null,
+      "media_license": null,
+      "third_party_rights": "pending",
+      "timestamps": []
+    }
+  ],
+  "identity_regression": {
+    "scope": "fixed_file_read",
+    "video_id": "GYEvv22Qcyc",
+    "historical": [
+      {
+        "batch": "R57",
+        "array": "records",
+        "id": "YT-GYEvv22Qcyc",
+        "blob": "03367f84e943348bf09397e3c6e62c74e6f82457",
+        "path": "research/culture/2026-12-07/2158-unified-r57-youtube-index.json"
+      },
+      {
+        "batch": "R88",
+        "array": "records",
+        "id": "YT-GYEvv22Qcyc-R88",
+        "blob": "968c8f0f1ee7d20d6131227a1a2f38090a917730",
+        "path": "research/culture/2026-12-09/0504-unified-r88-katatripul-rituals-embroidery-rights.json"
+      },
+      {
+        "batch": "R386",
+        "array": "rechecks",
+        "id": null,
+        "related_id": "YT-GYEvv22Qcyc",
+        "blob": "ef2c6047e7683cea54a68ec541bf087e1c05f2aa",
+        "path": "research/culture/2026-12-24/0902-unified-r386-exhibition-katring-measurement-source-rights.json"
+      }
+    ],
+    "unique_video_count": 1,
+    "record_rows": 2,
+    "distinct_record_ids": 2,
+    "summary": "按record.id去重仍多算此案例；按video_id保留一個媒體身分、歷史資料列及語別權利證據分開。"
+  },
+  "corrections": [
+    {
+      "scope": "R479",
+      "summary": "南王刺繡詞形獲另一官方PDF圖版支持；原2026 PDF跨列仍待核，不能解除全部四語別匯入阻擋。優先同版Excel對照。"
+    }
+  ],
+  "open_questions": [
+    "西群2026單語Excel及PDF尚未取得。",
+    "館藏圖片、精確CC版本及個別再利用權未核定。",
+    "E05無新送審；正式遷移NO-GO。",
+    "全庫清冊及真人音文未驗收。"
+  ],
+  "root_update": false,
+  "validation": [
+    {
+      "name": "roundtrip",
+      "pass": true
+    },
+    {
+      "name": "no_root_promotion",
+      "pass": true
+    },
+    {
+      "name": "source_page_boundary",
+      "pass": true
+    },
+    {
+      "name": "version_boundary",
+      "pass": true
+    },
+    {
+      "name": "video_unique",
+      "pass": true
+    },
+    {
+      "name": "rights",
+      "pass": true
+    },
+    {
+      "name": "observations",
+      "pass": true
+    },
+    {
+      "name": "identity",
+      "pass": true
+    }
+  ]
+}
