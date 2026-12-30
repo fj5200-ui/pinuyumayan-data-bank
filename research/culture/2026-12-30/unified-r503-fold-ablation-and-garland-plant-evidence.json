@@ -1,0 +1,607 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / PVC / CULTURE-YT",
+  "research_date": "2026-12-30",
+  "batch_id": "R503",
+  "base_commit": "7aa20a7457ac4230b99c3d2312b3bd5a3df31715",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "ILRDF-2026-R503-NORMALIZATION-ABLATION",
+      "category": "language",
+      "title": "四語別書寫正規化消融分析及六組碰撞定位",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "source_identifier": "2026:38,39,41,40",
+      "record_type": "aggregate_orthography_audit",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026",
+      "summary": "實際重新解析四語別各1094列；八種組合分析表明NFC未改變分群，casefold影響2項，撇號折疊影響33項，兩集合不交疊，合計35項；六組語別內新增碰撞皆是U+2019/U+02BC單字元替換，中文欄皆不同，五組級別不同。只保存聚合、序號、分類及碼位，不輸出原詞表。禁止作唯一鍵或自動合併。",
+      "manifest": [
+        {
+          "dialect": "南王",
+          "zip_sha256": "d7b6e014d74ff649a0a98d44059598295a28297307f52effe2b899fbba4c4a72",
+          "xlsx_sha256": "099d60de63aa4d09086d12a01f6019f8c6b8266699d08f3be468181e5965f96c",
+          "rows": 1094
+        },
+        {
+          "dialect": "知本",
+          "zip_sha256": "fe992cd425e5ea331576e1c064377ace44150ecf0e9588401e4effb29ae6582f",
+          "xlsx_sha256": "a6aaa602426756920d82c6cb3a2e66ba96549d5bba3208e2de60ccfabeb11f78",
+          "rows": 1094
+        },
+        {
+          "dialect": "建和",
+          "zip_sha256": "b7fa52a5abe740810cbaeda761b8dfce3712c7de8ad5a6810157d650c3ec3dbd",
+          "xlsx_sha256": "1901e01adcdb0d029ab9f52182d06555962e6e8285b9186b40ad7a5913244780",
+          "rows": 1094
+        },
+        {
+          "dialect": "西群",
+          "zip_sha256": "a60c8423bbac1dcb999dc8a60292c61c413f1987008a44840c732a3a98a11ec5",
+          "xlsx_sha256": "150b14d630135834f34c130ba10b1e5b66562aa8f63de124d11f6952d1bb5afa",
+          "rows": 1094
+        }
+      ],
+      "analyses": [
+        {
+          "method": "raw",
+          "changed_item_ids": [],
+          "distribution": [
+            95,
+            279,
+            381,
+            339
+          ],
+          "within_collision_groups": 0
+        },
+        {
+          "method": "NFC",
+          "changed_item_ids": [],
+          "distribution": [
+            95,
+            279,
+            381,
+            339
+          ],
+          "within_collision_groups": 0
+        },
+        {
+          "method": "casefold",
+          "changed_item_ids": [
+            124,
+            128
+          ],
+          "distribution": [
+            96,
+            279,
+            380,
+            339
+          ],
+          "within_collision_groups": 0
+        },
+        {
+          "method": "apostrophe",
+          "changed_item_ids": [
+            11,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            27,
+            170,
+            605,
+            629,
+            673,
+            685,
+            713,
+            717,
+            724,
+            749,
+            755,
+            776,
+            789,
+            802,
+            806,
+            809,
+            849,
+            892,
+            924,
+            926,
+            943,
+            987,
+            1003,
+            1025,
+            1032,
+            1035
+          ],
+          "distribution": [
+            95,
+            294,
+            384,
+            321
+          ],
+          "within_collision_groups": 6
+        },
+        {
+          "method": "NFC_casefold",
+          "changed_item_ids": [
+            124,
+            128
+          ],
+          "distribution": [
+            96,
+            279,
+            380,
+            339
+          ],
+          "within_collision_groups": 0
+        },
+        {
+          "method": "NFC_apostrophe",
+          "changed_item_ids": [
+            11,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            27,
+            170,
+            605,
+            629,
+            673,
+            685,
+            713,
+            717,
+            724,
+            749,
+            755,
+            776,
+            789,
+            802,
+            806,
+            809,
+            849,
+            892,
+            924,
+            926,
+            943,
+            987,
+            1003,
+            1025,
+            1032,
+            1035
+          ],
+          "distribution": [
+            95,
+            294,
+            384,
+            321
+          ],
+          "within_collision_groups": 6
+        },
+        {
+          "method": "casefold_apostrophe",
+          "changed_item_ids": [
+            11,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            27,
+            124,
+            128,
+            170,
+            605,
+            629,
+            673,
+            685,
+            713,
+            717,
+            724,
+            749,
+            755,
+            776,
+            789,
+            802,
+            806,
+            809,
+            849,
+            892,
+            924,
+            926,
+            943,
+            987,
+            1003,
+            1025,
+            1032,
+            1035
+          ],
+          "distribution": [
+            96,
+            294,
+            383,
+            321
+          ],
+          "within_collision_groups": 6
+        },
+        {
+          "method": "all",
+          "changed_item_ids": [
+            11,
+            13,
+            14,
+            15,
+            17,
+            18,
+            19,
+            27,
+            124,
+            128,
+            170,
+            605,
+            629,
+            673,
+            685,
+            713,
+            717,
+            724,
+            749,
+            755,
+            776,
+            789,
+            802,
+            806,
+            809,
+            849,
+            892,
+            924,
+            926,
+            943,
+            987,
+            1003,
+            1025,
+            1032,
+            1035
+          ],
+          "distribution": [
+            96,
+            294,
+            383,
+            321
+          ],
+          "within_collision_groups": 6
+        }
+      ],
+      "collision_pairs": [
+        {
+          "dialect": "知本",
+          "item_ids": [
+            379,
+            505
+          ],
+          "category_codes": [
+            "09-71",
+            "15-05"
+          ],
+          "same_chinese": false,
+          "same_level": false,
+          "difference": {
+            "op": "replace",
+            "left": "U+02BC",
+            "right": "U+2019"
+          }
+        },
+        {
+          "dialect": "建和",
+          "item_ids": [
+            379,
+            505
+          ],
+          "category_codes": [
+            "09-71",
+            "15-05"
+          ],
+          "same_chinese": false,
+          "same_level": false,
+          "difference": {
+            "op": "replace",
+            "left": "U+02BC",
+            "right": "U+2019"
+          }
+        },
+        {
+          "dialect": "建和",
+          "item_ids": [
+            788,
+            902
+          ],
+          "category_codes": [
+            "27-03",
+            "30-61"
+          ],
+          "same_chinese": false,
+          "same_level": true,
+          "difference": {
+            "op": "replace",
+            "left": "U+2019",
+            "right": "U+02BC"
+          }
+        },
+        {
+          "dialect": "建和",
+          "item_ids": [
+            960,
+            1003
+          ],
+          "category_codes": [
+            "32-34",
+            "32-77"
+          ],
+          "same_chinese": false,
+          "same_level": false,
+          "difference": {
+            "op": "replace",
+            "left": "U+02BC",
+            "right": "U+2019"
+          }
+        },
+        {
+          "dialect": "西群",
+          "item_ids": [
+            97,
+            100
+          ],
+          "category_codes": [
+            "04-18",
+            "04-21"
+          ],
+          "same_chinese": false,
+          "same_level": false,
+          "difference": {
+            "op": "replace",
+            "left": "U+2019",
+            "right": "U+02BC"
+          }
+        },
+        {
+          "dialect": "西群",
+          "item_ids": [
+            713,
+            758
+          ],
+          "category_codes": [
+            "26-33",
+            "26-78"
+          ],
+          "same_chinese": false,
+          "same_level": false,
+          "difference": {
+            "op": "replace",
+            "left": "U+02BC",
+            "right": "U+2019"
+          }
+        }
+      ],
+      "within_raw_distinct": [
+        1038,
+        1042,
+        1029,
+        1010
+      ],
+      "within_folded_distinct": [
+        1038,
+        1041,
+        1026,
+        1008
+      ],
+      "audio_observed": false,
+      "evidence_status": "direct_xlsx_ablation_and_pair_check"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "NMP-20010200034-R503-LINK-BINDING",
+      "category": "clothing",
+      "title": "花環館藏20010200034與文化記憶庫來源身分",
+      "institution": "國立臺灣史前文化博物館／文化部典藏網",
+      "source_url": "https://icloud.nmp.gov.tw/collection/CollectionContent?Type=3&a=182&id=20010200034&p=1786",
+      "source_identifier": "20010200034",
+      "record_type": "source_binding_recheck",
+      "tribes": [],
+      "dialect": null,
+      "summary": "館方原頁含aputr；記憶庫16000004148原始資料連結的RNO對應館藏20010200034，證明是同件來源而非獨立互證。來源標示的文字CC BY 3.0 TW +、數位物件CC BY-NC 3.0 TW +限於相應資產；不能延伸到館藏所有圖像。",
+      "source_html_bytes": 37147,
+      "source_html_sha256": "85b15eab52c8f9c6cb2f9bb4145abf367743bf21a437d8f748423cfdb4ff03ea",
+      "related_source_url": "https://tcmb.culture.tw/zh-tw/detail?id=16000004148&indexCode=MOCCOLLECTIONS",
+      "related_html_bytes": 369428,
+      "related_html_sha256": "a97d876fa561fc432172231e5eefdaf13785fefbd300d5ebc6a09b84d262f9d1",
+      "related_text_license_label": "CC BY 3.0 TW +",
+      "related_media_license_label": "CC BY-NC 3.0 TW +",
+      "related_text_license_uri": "https://creativecommons.org/licenses/by/3.0/tw/",
+      "related_media_license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "visual_observed": false,
+      "evidence_status": "direct_html_source_link_recheck",
+      "prior": "R41"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "YT-EPxudzKMgLE-R503-RECHECK",
+      "title": "利嘉部落月下情歌",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_on": "2020-08-09",
+      "tribes": [
+        "利嘉"
+      ],
+      "prior": "R67",
+      "prior_path": "research/culture/2026-12-08/0804-unified-r67-likavung-song-grammar-rights.json",
+      "oembed_bytes": 1113,
+      "oembed_sha256": "ee141315947e44f136599b219bc243a8f579f84888d966458578c3d5a97be766",
+      "summary": "發布者自述受泰雅歌謠旋律啟發的卑南語改編創作；保留第三方旋律權利待查，不作原生祭歌。",
+      "video_id": "EPxudzKMgLE",
+      "canonical_url": "https://www.youtube.com/watch?v=EPxudzKMgLE",
+      "source_url": "https://www.youtube.com/watch?v=EPxudzKMgLE",
+      "source_identifier": "EPxudzKMgLE",
+      "institution": "美哉Pinuyumayan",
+      "category": "songs",
+      "record_type": "youtube_metadata_recheck",
+      "dialect": null,
+      "channel_id": null,
+      "duration_seconds": null,
+      "playlist_id": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_original": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "timecodes": [],
+      "third_party_rights": "unverified",
+      "allowed_use_scope": "public_source_index_only",
+      "evidence_status": "oembed_metadata_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "YT-pKaq1kx84UQ-R503-RECHECK",
+      "title": "卑南聯合年祭編花環報導",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_on": "2014-04-07",
+      "tribes": [],
+      "prior": "R178",
+      "prior_path": "research/culture/2026-12-12/2159-unified-r178-waistband-joint-festival-provenance.json",
+      "oembed_bytes": 970,
+      "oembed_sha256": "9e426016b74bfb5c7b7fc79925021b89d28d1bf5e8553de8143cef679b13301b",
+      "summary": "題名10部落與描述8部落不直接等同實際參加數；屬歷史聯合活動報導。",
+      "video_id": "pKaq1kx84UQ",
+      "canonical_url": "https://www.youtube.com/watch?v=pKaq1kx84UQ",
+      "source_url": "https://www.youtube.com/watch?v=pKaq1kx84UQ",
+      "source_identifier": "pKaq1kx84UQ",
+      "institution": "原住民族文化事業基金會",
+      "category": "history",
+      "record_type": "youtube_metadata_recheck",
+      "dialect": null,
+      "channel_id": null,
+      "duration_seconds": null,
+      "playlist_id": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_original": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "timecodes": [],
+      "third_party_rights": "unverified",
+      "allowed_use_scope": "public_source_index_only",
+      "evidence_status": "oembed_metadata_only"
+    }
+  ],
+  "source_candidates": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "NMP-2009-MAY-JUNE-PLANT-EDUCATION-R503-CANDIDATE",
+      "category": "history",
+      "title": "史前館2009年5–6月活動資訊：下賓朗民族植物及花環材料",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://beta.nmp.gov.tw/enews/download/nmp98-5-6.pdf#page=10",
+      "source_identifier": "nmp98-5-6.pdf:P10:printed18-19",
+      "record_type": "source_candidate",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "period": "2009",
+      "summary": "館方教育紀錄列出下賓朗蘄艾稱puiyung，為有香氣的花環搭配材料；月橘稱lratay，另有家屋綠籬用途。這是館方記錄的地方詞形及當時教育脈絡，不推廣至全族、不推定科學分類或實際語音。圖版只目視，未保存原件或轉載照片。",
+      "pdf_bytes": 1855497,
+      "pdf_sha256": "202b74e2c3cc85be93bfb5c072d28c3d30dd4af01dd3fe94683aa6d9a0aff23e",
+      "pdf_page": 10,
+      "printed_pages": [
+        18,
+        19
+      ],
+      "visual_observed": true,
+      "web_screenshot": "failed",
+      "alternate_render": "Z1 Ghostscript single page, exit 0, JPEG 213236 bytes, actually viewed",
+      "audio_observed": false,
+      "source_dialect": null,
+      "full_corpus_dedup": false,
+      "search_hits": {
+        "puiyung": 0,
+        "nmp98-5-6.pdf": 0
+      },
+      "evidence_status": "source_pdf_visual_observed_candidate",
+      "allowed_use_scope": "public_source_index_only"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "六組碰撞的實際語義、同音異義、個別語音與拼寫規範待族人確認；不合併。",
+    "植物候選全庫去重及植物學分類未完成；圖片與文字個別再利用權未核。",
+    "2022南王原始PDF圖版仍未驗，本輪未重試該文件。",
+    "影音個別授權及嵌入/播放未核。",
+    "E05新送審證據未見，維持遷移NO-GO。"
+  ],
+  "new_root_records": 0,
+  "checks": {
+    "baseline_root": true,
+    "source_count": true,
+    "manifest_equal": true,
+    "rows": true,
+    "distribution": true,
+    "prior_changed": true,
+    "disjoint": true,
+    "collision_pairs": true,
+    "level_diff": true,
+    "video_unique": true,
+    "sha_format": true,
+    "guards": true,
+    "no_root": true,
+    "json_roundtrip": true
+  }
+}
