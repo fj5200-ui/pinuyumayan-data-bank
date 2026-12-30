@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / PVC / CULTURE-YT / CULTURE-ID-001",
+  "research_date": "2026-12-30",
+  "batch_id": "R509",
+  "base_commit": "f4922f3871ec6953296ad958679b1f51c79c6b62",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "source_baseline_sha": "935041905aa559b77aed3126bb410d20bef14c79",
+  "records": [],
+  "rights_audit": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "H-TCMB-288648",
+      "source_identifier": "288648",
+      "title": "卑南族少年會所",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=288648&indexCode=Culture_Object",
+      "institution": "國家文化記憶庫",
+      "text_license": "OGDL 1.0（描述文字）",
+      "media_license": "CC BY-NC 3.0 TW +（數位物件）",
+      "text_license_uri": "https://data.gov.tw/license",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "author": "陳叔倬（描述文字）",
+      "html_bytes": 382211,
+      "html_sha256": "0b5ac5c0070b7049835246084540a613b8d4aad5d6339b8a883caae7ca4fa35c",
+      "image_label_count": 5,
+      "field_groups": 2,
+      "summary": "原頁標題屬性明示文字與數位物件分層。館載依南王形制重建；不視為歷史原建築或其他部落通用。兩種歷史字串差異與現有標示相容，原始提供端及個別圖像仍待核。",
+      "record_type": "rights_recheck",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "H-TCMB-288657",
+      "source_identifier": "288657",
+      "title": "卑南族成年會所",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=288657&indexCode=Culture_Object",
+      "institution": "國家文化記憶庫",
+      "text_license": "OGDL 1.0（描述文字）",
+      "media_license": "CC BY-NC 3.0 TW +（數位物件）",
+      "text_license_uri": "https://data.gov.tw/license",
+      "license_uri": "https://creativecommons.org/licenses/by-nc/3.0/tw/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "author": "陳叔倬（描述文字）",
+      "html_bytes": 384901,
+      "html_sha256": "8e4222e8f8f6484fc65a9b13e89a606fb558b3f2621d8d50a49378d0dba1094f",
+      "image_label_count": 7,
+      "field_groups": 2,
+      "summary": "原頁明示兩種授權分層；館載南王及初鹿部分建材變化，不擴張至全部部落。兩種歷史字串差異與現有標示相容；原始提供端及個別圖像仍待核。",
+      "record_type": "rights_recheck",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "C-NMP-19940200189",
+      "source_identifier": "19940200189",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M2MZMCMD",
+      "institution": "國立臺灣史前文化博物館",
+      "text_license": "CC BY（原館標示，版本未明）",
+      "media_license": "CC BY-NC（原館標示，版本未明）",
+      "license_uri": null,
+      "html_bytes": 24112,
+      "html_sha256": "6e6a0917958edb7b88f411f57a569911d9f257c3148c2284bd2d6bda4ac0f15f",
+      "image_label_count": 3,
+      "field_groups": 2,
+      "summary": "原館3個非商業性圖像標章及1個姓名標示文字標章；不從轉載歷史值推定原館精確版本。",
+      "record_type": "rights_recheck",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "C-NMP-20043000054",
+      "source_identifier": "20043000054",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MSMZMHMA",
+      "institution": "國立臺灣史前文化博物館",
+      "text_license": "CC BY（原館標示，版本未明）",
+      "media_license": "CC BY-NC（原館標示，版本未明）",
+      "license_uri": null,
+      "html_bytes": 26007,
+      "html_sha256": "16fde1263534b9ee34eb4748db412a6214438146c0f7f6ffca454efaddc18420",
+      "image_label_count": 4,
+      "field_groups": 2,
+      "summary": "原館4個非商業性圖像標章及1個姓名標示文字標章；補足歷史紀錄原館未重新確認的證據缺口。版本仍待查。",
+      "record_type": "rights_recheck",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "C004",
+      "source_identifier": "20010200023",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMjM%3D&SYSUID=16",
+      "institution": "國立臺灣史前文化博物館／文化部典藏網",
+      "text_license": "CC BY（描述及作者簡介標示，版本未明）",
+      "media_license": "CC BY-NC（6張圖片各有標示，版本未明）",
+      "license_uri": null,
+      "html_bytes": 38560,
+      "html_sha256": "949806a46c4975ad7f03af2fdcbc5b9f02e89a1e4f0f52bdcb5c6c490e78ea02",
+      "image_label_count": 6,
+      "field_groups": 1,
+      "image_identifiers": [
+        "20010200023_0001.JPG",
+        "20010200023_0002.jpg",
+        "20010200023_0003.jpg",
+        "20010200023_0004.jpg",
+        "20010200023_0005.jpg",
+        "20010200023_0006.jpg"
+      ],
+      "summary": "6個不同圖檔識別均有個別CC BY-NC標示；版本未知，不自動延用轉載平台3.0 TW+。",
+      "record_type": "rights_recheck",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only"
+    }
+  ],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "R509-LOOM-SCOPE",
+      "source_identifier": "M047000",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=486&lang=zh-tw",
+      "institution": "順益台灣原住民博物館",
+      "record_type": "artifact_source_identity_recheck",
+      "tribes": [],
+      "dialect": null,
+      "indigenous_term": "tatenunan",
+      "html_bytes": 9536,
+      "html_sha256": "0fbe412daa1dc0e99c5ebe9fecf2a8d15cb754b6b6b247b9e7de0535eb3e0ea5",
+      "file_hits": 2,
+      "related_source": "https://icloud.nmp.gov.tw/Library/EPaperContent?a=212&id=319&nid=1200",
+      "related_html_bytes": 41004,
+      "related_html_sha256": "027188c0048e9dde990305cafa12089e89d6f85a7eb8d37940d8cc8562cd8daa",
+      "summary": "R31及R371已有此木竹織機，館載詞名tatenunan，未載社名及語別；器物尺寸79×69cm不等於有效織幅。M104700另件布片，館載名稱temenun。史前館文章引用1975年普悠瑪田野及1915年報告，屬不同傳說來源，不以相似詞形推定構詞或部落。原圖本輪未目視。",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "visual_observed": false
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "video_id": "Fsvf92c2TiQ",
+      "title": "孫菊花獲認人間國寶 文化部授證表彰貢獻",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_date": "2025-10-12",
+      "institution_url": "https://news.ipcf.org.tw/185069",
+      "institution_html_bytes": 215666,
+      "institution_html_sha256": "2d1c8e4d25e87f201a9ae1dc4ff2e20c9d098e2e26b25bd9ca22a79d683c1d5e",
+      "institution_id_match": true,
+      "oembed_bytes": 1157,
+      "oembed_sha256": "206770bd09ec4f2f054395fa7f403edf583db5e3b04bf1241e0f52f079be4a20",
+      "file_hits": 2,
+      "summary": "固定版本確認R494影音候選、R507引用；不是新影片實體。原視發布描述的授證日不能代替登錄公告日。",
+      "id": "YT-Fsvf92c2TiQ-R509",
+      "source_identifier": "Fsvf92c2TiQ",
+      "record_type": "video_metadata_recheck",
+      "source_url": "https://www.youtube.com/watch?v=Fsvf92c2TiQ",
+      "canonical_url": "https://www.youtube.com/watch?v=Fsvf92c2TiQ",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "卑南族",
+        "傳統織布"
+      ],
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "third_party_rights": "pending",
+      "allowed_scope": "public_source_index_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "video_id": "kEYCIZqPke0",
+      "title": "致力文化傳承的人間國寶－孫菊花｜Mahalinga好好講精華",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "published_date": "2026-01-08",
+      "institution_url": null,
+      "oembed_bytes": 1320,
+      "oembed_sha256": "f39764bccbbad9d2128e7fe2b0e55f912eb54acfb4cbab3ba8a0c75e20c795a2",
+      "file_hits": 38,
+      "summary": "R60及後續引用既有；節目描述的現代織機改良與傳統地織分開。未核影片內容或語別。",
+      "id": "YT-kEYCIZqPke0-R509",
+      "source_identifier": "kEYCIZqPke0",
+      "record_type": "video_metadata_recheck",
+      "source_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "canonical_url": "https://www.youtube.com/watch?v=kEYCIZqPke0",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "卑南族",
+        "傳統織布"
+      ],
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "third_party_rights": "pending",
+      "allowed_scope": "public_source_index_only"
+    }
+  ],
+  "inventory": {
+    "expected": 635,
+    "verified": 635,
+    "research_json": 633,
+    "tree_truncated": false,
+    "errors": [],
+    "archive_sha256": "7fe0631bfd0ac750d8c6e0a81b4b462d771965032ab02ffe72fb8614e68bb557",
+    "root_count": 278,
+    "root_review_required": 278,
+    "root_not_cleared": 278,
+    "source_count": 8,
+    "text_diff_groups": 16,
+    "media_diff_groups": 28,
+    "targeted_field_groups": 9,
+    "method": "固定commit遞迴tree及封存逐檔Git blob與JSON解析。差異僅統計同ID不同非空字串，抽取具版本字樣的五個ID補證，非法律清權。"
+  },
+  "corrections": [
+    {
+      "id": "R494-VIDEO-DEDUP",
+      "note": "Fsvf92c2TiQ固定基準命中R494 youtube_candidates及R507引用，無新增獨立影片；保留候選及引用。"
+    }
+  ],
+  "open_questions": [
+    "原館CC標示精確版本、個別圖像作者與文化限制",
+    "TCMB原始提供端權利與個別圖像識別",
+    "公告原始用印PDF：公報原頁本輪逾時，雙語PDF截圖失敗",
+    "tatenunan構詞與語別、真人發音尚未核",
+    "E05無新送審；正式遷移NO-GO"
+  ],
+  "rights_sources": [
+    "https://tcmb.culture.tw/zh-tw/license",
+    "https://data.gov.tw/dataset/35292",
+    "https://support.google.com/youtube/answer/2797468",
+    "https://wiki.creativecommons.org/wiki/CC_markers",
+    "https://creativecommons.org/policies/"
+  ],
+  "limitations": "未取得API個別授權、未播放、未取得新真人樣本，未生成資產。只提交去敏公開索引及研究摘要；不寫根索引、不改正式庫、不發布、不訓練。",
+  "research_assertions": [
+    {
+      "name": "five_rights",
+      "pass": true
+    },
+    {
+      "name": "field_group_sum",
+      "pass": true
+    },
+    {
+      "name": "unique_ids",
+      "pass": true
+    },
+    {
+      "name": "inventory",
+      "pass": true
+    },
+    {
+      "name": "root_guard",
+      "pass": true
+    },
+    {
+      "name": "guard",
+      "pass": true
+    },
+    {
+      "name": "sha256",
+      "pass": true
+    },
+    {
+      "name": "video_pending",
+      "pass": true
+    },
+    {
+      "name": "image_ids",
+      "pass": true
+    },
+    {
+      "name": "root_insert",
+      "pass": true
+    },
+    {
+      "name": "version_guard",
+      "pass": true
+    },
+    {
+      "name": "roundtrip",
+      "pass": true
+    }
+  ]
+}
