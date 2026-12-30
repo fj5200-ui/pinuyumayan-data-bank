@@ -1,0 +1,340 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / PVC / CULTURE-YT",
+  "research_date": "2026-12-30",
+  "batch_id": "R506",
+  "base_commit": "b9c0c880e013e44f5c14f039c15213eca491c408",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "R506-ILRDF-WEAVE-EMBROIDER",
+      "category": "language",
+      "title": "四語別織布與刺繡教材項目比較",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "source_identifier": "2026:537:548",
+      "record_type": "lexical_recheck",
+      "tribes": [],
+      "dialect": null,
+      "summary": "原始Excel重新解析；織布537有3語別同形、知本另形，刺繡548四語別字串不同；不可把文資名稱當全部語別標準。未聽辨，教材完整再利用權未確認。",
+      "lexical": [
+        {
+          "dialect": "南王",
+          "rows": 1094,
+          "zip_sha256": "d7b6e014d74ff649a0a98d44059598295a28297307f52effe2b899fbba4c4a72",
+          "xlsx_sha256": "099d60de63aa4d09086d12a01f6019f8c6b8266699d08f3be468181e5965f96c",
+          "items": [
+            {
+              "item": 537,
+              "category": "18-03",
+              "gloss": "織布",
+              "form": "tenun",
+              "level": "中高級"
+            },
+            {
+              "item": 548,
+              "category": "18-14",
+              "gloss": "刺繡",
+              "form": "meleutr",
+              "level": "高級"
+            }
+          ]
+        },
+        {
+          "dialect": "知本",
+          "rows": 1094,
+          "zip_sha256": "fe992cd425e5ea331576e1c064377ace44150ecf0e9588401e4effb29ae6582f",
+          "xlsx_sha256": "a6aaa602426756920d82c6cb3a2e66ba96549d5bba3208e2de60ccfabeb11f78",
+          "items": [
+            {
+              "item": 537,
+              "category": "18-03",
+              "gloss": "織布",
+              "form": "silretrav",
+              "level": "中高級"
+            },
+            {
+              "item": 548,
+              "category": "18-14",
+              "gloss": "刺繡",
+              "form": "emalang",
+              "level": "高級"
+            }
+          ]
+        },
+        {
+          "dialect": "建和",
+          "rows": 1094,
+          "zip_sha256": "b7fa52a5abe740810cbaeda761b8dfce3712c7de8ad5a6810157d650c3ec3dbd",
+          "xlsx_sha256": "1901e01adcdb0d029ab9f52182d06555962e6e8285b9186b40ad7a5913244780",
+          "items": [
+            {
+              "item": 537,
+              "category": "18-03",
+              "gloss": "織布",
+              "form": "tenun",
+              "level": "中高級"
+            },
+            {
+              "item": 548,
+              "category": "18-14",
+              "gloss": "刺繡",
+              "form": "le’uc",
+              "level": "高級"
+            }
+          ]
+        },
+        {
+          "dialect": "西群",
+          "rows": 1094,
+          "zip_sha256": "a60c8423bbac1dcb999dc8a60292c61c413f1987008a44840c732a3a98a11ec5",
+          "xlsx_sha256": "150b14d630135834f34c130ba10b1e5b66562aa8f63de124d11f6952d1bb5afa",
+          "items": [
+            {
+              "item": 537,
+              "category": "18-03",
+              "gloss": "織布",
+              "form": "tenun",
+              "level": "中高級"
+            },
+            {
+              "item": 548,
+              "category": "18-14",
+              "gloss": "刺繡",
+              "form": "leʼutr",
+              "level": "高級"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "R506-TAIWANIA-MURRAYA-PLATES",
+      "category": "history",
+      "title": "月橘異名及鑑別圖版補證",
+      "institution": "Taiwania",
+      "source_url": "https://taiwania.ntu.edu.tw/pdf/tai.2021.66.387.pdf",
+      "source_identifier": "10.6165/tai.2021.66.387",
+      "record_type": "taxonomic_visual_recheck",
+      "tribes": [],
+      "dialect": null,
+      "summary": "PDF第5頁印刷391圖2 N-P列月橘花、果實、子房圖；第8頁印刷394明列M. exotica為M. paniculata異名。該文亦將M. omphalocarpa獨立處理，不可用外觀或地方名稱自動判種。並非2009部落照片標本鑑定。",
+      "http": 200,
+      "bytes": 1368666,
+      "sha256": "59ec43d336914f5b38fa51c0b52eb55318c894a1784f6f140412c64e91885b24",
+      "visual_observed": true,
+      "rendered_pages": [
+        {
+          "pdf_page": 5,
+          "printed_page": 391,
+          "sha256": "cd7c1b959c91472a1df6dc384863ea3fef5bfaccd13521349fdea8cc17dc26a8"
+        },
+        {
+          "pdf_page": 8,
+          "printed_page": 394,
+          "sha256": "a7ba796da31040a53ac87c5d08fb261c0b40904e3fda7979033051ddb396a41a"
+        }
+      ],
+      "rights_note": "現行作者指南寫CC BY-NC-ND但權利文字互相矛盾，未核2021文章個別授權及版本，不轉載圖版。",
+      "rights_source": "https://taiwania.ntu.edu.tw/author_guidelines",
+      "web_screenshot": "failed; Z1 existing Ghostscript rendering visually reviewed"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "YT-7lrtAhu43mg-R506",
+      "video_id": "7lrtAhu43mg",
+      "title": "台東外配協會前往下賓朗 分享交流南洋料理",
+      "published_date": "2025-04-20",
+      "oembed_bytes": 1169,
+      "oembed_sha256": "30a407f7f5c8912608bc0b8784e3503a4c941374f89767798b406fdecc3fa967",
+      "institution_url": "https://news.ipcf.org.tw/163452",
+      "institution_http": 200,
+      "institution_bytes": 215176,
+      "institution_sha256": "ea0bc17d866508148a0e46014c46687a71936c1abd82c2f37391a63522718ed5",
+      "institution_video_id_present": true,
+      "dedup": "R505 rechecks only; no earlier exact ID in verified 630 research JSON and root records/sources",
+      "summary": "下賓朗與新住民的當代飲食交流，並非卑南族傳統料理證據。候選已在R505保存，不另立實體。",
+      "category": "culture",
+      "institution": "原住民族文化事業基金會",
+      "record_type": "video_metadata_recheck",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "source_url": "https://www.youtube.com/watch?v=7lrtAhu43mg",
+      "canonical_url": "https://www.youtube.com/watch?v=7lrtAhu43mg",
+      "source_identifier": "7lrtAhu43mg",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "下賓朗",
+        "飲食",
+        "織布"
+      ],
+      "metadata_access": true,
+      "oembed_http": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "available": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": "pending",
+      "allowed_scope": "public_source_index_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "YT-u9Fzk67bpRI-R506",
+      "video_id": "u9Fzk67bpRI",
+      "title": "Mahalinga好好講第88集預告：保存傳承卑南織布技藝",
+      "published_date": "2025-12-28",
+      "oembed_bytes": 1217,
+      "oembed_sha256": "e5ed4f5e4b4e8e814f9643beeb77ceb1b7e00250778937611b554ee3506cc9c0",
+      "institution_url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/",
+      "institution_video_id_present": null,
+      "dedup": "R97 records exact video ID; archive 20 matching research JSON including references",
+      "summary": "預告與正式文資登錄屬不同資料層級，不能將節目描述日期當行政公告。",
+      "category": "culture",
+      "institution": "原住民族文化事業基金會",
+      "record_type": "video_metadata_recheck",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "source_url": "https://www.youtube.com/watch?v=u9Fzk67bpRI",
+      "canonical_url": "https://www.youtube.com/watch?v=u9Fzk67bpRI",
+      "source_identifier": "u9Fzk67bpRI",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "下賓朗",
+        "飲食",
+        "織布"
+      ],
+      "metadata_access": true,
+      "oembed_http": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "available": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "third_party_rights": "pending",
+      "allowed_scope": "public_source_index_only"
+    }
+  ],
+  "inventory": {
+    "scope": "fixed commit research/**/*.json plus records.json and sources.json; not production DB nor exchange documents",
+    "commit": "b9c0c880e013e44f5c14f039c15213eca491c408",
+    "archive_bytes": 1713518,
+    "archive_sha256": "f639474244e3ef1d634c9446fb273ee8cf9fd102bd51fc679369f1724308adcf",
+    "tree_truncated": false,
+    "expected_blobs": 632,
+    "actual_blobs": 632,
+    "research_json_parsed": 630,
+    "missing": [],
+    "mismatch": [],
+    "parse_errors": [],
+    "target_id": "7lrtAhu43mg",
+    "exact_search_results": 0,
+    "exact_archive_paths": [
+      "research/culture/2026-12-30/unified-r505-taxonomy-version-and-west-lexical-source.json"
+    ],
+    "control_match_files": {
+      "kEYCIZqPke0": 37,
+      "u9Fzk67bpRI": 20
+    },
+    "method": "public fixed commit archive; every scoped file SHA-1 Git blob verified against recursive tree; JSON parsed; raw exact target search; scope inspected via connector. Reference hits not entity counts."
+  },
+  "corrections": [
+    {
+      "id": "R506-R505-DEDUP",
+      "summary": "R505候選已知出現在該輪rechecks；本輪固定版查驗未發現更早相同ID，搜尋API卻回0，故不能用搜尋零命中裁定未收錄。未新增正式實體。"
+    }
+  ],
+  "open_questions": [
+    "2022西群PDF原檔逾時且截圖失敗，仍待第496項圖版。",
+    "Taiwania文章及圖像個別權利、語義及語音、部落實物核定待查。",
+    "E05仍無新送審件，正式遷移NO-GO。"
+  ],
+  "rights": {
+    "cc_markers": "https://wiki.creativecommons.org/wiki/CC_markers",
+    "cc_policy": "https://creativecommons.org/policies/",
+    "youtube": "https://support.google.com/youtube/answer/2797468",
+    "fully_cleared_assets": 0
+  },
+  "checkpoint": {
+    "new_root_records": 0,
+    "new_video_entities": 0,
+    "s3_historical_candidates": 49535,
+    "s3_historical_scan_complete": true,
+    "s3_historical_exceptions": 0,
+    "s3_new_audio_samples": 0,
+    "s3_worker_lock": "held",
+    "s3_io_avg10_start": 0.07,
+    "s3_io_avg10_end": 0.04,
+    "z1_io_avg10_start": 0,
+    "z1_io_avg10_end": 0,
+    "issue11_comments": 0,
+    "issue18_comments_before": 117,
+    "exchange_readme_sha": "8b63053c146d948521f2e3994aedab3754ece727",
+    "platform_issue1": "closed",
+    "platform_issue22_issue30_pr32": "404",
+    "checked_at": "2026-12-30T13:04:16+08:00"
+  },
+  "assertions": {
+    "scoped_blobs": true,
+    "no_blob_mismatch": true,
+    "no_parse_errors": true,
+    "target_unique": true,
+    "search_false_negative": true,
+    "dialects": true,
+    "rows": true,
+    "lexical_ids": true,
+    "weaving_group": true,
+    "embroidery_group": true,
+    "rights": true,
+    "video_guard": true,
+    "root_guard": true,
+    "json_roundtrip": true
+  }
+}
