@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / PVC / CULTURE-YT / CULTURE-ID-001",
+  "research_date": "2026-12-30",
+  "batch_id": "R508",
+  "base_commit": "80cb141104ee042205ee18059964a2a86c7e46c3",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "source_baseline_sha": "935041905aa559b77aed3126bb410d20bef14c79",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "R508-BOCH-NOTICE-DATE",
+      "category": "history",
+      "title": "傳統織布公告表日期及行政來源層級",
+      "institution": "文化部文化資產局",
+      "source_url": "https://data.boch.gov.tw/upload/documents/2025-09-12/f35b08fd-d5bf-411b-924a-3e2e3fb420a6/%E7%99%BB%E9%8C%84%E9%87%8D%E8%A6%81%E5%82%B3%E7%B5%B1%E5%B7%A5%E8%97%9D%E3%80%8Ctenun%20kana%20Pinuyumayan%E5%8D%91%E5%8D%97%E6%97%8F%E5%82%B3%E7%B5%B1%E7%B9%94%E5%B8%83%E3%80%8D%E6%9A%A8%E8%AA%8D%E5%AE%9A%E3%80%8CSunay%20Paelabang%E5%AD%AB%E8%8F%8A%E8%8A%B1%E3%80%8D%E7%82%BA%E4%BF%9D%E5%AD%98%E8%80%85%E5%85%AC%E5%91%8A%E8%A1%A8.pdf",
+      "source_identifier": "文授資局傳字第11430093342號",
+      "record_type": "notice_source_recheck",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "summary": "原始雙語公告表第4頁目視確認2025-09-11及同文號；行政院公報第031卷174期2025-09-12刊登；國家文化資產網欄位仍為2025-09-10，保存差異。用印公告未取得，不裁定法律生效日。公告表有傳統織布及刺繡詞形語境，不把館載名稱直接當動詞詞根。",
+      "source_http": 200,
+      "bytes": 170166,
+      "sha256": "a53d4b804a81350602322c1c7f8f1face2d0413e9c4c619362a37999bc636f4f",
+      "page": 4,
+      "visual_observed": true,
+      "file_hits": 2,
+      "notice_table_date": "2025-09-11",
+      "catalog_date": "2025-09-10",
+      "gazette_publication_date": "2025-09-12",
+      "gazette_url": "https://gazette.nat.gov.tw/egFront/e_detail.do?metaid=160074",
+      "gazette_html_sha256": "b1b61c15624d5e86b2b8d51527be1aaae895ada85f9aba90c142342120fa7a37",
+      "signed_notice_verified": false,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "R508-NMTH-2003.012.0078",
+      "category": "clothing",
+      "title": "南王男子腰帶資產層級權利差異",
+      "institution": "國立臺灣歷史博物館",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0078",
+      "source_identifier": "2003.012.0078",
+      "record_type": "rights_recheck",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "summary": "原館採集紀錄及館載詞名palert核對；原館有圖像授權申請，轉載典藏網第一張圖顯示僅限公開瀏覽，另列5張圖識別；不把此限制自動套用其他4張，也不把mixed; per_asset視為授權。未目視圖片。",
+      "related_source": "https://collections.culture.tw/Object?RNO=MjAwMy4wMTIuMDA3OA&SYSUID=11",
+      "original_html_bytes": 103138,
+      "original_html_sha256": "6763558b0e466d1791dcb74872e4659ae9050da45d1a513a6e67e60981a8f3e5",
+      "portal_html_bytes": 40815,
+      "portal_html_sha256": "641c89147aca32d198e402d20b6737e52f28849a1f8c751a8b0ad6f2df27d6f8",
+      "image_identifiers": [
+        "20030120078_I001.jpg",
+        "20030120078_I002.jpg",
+        "20030120078_P001.tif",
+        "20030120078_P002.tif",
+        "20030120078_P003.tif"
+      ],
+      "visual_observed": false,
+      "text_license": null,
+      "media_license": "第一張轉載圖片僅限公開瀏覽；其他圖待逐項核對",
+      "license_status": "restricted_or_pending"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "YT-GYEvv22Qcyc-R508",
+      "category": "language",
+      "title": "【112年族語短片】刺繡篇",
+      "source_url": "https://www.youtube.com/watch?v=GYEvv22Qcyc",
+      "canonical_url": "https://www.youtube.com/watch?v=GYEvv22Qcyc",
+      "source_identifier": "GYEvv22Qcyc",
+      "video_id": "GYEvv22Qcyc",
+      "record_type": "video_metadata_recheck",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_date": "2023-03-17",
+      "duration": null,
+      "playlist": null,
+      "tribes": [],
+      "dialect": "南王（發布者標示）",
+      "discovery_keywords": [
+        "卑南族",
+        "族語短片",
+        "織布刺繡"
+      ],
+      "institution_url": null,
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_bytes": 869,
+      "oembed_sha256": "1d7c661a3b13ba95aa743e9729d1a3114aa0b0cf3f8d8e45f45009a3460022d4",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "third_party_rights": "pending",
+      "allowed_scope": "public_source_index_only",
+      "summary": "固定版已有索引和複驗識別；不新增獨立影音。僅公開oEmbed與既有來源標示，未辨讀實際語言。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "YT-Ewz0n2UUdbE-R508",
+      "category": "language",
+      "title": "族語微影片-【Likavung利嘉部落】數數篇",
+      "source_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "canonical_url": "https://www.youtube.com/watch?v=Ewz0n2UUdbE",
+      "source_identifier": "Ewz0n2UUdbE",
+      "video_id": "Ewz0n2UUdbE",
+      "record_type": "video_metadata_recheck",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": null,
+      "published_date": null,
+      "duration": null,
+      "playlist": null,
+      "tribes": [],
+      "dialect": "西群（歷史研究標示，未聽辨）",
+      "discovery_keywords": [
+        "卑南族",
+        "族語短片",
+        "織布刺繡"
+      ],
+      "institution_url": null,
+      "metadata_access": true,
+      "oembed_http": 200,
+      "oembed_bytes": 929,
+      "oembed_sha256": "65cd8610dac7e81172e332e840a10cb5b3a2c07a5f6cb8d7e21130e7fe89a7ef",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "available": null,
+      "embeddable": null,
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "third_party_rights": "pending",
+      "allowed_scope": "public_source_index_only",
+      "summary": "固定版已有索引和複驗識別；不新增獨立影音。僅公開oEmbed與既有來源標示，未辨讀實際語言。"
+    }
+  ],
+  "inventory": {
+    "archive_sha256": "e3ba3cad7a68c52be7c25e89fa374dd0e79e1260eb26d4f07cb4c60d81113ccd",
+    "tree_truncated": false,
+    "expected_files": 634,
+    "verified_files": 634,
+    "research_json": 632,
+    "root_count": 278,
+    "source_count": 8,
+    "union_exact_ids": 1930,
+    "explicit_video_id_count": 453,
+    "rights_family_counts": {
+      "text_license": {
+        "CC BY": 11,
+        "CC0": 2,
+        "OGDL": 3
+      },
+      "media_license": {
+        "CC BY-NC": 18,
+        "PDM": 1,
+        "mixed+view_only": 1,
+        "CC0": 4,
+        "CC BY": 4
+      }
+    },
+    "rights_special_cases": {
+      "cc0_culture_caveat": 2,
+      "mixed_vs_view_only": 1
+    },
+    "video_duplicate_roles": [
+      {
+        "video_id": "GYEvv22Qcyc",
+        "index_id": "YT-GYEvv22Qcyc",
+        "recheck_id": "YT-GYEvv22Qcyc-R88",
+        "index_role": "youtube_video_index_candidate",
+        "recheck_role": "existing_video_recheck"
+      },
+      {
+        "video_id": "moQylUg2zfg",
+        "index_id": "YT-moQylUg2zfg",
+        "recheck_id": "YT-moQylUg2zfg-R87",
+        "index_role": "youtube_video_index_candidate",
+        "recheck_role": "video_rights_recheck"
+      },
+      {
+        "video_id": "Ewz0n2UUdbE",
+        "index_id": "YT-Ewz0n2UUdbE",
+        "recheck_id": "YT-Ewz0n2UUdbE-R89",
+        "index_role": "youtube_video_index",
+        "recheck_role": "video_metadata_recheck"
+      },
+      {
+        "video_id": "VL36pnk6oA4",
+        "index_id": "YT-VL36pnk6oA4",
+        "recheck_id": "YT-VL36pnk6oA4-R196-RECHECK",
+        "index_role": "youtube_index_candidate + video_metadata_recheck + video_playback_recheck",
+        "recheck_role": "youtube_metadata_recheck"
+      }
+    ],
+    "method": "固定commit ZIP與recursive tree非截斷，逐檔Git blob SHA-1及JSON解析。第二次封存SHA-256一致；同ID非空值字串差異分組後依簡單授權家族字串標記分類，非法律清權判定。明確video_id限定11位格式；4組角色以record_type回查。",
+    "limitations": "文字16組、媒體28組為欄位差異組，可能重疊，非44個實體。CC家族同名不證明版本、適用資產或權利相同。四組索引/複驗分離候選不刪除歷史，不自動修改根索引。"
+  },
+  "pyl": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "R508-PYL-AV",
+      "source_url": "https://openresearch-repository.anu.edu.au/bitstreams/330e492f-583d-4a58-9036-dd22ad190c85/download#page=35",
+      "source_identifier": "印刷17頁、PDF35頁",
+      "summary": "作者原始語法書文字層說明南王主事語態插入詞綴及異形；tenun與temenun的形式可提出構詞假說，但原書精確查找tenun無命中，館藏用途不能當句法證據，圖版截圖失敗，知本詞形不依南王規則推定。",
+      "dialect": "南王",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "visual_observed": false
+    }
+  ],
+  "corrections": [
+    {
+      "id": "R507-DATE-SOURCE-LEVEL",
+      "note": "公告表第4頁為2025-09-11；公報刊登2025-09-12；館網9/10欄位保存。用印公告未核，不覆寫既有證據。"
+    }
+  ],
+  "open_questions": [
+    "用印公告PDF及日期差異原因",
+    "16/28組個別授權版本與資產逐一查證",
+    "四組video_id索引及複驗關係須Muse獨立複驗，保留歷史",
+    "E05無新送審，遷移NO-GO"
+  ],
+  "rights_sources": [
+    "https://support.google.com/youtube/answer/2797468",
+    "https://wiki.creativecommons.org/wiki/CC_markers",
+    "https://creativecommons.org/policies/",
+    "https://tcmb.culture.tw/zh-tw/detail?id=20250912000001&indexCode=BOCH_CountryCulture_42"
+  ],
+  "safety": "S3 I/O some avg10 12.78%且既有鎖占用，不啟動音訊研究；四個既有索引/收據可讀，49,535為歷史收據。僅公開索引及去敏研究摘要，未改正式庫、產品或根索引；無影音下載、訓練或發布。",
+  "research_assertions": [
+    {
+      "name": "files",
+      "pass": true
+    },
+    {
+      "name": "root",
+      "pass": true
+    },
+    {
+      "name": "source",
+      "pass": true
+    },
+    {
+      "name": "union",
+      "pass": true
+    },
+    {
+      "name": "text_family",
+      "pass": true
+    },
+    {
+      "name": "media_family",
+      "pass": true
+    },
+    {
+      "name": "video_groups",
+      "pass": true
+    },
+    {
+      "name": "video_roles",
+      "pass": true
+    },
+    {
+      "name": "guards",
+      "pass": true
+    },
+    {
+      "name": "no_root_insert",
+      "pass": true
+    },
+    {
+      "name": "video_pending",
+      "pass": true
+    },
+    {
+      "name": "date",
+      "pass": true
+    },
+    {
+      "name": "roundtrip",
+      "pass": true
+    }
+  ]
+}
