@@ -1,0 +1,350 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / PVC / CULTURE-YT / CULTURE-ID-001",
+  "research_date": "2026-12-30",
+  "batch_id": "R507",
+  "base_commit": "5b513d476b8a4efa4fcd96b862bec6734f0e43e6",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "source_baseline_sha": "935041905aa559b77aed3126bb410d20bef14c79",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "R507-M104700",
+      "category": "clothing",
+      "title": "順益館藏M104700織片來源與詞形",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://www.museum.org.tw/collection_detail.php?id=889",
+      "source_identifier": "M104700",
+      "record_type": "catalog_recheck",
+      "tribes": [],
+      "dialect": null,
+      "summary": "館方記載1980製作、1995收藏、120×28cm未完成織片及南王語名temenun；採集地及語名不能證明製作者實際語別。館方用途推測不當實穿證據。R315已有補證，原頁200且詞形標記存在。",
+      "http": 200,
+      "bytes": 8617,
+      "sha256": "49a1bcaf30c468b3e882ede939313fa96ba7e281952524668855608b6cb76e01",
+      "file_hits": 10,
+      "visual_observed": false,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "rights_source": "https://museum.org.tw/about_collection_C.php?lang=zh-tw",
+      "rights_note": "館方另有圖像授權申請政策，不因公開瀏覽取得重製權；本輪未申請或付費。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "R507-M119500",
+      "category": "clothing",
+      "title": "順益館藏M119500服飾殘片來源與詞形",
+      "institution": "順益台灣原住民博物館",
+      "source_url": "https://museum.org.tw/collection_detail.php?id=1039",
+      "source_identifier": "M119500",
+      "record_type": "catalog_recheck",
+      "tribes": [],
+      "dialect": null,
+      "summary": "館方記載34.5公分見方殘片、知本語名sinilretrav；實際來源社名未詳。可能用途為館方比對推測，不能判定來源部落。R06已有 records；本輪原頁200且詞形存在。",
+      "http": 200,
+      "bytes": 8465,
+      "sha256": "804379ffb877472da097944a33e4b9efa00ca31c1d955aece52dde360e71aa20",
+      "file_hits": 10,
+      "visual_observed": false,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "rights_source": "https://museum.org.tw/about_collection_C.php?lang=zh-tw"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "R507-BOCH-CATALOG-DATE",
+      "category": "history",
+      "title": "傳統織布公告日期與資料層級",
+      "institution": "文化部文化資產局",
+      "source_url": "https://nchdb.boch.gov.tw/city/taitung/assets/overview/traditionalCraft/20250912000001/",
+      "source_identifier": "20250912000001",
+      "record_type": "source_recheck",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "summary": "國家文化資產網公告欄2025-09-10；文化記憶庫同文號日期顯示2025-09-11；2025-10-12為授證事件。原始公告PDF未核，保留日期欄位差異，不將轉載或授證當同一行政日期。2024縣級登錄另列。",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "related_sources": [
+        "https://tcmb.culture.tw/zh-tw/detail?id=20250912000001&indexCode=BOCH_CountryCulture_42",
+        "https://tcmb.culture.tw/zh-tw/detail?id=20240229000001&indexCode=BOCH_CountryCulture_42",
+        "https://news.ipcf.org.tw/185069"
+      ],
+      "titv_http": 200,
+      "titv_bytes": 215666,
+      "titv_sha256": "2d1c8e4d25e87f201a9ae1dc4ff2e20c9d098e2e26b25bd9ca22a79d683c1d5e",
+      "titv_embedded_id": "Fsvf92c2TiQ",
+      "note": "此ID僅機構原頁關聯，未另立影音候選或做第三支深度核驗。"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "YT-LhDBdx76SV0-R507",
+      "video_id": "LhDBdx76SV0",
+      "title": "臺東縣文化資產─卑南族傳統織布技藝(tenun)",
+      "published_date": "2025-12-17",
+      "channel_name": "東縣文化處文資科",
+      "channel_url": "https://www.youtube.com/@%E6%9D%B1%E7%B8%A3%E6%96%87%E5%8C%96%E8%99%95%E6%96%87%E8%B3%87%E7%A7%91",
+      "institution": "臺東縣政府文化處",
+      "institution_url": "https://culture.taitung.gov.tw/voice/臺東縣文化資產─卑南族傳統織布技藝（tenun）",
+      "institution_video_id_present": true,
+      "institution_http": 200,
+      "institution_bytes": 100033,
+      "institution_sha256": "173d5d4725acdce61b7feebd5c4bd91a2255440d1f96fab9949652c4f18fa9c7",
+      "oembed_bytes": 1321,
+      "oembed_sha256": "1b6e6fce7e5129febc3c3bc887dfd05550883e1550e41cfe3c4c9f62063304c3",
+      "file_hits": 39,
+      "summary": "縣府原頁嵌入同一影片ID；發布者描述跨部落傳習及地織機改良。原頁與影片同源，不計獨立事件。未目視工具或實際語言。",
+      "category": "culture",
+      "record_type": "video_metadata_recheck",
+      "source_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "canonical_url": "https://www.youtube.com/watch?v=LhDBdx76SV0",
+      "source_identifier": "LhDBdx76SV0",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "傳統工藝傳承",
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "卑南族",
+        "織布",
+        "孫菊花"
+      ],
+      "oembed_http": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "available": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "third_party_rights": "pending",
+      "allowed_scope": "public_source_index_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "source_checked_on": "2026-12-30",
+      "id": "YT-DszrVL30BaY-R507",
+      "video_id": "DszrVL30BaY",
+      "title": "織一生的光：人間國寶孫菊花 mumu 的織布人生",
+      "published_date": "2025-10-16",
+      "channel_name": "海邊生活頻道。 簡齊儒＠Taitung",
+      "channel_url": "https://www.youtube.com/@taitung5989",
+      "institution": "海邊生活頻道",
+      "institution_url": null,
+      "institution_video_id_present": null,
+      "oembed_bytes": 1892,
+      "oembed_sha256": "d53467508c05b47ba7debfd72418e71dd9b3c0f835f853a2d75848f65c265e4a",
+      "file_hits": 2,
+      "summary": "R294已有獨立 records；發布者描述含2025授證與先前訪談，原視另有授證報導但其影片ID不同，不合併兩個影片。",
+      "category": "culture",
+      "record_type": "video_metadata_recheck",
+      "source_url": "https://www.youtube.com/watch?v=DszrVL30BaY",
+      "canonical_url": "https://www.youtube.com/watch?v=DszrVL30BaY",
+      "source_identifier": "DszrVL30BaY",
+      "tribes": [
+        "下賓朗"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "傳統工藝傳承",
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "discovery_keywords": [
+        "卑南族",
+        "織布",
+        "孫菊花"
+      ],
+      "oembed_http": 200,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "available": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "third_party_rights": "pending",
+      "allowed_scope": "public_source_index_only"
+    }
+  ],
+  "inventory": {
+    "base_commit": "5b513d476b8a4efa4fcd96b862bec6734f0e43e6",
+    "archive_sha256": "8dea4cb1984176b501776753b67e7533b48bd5b7033b29d66ada4b5ac34fd7a8",
+    "tree_truncated": false,
+    "expected_files": 633,
+    "verified_files": 633,
+    "research_json": 631,
+    "root_count": 278,
+    "root_unique_ids": 278,
+    "source_count": 8,
+    "missing": 0,
+    "blob_mismatches": 0,
+    "json_failures": 0,
+    "top_level_array_entry_counts": {
+      "records": 1957,
+      "rechecks": 623,
+      "corrections": 1019,
+      "references": 4,
+      "open_questions": 2376,
+      "supplements": 249,
+      "rights_audit": 976,
+      "pyl": 617,
+      "youtube_rechecks": 262,
+      "video_rechecks": 54,
+      "rights_evidence": 188
+    },
+    "research_record_unique_ids": 1912,
+    "research_repeated_id_groups": 42,
+    "research_repeated_excess": 45,
+    "root_research_id_overlap": 260,
+    "root_only_ids": 18,
+    "research_only_ids": 1652,
+    "union_exact_ids": 1930,
+    "union_multiple_occurrence_groups": 267,
+    "explicit_video_id_count_in_research_records": 453,
+    "explicit_video_ids_with_multiple_record_ids": 4,
+    "distinct_nonempty_values_by_same_id_group": {
+      "source_url": 9,
+      "source_identifier": 1,
+      "institution": 9,
+      "tribes": 0,
+      "dialect": 1,
+      "publication_status": 0,
+      "ai_training_status": 0,
+      "text_license": 16,
+      "media_license": 28
+    },
+    "distinct_values_including_null_by_same_id_group": {
+      "source_url": 9,
+      "source_identifier": 1,
+      "institution": 9,
+      "tribes": 2,
+      "dialect": 25,
+      "publication_status": 0,
+      "ai_training_status": 0,
+      "text_license": 18,
+      "media_license": 30
+    },
+    "missing_id_by_role": {
+      "rechecks": 463,
+      "corrections": 1000,
+      "references": 4,
+      "open_questions": 2362
+    },
+    "exact_literal_file_hits": {
+      "LhDBdx76SV0": 39,
+      "DszrVL30BaY": 2,
+      "M104700": 10,
+      "M119500": 10,
+      "20250912000001": 25,
+      "20240229000001": 10
+    },
+    "method": "固定 commit ZIP 與 recursive tree；研究 JSON 加根 records/sources 逐檔驗 Git blob SHA-1（blob <bytes>\\\\0 + raw bytes）；JSON parse；只把根與 research 頂層 records 中非空 id 納入 exact-ID 聯集。其他頂層陣列只計數，不算實體。相同 ID 分組比較欄位 JSON 值；字串陣列排序去重後比較，null/空字串/空陣列另排除。video_id 只計 research records 明確符合11位格式的欄位，不含 URL 推導、references 等。",
+    "limitations": "1930 是 exact-ID 聯集，不是語義去重後文化實體數或正式資料庫筆數；非空值差異不等於法律衝突；同 ID 多版本保留，未知值不推定同一；異質陣列及未明列欄位不能當全部內容分類完成。"
+  },
+  "corrections": [
+    {
+      "id": "R507-IMPORT-NAMEERROR",
+      "note": "初次遠端命令完成完整性與主要角色計數，但後段因 urllib.parse 名稱未匯入而退出1；另次命令明確 import urllib.parse as q，來源全部成功；不可稱初次整體命令通過。"
+    }
+  ],
+  "open_questions": [
+    "267個多次出現ID組保留歷程；逐組語義、權利範圍及版本差異待複驗。",
+    "非 records 陣列之資料層級映射待完成，不能將1930當最終實體數。",
+    "四個 video_id 多ID組待逐案判讀，不自動合併。",
+    "織布及殘片的館載語名不等同構詞分析與實際語別；原始圖像另核權利。",
+    "E05無新送審，維持正式遷移NO-GO。"
+  ],
+  "rights_sources": [
+    "https://museum.org.tw/about_collection_C.php?lang=zh-tw",
+    "https://support.google.com/youtube/answer/2797468",
+    "https://wiki.creativecommons.org/wiki/CC_markers",
+    "https://creativecommons.org/policies/"
+  ],
+  "safety": "不寫正式研究庫、產品或根索引，不發布文化內容、不授予訓練權；未下載圖像或影音串流；無付費。",
+  "research_assertions": [
+    {
+      "name": "files",
+      "pass": true
+    },
+    {
+      "name": "file_types",
+      "pass": true
+    },
+    {
+      "name": "record_excess",
+      "pass": true
+    },
+    {
+      "name": "root_overlap",
+      "pass": true
+    },
+    {
+      "name": "research_overlap",
+      "pass": true
+    },
+    {
+      "name": "union",
+      "pass": true
+    },
+    {
+      "name": "no_root_insert",
+      "pass": true
+    },
+    {
+      "name": "guards",
+      "pass": true
+    },
+    {
+      "name": "video_ids",
+      "pass": true
+    },
+    {
+      "name": "unique_recheck_ids",
+      "pass": true
+    },
+    {
+      "name": "sha256",
+      "pass": true
+    },
+    {
+      "name": "json_roundtrip",
+      "pass": true
+    }
+  ]
+}
