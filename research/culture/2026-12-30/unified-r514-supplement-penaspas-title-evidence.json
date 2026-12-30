@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / songs",
+  "research_date": "2026-12-30",
+  "batch_id": "R514-S01",
+  "base_commit": "7c6ee38429ea5302ba2a7e3531e56a6ab9d49c55",
+  "records": [],
+  "rechecks": [
+    {
+      "id": "R514-S01-COURT-281128",
+      "category": "songs",
+      "title": "釋憲聲請陳報（五）狀，附件43卑南族補充意見書",
+      "institution": "司法院憲法法庭公開文件",
+      "source_url": "https://cons.judicial.gov.tw/download/download.aspx?id=281128#page=10",
+      "source_identifier": "281128",
+      "record_type": "primary_document_title_evidence_candidate",
+      "period": "2021-03-15",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "source_checked_on": "2026-12-30",
+      "evidence_status": "web_pdf_text_layer_paragraph_12; screenshot_failed",
+      "source_page": 6,
+      "pdf_page": 10,
+      "indigenous_term": "penaspas",
+      "title_claim": "新年新氣象",
+      "summary": "附件第12段記述2021年3月9日公開文化行動的普悠瑪年祭歌段名稱。僅存來源定位與題名；不存歌詞、祭文或儀式細節。不能由此確認快板、完整詞曲或授權。",
+      "text_license": null,
+      "media_license": null,
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "license_status": "pending",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_only"
+    }
+  ],
+  "related_sources": [
+    {
+      "url": "https://ihc.cip.gov.tw/EJournal/EJournalCat/799",
+      "identifier": "799",
+      "prior": "既有根索引及研究",
+      "claim": "陳俊斌2025年10月原住民族文獻65期指出南王年祭詩歌首章題名penaspas；寶桑另有penaspa詞形。保留部落差異。",
+      "evidence": "publisher_web_page"
+    },
+    {
+      "url": "https://tmi.openmuseum.tw/muse/digi_object/e8097f2ad02a51e1ea8e4329af2d0fa8",
+      "identifier": "M0904167",
+      "prior": "R141; R249; R444",
+      "claim": "館方搜尋索引列penaspas與kalaman不同名稱；不由相近詞形認定klraman同曲。",
+      "evidence": "publisher_search_index; direct_open_failed"
+    },
+    {
+      "url": "https://indigenapedia-alcd.nccu.edu.tw/detail?cat=31&id=10007&race=0&search=&writer=",
+      "identifier": "10007",
+      "claim": "事典另列sanga為勇士之歌；不將其自動等同使用者所指卑南山之頌。",
+      "evidence": "publisher_search_index"
+    }
+  ],
+  "inventory": {
+    "fixed_commit": "8340bd354b0a102901a76534da18c4e27af1f649",
+    "scope": 640,
+    "hits": {
+      "281128": 0,
+      "penaspas": 1,
+      "penaspa": 1,
+      "EJournalCat/799": 10,
+      "M0904167": 3,
+      "e8097f2ad02a51e1ea8e4329af2d0fa8": 3,
+      "klraman": 0
+    },
+    "method": "指定字串搜尋；R384命中屬下賓朗影音候選，不代表同一南王曲目；不宣稱全庫語義去重"
+  },
+  "open_questions": [
+    "penapas是否為penaspas異寫、快板版本待核",
+    "klraman東風報喜尚無直接題名對應",
+    "sanga卑南山之頌與其他sanga用法及陸森寶卑南山是否不同曲，待來源及族人確認"
+  ],
+  "corrections": [],
+  "checks": {
+    "one_candidate": true,
+    "review": true,
+    "training": true,
+    "no_new_entity": true,
+    "roundtrip": true
+  }
+}
