@@ -1,0 +1,445 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PVC / CULTURE-YT / CULTURE-ID-001",
+  "research_date": "2026-12-30",
+  "batch_id": "R512",
+  "base_commit": "96afe299dc39ed380dfab7c9b93848f56dcf4c3d",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "source_baseline_sha": "935041905aa559b77aed3126bb410d20bef14c79",
+  "records": [],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_scope": "public_source_index_only",
+      "dialect": null,
+      "visual_observed": false,
+      "id": "R512-NMP-20010200014",
+      "source_identifier": "20010200014",
+      "title": "後敞褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTQ%3D&SYSUID=16",
+      "category": "clothing",
+      "record_type": "asset_rights_recheck",
+      "tribes": [
+        "南王"
+      ],
+      "period": "2001",
+      "text_license": "CC BY（描述及作者簡介，版本未核）",
+      "media_license": "CC BY-NC（四張，版本未核）",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "assets": [
+        {
+          "asset_id": "20010200014_0001.jpg",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "rights_holder": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "20010200014_0002.jpg",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "rights_holder": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "20010200014_0003.jpg",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "rights_holder": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "20010200014_0004.jpg",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "rights_holder": null,
+          "license_uri": null
+        }
+      ],
+      "evidence_status": "direct_html_title_alt_read",
+      "http_status": 200,
+      "html_bytes": 36433,
+      "html_sha256": "647fea39fbebef51810d4e9ee0e18cdf7dd920e6318e9c45cbd4a47dfba18d89",
+      "prior": "R55",
+      "summary": "R55四圖標示不變；原頁新增本次描述文字及作者簡介CC BY直接證據。南王2001委製案例。"
+    },
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_scope": "public_source_index_only",
+      "dialect": null,
+      "visual_observed": false,
+      "id": "R512-NMP-19930200031",
+      "source_identifier": "19930200031",
+      "title": "後敞褲",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=MTk5MzAyMDAwMzE&SYSUID=16",
+      "category": "clothing",
+      "record_type": "asset_rights_recheck",
+      "tribes": [],
+      "period": null,
+      "text_license": "CC BY（描述及作者簡介，版本未核）",
+      "media_license": "CC BY-NC（四張，版本未核）",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "assets": [
+        {
+          "asset_id": "19930200031_0001.jpg",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "rights_holder": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "19930200031_0002.jpg",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "rights_holder": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "19930200031_0003.jpg",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "rights_holder": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "19930200031_0004.jpg",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "rights_holder": null,
+          "license_uri": null
+        }
+      ],
+      "evidence_status": "direct_html_title_alt_read",
+      "http_status": 200,
+      "html_bytes": 36427,
+      "html_sha256": "e32be74ff73a5068586aee13c174649a3c533bc6f97669883abf7524983e033e",
+      "prior": "R55",
+      "summary": "R55四圖標示不變；原頁描述及作者簡介CC BY標示已直接複核。歷史館藏不可外推部落與服飾資格。"
+    },
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_scope": "public_source_index_only",
+      "dialect": null,
+      "visual_observed": false,
+      "id": "R512-NTM-AT004226",
+      "source_identifier": "AT004226",
+      "title": "男子後敞褲",
+      "institution": "國立臺灣博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=QVQwMDQyMjY&SYSUID=13",
+      "category": "clothing",
+      "record_type": "asset_rights_recheck",
+      "tribes": [
+        "南王"
+      ],
+      "text_license": null,
+      "media_license": "六張CC BY-NC；另六張目前檔名標籤未明示",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "assets": [
+        {
+          "asset_id": "NTM-ANT-{AT004226}-D001.tif",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "NTM-ANT-{AT004226}-D002.tif",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "NTM-ANT-{AT004226}-D003.tif",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "NTM-ANT-{AT004226}-D004.tif",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "NTM-ANT-{AT004226}-D005.tif",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "NTM-ANT-{AT004226}-D006.tif",
+          "license_raw": "CC BY-NC",
+          "version": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "NTM-ANT-{AT004226}-U-001.jpg",
+          "license_raw": null,
+          "version": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "NTM-ANT-{AT004226}-U-002.jpg",
+          "license_raw": null,
+          "version": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "NTM-ANT-{AT004226}-U-003.jpg",
+          "license_raw": null,
+          "version": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "NTM-ANT-{AT004226}-U-004.jpg",
+          "license_raw": null,
+          "version": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "NTM-ANT-{AT004226}-U-005.jpg",
+          "license_raw": null,
+          "version": null,
+          "license_uri": null
+        },
+        {
+          "asset_id": "NTM-ANT-{AT004226}-U-006.jpg",
+          "license_raw": null,
+          "version": null,
+          "license_uri": null
+        }
+      ],
+      "author_bio_license": "CC BY（版本未核）",
+      "evidence_status": "direct_html_all_twelve_image_title_alt_labels",
+      "html_sha256_first": "4a9cc1b54bd1e385dd27ad0d902a0c51193c72f8a0741bc85faff8084b43e2f7",
+      "html_sha256_second": "2ec38a972f010227e31a12da3e29fbf73f8f3c6bd51024001585518052c1dc65",
+      "prior": "R198 per R459; R473",
+      "summary": "本輪十二個不同檔名，六個D檔有CC BY-NC，六個U檔title/alt未明示。R459轉述R198另有一圖限制瀏覽、五未知，不能以本次缺值解除舊限制。原頁兩次HTML雜湊不同，未判定原因，僅依各次擷取欄位。"
+    },
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_scope": "public_source_index_only",
+      "dialect": null,
+      "visual_observed": false,
+      "id": "R512-TCMB-101000002973",
+      "source_identifier": "101000002973",
+      "title": "腰帶",
+      "institution": "國家文化記憶庫／臺中市纖維工藝博物館",
+      "source_url": "https://tcmb.culture.tw/zh-tw/detail?id=101000002973&indexCode=MOCCOLLECTIONS",
+      "category": "clothing",
+      "record_type": "rights_recheck",
+      "tribes": [],
+      "text_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "media_license": "受著作權法保護-僅限於本平台有限度公開瀏覽",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "evidence_status": "direct_html_both_title_labels",
+      "html_sha256": "c602cbc8c21605067262f3f766d6156888379bfbe357d299b6ef5053d9057fc4",
+      "html_bytes": 369428,
+      "prior": "R456",
+      "summary": "文字及數位物件限制標示維持，與R456一致。"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_scope": "public_source_index_only",
+      "dialect": null,
+      "visual_observed": false,
+      "video_id": "VEer_gS1PiA",
+      "title": "puyuma部落年祭登場 少年除穢儀式打頭陣",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_on": "2025-12-20",
+      "tribes": [
+        "南王"
+      ],
+      "category": "rituals",
+      "institution_source_url": "https://news.ipcf.org.tw/191396",
+      "institution_html_sha256": "1d9f5c507c0860339657d209c98f04e7e0c301e4105d533addd914f6c8609228",
+      "institution_html_bytes": 215012,
+      "institution_id_present": true,
+      "embed_attribute_verified": false,
+      "oembed_sha256": "5e1a8813cae48f86536f0054877f88fbece298bf7b01c7a118a2b6c8bba0f579",
+      "oembed_bytes": 1133,
+      "prior": "R180",
+      "snapshot_hits": 3,
+      "summary": "R180記載原視頁嵌入識別碼未取得。本輪原始HTML確認含完整影片ID，僅證明機構頁關聯，未確認嵌入屬性。2025-12-19活動、2025-12-20發布，非2026活動。",
+      "id": "R512-YT-VEer_gS1PiA",
+      "source_identifier": "VEer_gS1PiA",
+      "canonical_url": "https://www.youtube.com/watch?v=VEer_gS1PiA",
+      "channel_id": null,
+      "duration_seconds": null,
+      "playlist_url": null,
+      "discovery_keywords": [
+        "卑南族",
+        "年祭",
+        "2025"
+      ],
+      "metadata_access": true,
+      "metadata_source": "oEmbed HTTP 200; public search",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "pending",
+      "record_type": "video_metadata_recheck"
+    },
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_scope": "public_source_index_only",
+      "dialect": null,
+      "visual_observed": false,
+      "video_id": "-C8f1CKIgDQ",
+      "title": "2025卑南族聯合年祭（聚）",
+      "channel_name": "台東爆新聞",
+      "channel_url": "https://www.youtube.com/@tte-news",
+      "published_on": "2025-02-02",
+      "tribes": [],
+      "category": "history",
+      "institution_source_url": null,
+      "oembed_sha256": "ec55e29a314507ee22b7fa976b3181f488cb890a34154a469de10565a0f03c1d",
+      "oembed_bytes": 1773,
+      "prior": "R122; R427",
+      "snapshot_hits": 5,
+      "summary": "發布者描述2025-02-01聯合年祭由利嘉主辦，未核實實際語別。完整前導連字號ID去重；本輪oEmbed補證，不當新實體。",
+      "id": "R512-YT--C8f1CKIgDQ",
+      "source_identifier": "-C8f1CKIgDQ",
+      "canonical_url": "https://www.youtube.com/watch?v=-C8f1CKIgDQ",
+      "channel_id": null,
+      "duration_seconds": null,
+      "playlist_url": null,
+      "discovery_keywords": [
+        "卑南族",
+        "年祭",
+        "2025"
+      ],
+      "metadata_access": true,
+      "metadata_source": "oEmbed HTTP 200; public search",
+      "availability": null,
+      "embeddable": null,
+      "playback_verified": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "original_license": null,
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "pending",
+      "record_type": "video_metadata_recheck"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "allowed_scope": "public_source_index_only",
+      "dialect": null,
+      "visual_observed": false,
+      "id": "R512-FESTIVAL-20261224",
+      "source_url": "https://www.cna.com.tw/postwrite/chi/454053",
+      "summary": "縣府2026-12-24安全宣導仍為當輪近期來源，非各部落完成證據。"
+    }
+  ],
+  "snapshot": {
+    "archive_sha256": "790c7ceba3fc95479f695a8fe858f025ef8b6d1f0a64687173885253b91b3d17",
+    "archive_bytes": 2838415,
+    "scanned_json_named_files": 638,
+    "method": "指定識別碼逐檔位元組搜尋，未解析全量JSON、未重驗Git tree/blob",
+    "hits": {
+      "VEer_gS1PiA": 3,
+      "-C8f1CKIgDQ": 5,
+      "20010200014": 9,
+      "19930200031": 9,
+      "AT004226": 7,
+      "20170010633": 5,
+      "101000002973": 3
+    }
+  },
+  "corrections": [
+    "R180機構頁完整影片ID補證，但不將字串命中等同嵌入可用。",
+    "AT004226現次未標值不可解除歷史限制。"
+  ],
+  "open_questions": [
+    "個別圖檔精確授權版本及文化權利",
+    "兩支影片授權與嵌入實測",
+    "44組歷史差異尚未重新分組",
+    "E05仍待送件"
+  ],
+  "checks": [
+    {
+      "name": "rights_count",
+      "pass": true
+    },
+    {
+      "name": "image_ids_unique",
+      "pass": true
+    },
+    {
+      "name": "cc_by_nc_count",
+      "pass": true
+    },
+    {
+      "name": "unknown_six",
+      "pass": true
+    },
+    {
+      "name": "video_ids",
+      "pass": true
+    },
+    {
+      "name": "guard",
+      "pass": true
+    },
+    {
+      "name": "no_unverified_playback",
+      "pass": true
+    },
+    {
+      "name": "no_new_entities",
+      "pass": true
+    },
+    {
+      "name": "roundtrip",
+      "pass": true
+    }
+  ]
+}
