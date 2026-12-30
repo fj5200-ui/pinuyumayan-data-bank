@@ -1,0 +1,915 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PYL / PVC / CULTURE-YT",
+  "research_date": "2026-12-30",
+  "batch_id": "R502",
+  "base_commit": "28b05f25f29c8e4736518623e61045b38ba7d811",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "ILRDF-2026-CROSS-DIALECT-ALIGNMENT-FOLD-AUDIT",
+      "category": "language",
+      "title": "四語別官方詞表對齊及非破壞性搜尋別名碰撞研究",
+      "institution": "原住民族語言研究發展基金會",
+      "source_url": "https://glossary.ilrdf.org.tw/resources",
+      "source_identifier": "2026:38,39,40,41",
+      "record_type": "aggregate_orthography_audit",
+      "tribes": [],
+      "dialect": null,
+      "period": "2026",
+      "summary": "實際下載四份官方單語ZIP並解析Excel inlineStr；依數字A序號與非空D詞形，四份各1094列，B分類/C中文/F級別在共同序號全一致。NFC+casefold+三撇號折疊僅研究比較，不修改原資料。35項跨語別不同字串數下降；語別內6組新增碰撞。詞形相同不等於語義、音位或可合併。未保存詞表原文。",
+      "manifest": [
+        {
+          "dialect": "南王",
+          "code": 38,
+          "zip_sha256": "d7b6e014d74ff649a0a98d44059598295a28297307f52effe2b899fbba4c4a72",
+          "xlsx_sha256": "099d60de63aa4d09086d12a01f6019f8c6b8266699d08f3be468181e5965f96c",
+          "rows": 1094,
+          "raw_distinct": 1038,
+          "fold_distinct": 1038,
+          "fold_groups_multiple": 53,
+          "fold_new_collision_groups": 0
+        },
+        {
+          "dialect": "知本",
+          "code": 39,
+          "zip_sha256": "fe992cd425e5ea331576e1c064377ace44150ecf0e9588401e4effb29ae6582f",
+          "xlsx_sha256": "a6aaa602426756920d82c6cb3a2e66ba96549d5bba3208e2de60ccfabeb11f78",
+          "rows": 1094,
+          "raw_distinct": 1042,
+          "fold_distinct": 1041,
+          "fold_groups_multiple": 50,
+          "fold_new_collision_groups": 1
+        },
+        {
+          "dialect": "建和",
+          "code": 41,
+          "zip_sha256": "b7fa52a5abe740810cbaeda761b8dfce3712c7de8ad5a6810157d650c3ec3dbd",
+          "xlsx_sha256": "1901e01adcdb0d029ab9f52182d06555962e6e8285b9186b40ad7a5913244780",
+          "rows": 1094,
+          "raw_distinct": 1029,
+          "fold_distinct": 1026,
+          "fold_groups_multiple": 63,
+          "fold_new_collision_groups": 3
+        },
+        {
+          "dialect": "西群",
+          "code": 40,
+          "zip_sha256": "a60c8423bbac1dcb999dc8a60292c61c413f1987008a44840c732a3a98a11ec5",
+          "xlsx_sha256": "150b14d630135834f34c130ba10b1e5b66562aa8f63de124d11f6952d1bb5afa",
+          "rows": 1094,
+          "raw_distinct": 1010,
+          "fold_distinct": 1008,
+          "fold_groups_multiple": 83,
+          "fold_new_collision_groups": 2
+        }
+      ],
+      "common_item_count": 1094,
+      "matched_category_chinese_level_counts": [
+        1094,
+        1094,
+        1094
+      ],
+      "distinct_strings_per_item_raw_1_to_4": [
+        95,
+        279,
+        381,
+        339
+      ],
+      "distinct_strings_per_item_folded_1_to_4": [
+        96,
+        294,
+        383,
+        321
+      ],
+      "fold_changed_item_ids": [
+        11,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        27,
+        124,
+        128,
+        170,
+        605,
+        629,
+        673,
+        685,
+        713,
+        717,
+        724,
+        749,
+        755,
+        776,
+        789,
+        802,
+        806,
+        809,
+        849,
+        892,
+        924,
+        926,
+        943,
+        987,
+        1003,
+        1025,
+        1032,
+        1035
+      ],
+      "categories": [
+        {
+          "category_prefix": "01",
+          "rows": 45,
+          "raw": [
+            10,
+            4,
+            23,
+            8
+          ],
+          "folded": [
+            10,
+            12,
+            15,
+            8
+          ]
+        },
+        {
+          "category_prefix": "02",
+          "rows": 20,
+          "raw": [
+            0,
+            10,
+            5,
+            5
+          ],
+          "folded": [
+            0,
+            10,
+            5,
+            5
+          ]
+        },
+        {
+          "category_prefix": "03",
+          "rows": 14,
+          "raw": [
+            1,
+            7,
+            4,
+            2
+          ],
+          "folded": [
+            1,
+            7,
+            4,
+            2
+          ]
+        },
+        {
+          "category_prefix": "04",
+          "rows": 26,
+          "raw": [
+            5,
+            9,
+            9,
+            3
+          ],
+          "folded": [
+            5,
+            9,
+            9,
+            3
+          ]
+        },
+        {
+          "category_prefix": "05",
+          "rows": 25,
+          "raw": [
+            7,
+            9,
+            6,
+            3
+          ],
+          "folded": [
+            8,
+            9,
+            5,
+            3
+          ]
+        },
+        {
+          "category_prefix": "06",
+          "rows": 56,
+          "raw": [
+            5,
+            23,
+            19,
+            9
+          ],
+          "folded": [
+            5,
+            23,
+            20,
+            8
+          ]
+        },
+        {
+          "category_prefix": "07",
+          "rows": 65,
+          "raw": [
+            10,
+            19,
+            24,
+            12
+          ],
+          "folded": [
+            10,
+            19,
+            24,
+            12
+          ]
+        },
+        {
+          "category_prefix": "08",
+          "rows": 57,
+          "raw": [
+            10,
+            18,
+            22,
+            7
+          ],
+          "folded": [
+            10,
+            18,
+            22,
+            7
+          ]
+        },
+        {
+          "category_prefix": "09",
+          "rows": 71,
+          "raw": [
+            5,
+            25,
+            24,
+            17
+          ],
+          "folded": [
+            5,
+            25,
+            24,
+            17
+          ]
+        },
+        {
+          "category_prefix": "10",
+          "rows": 22,
+          "raw": [
+            1,
+            6,
+            5,
+            10
+          ],
+          "folded": [
+            1,
+            6,
+            5,
+            10
+          ]
+        },
+        {
+          "category_prefix": "11",
+          "rows": 33,
+          "raw": [
+            2,
+            13,
+            9,
+            9
+          ],
+          "folded": [
+            2,
+            13,
+            9,
+            9
+          ]
+        },
+        {
+          "category_prefix": "12",
+          "rows": 19,
+          "raw": [
+            3,
+            7,
+            4,
+            5
+          ],
+          "folded": [
+            3,
+            7,
+            4,
+            5
+          ]
+        },
+        {
+          "category_prefix": "13",
+          "rows": 31,
+          "raw": [
+            0,
+            9,
+            10,
+            12
+          ],
+          "folded": [
+            0,
+            9,
+            10,
+            12
+          ]
+        },
+        {
+          "category_prefix": "14",
+          "rows": 16,
+          "raw": [
+            2,
+            5,
+            6,
+            3
+          ],
+          "folded": [
+            2,
+            5,
+            6,
+            3
+          ]
+        },
+        {
+          "category_prefix": "15",
+          "rows": 14,
+          "raw": [
+            3,
+            2,
+            7,
+            2
+          ],
+          "folded": [
+            3,
+            2,
+            7,
+            2
+          ]
+        },
+        {
+          "category_prefix": "16",
+          "rows": 12,
+          "raw": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "folded": [
+            1,
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "category_prefix": "17",
+          "rows": 8,
+          "raw": [
+            0,
+            7,
+            0,
+            1
+          ],
+          "folded": [
+            0,
+            7,
+            0,
+            1
+          ]
+        },
+        {
+          "category_prefix": "18",
+          "rows": 32,
+          "raw": [
+            3,
+            6,
+            14,
+            9
+          ],
+          "folded": [
+            3,
+            6,
+            14,
+            9
+          ]
+        },
+        {
+          "category_prefix": "19",
+          "rows": 2,
+          "raw": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "folded": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "category_prefix": "20",
+          "rows": 7,
+          "raw": [
+            1,
+            2,
+            3,
+            1
+          ],
+          "folded": [
+            1,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "category_prefix": "21",
+          "rows": 25,
+          "raw": [
+            4,
+            9,
+            7,
+            5
+          ],
+          "folded": [
+            4,
+            9,
+            7,
+            5
+          ]
+        },
+        {
+          "category_prefix": "22",
+          "rows": 9,
+          "raw": [
+            0,
+            0,
+            6,
+            3
+          ],
+          "folded": [
+            0,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "category_prefix": "23",
+          "rows": 2,
+          "raw": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "folded": [
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "category_prefix": "24",
+          "rows": 17,
+          "raw": [
+            2,
+            4,
+            10,
+            1
+          ],
+          "folded": [
+            2,
+            4,
+            10,
+            1
+          ]
+        },
+        {
+          "category_prefix": "25",
+          "rows": 52,
+          "raw": [
+            0,
+            11,
+            23,
+            18
+          ],
+          "folded": [
+            0,
+            11,
+            25,
+            16
+          ]
+        },
+        {
+          "category_prefix": "26",
+          "rows": 105,
+          "raw": [
+            1,
+            5,
+            36,
+            63
+          ],
+          "folded": [
+            1,
+            6,
+            41,
+            57
+          ]
+        },
+        {
+          "category_prefix": "27",
+          "rows": 18,
+          "raw": [
+            1,
+            4,
+            7,
+            6
+          ],
+          "folded": [
+            1,
+            5,
+            7,
+            5
+          ]
+        },
+        {
+          "category_prefix": "28",
+          "rows": 29,
+          "raw": [
+            1,
+            6,
+            11,
+            11
+          ],
+          "folded": [
+            1,
+            6,
+            13,
+            9
+          ]
+        },
+        {
+          "category_prefix": "29",
+          "rows": 9,
+          "raw": [
+            1,
+            1,
+            5,
+            2
+          ],
+          "folded": [
+            1,
+            1,
+            5,
+            2
+          ]
+        },
+        {
+          "category_prefix": "30",
+          "rows": 65,
+          "raw": [
+            2,
+            12,
+            21,
+            30
+          ],
+          "folded": [
+            2,
+            12,
+            23,
+            28
+          ]
+        },
+        {
+          "category_prefix": "31",
+          "rows": 20,
+          "raw": [
+            1,
+            4,
+            9,
+            6
+          ],
+          "folded": [
+            1,
+            6,
+            7,
+            6
+          ]
+        },
+        {
+          "category_prefix": "32",
+          "rows": 80,
+          "raw": [
+            8,
+            23,
+            26,
+            23
+          ],
+          "folded": [
+            8,
+            25,
+            25,
+            22
+          ]
+        },
+        {
+          "category_prefix": "33",
+          "rows": 7,
+          "raw": [
+            1,
+            1,
+            1,
+            4
+          ],
+          "folded": [
+            1,
+            1,
+            1,
+            4
+          ]
+        },
+        {
+          "category_prefix": "34",
+          "rows": 38,
+          "raw": [
+            0,
+            8,
+            8,
+            22
+          ],
+          "folded": [
+            0,
+            8,
+            11,
+            19
+          ]
+        },
+        {
+          "category_prefix": "35",
+          "rows": 6,
+          "raw": [
+            0,
+            1,
+            1,
+            4
+          ],
+          "folded": [
+            0,
+            1,
+            1,
+            4
+          ]
+        },
+        {
+          "category_prefix": "36",
+          "rows": 37,
+          "raw": [
+            3,
+            6,
+            11,
+            17
+          ],
+          "folded": [
+            3,
+            6,
+            11,
+            17
+          ]
+        }
+      ],
+      "fold_method": "NFC then Python casefold then map U+2019/U+0027 to U+02BC; analysis only",
+      "within_dialect_new_collision_groups_total": 6,
+      "old_2022_item465_pdf_page": 23,
+      "old_pdf_direct_download": "timeout",
+      "old_pdf_web_screenshot": "failed",
+      "wordlist_pdf_visual_observed": false,
+      "audio_observed": false,
+      "evidence_status": "direct_xlsx_aggregate_analysis"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "NMP-20010200033-R502-ASSET-LABEL-RECHECK",
+      "category": "clothing",
+      "title": "花環20010200033兩張圖個別標示差異",
+      "institution": "國立臺灣史前文化博物館／文化部典藏網",
+      "source_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMzM%3D&SYSUID=16",
+      "source_identifier": "20010200033",
+      "record_type": "asset_rights_recheck",
+      "tribes": [],
+      "dialect": null,
+      "summary": "原始HTML各圖片alt/title核對，第一張有CC BY-NC，第二張未見該標示。不得由第一張推定第二張權利；無標示不等於禁止或公眾領域。未目視圖片。",
+      "image_assets": [
+        {
+          "filename": "20010200033_0001.JPG",
+          "source_license_label": "CC BY-NC",
+          "version": null
+        },
+        {
+          "filename": "20010200033_0002.jpg",
+          "source_license_label": null,
+          "version": null
+        }
+      ],
+      "html_bytes": 33936,
+      "html_sha256": "afa3890413a3f65addecf7c0e08ed3b0c6036958fda4f73019f97de9b353fa17",
+      "visual_observed": false,
+      "evidence_status": "direct_html_image_label_check"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "YT-qtvyMIyQdPA-R502-RECHECK",
+      "category": "history",
+      "title": "卑南花環與鼓 寶桑部落 | 行走TIT 第249集",
+      "institution": "公視新聞網",
+      "source_url": "https://www.youtube.com/watch?v=qtvyMIyQdPA",
+      "canonical_url": "https://www.youtube.com/watch?v=qtvyMIyQdPA",
+      "source_identifier": "qtvyMIyQdPA",
+      "video_id": "qtvyMIyQdPA",
+      "channel_name": "公視新聞網",
+      "channel_url": "https://www.youtube.com/@PNNPTS",
+      "channel_id": null,
+      "published_on": "2023-04-14",
+      "duration_seconds": null,
+      "playlist_id": null,
+      "tribes": [
+        "寶桑"
+      ],
+      "source_dialect": null,
+      "dialect": null,
+      "record_type": "youtube_metadata_recheck",
+      "prior": "R68",
+      "summary": "公開中繼資料取得，歷史已見；部落/語別標示僅來源主張，未聽辨，個別權利未核。",
+      "oembed_bytes": 935,
+      "oembed_sha256": "4a79baed6c263437795ab0802439717a35215b2c5f5f0fa9bc770a9613beb750",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_original": null,
+      "license_version": null,
+      "timecodes": [],
+      "third_party_rights": "unverified",
+      "allowed_use_scope": "public_source_index_only",
+      "evidence_status": "oembed_metadata_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "YT-UB-bHCiCST4-R502-RECHECK",
+      "category": "language",
+      "title": "南王卑南語第一階第1課歌唱學習",
+      "institution": "原住民族語歌謠",
+      "source_url": "https://www.youtube.com/watch?v=UB-bHCiCST4",
+      "canonical_url": "https://www.youtube.com/watch?v=UB-bHCiCST4",
+      "source_identifier": "UB-bHCiCST4",
+      "video_id": "UB-bHCiCST4",
+      "channel_name": "原住民族語歌謠",
+      "channel_url": "https://www.youtube.com/@%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E8%AA%9E%E6%AD%8C%E8%AC%A0",
+      "channel_id": null,
+      "published_on": "2023-03-12",
+      "duration_seconds": null,
+      "playlist_id": null,
+      "tribes": [],
+      "source_dialect": "南王",
+      "dialect": null,
+      "record_type": "youtube_metadata_recheck",
+      "prior": "R395",
+      "summary": "公開中繼資料取得，歷史已見；部落/語別標示僅來源主張，未聽辨，個別權利未核。",
+      "oembed_bytes": 1044,
+      "oembed_sha256": "1e4724d1c95b7e3f61f521816585341736568a3880bf6b897fbfb34d4219885d",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_original": null,
+      "license_version": null,
+      "timecodes": [],
+      "third_party_rights": "unverified",
+      "allowed_use_scope": "public_source_index_only",
+      "evidence_status": "oembed_metadata_only"
+    },
+    {
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "text_license": null,
+      "media_license": null,
+      "source_checked_on": "2026-12-30",
+      "id": "YT-fb9YsxixslQ-R502-RECHECK",
+      "category": "language",
+      "title": "2018母語巢卑南語歌唱教學 mudingan臉old",
+      "institution": "臺北市原住民族語言學習網母語巢",
+      "source_url": "https://www.youtube.com/watch?v=fb9YsxixslQ",
+      "canonical_url": "https://www.youtube.com/watch?v=fb9YsxixslQ",
+      "source_identifier": "fb9YsxixslQ",
+      "video_id": "fb9YsxixslQ",
+      "channel_name": "臺北市原住民族語言學習網母語巢",
+      "channel_url": "https://www.youtube.com/@%E8%87%BA%E5%8C%97%E5%B8%82%E5%8E%9F%E4%BD%8F%E6%B0%91%E6%97%8F%E8%AA%9E%E8%A8%80%E5%AD%B8",
+      "channel_id": null,
+      "published_on": null,
+      "duration_seconds": null,
+      "playlist_id": null,
+      "tribes": [],
+      "source_dialect": null,
+      "dialect": null,
+      "record_type": "youtube_metadata_recheck",
+      "prior": "R404 source_candidates",
+      "summary": "教育部原頁HTML直接含同一影片ID；R404候選已存在且oEmbed SHA256相符。原頁日期不是上傳日期，權利及實際語別未核。",
+      "oembed_bytes": 1175,
+      "oembed_sha256": "d5212946ec6d8d08eedfc9aef24ec2d392df5f944fec79f5538854cb74669582",
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_original": null,
+      "license_version": null,
+      "timecodes": [],
+      "third_party_rights": "unverified",
+      "allowed_use_scope": "public_source_index_only",
+      "evidence_status": "oembed_metadata_only",
+      "source_institution_url": "https://mhi.moe.edu.tw/resource/TSMhiResource-000610/",
+      "source_page_date": "2018-09-09",
+      "source_html_sha256": "0364394d1359c10c725ba6dce79c5f1578007e50fce11cbf9882bef078b77893",
+      "source_html_bytes": 41603,
+      "institution_video_id_match": true
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "2022南王第465項原始圖版仍未取得；不判定拼寫錯誤。",
+    "六組語別內新增折疊碰撞需人工核定，不自動合併。",
+    "館藏第二張權利及第一張精確版本待核。",
+    "三支影音個別授權、播放、語別與文化審核未完成。"
+  ],
+  "new_root_records": 0,
+  "checks": {
+    "four_dialects": true,
+    "manifest_sha": true,
+    "raw_total": true,
+    "fold_total": true,
+    "affected_count": true,
+    "category_totals": true,
+    "category_hist": true,
+    "collision_total": true,
+    "guards": true,
+    "video_unique": true,
+    "asset_guard": true,
+    "no_root": true,
+    "json_roundtrip": true
+  }
+}
