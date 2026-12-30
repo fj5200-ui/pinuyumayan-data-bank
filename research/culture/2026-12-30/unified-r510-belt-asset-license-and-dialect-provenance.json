@@ -1,0 +1,363 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / PVC / PYL / CULTURE-YT / CULTURE-ID-001",
+  "research_date": "2026-12-30",
+  "batch_id": "R510",
+  "base_commit": "e7b15594d56df9699af82efd4b29b1a1bf38d574",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "source_baseline_sha": "935041905aa559b77aed3126bb410d20bef14c79",
+  "records": [],
+  "rights_audit": [
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only",
+      "license_uri": null,
+      "id": "C002",
+      "source_identifier": "20010200015",
+      "title": "兔毛足飾",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=M4MZMLMW",
+      "record_type": "rights_recheck",
+      "html_bytes": 26671,
+      "html_sha256": "24805f1343c42803062b1f687f1774aacfa9a9ba99e1055b03dbb8c373f2dbaf",
+      "text_license": "CC BY（版本未明）",
+      "media_license": "CC BY-NC（版本未明）",
+      "image_label_count": 5,
+      "field_groups": 2,
+      "summary": "原館HTML逐標章核對，文字與圖像分層；版本仍未明，不自動提升權利。"
+    },
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only",
+      "license_uri": null,
+      "id": "C003",
+      "source_identifier": null,
+      "title": "男子短裙（館藏題名）／藍色圍布",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/Collection?GID=MEMIMLMW",
+      "record_type": "rights_recheck",
+      "html_bytes": 22254,
+      "html_sha256": "7b0691871ba6561e71af0b2bfa909a55ca468011fabfcbf35f9cecd3e51e9174",
+      "text_license": "CC BY（版本未明）",
+      "media_license": "CC BY-NC（版本未明）",
+      "image_label_count": 1,
+      "field_groups": 2,
+      "summary": "原館HTML逐標章核對，文字與圖像分層；版本仍未明，不自動提升權利。"
+    },
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only",
+      "license_uri": null,
+      "id": "C-NMH-88-00189",
+      "source_identifier": "88-00189",
+      "title": "卑南族男子腰帶",
+      "institution": "國立歷史博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxODk%3D&SYSUID=14",
+      "original_source_url": "https://collections.culture.tw/nmh_collectionsweb/collection.aspx?GID=MPM4MAM8MA",
+      "record_type": "rights_recheck",
+      "html_bytes": 34633,
+      "html_sha256": "c3a36296debfff8c2811f24d67a84a65388507ce5ffe943b588af0754f762bc6",
+      "original_html_bytes": 21695,
+      "original_html_sha256": "87a05a3db0771d80795280f886f4951cd806546a4fd4df52939f31985c836fa9",
+      "text_license": "CC BY（版本未標）",
+      "media_license": "CC BY（個別圖檔標示，版本未標）",
+      "image_identifiers": [
+        "te88-00189na0001s.jpg"
+      ],
+      "image_label_count": 1,
+      "field_groups": 1,
+      "dimensions_cm": {
+        "length": 324,
+        "width": 18
+      },
+      "period": "1950–1960（館載）",
+      "file_hits": 10,
+      "tribes": [],
+      "dialect": null,
+      "summary": "原館文字、圖片標章與典藏網個別圖片標示相容。精確版本未核，館方另有圖像授權申請程序；不同交付圖檔或用途不推定同權利。"
+    },
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only",
+      "license_uri": null,
+      "id": "C-NMH-88-00191",
+      "source_identifier": "88-00191",
+      "title": "卑南族男子腰帶",
+      "institution": "國立歷史博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTE%3D&SYSUID=14",
+      "original_source_url": "https://collections.culture.tw/nmh_collectionsweb/collection.aspx?GID=M8MDMAM8MA",
+      "record_type": "rights_recheck",
+      "html_bytes": 34515,
+      "html_sha256": "2d05f9ca3b99f917180811cd7ddc0e82550f24f30b3dfee761b818350ce592c3",
+      "original_html_bytes": 21578,
+      "original_html_sha256": "140d7d18dd030ffec165c7deef9ecfe26454f388422f7d73b0165f23432e81ab",
+      "text_license": "CC BY（版本未標）",
+      "media_license": "CC BY（個別圖檔標示，版本未標）",
+      "image_identifiers": [
+        "te88-00191na0001s.jpg"
+      ],
+      "image_label_count": 1,
+      "field_groups": 1,
+      "dimensions_cm": {
+        "length": 307,
+        "width": 16
+      },
+      "period": "1950–1960（館載）",
+      "file_hits": 12,
+      "tribes": [],
+      "dialect": null,
+      "summary": "原館文字、圖片標章與典藏網個別圖片標示相容。精確版本未核，館方另有圖像授權申請程序；不同交付圖檔或用途不推定同權利。"
+    },
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only",
+      "license_uri": null,
+      "id": "C-NMH-88-00192",
+      "source_identifier": "88-00192",
+      "title": "卑南族男子腰帶",
+      "institution": "國立歷史博物館",
+      "source_url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTI%3D&SYSUID=14",
+      "original_source_url": "https://collections.culture.tw/nmh_collectionsweb/collection.aspx?GID=MLMDMAM8MA",
+      "record_type": "rights_recheck",
+      "html_bytes": 34658,
+      "html_sha256": "f3cdbcf13f0b3ca3dfbff132b406896fbb9c1436481175bf13fa118c3acb3fee",
+      "original_html_bytes": 21720,
+      "original_html_sha256": "b16383bc1526e69f6e913df5278287379f242c697dac968a52a405e2744f1602",
+      "text_license": "CC BY（版本未標）",
+      "media_license": "CC BY（個別圖檔標示，版本未標）",
+      "image_identifiers": [
+        "te88-00192na0001s.jpg"
+      ],
+      "image_label_count": 1,
+      "field_groups": 1,
+      "dimensions_cm": {
+        "length": 191,
+        "width": 10
+      },
+      "period": "1950–1960（館載）",
+      "file_hits": 13,
+      "tribes": [],
+      "dialect": null,
+      "summary": "原館文字、圖片標章與典藏網個別圖片標示相容。精確版本未核，館方另有圖像授權申請程序；不同交付圖檔或用途不推定同權利。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only",
+      "license_uri": null,
+      "id": "YT-Lwv56bZwtX4-R510",
+      "video_id": "Lwv56bZwtX4",
+      "source_identifier": "Lwv56bZwtX4",
+      "title": "普悠瑪部落少年祭短影音",
+      "channel_name": "udn video",
+      "channel_url": "https://www.youtube.com/@udn-video",
+      "published_date": "2026-12-21",
+      "tribes": [
+        "普悠瑪"
+      ],
+      "dialect": null,
+      "source_url": "https://www.youtube.com/watch?v=Lwv56bZwtX4",
+      "canonical_url": "https://www.youtube.com/watch?v=Lwv56bZwtX4",
+      "record_type": "video_metadata_recheck",
+      "discovery_keywords": [
+        "卑南族",
+        "年祭"
+      ],
+      "file_hits": 13,
+      "oembed_bytes": 1149,
+      "oembed_sha256": "425e19d4ee1073c9f82b600fe98c8d1308c2c39d0f284ad391827c7efbe2f362",
+      "metadata_access": true,
+      "playback_verified": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "embeddable": null,
+      "available": null,
+      "original_license": null,
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "institution_url": null,
+      "badge_source_uri": null,
+      "third_party_rights": "pending",
+      "summary": "R357候選及後續引用；發布描述有第三方影片授權署名，只能確認發布者自述，非對下游授權。"
+    },
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only",
+      "license_uri": null,
+      "id": "YT-Q25IR0hqjAY-R510",
+      "video_id": "Q25IR0hqjAY",
+      "source_identifier": "Q25IR0hqjAY",
+      "title": "初鹿部落年祭文化智慧講座",
+      "channel_name": "國立清華大學原住民族科學發展中心",
+      "channel_url": "https://www.youtube.com/@%E5%9C%8B%E7%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E5%8E%9F%E4%BD%8F-q9u",
+      "published_date": "2026-04-20",
+      "tribes": [
+        "初鹿"
+      ],
+      "dialect": null,
+      "source_url": "https://www.youtube.com/watch?v=Q25IR0hqjAY",
+      "canonical_url": "https://www.youtube.com/watch?v=Q25IR0hqjAY",
+      "record_type": "video_metadata_recheck",
+      "discovery_keywords": [
+        "卑南族",
+        "年祭"
+      ],
+      "file_hits": 38,
+      "oembed_bytes": 1243,
+      "oembed_sha256": "1017c3a5b965ccf4deba7932994da9f8a428694304a70faad305493fced9cca2",
+      "metadata_access": true,
+      "playback_verified": false,
+      "audio_observed": false,
+      "timestamps": [],
+      "embeddable": null,
+      "available": null,
+      "original_license": null,
+      "channel_id": null,
+      "duration": null,
+      "playlist": null,
+      "institution_url": null,
+      "badge_source_uri": null,
+      "third_party_rights": "pending",
+      "summary": "根索引、R57及後續既有；講座主題不等於當年實際祭儀完成證據。"
+    }
+  ],
+  "pyl": [
+    {
+      "source_checked_on": "2026-12-30",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "license_status": "pending",
+      "visual_observed": false,
+      "allowed_scope": "public_source_index_only",
+      "license_uri": null,
+      "id": "R510-BELT-LEXICAL-SCOPE",
+      "record_type": "source_comparison",
+      "source_url": "https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2003.012.0078",
+      "related_sources": [
+        "https://museum.org.tw/collection_detail.php?id=886",
+        "https://museum.org.tw/collection_detail.php?id=1619&lang=en-US",
+        "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=M4MBMKMD",
+        "https://collections.culture.tw/cabtcg_collectionsweb/Collection?GID=MWMBMKMD"
+      ],
+      "tribes": [],
+      "dialect": null,
+      "indigenous_terms": [
+        "palert",
+        "paretr"
+      ],
+      "summary": "臺史博南王採集腰帶用palert，順益兩件1990賓朗村製作腰帶及臺中纖維工藝館兩件用paretr。採集地、製作者所在地、館載詞形與語別分開；不推定語音對應或同義詞形。館載傳統整織與後來布條加繡片兩構造應分開研究。固定版已有相關來源。",
+      "file_hits": {
+        "M103700": 9,
+        "M104200": 3,
+        "palert": 12,
+        "paretr": 12
+      }
+    }
+  ],
+  "inventory": {
+    "archive_json_parsed": 636,
+    "method": "固定版封存JSON解析、同ID非空授權字串分組、影音ID搜尋。未取遞迴Git tree，本輪不宣稱逐blob完整性驗證。",
+    "root_count": 278,
+    "root_review_required": 278,
+    "root_not_cleared": 278,
+    "source_count": 8,
+    "remaining_after_R509_ids": 23,
+    "field_groups_targeted": 7
+  },
+  "corrections": [],
+  "open_questions": [
+    "5件館藏精確CC版本及個別權利人仍待核",
+    "palert/paretr 語別與構詞、真人語音待驗",
+    "兩支影音未播放、個別授權及嵌入待核",
+    "2026年度各部落實際祭儀完成證據待查",
+    "E05無新送審，正式遷移NO-GO"
+  ],
+  "rights_sources": [
+    "https://collections.culture.tw/nmh_collectionsweb/Auth",
+    "https://tcmb.culture.tw/zh-tw/license",
+    "https://wiki.creativecommons.org/wiki/CC_markers",
+    "https://creativecommons.org/policies/",
+    "https://support.google.com/youtube/answer/2797468"
+  ],
+  "limitations": "不新增根索引，不改正式庫，不發布、不訓練。未取得個別圖片或影片播放、無真人錄音分析。僅去敏公開索引及原創摘要。",
+  "research_assertions": [
+    {
+      "name": "five",
+      "pass": true
+    },
+    {
+      "name": "field_groups",
+      "pass": true
+    },
+    {
+      "name": "unique",
+      "pass": true
+    },
+    {
+      "name": "rights_guard",
+      "pass": true
+    },
+    {
+      "name": "version_guard",
+      "pass": true
+    },
+    {
+      "name": "image_labels",
+      "pass": true
+    },
+    {
+      "name": "video_guard",
+      "pass": true
+    },
+    {
+      "name": "hash_format",
+      "pass": true
+    },
+    {
+      "name": "root_empty",
+      "pass": true
+    },
+    {
+      "name": "roundtrip",
+      "pass": true
+    }
+  ]
+}
