@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE / CULTURE-YT",
+  "research_date": "2027-01-01",
+  "batch_id": "R519",
+  "base_commit": "0ce648386eb8e34fd3500051a8940e1ac08db2ee",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2027-01-01",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "tribes": [],
+      "dialect": null,
+      "id": "R519-ILRDF-WRITE-CHECK",
+      "category": "language",
+      "title": "原住民族語言書寫檢核輔助系統：使用說明",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://write-check.ilrdf.org.tw/usage",
+      "source_identifier": "ILRDF:write-check:usage",
+      "record_type": "source_candidate_recheck",
+      "evidence_status": "direct_http_static_html_and_script_text_verified",
+      "http_status": 200,
+      "html_bytes": 587379,
+      "html_sha256": "d7c33eae04b66f8e13fc9fd23d5e398fe6f9024bb19c0355f74c7211878046e9",
+      "language_options": [
+        {
+          "code": "puyuma_nanwang",
+          "name": "南王卑南語"
+        },
+        {
+          "code": "puyuma_zhiben",
+          "name": "知本卑南語"
+        },
+        {
+          "code": "puyuma_xiqun",
+          "name": "西群卑南語"
+        },
+        {
+          "code": "puyuma_jianhe",
+          "name": "建和卑南語"
+        }
+      ],
+      "summary": "官方工具說明明確限定形式書寫檢核，不等同語義或語法正確；四語別各自有識別值。只查讀靜態頁及公開程式文字，未操作檢核、未送任何語料，未核規則實作或準確率。三種 GitHub 搜尋零命中不證明全庫唯一，因此先列待固定版本去重候選。",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null
+    },
+    {
+      "source_checked_on": "2027-01-01",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "tribes": [],
+      "dialect": null,
+      "id": "R519-ILRDF-2021-P24-P77",
+      "category": "language",
+      "title": "110年度原住民族語言書寫系統修訂共識成果報告書",
+      "institution": "財團法人原住民族語言研究發展基金會",
+      "source_url": "https://www.ilrdf.org.tw/basic/?code=node142&func=node&join=142&mode=download&path=MTEw5bm05bqm5Y6f5L2P5rCR5peP6Kqe6KiA5pu45a%282Br57O757Wx5L%282Bu6KiC5YWx6K2Y5oiQ5p6c5aCx5ZGK5pu4XzIyMDQxODA0NTYzOQ%283D%283D.pdf#page=24",
+      "source_identifier": "ILRDF-110-orthography-consensus-p24-p77",
+      "record_type": "historical_page_recheck",
+      "prior_batch": "R132",
+      "pages": [
+        24,
+        77
+      ],
+      "evidence_status": "pdf_text_verified_screenshot_failed",
+      "summary": "第24頁註3列民族議會最終決議：南王lr改ll且恢復喉塞音符號，其他三語別維持lr；第77頁最終共識說明三語別lr/l分別對應[ɮ]/[ɭ]。這與R132所述第41頁舊表音值差異應作頁面級來源定位，不推翻2024公告優先原則。兩頁截圖失敗，不能聲稱目視。",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending"
+    },
+    {
+      "source_checked_on": "2027-01-01",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "id": "R519-NMP-20010200015",
+      "category": "clothing",
+      "title": "兔毛足飾",
+      "institution": "國立臺灣史前文化博物館",
+      "source_url": "https://collections.culture.tw/nmp_collectionsweb/collection.aspx?GID=M4MZMLMW",
+      "mirror_url": "https://collections.culture.tw/Object?RNO=MjAwMTAyMDAwMTU%3D&SYSUID=16",
+      "source_identifier": "20010200015",
+      "record_type": "existing_catalogue_recheck",
+      "root_id": "C002",
+      "evidence_status": "publisher_and_same_catalogue_mirror_text_verified_not_visual",
+      "summary": "館載2001年委託南王製作，足踝配件兩件；三色絨球、雙邊繫帶及特定年齡組別使用。兩頁同館藏，不算兩個獨立來源。文字CC BY，主圖標示CC BY-NC；五圖列於頁面，未逐圖核權或目視，精確版本未明。",
+      "text_license": "CC BY（版本未明）",
+      "media_license": "CC BY-NC（版本未明；頁面主圖標示）",
+      "license_status": "version_unverified",
+      "license_uri": null,
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers"
+    }
+  ],
+  "youtube_rechecks": [
+    {
+      "source_checked_on": "2027-01-01",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "tribes": [],
+      "dialect": null,
+      "video_id": "JWBBYlcYdgg",
+      "canonical_url": "https://www.youtube.com/watch?v=JWBBYlcYdgg",
+      "title": "族語新聞－卑南族語 20261227",
+      "channel_name": "原視新聞網 TITV News",
+      "channel_id": null,
+      "channel_url": "https://www.youtube.com/@TITVNews16",
+      "published_on": "2026-12-27",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 2026 族語 傳承 12月"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "available": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "待核",
+      "allowed_use": "最小公開索引及正常來源連結；嵌入、重製、改作、訓練不清權",
+      "keywords": [
+        "卑南族 2026 族語 傳承 12月"
+      ],
+      "summary": "族語新聞節目中繼資料，語別及實際內容未辨讀。",
+      "search_hit_count": 7
+    },
+    {
+      "source_checked_on": "2027-01-01",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和卑南語（發布者族語指導標示，非實際聽辨）",
+      "video_id": "pHCOXm70fCw",
+      "canonical_url": "https://www.youtube.com/watch?v=pHCOXm70fCw",
+      "title": "kemay calun 獵人歸來 return from the wild",
+      "channel_name": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "published_on": "2021-09-26",
+      "duration_seconds": 473,
+      "discovery_keywords": [
+        "kemay calun 獵人歸來"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "available": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "待核",
+      "allowed_use": "最小公開索引及正常來源連結；嵌入、重製、改作、訓練不清權",
+      "keywords": [
+        "kemay calun 獵人歸來"
+      ],
+      "summary": "發布者說明獲原曲創作者音樂授權並有跨部落參與；該授權屬MV製作證據，並非第三方權利。",
+      "search_hit_count": 14
+    },
+    {
+      "source_checked_on": "2027-01-01",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "tribes": [
+        "南王"
+      ],
+      "dialect": null,
+      "video_id": "PTcgTJF97Og",
+      "canonical_url": "https://www.youtube.com/watch?v=PTcgTJF97Og",
+      "title": "野火 Official Music Video",
+      "channel_name": "滾石唱片 ROCK RECORDS",
+      "channel_id": null,
+      "channel_url": null,
+      "published_on": "2012-06-10",
+      "duration_seconds": null,
+      "discovery_keywords": [
+        "卑南族 族語 歌謠 YouTube"
+      ],
+      "playlist": null,
+      "source_institution_page": null,
+      "metadata_access": true,
+      "metadata_http_status": 200,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "available": null,
+      "embeddable": null,
+      "timestamps": [],
+      "original_license": null,
+      "license_status": "pending",
+      "license_version": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "rights_holder": null,
+      "third_party_rights": "待核",
+      "allowed_use": "最小公開索引及正常來源連結；嵌入、重製、改作、訓練不清權",
+      "keywords": [
+        "卑南族 族語 歌謠 YouTube"
+      ],
+      "summary": "發布者標示源於南王傳統歌謠；錄音與MV權利及實際語別未核，不能以傳統曲調推定自由使用。",
+      "search_hit_count": 4
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "固定版本全庫解析受工具阻擋，書寫檢核來源尚未能裁定唯一；須先完成全庫清冊去重。",
+    "官方書寫工具的歷史拼寫緩衝期、各語別實際檢核正反例及版權待核；不得送入私有語料。",
+    "E05無新回件，正式遷移NO-GO。",
+    "影片平台license/embeddable、實際播放及文化權利待核；無已確認授權API。"
+  ],
+  "audit": {
+    "root_blob": "76262562074e60ea84c44e67e1c21939334bb9e5",
+    "root_count": 278,
+    "root_unique_ids": 278,
+    "root_categories": {
+      "history": 82,
+      "rituals": 42,
+      "clothing": 100,
+      "songs": 54
+    },
+    "root_review_required_not_cleared": 278,
+    "root_modified": false,
+    "fixed_inventory_full_parse_this_round": false,
+    "prior_r518_archive_count": 645,
+    "prior_r518_archive_count_scope": "歷史R518固定版本，非本輪最新全庫數",
+    "search_only_existing_videos": 6,
+    "new_video_entities": 0,
+    "metadata_oembed_success": 3,
+    "metadata_oembed_attempted": 3,
+    "confirmed_license": 0,
+    "s3_receipt": {
+      "rows_scanned": 49535,
+      "linked_candidates": 49535,
+      "scope_counts": {
+        "document": 134,
+        "record": 36465,
+        "word": 12936
+      },
+      "scan_complete": true,
+      "exceptions": 0,
+      "production_writes": 0,
+      "evidence_scope": "本輪唯讀重取既有歷史收據，非重掃；音訊取得/解碼/聽辨/ASR均0"
+    },
+    "z1_research_media_available": true,
+    "production_changes": false,
+    "main_handoff": "研究側保存；未進行產品交接或整合",
+    "p0_issue": 11,
+    "p0_new_comments": 0
+  },
+  "validation": {
+    "schema_check": "獨立研究JSON；records空陣列；未動根索引",
+    "rights_defaults": "review_required/not_cleared"
+  }
+}
