@@ -110,7 +110,7 @@
       "source_identifier": "5R6EPhgK58Q",
       "source_url": "https://www.youtube.com/watch?v=5R6EPhgK58Q",
       "canonical_url": "https://www.youtube.com/watch?v=5R6EPhgK58Q",
-      "title": "110原村-歌謠採集：建和 nangku dekalr 我的故鄉",
+      "title": "110原村-歌謠採集：【Kasavakan 建和】nangku dekalr 我的故鄉",
       "channel_name": "美哉Pinuyumayan",
       "channel_url": "https://www.youtube.com/@Pinuyumayan",
       "channel_id": null,
@@ -153,7 +153,8 @@
       "traditional_cultural_rights": "待查",
       "community_permission": "待查",
       "license_evidence": "公開發布者搜尋描述及oEmbed；watch頁未取得，無Data API授權證據",
-      "summary": "發布者記載1997年為部落教學創作，曲洪鈦琛、詞洪渟嵐；不可當無著作權古謠，不複製詞曲。"
+      "summary": "發布者記載1997年為部落教學創作，曲洪鈦琛、詞洪渟嵐；不可當無著作權古謠，不複製詞曲。",
+      "short_title": "110原村-歌謠採集：建和 nangku dekalr 我的故鄉"
     },
     {
       "source_checked_on": "2027-01-01",
@@ -169,7 +170,7 @@
       "source_identifier": "eVmJgSEkuH4",
       "source_url": "https://www.youtube.com/watch?v=eVmJgSEkuH4",
       "canonical_url": "https://www.youtube.com/watch?v=eVmJgSEkuH4",
-      "title": "305集迎接暑假 閱讀文本楊喚夏夜 知本卑南語上集",
+      "title": "305集迎接暑假\"閱讀文本-楊喚夏夜\"知本卑南語上集(前三句)原型版。原住民族語言研究發展基金會族語E樂園，https://web.klokah.tw/nine/learn.php",
       "channel_name": "族語教材語法自學分享",
       "channel_url": "https://www.youtube.com/@%E6%97%8F%E8%AA%9E7-9%E9%9A%8E%E6%95%99%E6%9D%90%E8%87%AA%E5%AD%B8%E5%88%86%E4%BA%AB",
       "channel_id": null,
@@ -210,7 +211,8 @@
       "traditional_cultural_rights": "待查",
       "community_permission": "待查",
       "license_evidence": "公開發布者搜尋描述及oEmbed；watch頁未取得，無Data API授權證據",
-      "summary": "自學頻道引用族語E樂園教材；不是官方教材發布本身，不確證朗讀或改作權。"
+      "summary": "自學頻道引用族語E樂園教材；不是官方教材發布本身，不確證朗讀或改作權。",
+      "short_title": "305集迎接暑假 閱讀文本楊喚夏夜 知本卑南語上集"
     },
     {
       "source_checked_on": "2027-01-01",
@@ -226,7 +228,7 @@
       "source_identifier": "lBgYMKk6KdY",
       "source_url": "https://www.youtube.com/watch?v=lBgYMKk6KdY",
       "canonical_url": "https://www.youtube.com/watch?v=lBgYMKk6KdY",
-      "title": "133集建和／知本／西群卑南語 唱歌與跳舞",
+      "title": "133集建和/知本/西群卑南語\"3-6唱歌與跳舞，配合卑南族聯合年聚，也嘗試知本與西群版朗讀! 教材出處: 政大民族系與原住民族語發基金會: 族語e樂園—十二階教材。",
       "channel_name": "族語教材語法自學分享",
       "channel_url": "https://www.youtube.com/@%E6%97%8F%E8%AA%9E7-9%E9%9A%8E%E6%95%99%E6%9D%90%E8%87%AA%E5%AD%B8%E5%88%86%E4%BA%AB",
       "channel_id": null,
@@ -267,11 +269,13 @@
       "traditional_cultural_rights": "待查",
       "community_permission": "待查",
       "license_evidence": "公開發布者搜尋描述及oEmbed；watch頁未取得，無Data API授權證據",
-      "summary": "發布題名列三語別；發布描述提及自行調整教材，須另查原版及改作範圍。未聽辨，不能給整支單一語別。"
+      "summary": "發布題名列三語別；發布描述提及自行調整教材，須另查原版及改作範圍。未聽辨，不能給整支單一語別。",
+      "short_title": "133集建和／知本／西群卑南語 唱歌與跳舞"
     }
   ],
   "corrections": [
-    "同一個語法字形需依句法功能區分；三語別自學朗讀不合併為單一語別。"
+    "同一個語法字形需依句法功能區分；三語別自學朗讀不合併為單一語別。",
+    "R523同輪補存oEmbed完整原始題名，先前縮略題名另保留，不改權利狀態。"
   ],
   "open_questions": [
     "M0904301 原頁403、錄音授權及異名去重未核；保留reference。",
