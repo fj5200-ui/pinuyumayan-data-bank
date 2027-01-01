@@ -1,0 +1,7 @@
+# B23｜歷史拓撲第三候選及水文來源補證
+2027-01-01 Asia/Taipei；INT-Z1-CORE-GIS-01；研究限定。
+- B22 本機固定 commit d90bf861533609dcd6be1539a924caa2483ba413，31/31檔校驗；B20第三候選指紋一致，單組GEOS interior_line，累計18/37（剩19）。既有1629外框排除不計精確驗收。GEOS 3.15.1-CAPI-1.21.2，6/6控制，0.6474秒；原25秒上限、0.25 CPU、128MiB、無網路唯讀，容器確認已移除。SQLite研究收據備份/SQL還原2/2列一致；不是PostgreSQL還原。B20超時根因仍未證立。
+- 拓撲/稽核33/33各模式，水文7/7各模式，合計80次測試執行；24/24記錄閘門通過（CPU some最高0.88%、IO full 0.05%、memory full 0%）。本機研究commit 4a66e70e74d8cca1fc78dc210c4b4f007ff7d8b8；拓撲收據SHA256 83551af3804d5dc07aa2ce9d06064e6498e6beb844fddc26b2a52b06b8a72d6d，水文收據SHA256 31821c5840536e5f32d7bcf39eeed6f45f66fc37951db311820a0bd01f98e8d8。
+- 水利署六目錄OGDL 1.0：https://data.gov.tw/dataset/25780 (2026-12-27)、https://data.gov.tw/en/datasets/25781 (英文12-14，中文直讀失敗)、https://data.gov.tw/dataset/9823 (中文12-27，英文12-13)、https://data.gov.tw/dataset/129232 (直讀12-29)、https://data.gov.tw/dataset/129299 (12-27)、https://data.gov.tw/dataset/173820 (12-27)。25780與173820較R289目錄日期更新；未取得原始幾何，不推定版本。河道/支流/流域/法定區域/區域線/界點各自分欄，不能由參考水系推定管轄。
+- 卑南溪主管機關詳頁 https://www.wra.gov.tw/cp.aspx?n=3308 與 https://www.wra.gov.tw/wra08/cp.aspx?n=14196 記84.35km、1603.21km²、3295m；摘要 https://www.wra.gov.tw/cp.aspx?n=3164 記84.4km、1603km²，十進位四捨五入相容；名詞庫 https://www.wra.gov.tw/NewsRiverNoun_Content.aspx?n=25142&s=1819 記3293m，差2m，基準與測繪版未核。分署業務頁 https://www.wra.gov.tw/wra08/cp.aspx?n=14178 多列萬安溪，不認定為完整支流清冊。詳頁照片為第三方版權，不下載/重用。
+- 本輪無新增位置候選、正式入庫、發布或訓練。原圖資/CRS/公告/文化安全未核，歷史相交不得充當現行行政界或部落範圍。無原始幾何、敏感座標或受限資料提交。維持 review_required / not_cleared。MAIN採用與MANAGER獨立複驗待確認；不重開E04、不另派工。回滾不採用B23即可，保留B22錨點與歷史證據。
