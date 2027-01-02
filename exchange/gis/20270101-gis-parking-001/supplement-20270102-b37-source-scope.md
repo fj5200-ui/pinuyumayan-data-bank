@@ -1,0 +1,5 @@
+# GIS-PARKING-001｜B37 來源容量與時效補證
+2027-01-02 Asia/Taipei｜review_required / not_cleared；非 E04 重開，不發布、不訓練、不改正式庫。
+165292原XLSX本輪網頁取證失敗，未取得原始位元。161173、174357目錄重查，OGDL 1.0；未呼叫API。來源：https://data.gov.tw/dataset/165292 、https://data.gov.tw/dataset/161173 、https://data.gov.tw/dataset/174357 、https://data.gov.tw/license 。
+縣停車營運網站 https://taitung.hfpark.tw/Web/Pages/Business/Parking 無核實再散布許可；東管處 https://www.eastcoast-nsa.gov.tw/zh-tw/crowd-flow/ 標示約5分鐘更新，直接頁面未取得時間及數值，搜尋索引歷史2026-12-23 09:50:43。僅兩組同名候選的兩種車別作去敏數量比較：4項中3項分母不同、1項相同；不表示同一設施或容量變更已核定，不將缺失回應當零空位，不宣稱即時。東管處政策 https://www.eastcoast-nsa.gov.tw/zh-tw/siteinformation/gwoia/ 保護內容一般須授權或符合合理使用，非OGDL/CC通用授權；保留來源文字連結，第三方媒體另核。六來源（4 OGDL目錄含7442、1未知、1限制政策）未全庫去重；無原始資料下載、核定位置、媒體、正式入庫或發布。
+6個合成案例兩模式共12次通過；手動轉錄公開事實僅作研究，不是原始 feed 驗證。停車研究收據 SHA256 2dbccde8df90bc3eaf0549126679dc50702f30a5ee83910865b8dd995b21fa8c；授權清冊 SHA256 aa92007db0e173e98f674c5a9512b5a35616e5c0cd65bbb68eb6a9bf8a90b739；本機Git 4f739987d58bd6bb572b95d364361bb1f11304de。建議 MAIN 分離觀測時間、查證時間、車種、容量範圍、數值類型及權利；未知留空，不合併，不另派工。
