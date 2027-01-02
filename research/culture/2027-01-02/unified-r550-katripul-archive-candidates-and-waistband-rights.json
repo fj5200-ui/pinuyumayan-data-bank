@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PVC/CULTURE-YT",
+  "research_date": "2027-01-02",
+  "batch_id": "20270102-r550-katripul-archive-candidates-and-waistband-rights",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [
+    {
+      "source_checked_on": "2027-01-02",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_and_original_research_summary_only",
+      "id": "S-TMI-M0904331",
+      "category": "songs",
+      "title": "知本卑南族工作歌謠",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_identifier": "M0904331",
+      "source_url": "https://openmuseum.tw/muse/digi_object/647ff9d8fe3b785131ef12d0a955de64",
+      "record_type": "audio_catalog_candidate",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "呂炳川教授音像資料數位化計畫（第一期）",
+      "summary": "館藏索引將此錄音分類為工作歌，記載男性獨唱；不推定實際演唱時正在工作。",
+      "evidence_status": "institution_catalog_search_snapshot_only; direct_http_403",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "evidence": {
+        "recording_credit": "呂炳川",
+        "catalog_language": "卑南語",
+        "exact_search_id_hits": 0,
+        "exact_search_url_slug_hits": 0,
+        "exact_search_title_hits": 0,
+        "root_matches": 0,
+        "direct_http_status": 403,
+        "audio_observed": false,
+        "asset_bytes_verified": false
+      },
+      "notes": "搜尋索引有館方描述；直接來源未取得，未做全庫語意唯一性證明；不得下載、再發布或訓練。"
+    },
+    {
+      "source_checked_on": "2027-01-02",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_and_original_research_summary_only",
+      "id": "S-TMI-M0904329",
+      "category": "songs",
+      "title": "知本卑南族年祭歌舞",
+      "institution": "國立傳統藝術中心臺灣音樂館",
+      "source_identifier": "M0904329",
+      "source_url": "https://openmuseum.tw/muse/digi_object/f4a2ae693f02ac3e27c7670ccbc6ff2e",
+      "record_type": "audio_catalog_candidate",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "呂炳川教授音像資料數位化計畫（第一期）",
+      "summary": "館藏索引將此錄音列為知本年祭歌舞；不推定與南王同名歌舞具有相同詞曲。",
+      "evidence_status": "institution_catalog_search_snapshot_only; direct_http_403",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "evidence": {
+        "recording_credit": "呂炳川",
+        "catalog_language": "卑南語",
+        "exact_search_id_hits": 0,
+        "exact_search_url_slug_hits": 0,
+        "exact_search_title_hits": 0,
+        "root_matches": 0,
+        "direct_http_status": 403,
+        "audio_observed": false,
+        "asset_bytes_verified": false
+      },
+      "notes": "搜尋索引有館方描述；直接來源未取得，未做全庫語意唯一性證明；不得下載、再發布或訓練。"
+    }
+  ],
+  "rechecks": [
+    {
+      "source_checked_on": "2027-01-02",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_and_original_research_summary_only",
+      "id": "R550-PVC-NMH-88-00191-RIGHTS",
+      "category": "clothing",
+      "title": "卑南族男子腰帶",
+      "institution": "國立歷史博物館",
+      "source_identifier": "88-00191",
+      "source_url": "https://collections.culture.tw/nmh_collectionsweb/Collection?GID=M8MDMAM8MA",
+      "record_type": "museum_object_rights_recheck",
+      "tribes": [],
+      "dialect": null,
+      "period": "1950–1960（館載）",
+      "context": "原館描述與整合典藏圖檔分別查權",
+      "summary": "原館頁描述授權標示CC BY，整合頁具名圖檔亦標CC BY；精確版本未知。根索引文字授權仍為空值。館載長307、寬16公分，材質欄棉與敘述麻線有差異，不裁定其實際纖維。",
+      "evidence_status": "origin_and_aggregate_html_retrieved; separate_license_labels_in_search_snapshot",
+      "text_license": "CC BY（版本未標）",
+      "media_license": "CC BY（版本未標）",
+      "license_status": "label_confirmed_version_pending",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_uri": null,
+      "evidence": {
+        "origin": {
+          "http_status": 200,
+          "bytes": 21578,
+          "sha256": "8c9fb04aee04e63d2fe935c558ac2bbd7a80590cb0b2dea2fc70c20e7d466512"
+        },
+        "aggregate": {
+          "url": "https://collections.culture.tw/Object?RNO=ODgtMDAxOTE%3D&SYSUID=14",
+          "http_status": 200,
+          "bytes": 34516,
+          "sha256": "a95c7d933e94df40ffb19224ac8d7ab0b70d1f0e6317f42bbe220e966b139b86"
+        },
+        "assets": [
+          {
+            "asset_id": "88-00191:description",
+            "type": "description",
+            "license_raw": "CC BY",
+            "version": null
+          },
+          {
+            "asset_id": "88-00191:te88-00191na0001s.jpg",
+            "type": "image",
+            "license_raw": "CC BY",
+            "version": null,
+            "asset_bytes_verified": false
+          }
+        ],
+        "visual_observed": false
+      },
+      "notes": "R49/R451原館文字權利空值；R99已保存記憶庫另有3.0 TW及其後版本標示，不移植至原館。"
+    },
+    {
+      "source_checked_on": "2027-01-02",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_and_original_research_summary_only",
+      "id": "R550-YT-OIaj13H4pLk",
+      "category": "rituals",
+      "title": "卑南族傳統年祭 建和部落\"大獵祭\"展開 2017-12-26 TITV 原視新聞",
+      "institution": "原住民族文化事業基金會",
+      "source_identifier": "OIaj13H4pLk",
+      "source_url": "https://www.youtube.com/watch?v=OIaj13H4pLk",
+      "canonical_url": "https://www.youtube.com/watch?v=OIaj13H4pLk",
+      "video_id": "OIaj13H4pLk",
+      "channel_name": "原住民族文化事業基金會",
+      "channel_url": "https://www.youtube.com/@ipcf.taiwan",
+      "channel_id": null,
+      "published_date": null,
+      "duration": null,
+      "record_type": "youtube_metadata_recheck",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "既有影音識別複驗",
+      "summary": "新聞題名標示2017-12-26，實際上傳日未核實。",
+      "evidence_status": "oembed_http_200; existing_id_search_hit",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "evidence": {
+        "http_status": 200,
+        "bytes": 1096,
+        "sha256": "f7d4a58cacf966da5e0ff39c81b9532d8c316cedefa719648991809d76394254"
+      },
+      "notes": "oEmbed不證明可嵌入、實際播放、著作權或語別。"
+    },
+    {
+      "source_checked_on": "2027-01-02",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_and_original_research_summary_only",
+      "id": "R550-YT-DkNFN4CML58",
+      "category": "rituals",
+      "title": "84 卑南族聯合年祭 龍過脈部落統舞蹈表演",
+      "institution": "陳文山",
+      "source_identifier": "DkNFN4CML58",
+      "source_url": "https://www.youtube.com/watch?v=DkNFN4CML58",
+      "canonical_url": "https://www.youtube.com/watch?v=DkNFN4CML58",
+      "video_id": "DkNFN4CML58",
+      "channel_name": "陳文山",
+      "channel_url": "https://www.youtube.com/@%E9%99%B3%E6%96%87%E5%B1%B1-y6k",
+      "channel_id": null,
+      "published_date": null,
+      "duration": null,
+      "record_type": "youtube_metadata_recheck",
+      "tribes": [
+        "龍過脈"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "既有影音識別複驗",
+      "summary": "題名標示民國84年聯合年祭，演出與上傳日期分開。",
+      "evidence_status": "oembed_http_200; existing_id_search_hit",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "evidence": {
+        "http_status": 200,
+        "bytes": 970,
+        "sha256": "07160ae7ef991c73850fc0361e87df3b58edc716cdbb260cf6a3a58dedba4b7e"
+      },
+      "notes": "oEmbed不證明可嵌入、實際播放、著作權或語別。"
+    },
+    {
+      "source_checked_on": "2027-01-02",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_and_original_research_summary_only",
+      "id": "R550-YT-Dbx-_QP6swQ",
+      "category": "history",
+      "title": "知本卑南族傳說【菸草傳說】動畫",
+      "institution": "美哉Pinuyumayan",
+      "source_identifier": "Dbx-_QP6swQ",
+      "source_url": "https://www.youtube.com/watch?v=Dbx-_QP6swQ",
+      "canonical_url": "https://www.youtube.com/watch?v=Dbx-_QP6swQ",
+      "video_id": "Dbx-_QP6swQ",
+      "channel_name": "美哉Pinuyumayan",
+      "channel_url": "https://www.youtube.com/@Pinuyumayan",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "published_date": "2023-06-08",
+      "duration": null,
+      "record_type": "youtube_metadata_recheck",
+      "tribes": [
+        "知本"
+      ],
+      "dialect": null,
+      "period": null,
+      "context": "既有影音識別複驗",
+      "summary": "發布說明為2023年創意動畫教學成果，不作原始口述證據。",
+      "evidence_status": "oembed_http_200; existing_id_search_hit",
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "license_uri": null,
+      "badge_source_uri": null,
+      "metadata_access": true,
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "embeddable": null,
+      "timestamps": [],
+      "evidence": {
+        "http_status": 200,
+        "bytes": 923,
+        "sha256": "65f5c35c8486c4b977a89b368c3dab023d68083418969e39e24e45877b3a49dd"
+      },
+      "notes": "oEmbed不證明可嵌入、實際播放、著作權或語別。"
+    }
+  ],
+  "corrections": [
+    {
+      "target": "C-NMH-88-00191",
+      "field": "text_license",
+      "previous": null,
+      "proposed": "CC BY（原館描述標示，版本待查）",
+      "status": "research_supplement_only",
+      "reason": "原館描述區權利標記與圖檔權利區分；未改根索引。"
+    }
+  ],
+  "open_questions": [
+    "兩筆知本館藏直接HTTP 403，需合法來源再取及權利查證；不可把錄音目錄當成已取得聲音。",
+    "腰帶材質衝突、授權精確版本與部落歸屬仍待查。",
+    "全庫語意去重與E05未完成；不正式遷移。"
+  ],
+  "resource_status": {
+    "initial_s3_io_some_avg10": 0.01,
+    "initial_z1_io_some_avg10": 0.3,
+    "s3_recheck_io_some_avg10": 0.04,
+    "z1_pre_request_io_some_avg10": 3.06,
+    "z1_post_request_io_some_avg10": 2.23,
+    "s3_index_readable": 4,
+    "s3_worker_lock_held": true,
+    "media_analysis_started": false,
+    "source_requests_only": true,
+    "production_writes": 0
+  },
+  "dedup": {
+    "root_count": 278,
+    "root_unique": 278,
+    "new_catalog_candidates": 2,
+    "existing_rechecks": 4,
+    "existing_video_ids": 3,
+    "full_inventory_semantic_dedup_complete": false
+  }
+}
