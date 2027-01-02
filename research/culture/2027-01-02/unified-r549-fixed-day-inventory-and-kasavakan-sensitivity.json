@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.0",
+  "task": "CULTURE/PYL/CULTURE-YT",
+  "research_date": "2027-01-02",
+  "batch_id": "R549",
+  "root_baseline_sha": "76262562074e60ea84c44e67e1c21939334bb9e5",
+  "records": [],
+  "rechecks": [
+    {
+      "source_checked_on": "2027-01-02",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_and_original_research_summary_only",
+      "id": "R549-PYL-KASAVAKAN-SENSITIVITY",
+      "category": "language",
+      "title": "Case Syncretism in Kasavakan Puyuma: A Field Data Analysis of Noun Phrase Markers",
+      "institution": "Association for Computational Linguistics",
+      "source_identifier": "2025.tlt-1.8",
+      "source_url": "https://aclanthology.org/2025.tlt-1.8.pdf",
+      "record_type": "aggregate_statistical_sensitivity",
+      "tribes": [
+        "建和"
+      ],
+      "dialect": "建和",
+      "text_license": "CC BY 4.0（論文本身）",
+      "media_license": null,
+      "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+      "badge_source_uri": "https://wiki.creativecommons.org/wiki/CC_markers",
+      "license_status": "article_license_known_dataset_pending",
+      "summary": "使用R548已保存的93句聚合列聯表重算雙側Fisher並測試合成標記擾動；兩筆向相反效果方向改標的情境使p約0.0763或0.1180。這是敏感度示例而非發現資料錯誤。五位說話者重複貢獻，簡單獨立句子假設不足以估計說話者層級推論。",
+      "evidence_status": "publisher_pdf_text_rechecked; screenshot_failed; independent_aggregate_calculation",
+      "evidence": {
+        "printed_page": 71,
+        "table": [
+          [
+            40,
+            22
+          ],
+          [
+            12,
+            19
+          ]
+        ],
+        "n": 93,
+        "baseline_fisher_p": 0.02638708909894524,
+        "odds_ratio": 2.878787878787879,
+        "naive_wald95": [
+          1.1816060000549622,
+          7.013691239440664
+        ],
+        "risk_difference": 0.25806451612903225,
+        "synthetic_scenarios": [
+          {
+            "table": [
+              [
+                39,
+                23
+              ],
+              [
+                12,
+                19
+              ]
+            ],
+            "p": 0.045796994544783164
+          },
+          {
+            "table": [
+              [
+                40,
+                22
+              ],
+              [
+                13,
+                18
+              ]
+            ],
+            "p": 0.04714739469409145
+          },
+          {
+            "table": [
+              [
+                39,
+                23
+              ],
+              [
+                13,
+                18
+              ]
+            ],
+            "p": 0.07630042969996952
+          },
+          {
+            "table": [
+              [
+                40,
+                22
+              ],
+              [
+                14,
+                17
+              ]
+            ],
+            "p": 0.11795190319893656
+          }
+        ],
+        "external_repository": "https://github.com/deborahwatty/kasavakan_npms",
+        "repository_license_metadata": null,
+        "readme_blob": "3b6d8963f667ebc39572e1d47442ae1a2aaacbae",
+        "tsv_blob_metadata": "c4d9f256bbed63cfdc9ade64d98525287e360aa2",
+        "raw_dataset_read": false
+      },
+      "notes": "目錄只有README與TSV；本輪讀README、未讀TSV。與R423一致，不把論文授權套用資料。Wald區間只是未調整的近似結果；不能視為已控制說話者群聚的正式推論。"
+    },
+    {
+      "source_checked_on": "2027-01-02",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_and_original_research_summary_only",
+      "id": "R549-H-REVIVAL-EDITORIAL-BOUNDARY",
+      "category": "songs",
+      "title": "卑南族五部落復振歌謠 12周課程傳承文化",
+      "institution": "原視新聞網",
+      "source_identifier": "195746",
+      "source_url": "https://news.ipcf.org.tw/195746",
+      "record_type": "existing_source_editorial_provenance_recheck",
+      "tribes": [
+        "南王",
+        "利嘉",
+        "建和",
+        "知本",
+        "下賓朗"
+      ],
+      "dialect": null,
+      "text_license": null,
+      "media_license": null,
+      "license_status": "pending",
+      "evidence_status": "publisher_page_text_read",
+      "summary": "原始報導明列從歷史館藏挑選歌曲、教師補詞、研究團隊記譜、2025-10-26舞臺展演。應分別保留採錄版本、復振教學命名及填詞、譜本、展演版本；330首為計畫的館藏基數，並非本研究取得或新創數。",
+      "notes": "原頁2026-02-17發布；關聯YouTube搜尋標示2026-02-16，兩個發布日期分列。既有來源不新增實體；未讀音訊、未核歌詞權。"
+    },
+    {
+      "source_checked_on": "2027-01-02",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_and_original_research_summary_only",
+      "video_id": "6iQiKtBKx9g",
+      "title": "卑南族五部落復振歌謠 12周課程傳承文化",
+      "channel_name": "原視新聞網 TITV News",
+      "published_date": "2026-02-16",
+      "tribes": [
+        "南王",
+        "利嘉",
+        "建和",
+        "知本",
+        "下賓朗"
+      ],
+      "dialect": null,
+      "source_institution_page": "https://news.ipcf.org.tw/195746",
+      "summary": "同一計畫報導；官網2026-02-17發布，所述展演日期2025-10-26。教學填詞、譜寫與歷史原錄音應分版本。",
+      "existing_search_hits_lower_bound": 8,
+      "id": "R549-YT-6iQiKtBKx9g",
+      "category": "songs",
+      "institution": "原視新聞網 TITV News",
+      "source_identifier": "6iQiKtBKx9g",
+      "record_type": "existing_video_search_metadata_recheck",
+      "source_url": "https://www.youtube.com/watch?v=6iQiKtBKx9g",
+      "canonical_url": "https://www.youtube.com/watch?v=6iQiKtBKx9g",
+      "channel_id": null,
+      "channel_url": null,
+      "duration_seconds": null,
+      "search_keywords": [
+        "卑南族",
+        "歌謠",
+        "傳承",
+        "知本",
+        "利嘉"
+      ],
+      "playlist_id": null,
+      "metadata_access": "indexed_search_result_only",
+      "watch_page_access": "web_tool_error",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "embeddable": null,
+      "availability": null,
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "evidence_status": "publisher_search_description_only; direct_watch_failed; existing_exact_search_hits",
+      "notes": "未用Data API或oEmbed；未確認原片可播放、授權、第三方權利或文化准入。"
+    },
+    {
+      "source_checked_on": "2027-01-02",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_and_original_research_summary_only",
+      "video_id": "ZXQVNzHrb74",
+      "title": "107原村-歌謠採集：【Likavung利嘉部落】歡樂年祭",
+      "channel_name": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "channel_url": "https://www.youtube.com/channel/UCF3wvarnOsMGaPW1TCaRH2w",
+      "published_date": "2019-03-24",
+      "tribes": [
+        "利嘉"
+      ],
+      "dialect": null,
+      "source_institution_page": null,
+      "summary": "發布者說明具詞曲作者與採集計畫，不能因題名或採集地即核定語別或再利用權。",
+      "existing_search_hits_lower_bound": 8,
+      "id": "R549-YT-ZXQVNzHrb74",
+      "category": "songs",
+      "institution": "Enchanting songs of mother tongue (Pinuyumayan)",
+      "source_identifier": "ZXQVNzHrb74",
+      "record_type": "existing_video_search_metadata_recheck",
+      "source_url": "https://www.youtube.com/watch?v=ZXQVNzHrb74",
+      "canonical_url": "https://www.youtube.com/watch?v=ZXQVNzHrb74",
+      "channel_id": "UCF3wvarnOsMGaPW1TCaRH2w",
+      "duration_seconds": null,
+      "search_keywords": [
+        "卑南族",
+        "歌謠",
+        "傳承",
+        "知本",
+        "利嘉"
+      ],
+      "playlist_id": null,
+      "metadata_access": "indexed_search_result_only",
+      "watch_page_access": "web_tool_error",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "embeddable": null,
+      "availability": null,
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "evidence_status": "publisher_search_description_only; direct_watch_failed; existing_exact_search_hits",
+      "notes": "未用Data API或oEmbed；未確認原片可播放、授權、第三方權利或文化准入。"
+    },
+    {
+      "source_checked_on": "2027-01-02",
+      "publication_status": "review_required",
+      "ai_training_status": "not_cleared",
+      "cultural_review_status": "待族人審核",
+      "allowed_scope": "public_source_index_and_original_research_summary_only",
+      "video_id": "kQJSnGwTCpc",
+      "title": "歌謠篇 知本卑南語 10patunun 送別歌",
+      "channel_name": "族語數位中心",
+      "published_date": "2014-04-17",
+      "tribes": [],
+      "dialect": "知本（發布題名標記；未實際聽辨）",
+      "source_institution_page": null,
+      "summary": "教材題名指明知本語別，部落歸屬、演出者及權利尚待個別確認。",
+      "existing_search_hits_lower_bound": 5,
+      "id": "R549-YT-kQJSnGwTCpc",
+      "category": "songs",
+      "institution": "族語數位中心",
+      "source_identifier": "kQJSnGwTCpc",
+      "record_type": "existing_video_search_metadata_recheck",
+      "source_url": "https://www.youtube.com/watch?v=kQJSnGwTCpc",
+      "canonical_url": "https://www.youtube.com/watch?v=kQJSnGwTCpc",
+      "channel_id": null,
+      "channel_url": null,
+      "duration_seconds": null,
+      "search_keywords": [
+        "卑南族",
+        "歌謠",
+        "傳承",
+        "知本",
+        "利嘉"
+      ],
+      "playlist_id": null,
+      "metadata_access": "indexed_search_result_only",
+      "watch_page_access": "web_tool_error",
+      "playback_verified": false,
+      "visual_observed": false,
+      "audio_observed": false,
+      "timecodes": [],
+      "embeddable": null,
+      "availability": null,
+      "text_license": null,
+      "media_license": null,
+      "license_uri": null,
+      "badge_source_uri": null,
+      "license_status": "pending",
+      "evidence_status": "publisher_search_description_only; direct_watch_failed; existing_exact_search_hits",
+      "notes": "未用Data API或oEmbed；未確認原片可播放、授權、第三方權利或文化准入。"
+    }
+  ],
+  "corrections": [],
+  "open_questions": [
+    "需在有明確使用權限及文化核定的資料上進行說話者層級分析，不以句子獨立性替代。",
+    "完整固定版清冊尚需其餘658個研究JSON及語意去重。",
+    "E05未收到新送件；正式研究庫遷移NO-GO。"
+  ],
+  "fixed_inventory": {
+    "commit": "ffa925767f08e2e15de550217d9576b014831ed1",
+    "tree": "d3f1bd1759427a91927c492a5b8ab79d757f4c62",
+    "tree_truncated": false,
+    "total_research_json_blobs": 674,
+    "scope": "research/culture/2027-01-02/ at fixed commit",
+    "files": 16,
+    "matching_blob_and_json_parse": 16,
+    "failed_files": [],
+    "records": 17,
+    "unique_record_ids": 17,
+    "rechecks": 62,
+    "corrections": 20,
+    "direct_video_rows": 27,
+    "distinct_video_ids": 24,
+    "repeated_video_groups": [
+      {
+        "video_id": "gaHbHezZTyc",
+        "rows": 2,
+        "records": 0
+      },
+      {
+        "video_id": "HPlG98jucM4",
+        "rows": 2,
+        "records": 0
+      },
+      {
+        "video_id": "Q25IR0hqjAY",
+        "rows": 2,
+        "records": 0
+      }
+    ],
+    "notes": "按頂層records/rechecks/corrections陣列計數；影音欄位或來源URL抽取，不含任意內嵌引文。blob對照為API回報SHA，未逐檔重新計算密碼學雜湊；非全庫語意唯一性。"
+  },
+  "resource_status": {
+    "S3": {
+      "load_1min": 0.21,
+      "io_psi_some_avg10": 1.79,
+      "worker_lock": true,
+      "readable_checks": 4,
+      "raw_audio_samples": 0
+    },
+    "Z1": {
+      "load_1min": 4.11,
+      "io_psi_some_avg10": 2.86,
+      "io_psi_full_avg10": 2.46,
+      "media_tool_present": true,
+      "media_jobs_started": 0
+    },
+    "no_production_writes": true
+  }
+}
