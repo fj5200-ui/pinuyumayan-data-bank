@@ -1,0 +1,7 @@
+# GIS-TRANSIT-001｜B38 公車圖層範圍與計數補證
+2027-01-02 Asia/Taipei；原補位 request 固定 commit bbac1ce377f8dfe6bf6f154343f67b2eac54f4d7、blob 4cfd54a0d3a3c661fa27188ddb2d78c34633f80b。
+交通部圖臺 BusStopLayer/FeatureServer/5 公開圖層目錄可讀，標示 EPSG:4326、點形幾何、MaxRecordCount 2000、含站牌ID/站組/版本時間等欄位，copyright text 空白。2027-01-02 13:57:11+08:00 Z1 單次公開聚合 count-only 查詢成功：HTTP 200，14 bytes，0.379秒，服務回傳4187列；回應SHA256 551d77aee2d53a7fa620f6b296a29d26cd7ba591ba77ad6ae08cddd7def41e2d（暫存回應已移除，保留聚合收據及雜湊，不是完整原檔）。先前網頁查詢工具未取得回應。此為公開圖層聚合計數，不是獨立站牌數、全縣16鄉鎮覆蓋或即時營運驗證；不推定原始CRS或再散布權。不下載該圖層原始站牌或以其規避TDX授權。
+來源：https://gist-arcgis.transportdata.tw/server/rest/services/Hosted/BusStopLayer/FeatureServer/5
+官方目錄 102885 公路客運站牌（每日），161158 公路客運預估到站、161159 市區公車預估到站（每分鐘）均 OGDL 1.0：https://data.gov.tw/dataset/102885 https://data.gov.tw/dataset/161158 https://data.gov.tw/dataset/161159 。API未呼叫；授權及服務配額獨立。臺東縣政府公車頁的OSM標示不等於站牌資料授權：https://bus.taitung.gov.tw/driving-map 。2025-10-17官方公告2025-11-01起站名與路線編號改版，保留歷史版本，英文站名不等於族語：https://tour.taitung.gov.tw/zh-tw/news/details/6170 。
+交通研究6個合成測試各正常/最佳化模式通過12次，含軸序範圍、非有限數值、CRS未知、方向及來源版本身分、缺欄與計數錯誤。隔離Git a52d2093d4c72f87187cbf0c8284b926b62e8209；交通收據SHA256 0fec9db8c0d3ebaf4882ee3ad4cbf4c756ea6897327e60bd198bd0f5b92a5ea4；來源清冊SHA256 189d77d92a64ae31d0bb6d715d7fc6f43ae9240e349c917e52447db3f14b3f28。
+3個OGDL目錄、2個圖層/網站權利待核；新增核定位置/媒體/正式入庫/發布均0。既有R284兩個站名差異與異常緯度不以本次聚合結果核定；無逐筆站牌原始證據，維持原候選、review_required / not_cleared，不授予訓練權，不另派工，不重開E04。
